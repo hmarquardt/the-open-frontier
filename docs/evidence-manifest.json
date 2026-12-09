@@ -8,9 +8,7 @@
     "pageTitle": "Bill Text - AB-1 AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.",
     "textBytes": 90415,
     "sha256": "78a6aa6d2992c766eaa535be4e82321cd7caeb513c206a2ab56536946fcd4d64",
-    "versionMarkers": [
-      "12/07/26"
-    ]
+    "versionMarkers": ["12/07/26"]
   },
   {
     "id": "leginfo-sb27-introduced",
@@ -21,9 +19,7 @@
     "pageTitle": "Bill Text - SB-27 Very large frontier developers: research and development reports.",
     "textBytes": 33948,
     "sha256": "47cf73cf0ed93798bc7522088c53aba39c040226d615682c7890ce8357f75651",
-    "versionMarkers": [
-      "12/07/26"
-    ]
+    "versionMarkers": ["12/07/26"]
   },
   {
     "id": "leginfo-ab1-status",
@@ -34,11 +30,7 @@
     "pageTitle": "Bill Status - AB-1 AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.",
     "textBytes": 1599,
     "sha256": "ece06c1fb1f4a93bca19712c14e0c755c751d90dbeb128d88ab2834403f3ff3a",
-    "versionMarkers": [
-      "12/07/26",
-      "01/07/27",
-      "12/08/26"
-    ]
+    "versionMarkers": ["12/07/26", "01/07/27", "12/08/26"]
   },
   {
     "id": "leginfo-sb27-status",
@@ -49,11 +41,7 @@
     "pageTitle": "Bill Status - SB-27 Very large frontier developers: research and development reports.",
     "textBytes": 1405,
     "sha256": "55c47e7f68133c1bf5733d1a297637f6a8dddfa9179b7b6f1cb698ae408a77a9",
-    "versionMarkers": [
-      "12/07/26",
-      "01/07/27",
-      "12/08/26"
-    ]
+    "versionMarkers": ["12/07/26", "01/07/27", "12/08/26"]
   },
   {
     "id": "amodei-pace-part-2",
