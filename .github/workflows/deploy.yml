@@ -92,27 +92,22 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=the-open-frontier --branch=main --commit-dirty=true
+          command: deploy --config wrangler.json
 
-      - name: Smoke test the new deployment
+      - name: Smoke test production
         env:
-          URL: ${{ steps.deploy.outputs.deployment-url }}
+          SITE: https://theopenfrontier.org
         run: |
           set -euo pipefail
-          echo "Deployment URL: $URL"
-          for i in 1 2 3 4 5; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$URL/" || true)
-            [ "$code" = "200" ] && break || sleep 5
-          done
-          test "$code" = "200" || { echo "::error::Homepage returned $code"; exit 1; }
-          curl -sf "$URL/version.json" | tee /dev/stderr | grep -q "${DEPLOYED_SHA:0:7}" \
-            || { echo "::error::Deployed commit does not match $DEPLOYED_SHA"; exit 1; }
-          body=$(curl -sf "$URL/" || true)
-          echo "$body" | grep -qi 'noindex' && { echo "::error::Production emits noindex"; exit 1; } || true
-          held="follow-the-money-initial-disclosure-report"
-          status=$(curl -s -o /dev/null -w '%{http_code}' "$URL/ledger/$held/" || true)
-          test "$status" = "404" || { echo "::error::Held article is reachable (HTTP $status) — publication gating failed"; exit 1; }
-          echo "Smoke tests passed: homepage 200, version manifest matches, no noindex, held article 404."
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/")" = "200" || { echo "::error::Homepage not 200"; exit 1; }
+          curl -sf "$SITE/version.json" | grep -q "${DEPLOYED_SHA:0:7}" || { echo "::error::Deployed commit does not match $DEPLOYED_SHA"; exit 1; }
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/robots.txt")" = "200" || { echo "::error::robots.txt missing"; exit 1; }
+          # Publication gating: a held article must 404 in production.
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/ledger/who-evaluates-the-evaluators/")" = "404" || { echo "::error::Held article reachable - gating failed"; exit 1; }
+          # www must permanently redirect to the apex.
+          test "$(curl -s -o /dev/null -w '%{http_code}' https://www.theopenfrontier.org/)" = "301" || { echo "::error::www not redirecting"; exit 1; }
+          curl -s "$SITE/" | grep -qi 'noindex' && { echo "::error::Production emits noindex"; exit 1; } || true
+          echo "Smoke tests passed: apex 200, manifest matches, held article 404, www 301, indexable."
 
       - name: Deployment summary
         if: always()

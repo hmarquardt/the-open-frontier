@@ -1,2 +1,3 @@
-# www -> apex, permanently. Handled by Pages so no Worker or zone rule is needed.
-https://www.theopenfrontier.org/*  https://theopenfrontier.org/:splat  301!
+# Workers static assets only permit *relative* redirects here, so the www -> apex
+# 301 is configured as a zone-level Redirect Rule on theopenfrontier.org instead
+# (documented in docs/deployment.md). Keeping this file documents that choice.

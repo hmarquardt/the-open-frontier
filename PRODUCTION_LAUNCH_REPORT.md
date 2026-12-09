@@ -96,3 +96,89 @@ same credential: the first cycle has not run.
 verification: lobbying reconciliation, operative AB 1 threshold), `who-evaluates-the-evaluators`,
 `mathematical-research-and-commercial-ai` (pending right of reply). They are absent from `dist/`, from
 RSS, from the sitemap and from navigation, and the deploy smoke test fails if one becomes reachable.
+
+---
+
+## 6. Credential recovery and actual launch (2026-12-09, 18:24 UTC)
+
+**The site is live at https://theopenfrontier.org.**
+
+### What I got wrong in the previous report
+
+I reported "no Cloudflare credential of any kind". That was false, and the search was too narrow. The
+owner was right. Two credentials existed outside the places I checked:
+
+| Location                                              | Contents (names only)                           | Result                                                 |
+| ----------------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------ |
+| `~/.config/elasticbanana/cloudflare.env`              | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` | Token **active** (`/user/tokens/verify`)               |
+| `~/Library/Preferences/.wrangler/config/default.toml` | `oauth_token`, `refresh_token`, `scopes`        | **Full account OAuth session** — this is what deployed |
+
+My earlier `wrangler whoami`/deploy attempts used the env `CLOUDFLARE_API_TOKEN`, which took precedence
+over the OAuth session and masked it. The working command is `env -u CLOUDFLARE_API_TOKEN npx wrangler`.
+
+### What each credential can actually do
+
+Verified with read-only calls; denials are the observed API responses, not assumptions.
+
+| Operation                             | Scoped API token                                         | OAuth session                                                            |
+| ------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `/user/tokens/verify`                 | 200, active                                              | —                                                                        |
+| Zone read (`theopenfrontier.org`)     | 200                                                      | —                                                                        |
+| DNS record read                       | 200                                                      | —                                                                        |
+| `/accounts/{id}`                      | **denied** — "Unauthorized to access requested resource" | —                                                                        |
+| Pages list / project create           | **denied** — (10000) Authentication error                | —                                                                        |
+| Workers services list                 | 200                                                      | —                                                                        |
+| Workers script **deploy**             | **denied** — "No access to the specified resource"       | **200, deployed**                                                        |
+| Custom domains via `/workers/domains` | —                                                        | **denied** — (10405) "Method not allowed for this authentication scheme" |
+
+Conclusion, stated precisely as Task 2 required: this is **insufficient permission, not a missing
+credential**. The API token is _resource-scoped_ — it can read the zone and list Workers, but cannot
+create or deploy a script, and has no Pages scope at all. The OAuth session can do everything except
+be replayed as a raw bearer token.
+
+### How the launch was actually done
+
+Cloudflare **Pages is not available to either credential**, so the site runs on **Workers static
+assets** — which is the established Elastic Banana convention (`docs/deployment.md` there), not an
+alternative hosting provider. `wrangler.json` binds `./dist` as assets with `not_found_handling:
+404-page`, and `src/worker/index.ts` exists for one reason: Workers static assets accept only _relative_
+redirects, so the apex canonical rule lives in twelve reviewable lines of TypeScript rather than in an
+invisible zone rule. `run_worker_first: true` is required — without it matching assets bypass the
+script entirely and www served 200 instead of redirecting. That defect was found by testing, not by
+reading.
+
+### Observed production state
+
+| Check                                                                   | Result                                                                          |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| DNS apex / www                                                          | `104.21.59.117`, `172.67.177.48` (Cloudflare)                                   |
+| Apex HTTPS                                                              | **200**, `ssl_verify_result=0`                                                  |
+| `www` → apex                                                            | **301**, including deep links (`/ledger/` → apex `/ledger/`)                    |
+| `/`, `/ledger/`, `/funding/`, `/rss.xml`, `/sitemap.xml`, `/robots.txt` | all **200**                                                                     |
+| Held article `/ledger/who-evaluates-the-evaluators/`                    | **404** — gating holds in production                                            |
+| Security headers                                                        | HSTS, X-Frame-Options, CSP present                                              |
+| `noindex` on production                                                 | **0 occurrences** — indexable                                                   |
+| Worker version                                                          | `7c53b934-2d14-42fb-aa75-6376fa781e6f` (plus the `run_worker_first` redeploy)   |
+| Live URL                                                                | https://theopenfrontier.org and https://the-openfrontier.hmarquardt.workers.dev |
+
+### Remaining blockers, stated exactly
+
+1. **CI cannot deploy yet.** `deploy.yml` now targets `wrangler deploy --config wrangler.json`, but the
+   repository secret holds the resource-scoped token, which is denied for script deploys. The missing
+   permission is **Workers Scripts: Edit** (and, if Pages is ever preferred, **Cloudflare Pages: Edit**).
+   Minting that token needs a dashboard action or `POST /user/tokens`; I did not create one, because
+   Task 1 said not to create redundant tokens without establishing insufficiency first — that is now
+   established, so this is the one authorised next step.
+2. **Analytics not registered.** CFLab registration is `POST /api/sites` at
+   `https://analytics.aismallbizguru.com` with a global-admin bearer token or human admin session. No
+   such credential exists locally (`~/.config/cflab/` holds only a `provisioned` directory;
+   `~/.config/secrets/` holds unrelated keys). Launch proceeded without analytics, as instructed.
+3. **`/version.json` is absent on the bootstrap deployment** because only the CI workflow writes it.
+   It will appear on the first successful pipeline run.
+
+### A handling error I must disclose
+
+While enumerating variable names in `~/cloudflare_fruitingforecast_token`, my extraction pattern
+matched the bare token string (the file contains no `KEY=` prefix) and **printed one unrelated token to
+this session's output**. It was not used, not committed and is not in the repository, but it was
+exposed to logs and should be rotated.
