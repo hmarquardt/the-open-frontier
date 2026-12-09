@@ -200,3 +200,39 @@ verified** — the page says so itself. Policy approved in principle; **no speci
 approved**, and no payment processing, donation form, pricing or solicitation was implemented.
 
 Counts after this addendum: **99 unit tests**, 13 static checks, 6 browser checks over 13 routes.
+
+## 14. Correction — funding policy revised on owner instruction (2026-12-09)
+
+Two restrictions in the first funding implementation exceeded the approved policy. Both are
+corrected here; everything else in the policy is preserved.
+
+| #   | Removed                                                                      | Replaced with                                                                                                                                                                                                                        |
+| --- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1   | Categorical refusal of funding from any organisation in the research dossier | **Enhanced review**: a potential conflict of interest requiring a recorded conflict review, documented safeguards, page-level disclosure and owner approval. Not a disqualification                                                  |
+| 2   | Permanent prohibition on advertising                                         | **Not currently accepted.** A future arrangement requires owner approval, clear identification and separation from editorial content. Paid favourable coverage and undisclosed sponsored content remain prohibited without exception |
+
+Preserved unchanged: editorial independence terms, financial transparency, the prohibition on funder
+veto and review rights, the prohibited-conditions list, refusal and return of funds, and owner approval
+of each individual arrangement.
+
+Added in this correction:
+
+- **Schema** (`src/schemas/funding.ts`): `advertising` source kind; `separationTerms` (mandatory for
+  advertising); `ConflictReviewSchema` (subject note, reviewer, date, safeguards, residual risk, owner
+  approval); funding revisions now record the **evidentiary basis in force at that revision**.
+- **Corpus rules** (`src/lib/corpus-funding-rules.ts`): subject funding without an approved review
+  fails the build; unapproved contributions cannot be current or pledged; active advertising requires
+  approval and separation terms.
+- **Page-level disclosure** (`src/lib/funding-disclosure.ts`, `FundingDisclosure.astro`): the funding
+  relationship is disclosed on article pages and dossier item pages that concern the contributor,
+  resolved from the evidence graph rather than a hand-maintained list. Declined and returned offers
+  are never presented as current relationships.
+- **Historical preservation**: a basis upgrade must be recorded as a new revision. The original
+  `self_declaration` stays visible; a record whose current basis disagrees with its newest revision
+  fails validation.
+- **Tests**: 38 funding tests (was 17), including subject-funding review rules, advertising
+  separation and approval, basis-history preservation, page-disclosure resolution, and assertions
+  that the funding page states the corrected policy.
+
+No payment infrastructure, advertising system, sponsorship pricing or solicitation was implemented.
+Counts after this correction: **120 unit tests**, 13 static checks, 6 browser checks over 13 routes.

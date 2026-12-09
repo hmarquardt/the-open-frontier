@@ -28,25 +28,25 @@ It does not govern research methodology or editorial judgement, which are covere
 
 ## 3. What we accept, and what we refuse
 
-| Source                                         | Position     | Conditions                                                                                   |
-| ---------------------------------------------- | ------------ | -------------------------------------------------------------------------------------------- |
-| Individual donations                           | **Accepted** | Under the standard independence terms in §5                                                  |
-| Organisational donations                       | **Accepted** | Owner approval and conflict review required                                                  |
-| Sponsorships                                   | **Accepted** | No editorial influence, no subject veto, disclosed                                           |
-| Grants                                         | **Accepted** | Grant-funded work labelled in the affected articles (§7)                                     |
-| In-kind support                                | **Accepted** | Valued and disclosed exactly like cash                                                       |
-| Advertising, paid placement, sponsored content | **Refused**  | Never, under any terms                                                                       |
-| Funding from a subject of investigation        | **Refused**  | Includes any organisation in the research dossier, and any parent, subsidiary or fund of one |
-| Anonymous organisational support               | **Refused**  | A reader must be able to judge whose money is behind a finding                               |
-| Support with editorial conditions attached     | **Refused**  | See §6                                                                                       |
+| Source                                     | Position                         | Conditions                                                                                                                                                           |
+| ------------------------------------------ | -------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Individual donations                       | **Accepted**                     | Under the standard independence terms in §5                                                                                                                          |
+| Organisational donations                   | **Accepted**                     | Owner approval and conflict review required                                                                                                                          |
+| Sponsorships                               | **Accepted**                     | No editorial influence, no subject veto, disclosed                                                                                                                   |
+| Grants                                     | **Accepted**                     | Grant-funded work labelled in the affected articles (§7)                                                                                                             |
+| In-kind support                            | **Accepted**                     | Valued and disclosed exactly like cash                                                                                                                               |
+| Advertising                                | **Not currently accepted**       | Future arrangements require owner approval, clear identification and separation from editorial content (§5A)                                                         |
+| Funding from a subject of coverage         | **Allowed with enhanced review** | A potential conflict of interest, not a disqualification: conflict review, documented safeguards, page-level disclosure and owner approval required (see section 15) |
+| Anonymous organisational support           | **Refused**                      | A reader must be able to judge whose money is behind a finding                                                                                                       |
+| Support with editorial conditions attached | **Refused**                      | See §6                                                                                                                                                               |
 
 ## 4. Acceptance criteria
 
 Before any contribution is accepted, all five tests must pass. A failure at any point means refusal,
 and the refusal is recorded.
 
-1. **Not a subject.** The contributor is not an organisation recorded in the dossier, and is not a
-   parent, subsidiary, fund or advocacy vehicle of one.
+1. **Conflict review completed.** If the contributor is a subject of coverage, an enhanced review
+   is recorded under §4.1. If it is not, no review is needed.
 2. **No conditions.** The contributor accepts the standard independence terms and proposes no
    editorial condition, embargo, right of review, or subject carve-out.
 3. **Disclosable.** The contribution can be described publicly in full — amount, period, purpose and
@@ -77,7 +77,10 @@ We will not sign, accept, or honour an agreement that:
 - grants a right of reply beyond the standard offered to every subject;
 - restricts disclosure of the contribution itself, its amount, or its independence terms;
 - requires the funder to be described as a partner or supporter without that description appearing in
-  the articles concerned.
+  the articles concerned;
+- constitutes paid favourable coverage, or sponsored content that is not disclosed as sponsored
+  content. Both remain prohibited without exception, including under any future advertising
+  arrangement.
 
 Where such a term is proposed, the negotiation and the refusal are recorded in the registry record
 with status `declined`.
@@ -163,3 +166,65 @@ The policy is not self-certifying. Four mechanisms hold it in place:
 3. **Public registry**: the effect of the policy is visible at `/funding/` and downloadable as JSON.
 4. **Revision history**: a funding record cannot be changed without a dated revision entry, so a
    quiet acceptance is not possible.
+
+## 15. Enhanced review for subject funding
+
+A contributor that appears in the research dossier is a **potential conflict of interest**, not a
+disqualification. Institutional power is exercised by institutions, and those institutions are often
+the most plausible funders; refusing them categorically would produce a publication that cannot be
+funded by anyone with knowledge of the field, which is its own kind of capture.
+
+Such a contribution may be accepted only if all of the following are recorded on the funding record
+before any money is held:
+
+1. **`conflictReview.subjectNote`** — why the contributor appears in the dossier, citing the item.
+2. **`conflictReview.reviewedOn` and `reviewedBy`** — when and by whom the review happened.
+3. **`conflictReview.safeguards`** — at least one concrete safeguard governing coverage of that
+   contributor, e.g. that adverse findings are published regardless of the relationship, or that the
+   contributor receives no advance notice of a piece.
+4. **`conflictReview.residualRisk`** — the risk that remains after those safeguards, stated plainly.
+5. **`conflictReview.ownerApproved: true`** — approval of that specific arrangement.
+
+Enforcement: a subject-funded record without a review fails the corpus integrity check; a review
+whose `ownerApproved` is false cannot be `current` or `pledged`; and the relationship is disclosed on
+every research and editorial page that concerns the contributor (§17).
+
+Inclusion in the dossier also does not, by itself, mean the contributor has done anything wrong. The
+dossier records questions and evidence, not verdicts.
+
+## 16. Advertising, if it is ever accepted
+
+Advertising is **not currently accepted** and this publication carries none. It is representable in
+the registry so that a future arrangement would not require an architectural change.
+
+If advertising is ever accepted, all of the following apply, and the first two are enforced by schema
+and build checks rather than trusted to habit:
+
+- **`separationTerms`** is mandatory: the record must state how paid material is identified and how
+  it is kept out of editorial content.
+- **Owner approval** is required before an advertising arrangement may be `current`.
+- Paid material is labelled as advertising at the point of display, in plain words.
+- Paid material is visually and structurally separated from editorial content, and never placed inside
+  an article or in the editorial column.
+- **Paid favourable coverage and undisclosed sponsored content remain prohibited without exception.**
+  No advertiser may commission, approve, soften, delay, or suppress a finding.
+
+## 17. Page-level disclosure
+
+A funding relationship is disclosed in the registry **and** on the research and editorial pages that
+concern the contributor. The disclosure is resolved from the evidence graph — the organizations an
+article or dossier item cites — not from a hand-maintained list, so a page cannot silently stop
+disclosing a relationship that still exists.
+
+Only held relationships are disclosed as funding relationships. A declined or returned contribution
+stays in the registry for audit but is never presented on a page as a current financial relationship.
+
+## 18. Preserving historical records
+
+Every funding revision stores the evidentiary basis in force at that moment. When a self-declaration
+is later supported by a receipt, the record gains a **second revision**: the first keeps
+`basis: self_declaration` and stays visible, the second records the upgrade. The record is never
+restated as though it had always been better supported than it was.
+
+A record whose current `basis` disagrees with its newest revision fails validation, and a basis change
+that was not recorded as a new revision is rejected outright.

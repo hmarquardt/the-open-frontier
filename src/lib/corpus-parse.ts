@@ -29,6 +29,7 @@ import {
 } from '../schemas/policy.ts';
 
 import { checkEvidentiaryRules } from './corpus-integrity-rules.ts';
+import { checkFundingRules } from './corpus-funding-rules.ts';
 import { checkReferentialIntegrity } from './corpus-integrity.ts';
 import type { Corpus, RawCorpus, ValidationIssue } from './corpus-types.ts';
 import { CORPUS_SCHEMA_VERSION } from './corpus-types.ts';
@@ -137,6 +138,10 @@ export const loadCorpus = (
     sources: parsed.sources,
   } as unknown as Corpus;
 
-  issues.push(...checkReferentialIntegrity(corpus), ...checkEvidentiaryRules(corpus));
+  issues.push(
+    ...checkReferentialIntegrity(corpus),
+    ...checkEvidentiaryRules(corpus),
+    ...checkFundingRules(corpus),
+  );
   return { corpus, issues };
 };

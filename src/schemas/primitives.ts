@@ -123,29 +123,46 @@ export const RevisionSchema = z
 export type Revision = z.infer<typeof RevisionSchema>;
 
 /** A revision trail must start at 1 and increase by exactly one. */
+export interface RevisionLike {
+  revision: number;
+  date: string;
+}
+
+/**
+ * Shared revision-trail checks.
+ *
+ * Exported so domain-specific trail schemas (the funding registry records the
+ * evidentiary basis in force at each revision) can reuse exactly these rules
+ * rather than reimplementing them.
+ */
+export const applyRevisionTrailChecks = (
+  trail: readonly RevisionLike[],
+  ctx: z.RefinementCtx,
+): void => {
+  trail.forEach((entry, index) => {
+    const expected = index + 1;
+    if (entry.revision !== expected) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: [index, 'revision'],
+        message: `Expected revision ${expected}, found ${entry.revision}`,
+      });
+    }
+    const previous = trail[index - 1];
+    if (previous && entry.date < previous.date) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: [index, 'date'],
+        message: 'Revision dates must not move backwards',
+      });
+    }
+  });
+};
+
 export const RevisionTrailSchema = z
   .array(RevisionSchema)
   .min(1, 'Every record needs at least one revision entry')
-  .superRefine((trail, ctx) => {
-    trail.forEach((entry, index) => {
-      const expected = index + 1;
-      if (entry.revision !== expected) {
-        ctx.addIssue({
-          code: z.ZodIssueCode.custom,
-          path: [index, 'revision'],
-          message: `Expected revision ${expected}, found ${entry.revision}`,
-        });
-      }
-      const previous = trail[index - 1];
-      if (previous && entry.date < previous.date) {
-        ctx.addIssue({
-          code: z.ZodIssueCode.custom,
-          path: [index, 'date'],
-          message: 'Revision dates must not move backwards',
-        });
-      }
-    });
-  });
+  .superRefine(applyRevisionTrailChecks);
 
 /** Non-empty citation list: at least one evidence record must support a claim. */
 export const EvidenceRefsSchema = z

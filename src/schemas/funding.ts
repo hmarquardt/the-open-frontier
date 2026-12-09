@@ -3,8 +3,9 @@ import {
   EntityIdSchema,
   EvidenceIdSchema,
   IsoDateSchema,
-  RevisionTrailSchema,
+  RevisionSchema,
   Text,
+  applyRevisionTrailChecks,
 } from './primitives.ts';
 
 /**
@@ -38,6 +39,11 @@ export const FundingSourceKindSchema = z.enum([
   'sponsorship',
   'grant',
   'in_kind_support',
+  /**
+   * Advertising is representable so a future arrangement can be recorded without
+   * a schema change. It is **not currently accepted**; see FUNDING_POLICY.md.
+   */
+  'advertising',
   'other',
 ]);
 
@@ -61,6 +67,46 @@ export const FundingBasisSchema = z.enum([
   'receipt',
   'third_party_report',
 ]);
+
+/**
+ * A funding revision records the evidentiary basis in force at that moment.
+ *
+ * This is what lets a record be *upgraded* rather than rewritten: when a
+ * self-declaration is later supported by a receipt, the earlier revision keeps
+ * `basis: 'self_declaration'` and stays in the trail. Historical records are never
+ * restated as if they had always been better supported than they were.
+ */
+export const FundingRevisionSchema = RevisionSchema.extend({
+  basis: FundingBasisSchema,
+});
+
+export const FundingRevisionTrailSchema = z
+  .array(FundingRevisionSchema)
+  .min(1, 'Every funding record needs at least one revision entry')
+  .superRefine(applyRevisionTrailChecks);
+
+/**
+ * Enhanced review for a contributor who is also a subject of coverage.
+ *
+ * Inclusion in the research dossier is a potential conflict of interest. It is not
+ * a disqualification: it requires this review, documented safeguards, and owner
+ * approval before the contribution may be held.
+ */
+export const ConflictReviewSchema = z
+  .object({
+    /** Why the contributor appears in the dossier, e.g. "subject of dossier item 4". */
+    subjectNote: Text(10, 400),
+    reviewedOn: IsoDateSchema,
+    reviewedBy: Text(2, 120),
+    /** Concrete safeguards that apply to coverage of this contributor. */
+    safeguards: z.array(Text(10, 300)).min(1),
+    /** Residual risk accepted, stated plainly. */
+    residualRisk: Text(10, 400),
+    ownerApproved: z.boolean(),
+  })
+  .strict();
+
+export type ConflictReview = z.infer<typeof ConflictReviewSchema>;
 
 export const FundingContributionSchema = z
   .object({
@@ -89,8 +135,18 @@ export const FundingContributionSchema = z
     /** Explicit statement of overlap with anyone we cover, or that there is none. */
     conflictsStatement: Text(10, 500),
     disclosedOn: IsoDateSchema,
+    /**
+     * Required when the contributor is also a subject of coverage. Presence of a
+     * review never substitutes for disclosure; it is recorded alongside it.
+     */
+    conflictReview: ConflictReviewSchema.optional(),
+    /**
+     * Required for advertising: how paid material is identified and separated from
+     * editorial content. Advertising is not currently accepted.
+     */
+    separationTerms: z.array(Text(10, 300)).optional(),
     evidence: z.array(EvidenceIdSchema).default([]),
-    revisions: RevisionTrailSchema,
+    revisions: FundingRevisionTrailSchema,
   })
   .strict()
   .superRefine((record, ctx) => {
@@ -140,6 +196,41 @@ export const FundingContributionSchema = z
         path: ['amount'],
         message:
           'Anonymous current support must disclose its amount; anonymity is not a reason to hide the sum',
+      });
+    }
+
+    // Advertising is representable but conditional: it must state how it is
+    // labelled and separated from editorial content before it may be recorded.
+    if (
+      record.sourceKind === 'advertising' &&
+      (!record.separationTerms || record.separationTerms.length === 0)
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['separationTerms'],
+        message:
+          'Advertising requires separationTerms describing how it is identified and kept separate from editorial content',
+      });
+    }
+
+    // The record's current basis must match its newest revision, and a change of
+    // basis is only legitimate if it was recorded as a new revision. This is what
+    // preserves the original evidentiary basis when verification improves.
+    const newest = record.revisions[record.revisions.length - 1];
+    if (newest && newest.basis !== record.basis) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['revisions'],
+        message: `Newest revision records basis "${newest.basis}" but the record claims "${record.basis}"`,
+      });
+    }
+    const oldest = record.revisions[0];
+    if (oldest && oldest.basis !== record.basis && record.revisions.length < 2) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['revisions'],
+        message:
+          'A change of evidentiary basis must be recorded as a new revision; the original basis is preserved',
       });
     }
   });

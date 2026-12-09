@@ -37,11 +37,15 @@ const accepted: [string, string, string][] = [
   ['Sponsorships', 'Accepted', 'No editorial influence, no subject veto, disclosed here.'],
   ['Grants', 'Accepted', 'Grant-funded work is labelled in the affected articles.'],
   ['In-kind support', 'Accepted', 'Valued and disclosed like cash support.'],
-  ['Advertising or paid placement', 'Not accepted', 'Never.'],
   [
-    'Funding from a subject of investigation',
-    'Not accepted',
-    'Includes any company in our dossier.',
+    'Advertising',
+    'Not currently accepted',
+    'Future arrangements require owner approval and must be clearly identified and kept separate from editorial content. Paid favourable coverage and undisclosed sponsored content remain prohibited.',
+  ],
+  [
+    'Funding from a subject of coverage',
+    'Allowed with enhanced review',
+    'A potential conflict of interest, not a disqualification. Requires a recorded conflict review with safeguards, disclosure on the affected pages, and owner approval.',
   ],
   [
     'Anonymous current support',
@@ -176,9 +180,12 @@ const selfDeclared = contributions.filter(
       <p class="record__body">
         Two structural commitments make that checkable rather than merely stated. First, every
         funding record must declare its independence terms and the prohibitions the funder
-        accepts — a record without them fails validation and cannot ship. Second, contributions
-        from any organisation recorded in our research dossier are refused outright, so the
-        people we investigate are never the people who pay for the investigation.
+        accepts — a record without them fails validation and cannot ship. Second, if a
+        contributor is also a subject of our coverage, the relationship requires a recorded
+        conflict review with documented safeguards, disclosure on the pages that concern them,
+        and explicit owner approval. That is a higher bar, not a ban: institutional power is
+        often exercised by institutions that would also be the most obvious funders, and
+        pretending otherwise would be a different kind of evasion.
       </p>
 
       <h3>What we disclose</h3>
@@ -206,6 +213,47 @@ const selfDeclared = contributions.filter(
         Published data:
         <a href="/data/funding.json">funding registry (JSON)</a> ·
         <a href="/data/corpus.json">full corpus</a>.
+      </p>
+    </section>
+
+    <section class="band" aria-labelledby="advertising">
+      <h2 id="advertising">Advertising, if it ever happens</h2>
+      <p class="record__body">
+        Advertising is <strong>not currently accepted</strong> and this site carries none. If a future
+        arrangement is approved by the owner, these conditions apply and are recorded on the funding
+        record itself:
+      </p>
+      <ul class="prose">
+        <li>
+          Paid material is identified as advertising at the point of display, in plain words.
+        </li>
+        <li>
+          It is visually and structurally separated from editorial content, and never inside an
+          article.
+        </li>
+        <li>
+          Paid favourable coverage and undisclosed sponsored content remain prohibited without
+          exception: no advertiser can commission, approve, soften, or suppress a finding.
+        </li>
+        <li>
+          Every advertising arrangement appears in the registry with its separation terms.
+        </li>
+      </ul>
+      <p class="record__body">
+        These conditions are enforced by the schema: an advertising record without separation
+        terms does not validate, and an active advertising arrangement without owner approval
+        fails the build.
+      </p>
+    </section>
+
+    <section class="band" aria-labelledby="history">
+      <h2 id="history">History is not rewritten</h2>
+      <p class="record__body">
+        Every funding record carries a revision trail, and each revision stores the evidentiary
+        basis in force at that moment. If a self-declared contribution is later supported by a
+        receipt, the earlier revision keeps its original basis and stays visible; the record is
+        upgraded, never restated as though it had always been better supported than it was. A
+        record whose current basis disagrees with its newest revision fails validation.
       </p>
     </section>
   </div>

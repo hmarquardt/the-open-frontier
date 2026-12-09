@@ -89,12 +89,16 @@ If a rule is weakened, a test fails. That is the point.
 
 ## 7. Independence and funding
 
-- No advertising, sponsored content, or paid placement, now or later.
+- Advertising is not currently accepted. Any future arrangement requires owner approval, clear
+  identification, and separation from editorial content. Paid favourable coverage and undisclosed
+  sponsored content are prohibited without exception.
 - No funder reviews a piece before publication, receives an early copy, or is granted an embargo.
 - Every funding relationship — founder capital, donations, sponsorships, grants, in-kind support — is
   recorded in the version-controlled funding registry and rendered at `/funding/`, with its amount,
   period, purpose, independence terms and stated conflicts.
-- Contributions from any organisation recorded in the research dossier are refused.
+- A contributor who is also a subject of coverage is a potential conflict of interest, not a
+  disqualification: the relationship requires a recorded conflict review with documented safeguards,
+  page-level disclosure, and explicit owner approval before funds are held.
 - Conflicts of interest are disclosed in the funding registry **and** in the relevant piece.
 
 At the time of writing the publication is **entirely founder-funded** and holds no external

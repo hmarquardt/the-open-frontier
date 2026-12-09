@@ -30,7 +30,8 @@
         {
           "revision": 1,
           "date": "2026-12-09",
-          "summary": "Recorded following explicit owner confirmation that the project is entirely founder-funded with no external supporters."
+          "summary": "Recorded following explicit owner confirmation that the project is entirely founder-funded with no external supporters.",
+          "basis": "self_declaration"
         }
       ]
     }

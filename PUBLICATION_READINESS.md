@@ -90,7 +90,9 @@ principle. The live `/funding/` page therefore states:
 This is now **owner-confirmed** rather than proposed, and it is recorded as the first entry in the
 funding registry (`founder-capital`, basis `self_declaration`, disclosed 2026-12-09).
 
-Policy approved in principle; **no specific arrangement is approved** — each requires owner sign-off
+Policy approved in principle, with the owner corrections of 2026-12-09 applied
+(subject funding requires enhanced review rather than refusal; advertising is not currently accepted
+rather than permanently refused). **No specific arrangement is approved** — each requires owner sign-off
 under `FUNDING_POLICY.md` §4 and §12. No payment processing, donation form, sponsorship pricing or
 solicitation exists in the build, and `check:build` fails if any of it appears.
 

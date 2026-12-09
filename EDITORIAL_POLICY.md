@@ -139,8 +139,11 @@ with subjects we cover; a record without them fails validation and cannot be pub
 - be described as a partner, sponsor, or supporter inside an article without that relationship being
   disclosed in the same article.
 
-Contributions from any organisation recorded in the research dossier are refused. Advertising and
-paid placement are never accepted.
+A contributor who is also a subject of coverage requires an enhanced conflict review, documented
+safeguards, page-level disclosure, and owner approval before any funds are held. Advertising is not
+currently accepted; a future arrangement would require owner approval, clear identification and
+separation from editorial content, with paid favourable coverage and undisclosed sponsored content
+prohibited without exception.
 
 ### 5.2 Attribution of sponsor-funded work
 

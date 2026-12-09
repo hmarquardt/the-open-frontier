@@ -4,8 +4,10 @@ import type { CollectionEntry } from 'astro:content';
 import { getCollection, render } from 'astro:content';
 
 import ClaimChip from '../../components/ClaimChip.astro';
+import FundingDisclosure from '../../components/FundingDisclosure.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCorpus, resolveEvidence } from '../../lib/corpus.ts';
+import { fundingDisclosuresForEvidence } from '../../lib/funding-disclosure.ts';
 
 interface Props {
   article: CollectionEntry<'articles'>;
@@ -20,6 +22,7 @@ const { article } = Astro.props;
 const { Content } = await render(article);
 const corpus = getCorpus();
 const sources = resolveEvidence(corpus, article.data.sources);
+const funding = fundingDisclosuresForEvidence(corpus, article.data.sources);
 const sectionLabel: Record<string, string> = {
   statement: 'Declared position',
   analysis: 'Analysis',
@@ -63,6 +66,8 @@ const sectionLabel: Record<string, string> = {
       <div class="prose">
         <Content />
       </div>
+
+      <FundingDisclosure records={funding} context="this article" />
 
       <aside class="epistemic-note" aria-label="Epistemic status of this piece">
         <span class="epistemic-note__label">Epistemic status</span>
