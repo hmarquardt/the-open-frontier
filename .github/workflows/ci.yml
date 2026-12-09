@@ -77,7 +77,13 @@ jobs:
         run: npm ci
 
       - name: Install Chromium
-        run: npx playwright install --with-deps chromium
+        # `--with-deps` pulls optional font packages from the runner's apt mirror, which
+        # intermittently mid-syncs and fails the whole job with "has no installation candidate".
+        # The browser is what we need; ubuntu-latest already has the system libraries.
+        run: |
+          npx playwright install --with-deps chromium \
+            || npx playwright install chromium \
+            || (sudo npx playwright install-deps chromium || true) && npx playwright install chromium
 
       - name: Build static site
         run: npm run build
