@@ -187,3 +187,22 @@ Full detail in [ROADMAP.md](ROADMAP.md). Priority order:
   still unknown.
 - Every number above comes from a command run against this commit; the commands are in §5 and
   §6 so they can be re-run.
+
+## 11. CI verification (added after the first push)
+
+The workflows are not decorative — they were run against the real repository:
+
+| Run           | Result                                                                                  |
+| ------------- | --------------------------------------------------------------------------------------- |
+| `48202987651` | **failed** in `validate` — `node --test tests/` did not discover `*.test.ts` on Node 22 |
+| `48203226673` | **passed** — both jobs green on Node 22 in GitHub Actions                               |
+
+- `Validate (lint, types, tests, build, checks)` — 28s: formatting, lint, `astro check`, 55
+  tests, build, 11 static checks.
+- `Rendered verification (overflow, contrast, focus, targets)` — 49s: Chromium install, build,
+  6 browser checks.
+
+The failure was fixed in commit `210c3c1` by passing an explicit `tests/*.test.ts` glob.
+`deploy.yml` was never triggered, because it has no push trigger.
+
+This section exists because a workflow that has never run is a claim, not evidence.
