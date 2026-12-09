@@ -40,7 +40,7 @@ Counts: 9 articles — 5 ready for owner review, 2 pending factual verification,
 - **Intended publication date:** 2026-12-09
 - **Author:** The Open Frontier editorial desk
 - **Source file:** `src/content/articles/december-2026-ai-governance-timeline.md`
-- **Evidence references:** EV-0014, EV-0012, EV-0013, EV-0001, EV-0007, EV-0002, EV-0003, EV-0004, EV-0005, EV-0006, EV-0009, EV-0011
+- **Evidence references:** EV-0019, EV-0020, EV-0021, EV-0022, EV-0024, EV-0029, EV-0014, EV-0012, EV-0013, EV-0001, EV-0007, EV-0002, EV-0003, EV-0004, EV-0005, EV-0006, EV-0009, EV-0011
 - **Right of reply:** not assessed
 
 **Epistemic note.** A factual chronology, with each item drawn from a primary document cited at the foot. Where a date could not be confirmed from the source itself, we say so. Interpretation is confined to the closing section and labelled.
@@ -65,7 +65,7 @@ This is the sequence we can document. It matters because the proposals now in fr
 
 **19 November.** Anthropic's Class A common stock begins trading on the Nasdaq Global Select Market under the symbol ANT.
 
-**20 November.** The offering closes: 1,127,000,000 shares at $83.00, approximately $93.5 billion in aggregate gross proceeds, of which approximately $91.6 billion went to the company, plus a concurrent private placement of 313,253,007 Class N shares to seven strategic purchasers for approximately $26.0 billion (EV-0014).
+**20 November.** The offering closes: 1,127,000,000 Class A shares at $83.00, approximately $93.5 billion in aggregate gross proceeds. Of that, approximately $91.6 billion was payable to the company on the 1,103,351,354 shares it sold, and approximately $1.96 billion to selling stockholders on their 23,648,646 shares — proceeds the company did not receive. A concurrent private placement of 313,253,007 Class N shares added approximately $26.0 billion, bringing the disclosed aggregate to roughly $119.5 billion before underwriting discounts and offering expenses (EV-0024).
 
 **22 November.** OpenAI's chief scientist, Jakub Pachocki, publishes "Perplexity and Intelligence", releasing OpenAI's pretraining loss trend from GPT-3.5 onward and arguing for perplexity as a shared metric to "inform shared safety standards" (EV-0012).
 
@@ -115,7 +115,13 @@ That ordering is a fact. What it means is not settled. A sequence is not a causa
 
 First, the 3 December joint statement by major technology companies calling for frontier AI safeguards, referenced in the AB 1 announcement, was not retrieved in this phase; we have recorded it as a claim made by the bill's author, not as a document we read.
 
-Second, the chronology above is complete only for the sources we could obtain. The state's own legislative database refused automated retrieval on 9 December 2026, so no entry here rests on statutory text (EV-0017, EV-0018).
+Second, the chronology above is complete only for the sources we could obtain.
+
+**Correction, 9 December 2026.** An earlier version of this note said that no entry here rested on statutory text, because the state's legislative database had refused our automated retrieval. That refusal was real but temporary and client-specific: the same URLs were then retrieved successfully in an authorised browser session, giving us both bills as introduced together with their status records and Legislative Counsel's Digests (EV-0019 to EV-0022). The refusal itself is kept in the record as EV-0017 and EV-0018, rather than deleted.
+
+That retrieval changed the substance in three places. AB 1 requires **30 days' advance notice** before a large frontier developer first begins training a model reasonably likely to qualify as a frontier model, and requires embedded evaluators to be assigned within 30 days of that notice, reporting unredacted at least every 90 days from 1 April 2027, alongside an annual safety investment ratio due 1 February 2028. SB 27 requires a **monthly frontier visibility report** from 5 May 2027 and imposes a limit, from 1 April 2027, on the share of computing power a very large frontier developer may use for certain research and development. That percentage is **left blank in the introduced text**, which is itself the most important fact about the provision: the cap exists, and its severity is undecided.
+
+One limitation survives and is stated rather than hidden. The web version of the bills carries no insertion or deletion markup, and no PDF text extractor was available in our environment, so the operative wording rests on each bill's Legislative Counsel's Digest and on the residual punctuation of the amended sections (EV-0029).
 
 ## Evidence before argument: how this observatory works
 
@@ -229,7 +235,7 @@ Product rules are testable after the fact: you can inspect an output, a disclosu
 
 This is not an argument that such rules are wrong. It is an argument that their failure modes are different and less visible. A bad product rule produces bad outcomes you can see. A bad research rule produces _permission_: a determination that a model was safe, made by someone with partial access, on the basis of evidence you cannot inspect.
 
-Anthropic's own chief science officer makes a version of this argument from the other direction. In publishing his company's pretraining loss curve, Jared Kaplan writes that "having embedded evaluators with employee-like access to audit developers' measures and commitments is one of the most critical things we can do" (EV-0002). The company is asking for the thing that grants the access. That is a coherent position, and it is also a position with an obvious conflict of interest in its own design.
+Anthropic's own chief science officer makes a version of this argument from the other direction. In publishing his company's pretraining loss curve, Jared Kaplan writes that "having embedded evaluators with employee-like access to audit developers' measures and commitments is one of the most critical things we can do" (EV-0002). The company is asking for the thing that grants the access. That is a coherent position, and it carries a **potential conflict of interest** that is structural rather than demonstrated: a firm advocating an oversight regime it will be subject to, and whose shape it has had a hand in proposing. We have no evidence that any provision was drafted to suit the company, and we do not claim one. The distinction matters, because a structural incentive is a reason to read the design closely, not a finding about anyone's conduct.
 
 ## What the threshold debate reveals
 
@@ -237,7 +243,9 @@ The most concrete number in this debate is not a safety threshold. It is a size 
 
 AB 1's strongest requirements, according to its author, "apply only to 'large frontier developers,' which spend more than $100M/year on frontier AI R&D" (EV-0010). Separately, Anthropic's chief executive describes bills that "reduce the compute threshold for frontier models from 10^26 to 10^25" and combine it with "a spending or revenue threshold ($1B/year in one of the bills)", concluding that "most startups will continue to be exempt while Anthropic and other large players will be covered" (EV-0004).
 
-A regime that deliberately exempts small developers is not, on its face, a barrier to entry. It is the opposite. Anyone arguing otherwise has to do more than point at compliance costs; they have to show that the exemption is not real, or that the _non-exempt_ costs fall on the middle of the market — the well-funded challenger rather than the two-person startup.
+A regime that deliberately exempts small developers is not, on its face, a barrier to entry. It is the opposite, and we should say so plainly rather than score the exemption as a cost.
+
+But entry and expansion are different questions, and the exemption only answers the first. A startup below the threshold can enter untouched; the same firm, on growing past $100M a year of frontier research and development or past the compute line, meets the obligations all at once. Whether that creates a barrier to _expansion_ — a cliff rather than a slope — is a real question, and it is the one worth testing. It is not answered by the size of the compliance bill, and it is certainly not evidence of intent. The version of the capture thesis that would matter is narrower than the version usually argued: not that safety rules stop small firms starting, but that a threshold turns scaling into a regulatory event.
 
 We have not yet done that work. It is item 7 of our dossier, and it is marked as a hypothesis rather than a finding.
 
@@ -294,6 +302,8 @@ We are not neutral about the outcome. We are strict about the method.
 
 ## What we believe, on the record
 
+**Artificial intelligence should democratize power, not concentrate it.** That is the founding conviction, and everything below is a consequence of it.
+
 Our editorial philosophy is effective accelerationism: we think technological progress, scientific freedom, individual agency, open competition and broadly accessible intelligence are good, and that the main risk of the coming decade is not that intelligence becomes too widely available but that it becomes too concentrated. That conviction is disclosed here, in our charter, and on our funding page, because a publication that hides its priors is asking to be trusted on credit.
 
 A disclosed prior is not a licence. It is a debt. It means every claim we make must survive a reader who does not share our view — and who can check.
@@ -316,7 +326,9 @@ We will not apply this standard only to institutions we distrust. The same schem
 
 ## Where we are
 
-We are at the beginning. The founding dossier is open and empty: nine lines of inquiry, zero verified findings, and a public list of the documents we still need to obtain. You can watch it fill.
+We are at the beginning, and the beginning is no longer empty. The founding dossier holds nine lines of inquiry, **six of them now documented**. Behind them sit 85 research records and 29 evidence records, 25 of them primary-tier, gathered from official legislative records, SEC filings, company disclosures and organisational documents. Four articles remain deliberately held back, because their claims await a reply or a document.
+
+We publish the numbers because they are checkable, not because they are impressive. Two of the nine lines remain open, and one of them is the one we most want to close.
 
 That is the honest starting state. Anything more impressive would be an invention, and inventing it would make us exactly the kind of publication this one exists to check.
 

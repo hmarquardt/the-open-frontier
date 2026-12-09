@@ -1,46 +1,129 @@
-name: Deploy (DISABLED)
+name: Deploy production
 
 # ---------------------------------------------------------------------------------------------
-# THIS WORKFLOW IS INTENTIONALLY DISABLED.
+# The one authoritative path to production.
 #
-# Phase 0 stops at the owner review gate. Production deployment requires explicit, separate
-# owner authorization, and enabling it is a deliberate code change reviewed in its own right —
-# not a workflow input, not a repository variable, and not something an agent may switch on.
+# Trigger: a *successful* CI run on `main`, or a manual dispatch. Deployment is subordinate to
+# validation by construction — `workflow_run` with an explicit conclusion check means a red CI run
+# cannot deploy, and there is no second route (no Wrangler-only escape hatch, no Pages Git
+# integration) that could bypass the gate. Keep it that way: if a Pages Git integration is ever
+# enabled on this project, this workflow must be deleted in the same change.
 #
-# It is kept in the repository so that the gate is documented in the place a future contributor
-# would look, and so that "there is no deploy path" is a statement about the code rather than a
-# promise about intentions.
+# Required repository secrets (Settings -> Secrets and variables -> Actions):
+#   CLOUDFLARE_API_TOKEN   scoped to "Cloudflare Pages: Edit" for the owning account
+#   CLOUDFLARE_ACCOUNT_ID  the account id shown in the Cloudflare dashboard
 #
-# There are deliberately:
-#   - no push/branch triggers,
-#   - no secrets or credential references,
-#   - no adapter, no `wrangler deploy`, no Pages upload,
-#   - no `if:` expression that could evaluate truthy by accident.
-#
-# To enable deployment (owner authorization required): add the hosting adapter, add the deploy
-# step, gate it on an environment with required reviewers, and update docs/deployment.md and
-# PHASE_0_REPORT.md in the same change.
+# If either is absent the deploy job fails at preflight with the exact remedy, rather than
+# skipping quietly and leaving a green run that published nothing.
 # ---------------------------------------------------------------------------------------------
 
 on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
-    inputs:
-      acknowledgement:
-        description: 'Type DISABLED to confirm you understand this workflow performs no deployment.'
-        required: true
-        default: 'DISABLED'
 
 permissions:
   contents: read
+  deployments: write
+
+# Never let two production deploys overlap, and never cancel one mid-flight.
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
 
 jobs:
-  disabled:
-    name: Deployment is disabled in Phase 0
-    # Hard floor: even a manual dispatch cannot proceed past this job.
-    if: ${{ false }}
+  deploy:
+    name: Deploy to Cloudflare Pages
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://theopenfrontier.org
+    env:
+      DEPLOYED_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
     steps:
-      - name: This step can never run
+      - name: Preflight - credentials present
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          echo "Unreachable: deployment is disabled pending explicit owner authorization."
-          exit 1
+          missing=""
+          [ -z "$CF_TOKEN" ] && missing="$missing CLOUDFLARE_API_TOKEN"
+          [ -z "$CF_ACCOUNT" ] && missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          if [ -n "$missing" ]; then
+            echo "::error title=Deployment credentials missing::Cannot deploy: missing repository secret(s):$missing. Add them under Settings > Secrets and variables > Actions, then re-run this workflow. See docs/deployment.md section 8. Nothing was deployed."
+            exit 1
+          fi
+          echo "Credentials present."
+
+      - name: Checkout the validated commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.DEPLOYED_SHA }}
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Validate the build we are about to publish
+        run: npm run check:build
+
+      - name: Write version manifest
+        run: |
+          mkdir -p dist
+          node -e "const fs=require('fs');const p=require('./package.json');fs.writeFileSync('dist/version.json',JSON.stringify({commit:process.env.DEPLOYED_SHA,short:process.env.DEPLOYED_SHA.slice(0,7),built:new Date().toISOString(),version:p.version},null,2)+'\n')"
+          cat dist/version.json
+
+      - name: Deploy to Cloudflare Pages
+        id: deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=the-open-frontier --branch=main --commit-dirty=true
+
+      - name: Smoke test the new deployment
+        env:
+          URL: ${{ steps.deploy.outputs.deployment-url }}
+        run: |
+          set -euo pipefail
+          echo "Deployment URL: $URL"
+          for i in 1 2 3 4 5; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$URL/" || true)
+            [ "$code" = "200" ] && break || sleep 5
+          done
+          test "$code" = "200" || { echo "::error::Homepage returned $code"; exit 1; }
+          curl -sf "$URL/version.json" | tee /dev/stderr | grep -q "${DEPLOYED_SHA:0:7}" \
+            || { echo "::error::Deployed commit does not match $DEPLOYED_SHA"; exit 1; }
+          body=$(curl -sf "$URL/" || true)
+          echo "$body" | grep -qi 'noindex' && { echo "::error::Production emits noindex"; exit 1; } || true
+          held="follow-the-money-initial-disclosure-report"
+          status=$(curl -s -o /dev/null -w '%{http_code}' "$URL/ledger/$held/" || true)
+          test "$status" = "404" || { echo "::error::Held article is reachable (HTTP $status) — publication gating failed"; exit 1; }
+          echo "Smoke tests passed: homepage 200, version manifest matches, no noindex, held article 404."
+
+      - name: Deployment summary
+        if: always()
+        run: |
+          {
+            echo "### Production deployment"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Commit | \`$DEPLOYED_SHA\` |"
+            echo "| Deployment URL | ${{ steps.deploy.outputs.deployment-url || 'n/a' }} |"
+            echo "| Canonical | https://theopenfrontier.org |"
+            echo "| Result | ${{ job.status }} |"
+          } >> "$GITHUB_STEP_SUMMARY"

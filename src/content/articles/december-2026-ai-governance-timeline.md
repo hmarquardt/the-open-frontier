@@ -7,6 +7,12 @@ author: 'The Open Frontier editorial desk'
 epistemicNote: 'A factual chronology, with each item drawn from a primary document cited at the foot. Where a date could not be confirmed from the source itself, we say so. Interpretation is confined to the closing section and labelled.'
 sources:
   [
+    EV-0019,
+    EV-0020,
+    EV-0021,
+    EV-0022,
+    EV-0024,
+    EV-0029,
     EV-0014,
     EV-0012,
     EV-0013,
@@ -44,7 +50,7 @@ This is the sequence we can document. It matters because the proposals now in fr
 
 **19 November.** Anthropic's Class A common stock begins trading on the Nasdaq Global Select Market under the symbol ANT.
 
-**20 November.** The offering closes: 1,127,000,000 shares at $83.00, approximately $93.5 billion in aggregate gross proceeds, of which approximately $91.6 billion went to the company, plus a concurrent private placement of 313,253,007 Class N shares to seven strategic purchasers for approximately $26.0 billion (EV-0014).
+**20 November.** The offering closes: 1,127,000,000 Class A shares at $83.00, approximately $93.5 billion in aggregate gross proceeds. Of that, approximately $91.6 billion was payable to the company on the 1,103,351,354 shares it sold, and approximately $1.96 billion to selling stockholders on their 23,648,646 shares — proceeds the company did not receive. A concurrent private placement of 313,253,007 Class N shares added approximately $26.0 billion, bringing the disclosed aggregate to roughly $119.5 billion before underwriting discounts and offering expenses (EV-0024).
 
 **22 November.** OpenAI's chief scientist, Jakub Pachocki, publishes "Perplexity and Intelligence", releasing OpenAI's pretraining loss trend from GPT-3.5 onward and arguing for perplexity as a shared metric to "inform shared safety standards" (EV-0012).
 
@@ -94,4 +100,10 @@ That ordering is a fact. What it means is not settled. A sequence is not a causa
 
 First, the 3 December joint statement by major technology companies calling for frontier AI safeguards, referenced in the AB 1 announcement, was not retrieved in this phase; we have recorded it as a claim made by the bill's author, not as a document we read.
 
-Second, the chronology above is complete only for the sources we could obtain. The state's own legislative database refused automated retrieval on 9 December 2026, so no entry here rests on statutory text (EV-0017, EV-0018).
+Second, the chronology above is complete only for the sources we could obtain.
+
+**Correction, 9 December 2026.** An earlier version of this note said that no entry here rested on statutory text, because the state's legislative database had refused our automated retrieval. That refusal was real but temporary and client-specific: the same URLs were then retrieved successfully in an authorised browser session, giving us both bills as introduced together with their status records and Legislative Counsel's Digests (EV-0019 to EV-0022). The refusal itself is kept in the record as EV-0017 and EV-0018, rather than deleted.
+
+That retrieval changed the substance in three places. AB 1 requires **30 days' advance notice** before a large frontier developer first begins training a model reasonably likely to qualify as a frontier model, and requires embedded evaluators to be assigned within 30 days of that notice, reporting unredacted at least every 90 days from 1 April 2027, alongside an annual safety investment ratio due 1 February 2028. SB 27 requires a **monthly frontier visibility report** from 5 May 2027 and imposes a limit, from 1 April 2027, on the share of computing power a very large frontier developer may use for certain research and development. That percentage is **left blank in the introduced text**, which is itself the most important fact about the provision: the cap exists, and its severity is undecided.
+
+One limitation survives and is stated rather than hidden. The web version of the bills carries no insertion or deletion markup, and no PDF text extractor was available in our environment, so the operative wording rests on each bill's Legislative Counsel's Digest and on the residual punctuation of the amended sections (EV-0029).

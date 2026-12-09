@@ -42,7 +42,7 @@ Product rules are testable after the fact: you can inspect an output, a disclosu
 
 This is not an argument that such rules are wrong. It is an argument that their failure modes are different and less visible. A bad product rule produces bad outcomes you can see. A bad research rule produces _permission_: a determination that a model was safe, made by someone with partial access, on the basis of evidence you cannot inspect.
 
-Anthropic's own chief science officer makes a version of this argument from the other direction. In publishing his company's pretraining loss curve, Jared Kaplan writes that "having embedded evaluators with employee-like access to audit developers' measures and commitments is one of the most critical things we can do" (EV-0002). The company is asking for the thing that grants the access. That is a coherent position, and it is also a position with an obvious conflict of interest in its own design.
+Anthropic's own chief science officer makes a version of this argument from the other direction. In publishing his company's pretraining loss curve, Jared Kaplan writes that "having embedded evaluators with employee-like access to audit developers' measures and commitments is one of the most critical things we can do" (EV-0002). The company is asking for the thing that grants the access. That is a coherent position, and it carries a **potential conflict of interest** that is structural rather than demonstrated: a firm advocating an oversight regime it will be subject to, and whose shape it has had a hand in proposing. We have no evidence that any provision was drafted to suit the company, and we do not claim one. The distinction matters, because a structural incentive is a reason to read the design closely, not a finding about anyone's conduct.
 
 ## What the threshold debate reveals
 
@@ -50,7 +50,9 @@ The most concrete number in this debate is not a safety threshold. It is a size 
 
 AB 1's strongest requirements, according to its author, "apply only to 'large frontier developers,' which spend more than $100M/year on frontier AI R&D" (EV-0010). Separately, Anthropic's chief executive describes bills that "reduce the compute threshold for frontier models from 10^26 to 10^25" and combine it with "a spending or revenue threshold ($1B/year in one of the bills)", concluding that "most startups will continue to be exempt while Anthropic and other large players will be covered" (EV-0004).
 
-A regime that deliberately exempts small developers is not, on its face, a barrier to entry. It is the opposite. Anyone arguing otherwise has to do more than point at compliance costs; they have to show that the exemption is not real, or that the _non-exempt_ costs fall on the middle of the market — the well-funded challenger rather than the two-person startup.
+A regime that deliberately exempts small developers is not, on its face, a barrier to entry. It is the opposite, and we should say so plainly rather than score the exemption as a cost.
+
+But entry and expansion are different questions, and the exemption only answers the first. A startup below the threshold can enter untouched; the same firm, on growing past $100M a year of frontier research and development or past the compute line, meets the obligations all at once. Whether that creates a barrier to _expansion_ — a cliff rather than a slope — is a real question, and it is the one worth testing. It is not answered by the size of the compliance bill, and it is certainly not evidence of intent. The version of the capture thesis that would matter is narrower than the version usually argued: not that safety rules stop small firms starting, but that a threshold turns scaling into a regulatory event.
 
 We have not yet done that work. It is item 7 of our dossier, and it is marked as a hypothesis rather than a finding.
 

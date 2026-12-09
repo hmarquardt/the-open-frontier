@@ -174,3 +174,95 @@ npx wrangler pages deploy dist \
   needed, then confirm the hostname 404s.
 - **Rehearsal required:** perform one rollback and one removal against the preview before any production
   deployment. Until that rehearsal happens, production stays gated.
+
+## 8. Production architecture (Phase 3)
+
+```
+GitHub PR ──► CI (format, lint, types, 140 tests, corpus validation, build, static output, browser)
+                    │  on pull_request: reports only, cannot deploy
+                    ▼
+              merge to main
+                    │
+                    ▼
+              CI on main ──► success ──► "Deploy production" (workflow_run)
+                                          │  preflight: secrets present?
+                                          │  build + check:build + version.json
+                                          │  wrangler pages deploy --branch=main
+                                          └─► smoke test: 200, manifest SHA, no noindex, held article 404
+```
+
+**One authoritative path.** `deploy.yml` is triggered only by a _successful_ `CI` run on `main`, or by
+manual dispatch. There is no Pages Git integration and no local-upload convention, because a second
+route is a second way to skip the gate. If a Pages Git integration is ever enabled on the project,
+`deploy.yml` must be deleted in the same change.
+
+**Required secrets** (Settings → Secrets and variables → Actions):
+
+| Secret                  | Scope                                     | Why            |
+| ----------------------- | ----------------------------------------- | -------------- |
+| `CLOUDFLARE_API_TOKEN`  | Cloudflare Pages: Edit, one account       | Deploy only    |
+| `CLOUDFLARE_ACCOUNT_ID` | not secret in practice, but kept together | Target account |
+
+If either is missing, the job fails at preflight naming the missing secret. It does not skip: a green
+run that published nothing is worse than a red run that says why.
+
+**Traceability.** Every deployment writes `dist/version.json` (`commit`, `short`, `built`, `version`),
+which is smoke-tested against the expected SHA. `/version.json` is served with `no-store`, so the
+deployed commit is always checkable at `https://theopenfrontier.org/version.json`.
+
+## 9. Rollback
+
+Three levels, cheapest first.
+
+1. **Revert the content** (preferred). `git revert <sha>` → PR → CI → merge → the pipeline redeploys.
+   Slowest but leaves the history honest and the site consistent with `main`.
+2. **Roll back the deployment** (fastest, for a broken build). In the Cloudflare dashboard: Workers &
+   Pages → `the-open-frontier` → Deployments → select the last good deployment → _Rollback_. This is a
+   pointer change, takes seconds, and touches no DNS. Cloudflare builds no new asset during a rollback.
+3. **Disable the pipeline** (containment). Actions → _Deploy production_ → _Disable workflow_, then
+   merge a fix through CI. Use when the fault is in the deploy workflow itself.
+
+After any rollback, confirm `/version.json` reports the commit you expect — a rollback that leaves a
+stale manifest is a rollback you cannot audit.
+
+## 10. Costs (actual, free tier)
+
+| Item                                                                                     | Cost           |
+| ---------------------------------------------------------------------------------------- | -------------- |
+| Cloudflare Pages, static, free tier (500 builds/month, unlimited requests and bandwidth) | $0             |
+| GitHub Actions on a public repository                                                    | $0             |
+| Cloudflare DNS for the zone                                                              | $0             |
+| TLS certificate (Universal SSL)                                                          | $0             |
+| Analytics (CFLab, first-party)                                                           | $0             |
+| Domain registration, $11.20/year                                                         | ≈ $0.93/month  |
+| **Total recurring**                                                                      | **≈ $1/month** |
+
+No paid service is used. Estimated build minutes per release: under 2.
+
+## 11. Analytics configuration
+
+Set `PUBLIC_CFLAB_SITE_ID` in the Pages project environment (Production _and_ Preview, separately), not in
+the repository. `check:build` asserts that no analytics script is emitted when the variable is absent,
+and the 404 page must never emit one. Registration is a CFLab-side action requiring credentials this
+agent does not hold; see `PRODUCTION_LAUNCH_REPORT.md`.
+
+## 12. How to release
+
+1. Branch from `main`. Change content or code.
+2. `npm run verify:all` locally — this is the same suite CI runs.
+3. Open a PR. CI runs; nothing deploys.
+4. Merge when green. `Deploy production` fires automatically, or dispatch it manually.
+5. Watch the run: preflight → build → deploy → smoke test. The summary carries the commit and URL.
+6. Verify `https://theopenfrontier.org/version.json` names the commit you merged.
+
+**Diagnosing a failure.** Preflight failure → missing secret. Build failure → reproduce with
+`npm run build`; the corpus is validated _inside_ the build, so a research error surfaces here, not in
+production. Smoke failure naming a 404/200 mismatch → check publication gating first: a held article
+reaching production fails the pipeline by design.
+
+## 13. Content release rules
+
+Only articles whose frontmatter says `publicationStatus: ready_for_owner_review` are eligible; the
+predicate lives in `src/lib/publication.ts` and drives routes, RSS, the sitemap and navigation. Held
+articles are absent from the build, and the deploy smoke test asserts one of them 404s. Changing an
+article's status is an editorial decision, not a build setting.
