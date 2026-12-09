@@ -103,3 +103,5 @@ solicitation exists in the build, and `check:build` fails if any of it appears.
 3. Owner confirmation of the funding statement.
 4. Authorization to deploy.
 5. Rehearsed rollback.
+
+**Phase 1.1 update:** the legislative-source blocker is resolved for AB 1 and SB 27 (official text retrieved). The financial mischaracterisation in the consolidated report is also corrected. Remaining launch blockers are right of reply, owner editorial review, deployment authorisation and a rehearsed rollback.

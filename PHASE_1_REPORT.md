@@ -236,3 +236,106 @@ Added in this correction:
 
 No payment infrastructure, advertising system, sponsorship pricing or solicitation was implemented.
 Counts after this correction: **120 unit tests**, 13 static checks, 6 browser checks over 13 routes.
+
+## 15. Phase 1.1 — research closure (2026-12-09)
+
+### 15.1 Legislative text recovered from the official record
+
+Automated plain-HTTP retrieval of the California legislative database returned HTTP 403. A **headless
+browser session** retrieved the same URLs successfully (HTTP 200), so both bills are now read from the
+**official record** rather than a reproduction. CalMatters Digital Democracy, offered as an
+alternative source, sits behind a Cloudflare challenge and returned 403 to both plain and browser
+retrieval; it was therefore not used and nothing is recorded as reproduced from it.
+
+|                 | AB 1                                                                                                   | SB 27                                                                      |
+| --------------- | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| Version         | 12/07/26 — Introduced                                                                                  | 12/07/26 — Introduced                                                      |
+| Official topic  | AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act                                      | **Very large frontier developers: research and development reports**       |
+| Sponsors' name  | —                                                                                                      | "Keeping Human Control of AI Act" (campaign name, not the statutory topic) |
+| Introduced      | 2026-12-07                                                                                             | 2026-12-07                                                                 |
+| Status          | Active Bill — Pending Referral                                                                         | Active Bill — Pending Referral                                             |
+| Actionable from | 2027-01-07 (31st day in print)                                                                         | 2027-01-07 (31st day in print)                                             |
+| Frontier model  | > 10^25 FLOPs incl. RL/fine-tuning/synthetic data, **or** dangerous capabilities regardless of compute | 10^26 replaced by 10^25                                                    |
+| Size test       | Affiliate-wide revenue **and** frontier R&D expenditure (sponsor: >$100M/yr R&D)                       | > $1,000,000,000 expenditures, 12 months                                   |
+| Evaluators      | State-assigned embedded evaluators; objection and replacement routes                                   | None created                                                               |
+| Waiting period  | Not present                                                                                            | Not present                                                                |
+| Vote            | Two-thirds, urgency                                                                                    | Two-thirds, urgency                                                        |
+
+**Corrected:** SB 27's statutory topic is not its sponsors' name. **Corrected:** the earlier briefing's
+"statute unobtainable" caveat is superseded and is flagged as such in the article itself.
+
+### 15.2 The five principles resolved
+
+The essay's "Proposed Principles for AI Legislation" section was captured in full via browser
+retrieval. The previously `unknown` claim is resolved, and five principles are now recorded as
+verified facts: (1) risk assessments covering internal training and deployment; (2) mandatory testing
+and auditing, with government power to block releases **and** internal training, subject to "a
+well-defined administrative process to avoid arbitrary, secretive judgement calls"; (3) embedded
+evaluators with "roughly employee-like access"; (4) a waiting period of "perhaps 60 to 90 days" for
+full recursive self-improvement; (5) capability thresholds permitting blocking for being too capable
+and lacking safety requirements "in the abstract". Qualifications are recorded too: frontier-only
+scope, preemption as a floor not a ceiling, no substitution for tort liability, and export controls.
+
+Anthropic's own voluntary practice is recorded separately: a **14-day** internal waiting period and a
+six-week pretraining delay from November to January — both shorter than what it proposes for others.
+
+### 15.3 Financial corrections
+
+The consolidated report described the ~$1.9bn gap between gross offering proceeds and issuer proceeds
+as underwriting expenses. **That was wrong.** Re-derived from the Form 8-K and validated:
+
+| Component                                          | Amount (derived)                      |
+| -------------------------------------------------- | ------------------------------------- |
+| 1,103,351,354 issuer shares × $83.00               | $91,578,162,382                       |
+| 23,648,646 selling-stockholder shares × $83.00     | $1,962,837,618                        |
+| Gross offering proceeds (1,127,000,000 × $83.00)   | $93,541,000,000                       |
+| Concurrent placement, 313,253,007 Class N × $83.00 | $25,999,999,581                       |
+| Aggregate incl. placement                          | $119,540,999,581 (≈$119.5bn as filed) |
+
+The difference is **selling-shareholder proceeds**, not expenses. Underwriting discounts are referred
+to by the filing but not quantified in the documents retrieved, and no net-proceeds figure is asserted
+here.
+
+### 15.4 Political advocacy funding
+
+Two transactions recorded separately: $20m on 2026-02-12 and $20m on 2026-07-21, total $40m to Public
+First Action, with Anthropic's restriction quoted verbatim: the donations "cannot be used to influence
+the election of any candidate for federal, state, or local office." Classified as **charitable/policy
+donations**, not candidate contributions, independent expenditures or lobbying expenses. Company-reported,
+**not** independently verified receipt; no recipient-side filing was obtained.
+
+### 15.5 Federal lobbying
+
+Recorded from an LDA-derived index (25): $9,040,000 since 2025 across 12 counted filings — $8,770,000
+in-house (7 filings) and $270,000 in outside-firm fees (5 filings); 2026 $5,870,000, 2025 $3,170,000.
+The preliminary figure of $5,640,000 matches **in-house 2026 only**; $5,870,000 is the reconciled total.
+The source excludes one filing restated by amendment — the double-counting guard the task asked about.
+Underlying LD-2s were not individually retrieved, so this is `verified_secondary`.
+
+### 15.6 Evidence preservation (Task 9)
+
+`scripts/fetch-source.mjs` performs reproducible retrieval in a real browser and records, per source:
+exact URL, retrieval timestamp, HTTP status, page title, extracted-text byte length, SHA-256 hash and
+version markers. Extracted text is written to `artifacts/` (git-ignored) for analysis; the repository
+stores hashes, metadata and short excerpts only, so no third-party document is republished.
+Limitation: hashes are of extracted text, not of the raw HTML, so they detect content change but are
+not byte-exact reproductions of the source.
+
+### 15.7 Reconciled metrics (all computed, none typed)
+
+`scripts/corpus-metrics.mjs` prints the partition that the previous "63 records" figure lacked.
+
+| Metric                                                       | Value                                                                         |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------- |
+| Research records (all collections except publisher registry) | **80**                                                                        |
+| Publisher registry                                           | **14**                                                                        |
+| Grand total                                                  | **94**                                                                        |
+| Evidence records                                             | 25 (22 primary tier, 3 secondary)                                             |
+| Verification                                                 | 20 `verified_primary`, 1 `verified_secondary`, 2 `attributed`, 2 `unverified` |
+| Claims                                                       | 45 — 26 fact, 7 attributed, 10 unknown, 1 hypothesis, 1 interpretation        |
+| Relationships                                                | 8 — 6 documented, 2 attributed                                                |
+| Dossier                                                      | 9 items, 6 documented                                                         |
+| Articles                                                     | 9 (+1 new page: regulatory framework)                                         |
+
+**Correction to §0 of the consolidated report:** the earlier "63" was an unstated-partition error.
+The correct partition is 80 + 14 = 94 today, and was 68 + 14 = 82 at the time of that report.

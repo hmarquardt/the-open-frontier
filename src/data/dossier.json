@@ -16,28 +16,64 @@
       "claims": [
         {
           "id": "C-001",
-          "text": "Dario Amodei published an essay in November 2026 titled 'We Must Pace the Frontier, Part 2' with sections on proposed principles for AI legislation and voluntary actions taken by Anthropic.",
+          "text": "Dario Amodei published an essay in November 2026 titled We Must Pace the Frontier, Part 2, proposing five central elements for AI safety legislation.",
           "claimType": "verified_fact",
           "evidence": ["EV-0001"]
         },
         {
           "id": "C-002",
-          "text": "According to the essay, Anthropic blocked pretraining of its next generation of frontier models until it could meet desired safety and security goals, which the author calls an early form of blocking-based pacing.",
-          "claimType": "attributed_statement",
+          "text": "Principle 1, risk assessment, requires assessments each time a company commences training or internal deployment of a new frontier model, public disclosure of serious incidents, and sharing of key sensitive information with independent evaluators and regulators.",
+          "claimType": "verified_fact",
           "evidence": ["EV-0001"]
         },
         {
           "id": "C-003",
-          "text": "The essay proposes a delay before frontier-advancing internal models are used for research and development on AI capabilities.",
-          "claimType": "attributed_statement",
-          "evidence": ["EV-0001", "EV-0002"]
+          "text": "Principle 2, testing and auditing, gives government the ability to block commercial releases and internal frontier training or deployments presenting unacceptable risk, subject to a well-defined administrative process to avoid arbitrary judgement calls.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
         },
         {
           "id": "C-004",
-          "text": "The verbatim text and full enumeration of the five proposed principles.",
+          "text": "Principle 3, embedded evaluators, requires roughly employee-like access for evaluators who verify that safety practices and risk controls operate as described; evaluators may come from government or from government-licensed private organisations.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001", "EV-0002"]
+        },
+        {
+          "id": "C-005",
+          "text": "Principle 4 proposes a waiting period set at perhaps 60 to 90 days initially, with agency discretion to extend it substantially, during which a model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier models.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-006",
+          "text": "Principle 5 would establish capability thresholds and safety requirements empowering an agency to block training or deployment of models that are too capable and lack safety requirements in the abstract, not only those posing imminent risk.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-007",
+          "text": "The essay states the rules should apply only to companies at or relatively close to the frontier, and that regulation supported by Anthropic has applied entirely or disproportionately to frontier companies.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-008",
+          "text": "The essay argues any federal bill should be a floor rather than a ceiling, that states should be free to go further in most areas, and that compliance should not shield companies from existing tort liability.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-009",
+          "text": "Anthropic states it adopted an experimental 14-day internal waiting period after training each frontier-advancing model, shorter than the 60-plus days it proposes, and delayed pretraining of its next model by at least six weeks from November to January.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-010",
+          "text": "Whether the proposed 60 to 90 day waiting period appears in any California bill as introduced.",
           "claimType": "unknown",
           "evidence": [],
-          "testNote": "Retrieve the essay's principles section in full, by browser session or document export, and quote each principle verbatim."
+          "testNote": "Neither AB 1 nor SB 27 as introduced contains a waiting-period provision; the claim in the CEO public post is uncorroborated and needs a bill or draft containing such a section."
         }
       ],
       "counterEvidenceNote": "A purely voluntary internal framework with no request for external regulation would weaken a capture reading, as would evidence that the proposal lowers barriers for smaller developers. The author's own footnotes argue for narrow safety-testing exceptions.",
@@ -94,7 +130,7 @@
       "sequence": 3,
       "title": "California AB 1 (ASSURE Act) and SB 27 (Keeping Human Control of AI Act)",
       "rationale": "State legislation is where frontier-AI rules first become enforceable, and where drafting choices are most visible. Both bills were announced on 7 December 2026. The state's own legislative database refused automated retrieval, so provision descriptions here rest on the author's and Attorney General's published summaries rather than operative statutory text, and that distinction is maintained throughout.",
-      "status": "collecting",
+      "status": "documented",
       "questions": [
         "What is the operative text of each bill, and which session and chapter numbers apply?",
         "How are frontier model, large frontier developer and catastrophic risk defined, and what exemptions exist?",
@@ -104,26 +140,51 @@
       "claims": [
         {
           "id": "C-001",
-          "text": "AB 1, the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act, was introduced on 7 December 2026 by Assemblymember Rebecca Bauer-Kahan, with Assembly Speaker Rivas and Senator Padilla as coauthors and with Encode AI, Secure AI Project and the Attorney General as sponsors.",
+          "text": "AB 1 in the 2027-2028 session was introduced on 7 December 2026 by Assembly Member Bauer-Kahan, principal coauthor Senator Padilla and coauthor Assembly Member Rivas, and is recorded as an active bill pending referral with a two-thirds vote requirement and urgency.",
           "claimType": "verified_fact",
-          "evidence": ["EV-0009"]
+          "evidence": ["EV-0020"]
         },
         {
           "id": "C-002",
-          "text": "SB 27, the Keeping Human Control of AI Act, was announced on 7 December 2026 by Attorney General Rob Bonta, authored by Senator Josh Becker, and would authorise the Office of Emergency Services to pace new AI development.",
+          "text": "AB 1 defines a frontier model by more than 10^25 integer or floating-point operations, counting fine-tuning, reinforcement learning, material modifications and synthetic-data compute, and separately captures models with dangerous capabilities regardless of compute.",
           "claimType": "verified_fact",
-          "evidence": ["EV-0011"]
+          "evidence": ["EV-0019"]
         },
         {
           "id": "C-003",
-          "text": "The operative statutory text, session metadata, committee referrals and amendment history of either bill.",
+          "text": "AB 1 defines a large frontier developer by affiliate-wide revenue and by frontier research and development expenditure; the sponsor states the strongest requirements apply to firms spending more than $100M per year on frontier AI research and development.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0010", "EV-0019"]
+        },
+        {
+          "id": "C-004",
+          "text": "SB 27 has the official topic line Very large frontier developers: research and development reports; the sponsors name Keeping Human Control of AI Act is not the statutory topic. It defines a very large frontier developer by more than $1,000,000,000 in affiliate-wide expenditures in the preceding 12 months.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0021", "EV-0022"]
+        },
+        {
+          "id": "C-005",
+          "text": "Neither bill has been enacted. Both were introduced on 7 December 2026 and may be acted on from 7 January 2027, the 31st day in print.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0020", "EV-0022"]
+        },
+        {
+          "id": "C-006",
+          "text": "Which threshold in AB 1 is operative once the introduced version formatting is applied: the affiliate-wide revenue test, the frontier research and development expenditure test, or both in the alternative.",
           "claimType": "unknown",
           "evidence": [],
-          "testNote": "The official California Legislative Information database returned HTTP 403 to automated retrieval on 2026-12-09; a browser session or authorised data source is required."
+          "testNote": "Plain-text retrieval loses strike-and-insert markup; the formatted bill PDF settles this without further research."
+        },
+        {
+          "id": "C-007",
+          "text": "Whether either bill as introduced contains a waiting period before a model may be used to improve future models.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "A search of both introduced texts found no waiting-period provision; a later version or a different bill may contain one."
         }
       ],
       "counterEvidenceNote": "Evidence that the enacted text was narrowed at the request of smaller developers, academia or civil society would contradict a capture reading, as would provisions reducing compliance cost for new entrants. The author's stated $100M per year research threshold is precisely such a carve-out and must be read as one.",
-      "evidence": ["EV-0004", "EV-0009", "EV-0010", "EV-0011"],
+      "evidence": ["EV-0009", "EV-0010", "EV-0011", "EV-0019", "EV-0020", "EV-0021", "EV-0022"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
@@ -250,14 +311,27 @@
         },
         {
           "id": "C-003",
-          "text": "Anthropic's reported federal lobbying expenditure for 2026.",
+          "text": "Anthropic reported approximately $5,870,000 in federal lobbying spend for the first three quarters of 2026 through an LDA-derived index, comprising about $5,640,000 in house and $230,000 in outside firm fees.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0025"],
+          "testNote": "Requires the Lobbying Disclosure Act database, which was not queried successfully in this phase."
+        },
+        {
+          "id": "C-004",
+          "text": "Anthropic reports two donations to Public First Action totalling $40 million in 2026, restricted to public education and policy work and prohibited from use to influence candidate elections.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0023"]
+        },
+        {
+          "id": "C-005",
+          "text": "Whether Public First Action received, disbursed or expended those contributions as described.",
           "claimType": "unknown",
           "evidence": [],
-          "testNote": "Requires the Lobbying Disclosure Act database, which was not queried successfully in this phase."
+          "testNote": "Requires recipient-side filings or audited accounts; none were obtained, and company-reported contributions are not independently verified receipt."
         }
       ],
       "counterEvidenceNote": "A developer that reports no federal lobbying on frontier-AI measures, corroborated by a primary filing, would weaken rather than support an influence-concentration claim and must be reported as such. Absence of a filing in this corpus is not evidence of absence of lobbying.",
-      "evidence": ["EV-0014"],
+      "evidence": ["EV-0014", "EV-0023", "EV-0024", "EV-0025"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },

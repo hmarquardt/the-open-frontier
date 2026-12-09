@@ -80,6 +80,11 @@ export const NAV: readonly NavItem[] = [
     primary: true,
   },
   {
+    href: '/regulatory-framework/',
+    label: 'Regulatory Framework',
+    blurb: 'Twelve dimensions for reading a frontier-AI bill, with no scores.',
+  },
+  {
     href: '/research-freedom/',
     label: 'Research Freedom',
     blurb: 'Documented constraints on publication, access and measurement.',

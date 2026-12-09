@@ -12,30 +12,29 @@
       "statusDate": "2026-12-07",
       "introducedDate": "2026-12-07",
       "keyProvisions": [
-        "Expands the definition of frontier model to capture models with dangerous capabilities, and requires that recursive self-improvement cannot outpace human oversight.",
-        "Requires developers to assess, test and mitigate frontier models for catastrophic risk before internal use or release, with continuous human oversight during research, development, assessment, use and release.",
-        "Lowers the catastrophic risk threshold from 50 to 1 death or serious injury, and extends incident reporting to recent loss-of-control incidents.",
-        "Shortens critical incident reporting from 15 days to 24 hours, and to one hour where lives are at imminent risk.",
-        "Mandates state-assigned embedded evaluators to provide independent oversight of large frontier developers, described by the author as those spending more than $100M per year on frontier AI research and development.",
-        "Empowers the California Office of Emergency Services to issue emergency orders, including suspending the training, use or release of a model.",
-        "Strengthens whistleblower protections for employees, former employees, contractors, subcontractors, unpaid advisors, board members and corporate officers."
+        "Frontier model is defined by a compute threshold greater than 10^25 integer or floating-point operations, counting the original training run plus fine-tuning, reinforcement learning, other material modifications and synthetic-data compute; models with one or more dangerous capabilities are captured regardless of compute.",
+        "Large frontier developer is defined by affiliate-wide annual gross revenue and by frontier research and development expenditure; the ASSURE Act explainer states the strongest requirements apply to firms spending more than $100M per year on frontier AI R&D.",
+        "Creates a state-assigned embedded evaluator function, with an assignment and replacement process, access to the developer's records, and a duty to report critical safety incidents.",
+        "Amends the Business and Professions Code frontier-AI chapter (Sections 22757.10 to 22757.16), adds Government Code Section 8586.51, and amends and re-adds Labor Code whistleblower provisions (Sections 1107, 1107.1, 1107.2).",
+        "Urgency statute: two-thirds vote required, takes effect immediately.",
+        "Procedural posture as filed: 'Active Bill - Pending Referral'; 31st day in print 01/07/27; may be heard in committee from 7 January 2027. Not law."
       ],
       "sponsors": [
         {
           "name": "Rebecca Bauer-Kahan",
           "personId": "rebecca-bauer-kahan",
           "role": "author",
-          "evidence": ["EV-0009"]
-        },
-        {
-          "name": "Robert Rivas",
-          "role": "coauthor",
-          "evidence": ["EV-0009"]
+          "evidence": ["EV-0020"]
         },
         {
           "name": "Steve Padilla",
           "role": "coauthor",
-          "evidence": ["EV-0009"]
+          "evidence": ["EV-0020"]
+        },
+        {
+          "name": "Robert Rivas",
+          "role": "coauthor",
+          "evidence": ["EV-0020"]
         },
         {
           "name": "Encode AI, Secure AI Project and the California Attorney General (sponsors)",
@@ -44,20 +43,26 @@
         }
       ],
       "lastVerified": "2026-12-09",
-      "evidence": ["EV-0004", "EV-0009", "EV-0010", "EV-0017"],
+      "evidence": ["EV-0004", "EV-0009", "EV-0010", "EV-0017", "EV-0019", "EV-0020"],
       "revisions": [
         {
           "revision": 1,
           "date": "2026-12-09",
           "summary": "Initial record created from the author's announcement and the recorded refusal of the official database.",
           "verificationStatus": "verified_secondary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Statutory text and status retrieved from the official record; provisions restated from the introduced text.",
+          "verificationStatus": "verified_primary"
         }
       ]
     },
     {
       "id": "sb-27-keeping-human-control",
       "billNumber": "SB 27",
-      "title": "Keeping Human Control of AI Act",
+      "title": "Very large frontier developers: research and development reports",
       "jurisdiction": "California",
       "chamber": "upper",
       "session": "2027-2028",
@@ -65,15 +70,19 @@
       "statusDate": "2026-12-07",
       "introducedDate": "2026-12-07",
       "keyProvisions": [
-        "Authorizes the California Office of Emergency Services to pace new AI development when capabilities outrun developers' ability to manage risk.",
-        "Adds reporting and transparency provisions, described by the Attorney General's office as important but not itemised in the announcement retrieved."
+        "Official topic line is 'Very large frontier developers: research and development reports.' The sponsors' name, 'Keeping Human Control of AI Act', is not the bill's statutory topic.",
+        "Very large frontier developer is defined by more than $1,000,000,000 in affiliate-wide expenditures for research, development, evaluation, security or other activities contributing to frontier model research or development in the preceding 12 months, including compensation.",
+        "Restates the frontier model compute threshold, replacing 10^26 with 10^25.",
+        "Amends Section 22757.11 and adds Sections 22757.20 to 22757.24 of the Business and Professions Code, relating to the Transparency in Frontier Artificial Intelligence Act.",
+        "Urgency statute: two-thirds vote required, takes effect immediately.",
+        "Procedural posture as filed: introduced, read first time and referred to the Committee on Rules on 12/07/26; 'Active Bill - Pending Referral'; 31st day in print 01/07/27. Not law. No waiting-period provision was found in the introduced text."
       ],
       "sponsors": [
         {
           "name": "Josh Becker",
           "personId": "josh-becker",
           "role": "author",
-          "evidence": ["EV-0011"]
+          "evidence": ["EV-0022"]
         },
         {
           "name": "Rob Bonta, Attorney General (sponsor)",
@@ -82,13 +91,19 @@
         }
       ],
       "lastVerified": "2026-12-09",
-      "evidence": ["EV-0004", "EV-0011", "EV-0018"],
+      "evidence": ["EV-0004", "EV-0011", "EV-0018", "EV-0021", "EV-0022"],
       "revisions": [
         {
           "revision": 1,
           "date": "2026-12-09",
           "summary": "Initial record created from the Attorney General's announcement; statutory text not obtained.",
           "verificationStatus": "verified_secondary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Statutory text and status retrieved from the official record; recorded that the statutory topic differs from the sponsors' name.",
+          "verificationStatus": "verified_primary"
         }
       ]
     }

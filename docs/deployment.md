@@ -53,3 +53,64 @@ recorded here. It has not been practised, because nothing has been deployed.
 
 It does not claim a tested production deployment, a configured host, or a DNS cutover plan that
 has been executed. Those are Phase 1 decisions requiring owner authorization.
+
+## 6. Prepared configuration for Cloudflare Pages (Phase 1.1, Task 10)
+
+**Prepared, not activated.** Nothing in this section has been executed.
+
+### 6.1 Recommended configuration
+
+| Setting              | Value                                                               |
+| -------------------- | ------------------------------------------------------------------- |
+| Product              | Cloudflare Pages (static, no adapter, no Worker)                    |
+| Repository / branch  | `hmarquardt/the-open-frontier`, production branch `main`            |
+| Build command        | `npm run build`                                                     |
+| Output directory     | `dist`                                                              |
+| Node version         | 22 (from `.nvmrc`)                                                  |
+| Environment variable | `PUBLIC_CFLAB_SITE_ID` — unset until analytics is authorised        |
+| Custom domains       | `theopenfrontier.org`, `www.theopenfrontier.org` (redirect to apex) |
+
+### 6.2 Keeping preview gated
+
+Pages builds **preview deployments** for every non-production branch automatically. That is the safe
+half: a preview URL is a working site, so it must stay unindexed and unlinked.
+
+1. Preview deployments must be verified with `preview_urls` disabled at the Worker level if a Worker
+   is ever added, and must never be attached to a custom domain.
+2. Production activation requires an explicit owner decision. The repository's `deploy.yml` stays
+   disabled; enabling Pages' built-in Git integration on `main` would bypass that gate, so **the Pages
+   project must be created with its production branch set to a branch that is not auto-built**, or
+   with automatic production deployments turned off, until the owner authorises activation.
+3. Do not connect a main-branch deployment integration that could ship on merge.
+
+### 6.3 Activation and rollback
+
+Activation: owner authorisation → point the Pages production branch at the reviewed commit → confirm
+`noindex` is absent on production and analytics is still inert → attach the custom domains.
+
+Rollback: Pages retains prior deployments. Rollback is activating a previous successful deployment,
+not a rebuild, and it never touches DNS. **Rollback has not been rehearsed**, and that rehearsal is a
+precondition for the first production deploy.
+
+### 6.4 Costs at current Cloudflare pricing
+
+| Item                                                                                  | Cost                   |
+| ------------------------------------------------------------------------------------- | ---------------------- |
+| Pages static hosting — free tier (unlimited requests and bandwidth, 500 builds/month) | $0                     |
+| DNS and zone (existing account)                                                       | $0                     |
+| Domain renewal, $11.20/year amortised                                                 | ≈ $0.93/month          |
+| Workers paid plan (only if a Worker is later adopted)                                 | $5/month, not required |
+| **Recurring total**                                                                   | **≈ $1/month**         |
+
+Cloudflare's free tier is sufficient for this site: 500 builds per month exceeds our release cadence
+by two orders of magnitude, and static asset requests are unmetered.
+
+### 6.5 Analytics registration (prepared, not executed)
+
+1. Register `theopenfrontier.org` in CFLab and obtain an `as_…` site id.
+2. Set `PUBLIC_CFLAB_SITE_ID` in the Pages build environment only — never in the repository.
+3. Re-run `npm run check:build`; the analytics assertions flip from "absent" to "present on indexable
+   pages only".
+4. Verify in a browser that the 404 page emits nothing and that UTM parameters survive a load.
+
+No external analytics change was made in this phase.

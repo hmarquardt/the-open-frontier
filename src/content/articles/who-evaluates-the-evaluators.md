@@ -5,7 +5,7 @@ pubDate: '2026-12-09'
 section: analysis
 author: 'The Open Frontier editorial desk'
 epistemicNote: 'Governance arrangements described here are documented from company and legislative sources. The observation that appointment and removal mechanics are unpublished is a documented absence, not an inference about intent. Our assessment of the stakes is labelled interpretation.'
-sources: [EV-0002, EV-0009, EV-0010, EV-0013, EV-0015]
+sources: [EV-0001, EV-0002, EV-0009, EV-0010, EV-0013, EV-0015, EV-0019, EV-0021]
 socialImage: /social/og-who-evaluates-the-evaluators.png
 draft: false
 ---
@@ -50,3 +50,38 @@ Four questions, answerable from documents:
 4. Are evaluators barred from future employment by the firms they evaluate, and for how long?
 
 We do not have answers. When we do, they will be recorded as facts with citations, and this article will carry a dated revision.
+
+## Update, 2026-12-09: what the introduced text actually says about evaluators
+
+Two things changed after we retrieved the introduced bills from the official record.
+
+**First, AB 1 does not leave evaluator appointment to the imagination.** The introduced text creates a
+state-assigned embedded evaluator function: the office assigns an evaluator to a large frontier
+developer; the developer may object to an assignment, but only on stated grounds; the evaluator may
+ask the office to replace it; the evaluator may access the developer's records; and where the
+evaluator disagrees with a claim in a risk report — including the developer's overall assessment of
+risk for a category — the mechanism contemplates that disagreement being recorded rather than
+resolved privately. Evaluators are treated as performing a new state function and may be independent
+contractors (EV-0019).
+
+**Second, the essay behind the bill says what independence is for.** Anthropic proposes "roughly
+employee-like access" for embedded evaluators, who may come "directly from the government, or could
+be private organizations licensed by governments", and points to bank supervision as the model
+(EV-0001). That is a serious proposal, and it is still a proposal made by a company that would be
+supervised.
+
+What the text still does not answer — and these were the four questions we set out above:
+
+1. **Who removes an evaluator, and on what standard?** The bill provides for the evaluator to request
+   replacement and the developer to object to an assignment. It does not, in the introduced text we
+   retrieved, set out removal for cause.
+2. **Is access a statutory right or a contractual arrangement?** The text contemplates access to
+   records. The sanctions for denying it are not visible in the sections we read.
+3. **Is there a published appeal route for a developer, and a record of outcomes?** Not established.
+4. **Is there a cooling-off period?** No explicit post-employment bar was identified in either
+   introduced text. Absence in an introduced bill is not absence in the enacted version.
+
+So the answer to our headline question is now narrower and more useful: California has drafted the
+appointment mechanics, and has not yet drafted the independence mechanics. Appointment is the easy
+half. Removal and recusal are the half that decides whether an embedded evaluator is a supervisor or
+a houseguest.

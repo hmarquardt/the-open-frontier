@@ -1,0 +1,69 @@
+[
+  {
+    "id": "leginfo-ab1-introduced",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+    "note": "AB 1 as introduced, California Legislative Information (official record)",
+    "retrievedAt": "2026-12-09T16:50:11.965Z",
+    "httpStatus": 200,
+    "pageTitle": "Bill Text - AB-1 AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.",
+    "textBytes": 90415,
+    "sha256": "78a6aa6d2992c766eaa535be4e82321cd7caeb513c206a2ab56536946fcd4d64",
+    "versionMarkers": [
+      "12/07/26"
+    ]
+  },
+  {
+    "id": "leginfo-sb27-introduced",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27",
+    "note": "SB 27 as introduced, California Legislative Information (official record)",
+    "retrievedAt": "2026-12-09T16:50:14.312Z",
+    "httpStatus": 200,
+    "pageTitle": "Bill Text - SB-27 Very large frontier developers: research and development reports.",
+    "textBytes": 33948,
+    "sha256": "47cf73cf0ed93798bc7522088c53aba39c040226d615682c7890ce8357f75651",
+    "versionMarkers": [
+      "12/07/26"
+    ]
+  },
+  {
+    "id": "leginfo-ab1-status",
+    "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1",
+    "note": "AB 1 status and history, official record",
+    "retrievedAt": "2026-12-09T16:50:16.103Z",
+    "httpStatus": 200,
+    "pageTitle": "Bill Status - AB-1 AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.",
+    "textBytes": 1599,
+    "sha256": "ece06c1fb1f4a93bca19712c14e0c755c751d90dbeb128d88ab2834403f3ff3a",
+    "versionMarkers": [
+      "12/07/26",
+      "01/07/27",
+      "12/08/26"
+    ]
+  },
+  {
+    "id": "leginfo-sb27-status",
+    "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27",
+    "note": "SB 27 status and history, official record",
+    "retrievedAt": "2026-12-09T16:50:17.875Z",
+    "httpStatus": 200,
+    "pageTitle": "Bill Status - SB-27 Very large frontier developers: research and development reports.",
+    "textBytes": 1405,
+    "sha256": "55c47e7f68133c1bf5733d1a297637f6a8dddfa9179b7b6f1cb698ae408a77a9",
+    "versionMarkers": [
+      "12/07/26",
+      "01/07/27",
+      "12/08/26"
+    ]
+  },
+  {
+    "id": "amodei-pace-part-2",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "note": "Essay by Anthropic chief executive",
+    "retrievedAt": "2026-12-09T16:50:19.676Z",
+    "httpStatus": 200,
+    "pageTitle": "Dario Amodei — We Must Pace the Frontier, Part 2",
+    "textBytes": 26968,
+    "sha256": "cdad3ff7cb4697ca1cbfec5c4c089b6131e34f5e52870e196e0fe2523c7bc37e",
+    "versionMarkers": []
+  }
+]

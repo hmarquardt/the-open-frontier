@@ -12,11 +12,20 @@
       "quote": "These actions constitute an early form of the blocking-based pacing that I described in the previous section — we blocked the pretraining of the next generation of frontier models until we could meet desired safety and security goals.",
       "summary": "An essay by Anthropic's chief executive setting out principles he proposes for AI legislation and listing voluntary actions Anthropic has taken. Stated sections are 'Proposed Principles for AI Legislation', 'Voluntary Actions Taken by Anthropic Towards These Principles' and 'Going Forward'. The retrieved text describes blocking-based pacing of frontier pretraining, a delay before using frontier-advancing internal models for AI research and development, a 'Race to the Top' theory of change, support for shared capability measures, and footnotes on federal preemption, narrow safety-testing exceptions and pausing internal research and development.",
       "verificationStatus": "verified_primary",
-      "verificationNote": "Retrieved and read in part. The page prints only 'November 2026', so the day-level date is not stated by the source; 2026-11-30 is corroborated by independent coverage published that day and is recorded as the working date. The 'Proposed Principles' section could not be captured in full by automated retrieval, so no principle is quoted from it verbatim here.",
+      "verificationNote": "Retrieved and read in full on 2026-12-09 using an authorized headless-browser session, which captured the 'Proposed Principles for AI Legislation' section that plain-HTTP retrieval had truncated. Revision 1 records the earlier partial retrieval. The page prints only 'November 2026', so the day-level date 2026-11-30 remains corroborated by independent coverage rather than stated by the source.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "person", "id": "dario-amodei" },
-        { "recordType": "dossier_item", "id": "frontier-pacing-proposal" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "person",
+          "id": "dario-amodei"
+        },
+        {
+          "recordType": "dossier_item",
+          "id": "frontier-pacing-proposal"
+        }
       ],
       "revisions": [
         {
@@ -24,6 +33,11 @@
           "date": "2026-12-09",
           "summary": "Initial retrieval, partial reading and verification against independent coverage.",
           "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Full text retrieved via headless browser; the five proposed principles captured and recorded."
         }
       ]
     },
@@ -40,9 +54,18 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. Byline and date are printed on the page.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "person", "id": "jared-kaplan" },
-        { "recordType": "dossier_item", "id": "compute-thresholds-and-capability-measurement" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "person",
+          "id": "jared-kaplan"
+        },
+        {
+          "recordType": "dossier_item",
+          "id": "compute-thresholds-and-capability-measurement"
+        }
       ],
       "revisions": [
         {
@@ -66,9 +89,18 @@
       "verificationStatus": "attributed",
       "verificationNote": "A social media post by a named officer. It is recorded as evidence of what was said, never as verified fact about training compute, which is not independently observable from outside the company.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "person", "id": "sam-mccandlish" },
-        { "recordType": "dossier_item", "id": "compute-thresholds-and-capability-measurement" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "person",
+          "id": "sam-mccandlish"
+        },
+        {
+          "recordType": "dossier_item",
+          "id": "compute-thresholds-and-capability-measurement"
+        }
       ],
       "revisions": [
         {
@@ -92,10 +124,22 @@
       "verificationStatus": "attributed",
       "verificationNote": "A social media post. Recorded as evidence of the company's stated position, not as verified fact about the bills' text, which was not obtained from the official legislative record.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "person", "id": "dario-amodei" },
-        { "recordType": "legislation", "id": "ab-1-assure-act" },
-        { "recordType": "legislation", "id": "sb-27-keeping-human-control" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "person",
+          "id": "dario-amodei"
+        },
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        },
+        {
+          "recordType": "legislation",
+          "id": "sb-27-keeping-human-control"
+        }
       ],
       "revisions": [
         {
@@ -119,9 +163,18 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. The retrieved text was truncated near the end, so the closing paragraphs were not captured; every sentence quoted here comes from the retrieved text.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "corporate_policy", "id": "anthropic-usage-policy-2026-12-08" },
-        { "recordType": "research_restriction", "id": "anthropic-cryptanalysis-prohibition" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "corporate_policy",
+          "id": "anthropic-usage-policy-2026-12-08"
+        },
+        {
+          "recordType": "research_restriction",
+          "id": "anthropic-cryptanalysis-prohibition"
+        }
       ],
       "revisions": [
         {
@@ -145,8 +198,14 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read in full. The underlying government announcement it refers to was not itself retrieved.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "organization", "id": "openai" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "organization",
+          "id": "openai"
+        }
       ],
       "revisions": [
         {
@@ -170,16 +229,46 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. The page is a short statement; the government guidance it endorses was not retrieved in this phase.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "organization", "id": "openai" },
-        { "recordType": "organization", "id": "google" },
-        { "recordType": "organization", "id": "microsoft" },
-        { "recordType": "organization", "id": "meta" },
-        { "recordType": "organization", "id": "amazon" },
-        { "recordType": "organization", "id": "apple" },
-        { "recordType": "organization", "id": "oracle" },
-        { "recordType": "organization", "id": "cloudflare" },
-        { "recordType": "regulatory_event", "id": "us-pqc-migration-guidance" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "organization",
+          "id": "openai"
+        },
+        {
+          "recordType": "organization",
+          "id": "google"
+        },
+        {
+          "recordType": "organization",
+          "id": "microsoft"
+        },
+        {
+          "recordType": "organization",
+          "id": "meta"
+        },
+        {
+          "recordType": "organization",
+          "id": "amazon"
+        },
+        {
+          "recordType": "organization",
+          "id": "apple"
+        },
+        {
+          "recordType": "organization",
+          "id": "oracle"
+        },
+        {
+          "recordType": "organization",
+          "id": "cloudflare"
+        },
+        {
+          "recordType": "regulatory_event",
+          "id": "us-pqc-migration-guidance"
+        }
       ],
       "revisions": [
         {
@@ -202,8 +291,14 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved; the retrieved text was truncated mid-document, so the cryptanalysis clause was not captured verbatim from this page. Its substance is recorded from the 8 December changelog (EV-0005) instead.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "corporate_policy", "id": "anthropic-usage-policy-2026-12-08" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "corporate_policy",
+          "id": "anthropic-usage-policy-2026-12-08"
+        }
       ],
       "revisions": [
         {
@@ -227,8 +322,14 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read in full. Provision descriptions come from the author's own summary; the operative statutory text was not obtained because the official legislative database refused automated retrieval (EV-0017).",
       "relatedRecords": [
-        { "recordType": "legislation", "id": "ab-1-assure-act" },
-        { "recordType": "person", "id": "rebecca-bauer-kahan" }
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        },
+        {
+          "recordType": "person",
+          "id": "rebecca-bauer-kahan"
+        }
       ],
       "revisions": [
         {
@@ -251,7 +352,12 @@
       "summary": "An official explainer page dated 7 December 2026 for AB 1. It states that AB 1 strengthens SB 53, the Transparency in Frontier Artificial Intelligence Act enacted in 2025, which primarily required frontier developers to publish safety plans and notify government of critical safety incidents; that it is unclear whether incidents over the past year, including the OpenAI-Hugging Face attack, met the reporting threshold; that AB 1 applies to frontier developers with the strongest requirements for 'large frontier developers' spending more than $100M per year on frontier AI research and development; and that the bill adds incident reporting, pre-use and pre-release assessment, state-assigned embedded evaluators, emergency orders and whistleblower protections.",
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read in full. The $100M/year figure is the author's characterisation of the 'large frontier developer' threshold; the statutory definition was not obtained.",
-      "relatedRecords": [{ "recordType": "legislation", "id": "ab-1-assure-act" }],
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        }
+      ],
       "revisions": [
         {
           "revision": 1,
@@ -274,9 +380,18 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. The middle of the page was truncated by automated retrieval, so the paragraph describing AB 1 itself was not recovered; the retrieved text covers AB 10, AB 11 and SB 27.",
       "relatedRecords": [
-        { "recordType": "legislation", "id": "sb-27-keeping-human-control" },
-        { "recordType": "organization", "id": "california-doj" },
-        { "recordType": "person", "id": "josh-becker" }
+        {
+          "recordType": "legislation",
+          "id": "sb-27-keeping-human-control"
+        },
+        {
+          "recordType": "organization",
+          "id": "california-doj"
+        },
+        {
+          "recordType": "person",
+          "id": "josh-becker"
+        }
       ],
       "revisions": [
         {
@@ -300,8 +415,14 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. Byline and date are printed on the page.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "openai" },
-        { "recordType": "person", "id": "jakub-pachocki" }
+        {
+          "recordType": "organization",
+          "id": "openai"
+        },
+        {
+          "recordType": "person",
+          "id": "jakub-pachocki"
+        }
       ],
       "revisions": [
         {
@@ -325,9 +446,18 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. The note also refers to a separate METR assessment of AI research and development acceleration at Anthropic; that assessment was not retrieved and is not relied on here.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "metr" },
-        { "recordType": "organization", "id": "openai" },
-        { "recordType": "organization", "id": "anthropic" }
+        {
+          "recordType": "organization",
+          "id": "metr"
+        },
+        {
+          "recordType": "organization",
+          "id": "openai"
+        },
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        }
       ],
       "revisions": [
         {
@@ -351,8 +481,14 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read in full. The announcement is a company statement about its own offering; the prospectus and registration statement themselves were not retrieved, so figures are as disclosed by the issuer.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "financial_disclosure", "id": "anthropic-ipo-2026-11" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "financial_disclosure",
+          "id": "anthropic-ipo-2026-11"
+        }
       ],
       "revisions": [
         {
@@ -375,9 +511,18 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved and read. The page carries no publication or last-updated date, so the retrieval date is the anchor for its contents; the trust's charter and appointment powers are not described on this page and were not retrieved.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "anthropic" },
-        { "recordType": "organization", "id": "long-term-benefit-trust" },
-        { "recordType": "person", "id": "ben-bernanke" }
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "organization",
+          "id": "long-term-benefit-trust"
+        },
+        {
+          "recordType": "person",
+          "id": "ben-bernanke"
+        }
       ],
       "revisions": [
         {
@@ -401,8 +546,14 @@
       "verificationStatus": "verified_primary",
       "verificationNote": "Retrieved; the text was truncated mid-document. No cryptanalysis-specific prohibition appears in the retrieved sections, but absence from the complete document is NOT established and is recorded as a research gap rather than a finding.",
       "relatedRecords": [
-        { "recordType": "organization", "id": "openai" },
-        { "recordType": "corporate_policy", "id": "openai-usage-policies-2026-11-20" }
+        {
+          "recordType": "organization",
+          "id": "openai"
+        },
+        {
+          "recordType": "corporate_policy",
+          "id": "openai-usage-policies-2026-11-20"
+        }
       ],
       "revisions": [
         {
@@ -424,7 +575,12 @@
       "verificationStatus": "unverified",
       "verificationNote": "Access failure, recorded deliberately rather than silently omitted. Resolution requires a browser session or an authorised data source; no access control was circumvented.",
       "accessRestricted": true,
-      "relatedRecords": [{ "recordType": "legislation", "id": "ab-1-assure-act" }],
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        }
+      ],
       "revisions": [
         {
           "revision": 1,
@@ -445,13 +601,217 @@
       "verificationStatus": "unverified",
       "verificationNote": "Access failure, recorded deliberately. Resolution requires a browser session or an authorised data source; no access control was circumvented.",
       "accessRestricted": true,
-      "relatedRecords": [{ "recordType": "legislation", "id": "sb-27-keeping-human-control" }],
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "sb-27-keeping-human-control"
+        }
+      ],
       "revisions": [
         {
           "revision": 1,
           "date": "2026-12-09",
           "summary": "Recorded the HTTP 403 refusal and the resulting evidence gap.",
           "verificationStatus": "unverified"
+        }
+      ]
+    },
+    {
+      "id": "EV-0019",
+      "title": "AB 1 as introduced - official text (2027-2028 session)",
+      "kind": "public_record",
+      "publisher": "California Legislative Information (leginfo.legislature.ca.gov)",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+      "publicationDate": "2026-12-07",
+      "retrievalDate": "2026-12-09",
+      "quote": "The foundation model was trained using a quantity of computing power greater than 10^25 integer or floating-point operations.",
+      "summary": "The introduced text of Assembly Bill 1, published 12/07/2026 09:00 PM, version '12/07/26 - Introduced'. It defines a frontier model by a compute threshold greater than 10^25 integer or floating-point operations, counting the original training run plus fine-tuning, reinforcement learning, other material modifications and synthetic-data compute, and separately captures models with one or more dangerous capabilities regardless of compute. It defines a large frontier developer by affiliate-wide revenue and frontier research and development expenditure, creates a state-assigned embedded evaluator function, amends the Business and Professions Code frontier-AI chapter, adds a Government Code emergency provision, and amends Labor Code whistleblower provisions. It is an urgency statute.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved through an authorized headless-browser session after plain HTTP to the same host returned 403 (EV-0017). Official record, not a reproduction. Plain-text retrieval loses the bill's strike-and-insert formatting, so where both an old and a new threshold appear the operative version must be confirmed from the formatted PDF before being stated as law.",
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved official introduced text via headless browser; recorded thresholds and structure."
+        }
+      ]
+    },
+    {
+      "id": "EV-0020",
+      "title": "AB 1 status and history - official record",
+      "kind": "public_record",
+      "publisher": "California Legislative Information (leginfo.legislature.ca.gov)",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280AB1",
+      "retrievalDate": "2026-12-09",
+      "quote": "12/08/26 From printer. May be heard in committee January 7.",
+      "summary": "The official status page for AB 1 (2027-2028). Lead author Bauer-Kahan (A), principal coauthor Padilla (S), coauthor Rivas (A). Topic: 'AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.' Introduced 12/07/26; 31st day in print 01/07/27; house location Assembly; type 'Active Bill - Pending Referral'; two-thirds vote required with urgency. History: read first time and to print on 12/07/26; 'From printer. May be heard in committee January 7' on 12/08/26.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved via an authorized headless-browser session; plain HTTP to the same host was refused (EV-0017).",
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved official status page; recorded authors, dates and procedural posture."
+        }
+      ]
+    },
+    {
+      "id": "EV-0021",
+      "title": "SB 27 as introduced - official text (2027-2028 session)",
+      "kind": "public_record",
+      "publisher": "California Legislative Information (leginfo.legislature.ca.gov)",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27",
+      "publicationDate": "2026-12-07",
+      "retrievalDate": "2026-12-09",
+      "quote": "Very large frontier developer means a frontier developer that collectively with its affiliates incurred more than one billion dollars ($1,000,000,000) in expenditures for research, development, evaluation, security, or other activities that contributed to the research or development of one or more frontier models in the preceding 12 months",
+      "summary": "The introduced text of Senate Bill 27, whose official topic line is 'Very large frontier developers: research and development reports.' It amends Section 22757.11 and adds Sections 22757.20 to 22757.24 of the Business and Professions Code, relating to the Transparency in Frontier Artificial Intelligence Act. A very large frontier developer is defined by more than $1,000,000,000 in affiliate-wide expenditures for research, development, evaluation, security or related activities in the preceding 12 months, including compensation. It restates the frontier model compute threshold with 10^26 replaced by 10^25. It is an urgency statute.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved via an authorized headless-browser session after plain HTTP to the same host returned 403 (EV-0018). The official topic line is 'Very large frontier developers: research and development reports'; 'Keeping Human Control of AI Act' is the sponsors' name and is not the bill's topic. No waiting-period provision was found in the introduced text.",
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "sb-27-keeping-human-control"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved official introduced text; recorded the $1B expenditure threshold and the absence of a waiting-period provision."
+        }
+      ]
+    },
+    {
+      "id": "EV-0022",
+      "title": "SB 27 status and history - official record",
+      "kind": "public_record",
+      "publisher": "California Legislative Information (leginfo.legislature.ca.gov)",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202720280SB27",
+      "retrievalDate": "2026-12-09",
+      "quote": "12/07/26 Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+      "summary": "The official status page for SB 27 (2027-2028). Lead author Becker (S), no principal coauthors or coauthors. Topic: 'Very large frontier developers: research and development reports.' Introduced 12/07/26; 31st day in print 01/07/27; house location Senate; type 'Active Bill - Pending Referral'; two-thirds vote required with urgency. History: introduced, read first time and referred to the Committee on Rules on 12/07/26; 'From printer' on 12/08/26.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved via an authorized headless-browser session; plain HTTP to the same host was refused (EV-0018).",
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "sb-27-keeping-human-control"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved official status page; recorded author, referral and procedural posture."
+        }
+      ]
+    },
+    {
+      "id": "EV-0023",
+      "title": "Anthropic is donating another $20 million to Public First Action (July 2026)",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/donation-public-first-action",
+      "publicationDate": "2026-07-21",
+      "retrievalDate": "2026-12-09",
+      "quote": "Both of our donations were made exclusively to support Public First Action's public education and policy mission, and cannot be used to influence the election of any candidate for federal, state, or local office.",
+      "summary": "Anthropic's announcement dated 21 July 2026 of an additional $20 million to Public First Action, 'bringing our total support to $40 million'. It describes Public First Action as 'a nonpartisan organization that educates the public about AI and works with Republicans, Democrats, and Independents'. It states both donations were made exclusively to support public education and policy work and cannot be used to influence the election of any candidate for federal, state or local office. It links a prior announcement dated 12 February 2026, when the first $20 million was given. It sets out the policies Anthropic is advocating: verification of safety claims, civil penalties, authority to slow or block deployment of models posing catastrophic risk, mandatory testing and independent evaluation, tighter export controls, and curbs on illicit model access and distillation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read. The restriction on electoral use is the company's own statement about its own gift. No recipient-side filing was obtained to confirm receipt, disbursement or expenditure, so receipt remains unverified.",
+      "relatedRecords": [
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "organization",
+          "id": "public-first-action"
+        },
+        {
+          "recordType": "grant_or_investment",
+          "id": "anthropic-public-first-action-2026-07"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved and read; recorded the electoral-use restriction verbatim and the prior February donation."
+        }
+      ]
+    },
+    {
+      "id": "EV-0024",
+      "title": "Anthropic, PBC Form 8-K (event of 19 November 2026)",
+      "kind": "legal_filing",
+      "publisher": "U.S. Securities and Exchange Commission - EDGAR",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+      "publicationDate": "2026-11-25",
+      "retrievalDate": "2026-12-09",
+      "quote": "On November 20, 2026, the Company completed its IPO of 1,127,000,000 shares of Class A Common Stock, consisting of 1,103,351,354 shares sold by the Company and 23,648,646 shares sold by certain selling stockholders, at an offering price of $83.00 per share",
+      "summary": "Anthropic's Form 8-K (CIK 2130357, file 001-43542), date of earliest event 19 November 2026, signed 25 November 2026. It reports completion of the IPO of 1,127,000,000 Class A shares at $83.00: 1,103,351,354 sold by the company and 23,648,646 sold by selling stockholders, including the underwriters' 147,000,000-share option in full. Aggregate gross proceeds including the selling stockholders' shares and the concurrent private placement were approximately $119.5 billion before deducting underwriting discounts, commissions and other offering expenses; the company received no proceeds from shares sold by selling stockholders. Item 1.01 records a Stockholders' Agreement among the company, Anthropic Founders, LLC and the Anthropic Long-Term Benefit Trust, an Expense Reimbursement and Indemnification Agreement with the Founder LLC, and a form of founder indemnification agreement for seven named founders. Exhibits include the amended and restated certificate of incorporation (3.1), amended and restated bylaws (3.2) and the Stockholders' Agreement (10.1).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved from EDGAR. The retrieved text was truncated mid-document, so the paragraphs describing Class F, Class T and Class N voting mechanics were not captured; those are listed as unresolved in RESEARCH_GAPS rather than restated from second-hand characterisations.",
+      "relatedRecords": [
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "financial_disclosure",
+          "id": "anthropic-ipo-2026-11"
+        },
+        {
+          "recordType": "organization",
+          "id": "long-term-benefit-trust"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved from EDGAR; verified share counts and the reconciliation of gross proceeds."
+        }
+      ]
+    },
+    {
+      "id": "EV-0025",
+      "title": "Anthropic federal lobbying record - LDA-derived aggregate (through 2026-10-20)",
+      "kind": "other",
+      "publisher": "Open America (openamerica.io), derived from Lobbying Disclosure Act filings",
+      "sourceUrl": "https://openamerica.io/lobbying/client/59201/",
+      "retrievalDate": "2026-12-09",
+      "quote": "Anthropic has lobbied on its own behalf and been represented by 1 lobbying firm in 12 filings since 2025, with $9,040,000 in reported spending",
+      "summary": "A third-party aggregate of LDA filings for the client 'Anthropic', through the newest posted filing of 20 October 2026. Reported spend is $9,040,000 across 12 counted filings: Anthropic in-house $8,770,000 across 7 filings, and the outside firm Fierce Government Relations $270,000 across 5 filings. By year: $5,870,000 in 2026 and $3,170,000 in 2025. In-house quarterly expenses for 2026 are $1,560,000 (Q1), $1,970,000 (Q2) and $2,110,000 (Q3); the outside firm reported $60,000, $80,000 and $90,000 for the same quarters. The page states that one further filing was restated by a later amendment and is excluded from every total. It names 34 bills, most frequently the AI OVERWATCH Act, MATCH Act and Chip Security Act; ten issue areas, most frequently Computer Industry; and agencies lobbied including the House, Senate, White House, Commerce and Treasury. It cautions that a filing reports one lump figure covering every issue on it, so amounts cannot be split by issue.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "A derived index, not the filings themselves. The underlying LD-2 filings were not individually retrieved, so these amounts are attributable to this aggregator. The preliminary figure of $5,640,000 matches in-house 2026 expenses only; the same source reports $5,870,000 once the outside firm's fees are included. Naming an issue or bill in a filing does not establish that the client supported or opposed it.",
+      "relatedRecords": [
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        },
+        {
+          "recordType": "financial_disclosure",
+          "id": "anthropic-lobbying-2026"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved the aggregate record; recorded the registrant split, the amendment exclusion and the issue-attribution caveat."
         }
       ]
     }

@@ -5,7 +5,8 @@ pubDate: '2026-12-09'
 section: briefing
 author: 'The Open Frontier editorial desk'
 epistemicNote: 'Provision summaries come from the authoring legislator and Attorney General press materials. The bills themselves were not retrieved: the official state database refused automated access. Nothing here should be relied on as statutory text.'
-sources: [EV-0004, EV-0009, EV-0010, EV-0011, EV-0017, EV-0018]
+sources:
+  [EV-0004, EV-0009, EV-0010, EV-0011, EV-0017, EV-0018, EV-0019, EV-0020, EV-0021, EV-0022]
 socialImage: /social/og-understanding-californias-frontier-ai-bills.png
 draft: false
 ---
@@ -64,3 +65,48 @@ Numbers two and three are not the same test, and we could not confirm from prima
 - Any opposition, in writing, from developers, academia or civil society.
 
 Until those are in hand, treat every provision above as the sponsors' description of their own bill — which is a source, but not the statute.
+
+## Update, 2026-12-09: the statute was retrieved
+
+The original caveat above was that the official record refused automated access. That has been
+resolved. Using an authorized browser session, we retrieved both bills as introduced from the
+California Legislative Information system (the official record, not a reproduction), together with
+both status pages.
+
+**This supersedes the following in the original text:** where it says the provisions are known only
+from the sponsors' summaries, they are now read from the introduced text; and where it says the
+session is unconfirmed, it is confirmed as 2027-2028.
+
+What the introduced text establishes (EV-0019, EV-0020, EV-0021, EV-0022):
+
+- **AB 1** is "An act to amend Sections 22757.10, 22757.11, 22757.12, 22757.13, 22757.14,
+  22757.15, and 22757.16 of, and to add Sections 22757.12.3, 22757.12.7, 22757.13.3, 22757.13.5,
+  and 22757.13.7 to, the Business and Professions Code, to add Section 8586.51 to the Government
+  Code, and to amend Sections 1107.1 and 1107.2 of, and to repeal and add Section 1107 of, the
+  Labor Code".
+- **AB 1 defines a frontier model by compute**: trained with more than 10^25 integer or
+  floating-point operations, counting the original run plus fine-tuning, reinforcement learning,
+  material modifications and synthetic-data compute — and separately captures models with dangerous
+  capabilities regardless of compute.
+- **AB 1 defines a large frontier developer financially**: the introduced text carries both an
+  affiliate-wide revenue test and a frontier R&D expenditure test. The sponsor describes the
+  operative line as more than $100M per year on frontier AI R&D.
+- **AB 1 creates state-assigned embedded evaluators**, with a route for a developer to object to an
+  assignment and for the evaluator to request replacement, and adds a Government Code section for
+  emergency orders.
+- **SB 27's official topic is not its sponsors' name.** The statute reads "Very large frontier
+  developers: research and development reports"; "Keeping Human Control of AI Act" is the campaign
+  name. It defines a very large frontier developer as incurring more than $1,000,000,000 in
+  affiliate-wide expenditures for research, development, evaluation, security or related activities
+  in the preceding 12 months, and replaces 10^26 with 10^25 in the compute definition.
+- **Neither bill is law.** Both were introduced 7 December 2026, both are "Active Bill - Pending
+  Referral", and both may be acted on from 7 January 2027, the 31st day in print. Both are urgency
+  measures requiring a two-thirds vote.
+- **No waiting-period provision appears in either introduced text.** The claim that a bill contains a
+  waiting period before a model may be used to improve future models is therefore uncorroborated by
+  the statute at this stage, and is recorded as an open question rather than a finding.
+
+One thing the official text cannot settle: plain-text retrieval loses the introduced bill's
+strike-and-insert formatting, so where AB 1 shows both a revenue test and an expenditure test we
+cannot yet say which is operative. The formatted PDF will settle it. We have flagged that rather
+than picking the one that suits the story.

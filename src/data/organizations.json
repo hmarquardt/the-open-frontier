@@ -247,6 +247,21 @@
           "summary": "Recorded as a named bill sponsor; organisation profile not yet researched."
         }
       ]
+    },
+    {
+      "id": "public-first-action",
+      "name": "Public First Action",
+      "type": "advocacy_group",
+      "jurisdiction": "United States",
+      "summary": "A nonpartisan organisation that, in Anthropic's description, educates the public about AI and works with Republicans, Democrats and Independents on AI safeguards. It received two $20 million contributions from Anthropic in 2026, which Anthropic states are restricted to public education and policy work and cannot be used to influence the election of any candidate. No recipient-side filing, budget or disbursement record was obtained.",
+      "evidence": ["EV-0023"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the funder's announcement; recipient-side records not yet obtained."
+        }
+      ]
     }
   ]
 }

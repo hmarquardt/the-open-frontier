@@ -87,3 +87,21 @@ circumvented.
 Social media posts (attributed only), press releases about documents we have not read (the document
 is the citation), aggregators, and the owner's preliminary notes. Two social posts are in the corpus
 as `attributed` evidence: `EV-0003` and `EV-0004`.
+
+## 8. Phase 1.1 method note: browser retrieval for refused sources
+
+`leginfo.legislature.ca.gov` refuses plain HTTP clients with 403 but serves an ordinary browser
+session. Authorized retrieval in headless Chromium (`scripts/fetch-source.mjs`) succeeded and is now
+the documented method for this publisher. The earlier 403 records (EV-0017, EV-0018) are retained as
+the historical record of the refusal rather than deleted.
+
+**CalMatters Digital Democracy** was offered as an alternative route to the same bills. It sits behind
+a Cloudflare challenge and returned HTTP 403 to both plain and browser requests on 2026-12-09, so it
+was **not** used, and no record is classified as reproduced from it.
+
+New publishers used in this phase:
+
+| ID                     | Publisher                       | Category             | Tier      | What it cannot establish                                                                                                    |
+| ---------------------- | ------------------------------- | -------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------- |
+| `sec-edgar` (existing) | U.S. SEC EDGAR                  | corporate disclosure | primary   | Whether a filing is complete or accurate, only what was filed                                                               |
+| `open-america`         | Open America (`openamerica.io`) | advocacy             | secondary | A derived index of LDA filings; the filings themselves are the citation, and issue names do not imply support or opposition |

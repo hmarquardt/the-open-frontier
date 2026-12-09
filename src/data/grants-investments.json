@@ -40,6 +40,42 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "funderId": "anthropic",
+      "recipientId": "public-first-action",
+      "instrument": "donation",
+      "amount": 20000000.0,
+      "currency": "USD",
+      "purpose": "Contribution restricted to Public First Action's public education and policy work; Anthropic states it cannot be used to influence the election of any candidate.",
+      "evidence": ["EV-0023"],
+      "id": "anthropic-public-first-action-2026-02",
+      "announcedDate": "2026-02-12",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from the July announcement's reference to the February contribution; February page not opened directly."
+        }
+      ]
+    },
+    {
+      "funderId": "anthropic",
+      "recipientId": "public-first-action",
+      "instrument": "donation",
+      "amount": 20000000.0,
+      "currency": "USD",
+      "purpose": "Contribution restricted to Public First Action's public education and policy work; Anthropic states it cannot be used to influence the election of any candidate.",
+      "evidence": ["EV-0023"],
+      "id": "anthropic-public-first-action-2026-07",
+      "announcedDate": "2026-07-21",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from the July announcement, which states total support of $40 million."
+        }
+      ]
     }
   ]
 }
