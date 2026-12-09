@@ -8,6 +8,26 @@ epistemicNote: 'Governance arrangements described here are documented from compa
 sources: [EV-0001, EV-0002, EV-0009, EV-0010, EV-0013, EV-0015, EV-0019, EV-0021]
 socialImage: /social/og-who-evaluates-the-evaluators.png
 draft: false
+publicationStatus: pending_right_of_reply
+knownLimitations:
+  [
+    'The four original questions on evaluator appointment, access sanctions, appeal outcomes and cooling-off are answered only partially by the introduced text.',
+    'No evaluator has been appointed, so no practice exists to observe.',
+  ]
+adverseClaims:
+  [
+    'That the introduced text drafts appointment mechanics for embedded evaluators but not independence mechanics such as removal for cause or a post-employment bar.',
+    "That Anthropic's proposal for embedded evaluators is a proposal made by a company that would be supervised.",
+  ]
+remainingCorrections:
+  ['Record any removal, recusal or cooling-off language in a later bill version.']
+rightOfReply:
+  {
+    'required': true,
+    'recipients': ['Anthropic', 'Assemblymember Rebecca Bauer-Kahan'],
+    'status': 'draft_prepared',
+    'note': 'Adverse claims are about drafting, not intent, and the letters ask for correction rather than agreement.',
+  }
 ---
 
 A regime that governs AI research by measuring it depends on an unglamorous question that almost nobody is asking in public: who appoints the measurer, who pays them, and who can remove them?

@@ -114,3 +114,63 @@ by two orders of magnitude, and static asset requests are unmetered.
 4. Verify in a browser that the 404 page emits nothing and that UTM parameters survive a load.
 
 No external analytics change was made in this phase.
+
+## 7. Controlled preview procedure (Phase 2, Task 6) — prepared only
+
+**Executor:** owner, or an agent acting on explicit written authorisation. **Nothing below has been run.**
+
+### 7.1 Constraints this procedure respects
+
+Static build only · manual gate · no production deployment from `main` · no custom domain · no DNS
+change · no new API token · no paid service · no analytics · noindex on preview.
+
+### 7.2 Commands, in order
+
+```bash
+# 0. Build and validate locally. If any step fails, stop — do not deploy a failing build.
+npm ci
+npm run verify:all
+
+# 1. Confirm the build is what we think it is.
+node scripts/corpus-metrics.mjs
+grep -c 'name="robots" content="noindex' dist/*/index.html || true
+
+# 2. Direct upload of the existing static build to a preview branch.
+#    A direct upload creates no Git integration, so nothing can auto-deploy from main.
+npx wrangler pages deploy dist \
+  --project-name the-open-frontier \
+  --branch preview/phase-2 \
+  --commit-dirty=true
+
+# 3. Record the returned preview URL. Do not attach a custom domain.
+```
+
+### 7.3 Access control
+
+1. **Primary control: unlisted URL.** A preview URL is not linked from anywhere, is not in the sitemap
+   (the sitemap emits the canonical production origin only), and carries `X-Robots-Tag: noindex` plus a
+   `noindex` meta tag on preview hostnames.
+2. **Secondary control: Cloudflare Access.** If the owner's existing Zero Trust organisation is
+   available, put the preview hostname behind an Access application with an email allow-list. This uses
+   existing authorised infrastructure and adds no new paid service at this scale.
+3. **Do not** put preview content behind Cloudflare Access and then describe it as confidential: the
+   repository is public and the same content is in git.
+
+### 7.4 Verification checklist on the preview host
+
+- `robots.txt` disallows all; no production sitemap advertised.
+- `noindex` present in `<head>`; `canonical` still points at `theopenfrontier.org` (expected, and the
+  reason the preview must not be indexed).
+- One article URL resolves; one **held-back** article URL returns 404 (this is the gating proof).
+- Social card fetches over HTTPS and is 1200×630.
+- No analytics script in the HTML.
+- Header and footer links resolve on the preview origin.
+
+### 7.5 Rollback and removal
+
+- **Rollback:** Pages keeps every deployment. Re-activate the previous successful deployment; do not
+  rebuild, and never touch DNS.
+- **Removal:** `npx wrangler pages project delete the-open-frontier` after the preview is no longer
+  needed, then confirm the hostname 404s.
+- **Rehearsal required:** perform one rollback and one removal against the preview before any production
+  deployment. Until that rehearsal happens, production stays gated.

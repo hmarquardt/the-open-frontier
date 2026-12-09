@@ -1,148 +1,165 @@
-# Right-of-reply correspondence — drafts for owner review
+# Right-of-reply correspondence — for owner approval
 
-**Status: DRAFTS ONLY. Nothing has been sent.** Our editorial policy (§8) makes right of reply a
-precondition for publication, not a courtesy. Each letter below must be reviewed, corrected and
-released by the owner.
+**Status: drafts only. Nothing has been sent.** Right of reply is required under editorial policy §8
+for _materially adverse, evidenced_ claims. It is **not** required for every mention of an
+organisation, and it is not required for public records.
 
-Standard response window proposed: **10 working days**, with one reminder at day 7. Where a claim is
-purely documentary (a document says what it says), the letter asks for correction of our _reading_,
-not agreement with our _view_.
+## The policy test, applied
+
+| Subject                                          | Adverse evidenced claim?                                                                                                              | Right of reply               | Articles affected                                                                                                        |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Anthropic                                        | Yes — an unacceptable-use prohibition restricting cryptanalysis research; a stated view that no waiting period appears in either bill | **Required**                 | `mathematical-research-and-commercial-ai`, `understanding-californias-frontier-ai-bills`, `who-evaluates-the-evaluators` |
+| OpenAI                                           | Yes, but only as an _absence_ claim that our retrieval cannot settle                                                                  | **Required**, narrow         | `mathematical-research-and-commercial-ai`                                                                                |
+| Public First Action                              | Yes — characterisation of how $40m of restricted funding is used                                                                      | **Required**                 | `follow-the-money-initial-disclosure-report`                                                                             |
+| Assemblymember Bauer-Kahan                       | Yes, but it is a drafting observation about a public bill, not an allegation                                                          | **Required**, courtesy scope | `who-evaluates-the-evaluators`                                                                                           |
+| Senator Becker, Governor's office, SEC, courts   | No adverse claim; all references are to public records                                                                                | **Not required**             | —                                                                                                                        |
+| METR, Secure AI Project, Long-term Benefit Trust | No adverse claim; recorded as described by the organisations themselves                                                               | **Not required**             | —                                                                                                                        |
+
+**Response window: 10 working days from dispatch, with one reminder on working day 7.** All five
+letters close with the same sentence about what happens if no reply arrives, so the published record
+is consistent.
+
+**Contact channels.** None has been confirmed by a second source. Each is marked with the basis on
+which it was chosen; the owner should verify before dispatch.
 
 ---
 
-## 1. Anthropic — to press and policy channels
+## 1. Anthropic
 
-**To:** Anthropic press office (press@anthropic.com) and policy team, per the contact channels
-published on anthropic.com. **Subject:** Request for comment and correction — The Open Frontier,
-coverage of pacing proposals, the December cryptography policy change, and IPO disclosure.
+**To:** press and policy contacts published on anthropic.com. _Basis: company website. Unconfirmed._
+**Subject:** Request for comment — The Open Frontier, on cryptanalysis restrictions, pacing proposals and disclosed spending
+**Response deadline:** 10 working days from dispatch.
 
-> I am preparing a set of articles for an independent publication, The Open Frontier
-> (theopenfrontier.org), covering the December 2026 developments in frontier AI governance. Before
-> publication I am writing to give you the opportunity to correct any factual error and to respond to
-> the characterisations below.
+> I am the editor of The Open Frontier (theopenfrontier.org), an independent research publication. I
+> am preparing three articles for owner review and am writing before publication to give Anthropic the
+> chance to correct any factual error and to respond to the characterisations below.
 >
-> The claims bearing on Anthropic that we intend to publish are:
+> **Claims we intend to publish, each drawn from a document we hold:**
 >
-> 1. That Dario Amodei published "We Must Pace the Frontier, Part 2" in November 2026 proposing five
->    legislative principles, including a proposed waiting period of "perhaps 60 to 90 days" and a
->    government power to block both releases and internal frontier training.
-> 2. That Anthropic's Usage Policy, effective 8 December 2026, prohibits using Claude to develop
+> 1. That Anthropic's Usage Policy effective 8 December 2026 prohibits using Claude to develop
 >    "novel or improved methods to break widely used cryptography, or to solve the mathematical
->    problems its security relies on", applying to all customers including Cyber Verification
->    Program participants.
-> 3. That Anthropic states most of its 2026 models were trained with less than 1e26 FLOPs, and has
->    proposed coverage from 1e25 since June 2026.
-> 4. That Anthropic reports two $20 million contributions to Public First Action, restricted to public
->    education and policy work and prohibited from use to influence candidate elections.
-> 5. That Anthropic reported approximately $5.87 million in federal lobbying spend for the first three
->    quarters of 2026, per an LDA-derived index, comprising about $5.64 million in-house and $230,000
->    in outside-firm fees.
-> 6. That the parallel Portraits of our analysis — that a commercial acceptable-use policy reaching
->    mathematical research shifts de facto governance of that research toward private terms — is
->    labelled as our interpretation, not as a finding about Anthropic's intent.
+>    problems its security relies on", and that the prohibition applies to customers including Cyber
+>    Verification Program participants.
+> 2. That Dario Amodei's November 2026 essay proposes five legislative elements, including a waiting
+>    period of "perhaps 60 to 90 days" for full recursive self-improvement, and that the essay
+>    describes a 14-day internal waiting period and a six-week pretraining delay as current practice.
+> 3. That neither AB 1 nor SB 27, as introduced on 7 December 2026, contains a waiting-period
+>    provision. This is our reading of the introduced texts and their Legislative Counsel's Digests;
+>    if a provision exists that we have missed, we will correct the record.
+> 4. That Anthropic reports two $20 million contributions to Public First Action totalling $40
+>    million, restricted to public education and policy work and not usable to influence candidate
+>    elections.
+> 5. That federal lobbying spend reported for the first three quarters of 2026 is approximately $5.64
+>    million in-house, with approximately $230,000 reported separately by Fierce Government Relations,
+>    and that we do not yet know whether the firm's fees are already included in the in-house figure.
+>    We therefore report the two amounts side by side and do not present them as a reconciled total.
 >
-> Specifically, I would be grateful for:
+> **What we are asking for:**
 >
-> - Any factual correction to items 1–5, with a citation where possible.
-> - Whether the cryptanalysis restriction applies to Anthropic's own employees' use of internal
->   models, or only to customers.
-> - Whether an appeal or clarification path exists for a researcher whose request is blocked, and
->   whether any such appeal has succeeded.
-> - Whether Anthropic disputes our reading that the waiting period it proposes does not appear in
->   either California bill as introduced.
-> - Whether Anthropic wishes to state its position on AB 1 and SB 27 beyond the CEO's 8 December post,
->   which said it was "too early for us to take a position".
+> - Any factual correction to items 1–5, with a citation where one exists.
+> - Whether the cryptanalysis prohibition reaches Anthropic employees' use of internal models, or only
+>   customers, and whether an appeal route exists for that specific prohibition.
+> - Whether Anthropic has disclosed, in any filing or post, whether outside-firm lobbying fees are
+>   included in the expenses it reports.
+> - Whether Anthropic wishes to state a position on AB 1 and SB 27 beyond the 8 December post.
 >
-> Responses received by [DATE] will be reflected in the published piece. If I do not hear from you, I
-> will state that Anthropic was invited to comment and did not respond.
+> Our interpretation — that an acceptable-use term reaching mathematical research moves de facto
+> governance of that research toward private contract — is labelled as interpretation in the article
+> and is not put to you as a factual claim requiring correction. A response received by the deadline
+> will be reflected, in summary and in fair terms, in the published piece.
 
 ---
 
-## 2. OpenAI — to press and policy channels
+## 2. OpenAI (narrow)
 
-**To:** OpenAI press office, per the contact channels published on openai.com.
+**To:** press contact published on openai.com. _Basis: company website. Unconfirmed._
+**Subject:** Confirmation request — one absence claim about your usage policies
+**Response deadline:** 10 working days from dispatch.
 
-> I am preparing articles for The Open Frontier covering the December 2026 cryptography disclosures
-> and the measurement debate. Substantive claims bearing on OpenAI that we intend to publish:
+> I am preparing an article on the December 2026 cryptography disclosures for The Open Frontier.
 >
-> 1. That OpenAI published "Perplexity and Intelligence" on 22 November 2026, proposing perplexity as
->    a shared metric and releasing its own pretraining loss trend.
-> 2. That OpenAI's usage policies, effective 20 November 2026, contain a general prohibition on
->    malicious or abusive cyber activity and an appeal route, and that the sections we retrieved
->    contain no cryptanalysis- or mathematics-specific research prohibition.
-> 3. That OpenAI and Anthropic jointly stated they separately found weaknesses in widely used
->    cryptography and reported them to the US government.
+> Two claims bearing on OpenAI are documentary: that OpenAI published "Perplexity and Intelligence"
+> on 22 November 2026 proposing perplexity as a shared capability metric, and that OpenAI and
+> Anthropic jointly stated they separately found weaknesses in widely used cryptography and reported
+> them to the US government.
 >
-> I would be grateful for:
+> **The one point on which I need your help is an absence claim.** Our retrieval of OpenAI's usage
+> policies effective 20 November 2026 returned the sections covering malicious and abusive cyber
+> activity and the appeal route, but the document we received was truncated. We have therefore
+> **not** published any comparative claim that OpenAI's policies lack a cryptanalysis-specific
+> prohibition, because we cannot establish that from what we hold.
 >
-> - Confirmation of whether OpenAI's complete usage policies contain a cryptanalysis- or
->   mathematics-specific restriction comparable to Anthropic's 8 December change. **Our retrieval was
->   truncated, so we have deliberately not published a comparative claim, and we would rather correct
->   our record than infer from an incomplete document.**
-> - Any correction to the characterisation of the perplexity proposal as a step toward a shared metric.
+> If such a restriction exists, please tell me and I will correct our record; if it does not, no reply
+> is needed and the article will say that we could not verify it either way.
 
 ---
 
-## 3. Assemblymember Rebecca Bauer-Kahan (AB 1) — Capitol office
+## 3. Public First Action
 
-**To:** Capitol Office, State Capitol, Sacramento (916-319-2016; press contact published on the
-member's site).
+**To:** contact channel published by the organisation. _Basis: to be located. Unconfirmed._
+**Subject:** Request for confirmation — receipt and use of two $20 million contributions
+**Response deadline:** 10 working days from dispatch.
 
-> I am preparing an explainer on AB 1 (ASSURE Act) for The Open Frontier. I have retrieved the
-> introduced text and the status record from the official system, and I intend to describe the bill
-> from those documents rather than from summaries.
+> I am preparing a report for The Open Frontier on disclosed funding of AI policy organisations.
 >
-> I would be grateful for clarification of two drafting points where plain-text retrieval is
-> insufficient:
+> **What we intend to publish:** that Anthropic reports two $20 million contributions to Public First
+> Action in 2026 — in February and July — totalling $40 million, and that Anthropic states both were
+> made exclusively to support your public education and policy mission and cannot be used to influence
+> the election of any candidate for federal, state or local office.
+>
+> Our article distinguishes company-reported contributions from independently verified receipt. We
+> have not obtained any recipient-side record, and we say so.
+>
+> **What we are asking for:** confirmation that the contributions were received, and any publicly
+> available account of how they are disbursed — in particular whether any portion funds lobbying,
+> advertising, or research that the organisation is willing to describe publicly.
+
+---
+
+## 4. Assemblymember Rebecca Bauer-Kahan (AB 1)
+
+**To:** Capitol office, State Capitol, Sacramento. _Basis: published legislative contact. Unconfirmed._
+**Subject:** Two drafting questions on AB 1 (ASSURE Act)
+**Response deadline:** 10 working days from dispatch.
+
+> I am preparing an explainer on AB 1 for The Open Frontier, written from the introduced text and its
+> Legislative Counsel's Digest rather than from summaries.
+>
+> **Two points I want to get right:**
 >
 > 1. The introduced text carries both an affiliate-wide revenue test and a frontier research and
->    development expenditure test in the definition of "large frontier developer". Which is operative
->    in the version as introduced, and was the revenue test struck?
-> 2. Whether the risk reports required under the bill are published publicly or filed only with the
->    state.
+>    development expenditure test in the definition of "large frontier developer". The web version of
+>    the bill carries no insertion or deletion markup, so I cannot tell from it which is operative. Is
+>    the revenue test struck?
+> 2. Whether the reports required of embedded evaluators are published, or filed only with the state.
 >
-> I would also welcome any committee analysis or fiscal estimate that has been published, so that the
-> compliance-cost discussion in the piece can cite official figures rather than our own.
+> I would also welcome any committee analysis or fiscal estimate already published, so that the
+> compliance-cost discussion can cite official figures rather than none at all.
+>
+> Our article notes that the introduced text drafts evaluator appointment but not removal for cause or
+> a post-employment bar. That is an observation about drafting, not about intent, and I would be glad
+> to be corrected.
 
 ---
 
-## 4. Senator Josh Becker (SB 27) — Capitol office
+## 5. Senator Josh Becker (SB 27) — courtesy, not required
 
-**To:** Capitol Office, State Capitol, Sacramento.
+**Included for completeness. Our policy test does not require a reply, because the article makes no
+adverse claim about the Senator; it records what the bill and its digest say.**
 
-> I am preparing a short explainer on SB 27 for The Open Frontier, based on the introduced text and
-> the official status record retrieved on 9 December 2026.
->
-> One point I want to get right: the official topic line of the bill is "Very large frontier
-> developers: research and development reports", while it has been publicly described as the "Keeping
-> Human Control of AI Act". I intend to record both, describing the latter as the name used in public
-> communications rather than the statutory topic. Please correct me if that framing misrepresents the
-> bill.
->
-> I would also be grateful to know what the required research and development reports will contain,
-> and whether they will be published.
+> I am preparing a short explainer on SB 27 based on the introduced text and its Legislative
+> Counsel's Digest. The bill's official topic line is "Very large frontier developers: research and
+> development reports", while it has been publicly described as the "Keeping Human Control of AI
+> Act". I intend to record both, describing the second as the name used in public communications
+> rather than the statutory topic, and would be glad to know if that framing misrepresents the bill.
+> I would also welcome confirmation of what the monthly frontier visibility report will contain and
+> whether it will be published, and what percentage the compute-use limitation is intended to carry,
+> since the introduced text leaves it blank.
 
 ---
 
-## 5. Public First Action — organisational contact
+## Standard closing (all letters)
 
-**To:** contact channel published by Public First Action (to be confirmed by the owner before sending).
-
-> I am preparing a short report for The Open Frontier on disclosed funding of AI policy organisations.
-> I intend to state that Anthropic reports two $20 million contributions to Public First Action in
-> 2026, totalling $40 million, restricted to public education and policy work and prohibited from use
-> to influence candidate elections.
->
-> I would be grateful for confirmation of receipt, and for any publicly available account of how the
-> funds are disbursed — particularly whether any portion funds lobbying, advertising or research that
-> the organisation is willing to describe publicly.
-
----
-
-## Notes for the owner before release
-
-- Confirm the correct recipient addresses; three of the five are inferred from published channels.
-- Decide whether to send all five, or only those bearing adverse claims (1, 2 and 5 are the strongest
-  candidates; 3 and 4 are courtesy and may be deferred).
-- Set the response deadline and record it in the published pieces.
-- Any response should be summarised fairly and, where it corrects us, reflected as a dated revision.
+> If I do not hear from you by the deadline above, the article will state that you were invited to
+> comment and did not respond by that date. Any response received will be summarised fairly, and
+> where it corrects us it will be recorded as a dated revision rather than a silent edit.

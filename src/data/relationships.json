@@ -170,6 +170,26 @@
           "verificationStatus": "attributed"
         }
       ]
+    },
+    {
+      "id": "metr-anthropic-evaluation-access",
+      "subjectKind": "organization",
+      "subjectId": "metr",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "independent_evaluation",
+      "description": "METR describes having partnered with Anthropic, OpenAI, Google DeepMind, Meta and Amazon to pilot frontier risk assessments, and says it uses free tokens and access from those companies for evaluations and engineering while stating it has not accepted funding from AI companies. Recorded as evaluation access, not as funding.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "evidence": ["EV-0026"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from METR own account as evaluation access, explicitly not as a funding relationship."
+        }
+      ],
+      "applicableFrom": "2023-01-01"
     }
   ]
 }

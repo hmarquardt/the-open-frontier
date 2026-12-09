@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection, render } from 'astro:content';
+import { isPublishable } from '../../lib/publication.ts';
 
 import ClaimChip from '../../components/ClaimChip.astro';
 import FundingDisclosure from '../../components/FundingDisclosure.astro';
@@ -14,7 +15,7 @@ interface Props {
 }
 
 export const getStaticPaths: GetStaticPaths = async () => {
-  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  const articles = await getCollection('articles', ({ data }) => isPublishable(data));
   return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
 };
 

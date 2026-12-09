@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { isPublishable } from '../lib/publication.ts';
 
 import EmptyState from '../components/EmptyState.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -8,8 +9,8 @@ import { corpusStats, getCorpus } from '../lib/corpus.ts';
 
 const stats = corpusStats(getCorpus());
 const corpus = getCorpus();
-const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
-  a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0,
+const articles = (await getCollection('articles', ({ data }) => isPublishable(data))).sort(
+  (a, b) => (a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0),
 );
 const latest = articles.slice(0, 3);
 const latestEvidence = [...corpus.evidence]
@@ -116,18 +117,19 @@ const recordState = [
             <span class="chip chip--attributed">Sponsors' description</span>
           </div>
           <p class="record__body">
-            AB 1 (ASSURE Act) would require pre-release assessment, continuous human oversight,
-            state-assigned embedded evaluators and emergency suspension powers. The statutory
-            text was not obtainable, so provisions are recorded as their authors describe them.
+            AB 1 (ASSURE Act) would require 30 days' advance notice before training a likely
+            frontier model, state-assigned embedded evaluators with access to staff and
+            computing resources, an annual safety investment ratio and emergency suspension
+            powers. Read from the introduced text and its Legislative Counsel's Digest.
           </p>
           <p class="record__meta">
-            <code>EV-0009</code><code>EV-0010</code><span>7 Dec 2026</span>
+            <code>EV-0019</code><code>EV-0020</code><span>7 Dec 2026</span>
           </p>
         </li>
         <li>
           <div class="record__head">
             <h3 class="record__title">
-              <a href="/ledger/follow-the-money-initial-disclosure-report/"
+              <a href="/follow-the-money/"
                 >The capital is disclosed; the influence spending is not</a
               >
             </h3>
@@ -135,8 +137,8 @@ const recordState = [
           </div>
           <p class="record__body">
             Anthropic's November 2026 offering raised about $93.5bn gross, plus a $26.0bn
-            private placement with seven strategic purchasers. No lobbying, political-spending
-            or grant record was obtained; those questions remain open.
+            private placement. Lobbying figures are reported separately pending reconciliation
+            against the underlying filings, so the full analysis is held back from publication.
           </p>
           <p class="record__meta"><code>EV-0014</code><span>20 Nov 2026</span></p>
         </li>

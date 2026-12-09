@@ -8,6 +8,20 @@ epistemicNote: 'This is a statement of position, not a finding. It reports no th
 sources: []
 socialImage: /social/og-intelligence-belongs-to-everyone.png
 draft: false
+publicationStatus: ready_for_owner_review
+knownLimitations:
+  [
+    'A declared statement of founding conviction, labelled as such and not presented as evidence.',
+  ]
+adverseClaims: []
+remainingCorrections: []
+rightOfReply:
+  {
+    'required': false,
+    'recipients': [],
+    'status': 'not_required',
+    'note': 'Statement; no factual claim about an institution.',
+  }
 ---
 
 Two things are happening at once, and almost nobody is writing them down in the same place.

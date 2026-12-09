@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { isPublishable } from '../lib/publication.ts';
 
 import { SITE_ORIGIN, canonicalUrl } from '../config/site.ts';
 import { STATIC_ROUTES } from '../lib/routes.ts';
@@ -12,8 +13,8 @@ import { STATIC_ROUTES } from '../lib/routes.ts';
  * rather than a build clock, so an unchanged site produces an identical sitemap.
  */
 export const GET: APIRoute = async () => {
-  const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
-    a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0,
+  const articles = (await getCollection('articles', ({ data }) => isPublishable(data))).sort(
+    (a, b) => (a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0),
   );
 
   const entries: { loc: string; lastmod?: string; changefreq: string; priority: string }[] = [

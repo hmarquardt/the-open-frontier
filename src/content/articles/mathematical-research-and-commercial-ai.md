@@ -8,6 +8,28 @@ epistemicNote: 'The prohibition and exceptions are quoted from Anthropic documen
 sources: [EV-0005, EV-0006, EV-0008, EV-0016]
 socialImage: /social/og-mathematical-research-and-commercial-ai.png
 draft: false
+publicationStatus: pending_right_of_reply
+knownLimitations:
+  [
+    'Whether the cryptanalysis restriction applies to internal employee use of Anthropic models, and not only to customers, is unresolved.',
+    'No instance of a refused or blocked research request has been documented, so effects on research practice are unobserved.',
+  ]
+adverseClaims:
+  [
+    "That Anthropic's Usage Policy effective 8 December 2026 prohibits using Claude to develop novel or improved methods to break widely used cryptography.",
+    'That the policy contains no published appeal route with recorded outcomes for that specific prohibition.',
+  ]
+remainingCorrections:
+  [
+    'Ask Anthropic whether an appeal path exists and whether any appeal has succeeded; reflect the answer before publication.',
+  ]
+rightOfReply:
+  {
+    'required': true,
+    'recipients': ['Anthropic', 'OpenAI'],
+    'status': 'draft_prepared',
+    'note': 'OpenAI is included only to confirm an absence claim about its own policies, which our truncated retrieval cannot settle.',
+  }
 ---
 
 On 8 December 2026, Anthropic changed its Usage Policy. The operative sentence, in the company's own words: the policy "will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on" (EV-0005).

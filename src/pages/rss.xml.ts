@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { isPublishable } from '../lib/publication.ts';
 
 import { SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN, canonicalUrl } from '../config/site.ts';
 
@@ -19,8 +20,8 @@ const escapeXml = (value: string): string =>
  * a feed that swallows the article discourages the citation behaviour we want.
  */
 export const GET: APIRoute = async () => {
-  const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
-    a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0,
+  const articles = (await getCollection('articles', ({ data }) => isPublishable(data))).sort(
+    (a, b) => (a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0),
   );
 
   const latest = articles[0]?.data.updatedDate ?? articles[0]?.data.pubDate;

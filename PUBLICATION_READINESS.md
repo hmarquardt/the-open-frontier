@@ -105,3 +105,36 @@ solicitation exists in the build, and `check:build` fails if any of it appears.
 5. Rehearsed rollback.
 
 **Phase 1.1 update:** the legislative-source blocker is resolved for AB 1 and SB 27 (official text retrieved). The financial mischaracterisation in the consolidated report is also corrected. Remaining launch blockers are right of reply, owner editorial review, deployment authorisation and a rehearsed rollback.
+
+## Phase 2 update (2026-12-09): blockers closed, and what replaced them
+
+**Closed:**
+
+- The legislative-source blocker. Both bills were read from the official record, and their
+  Legislative Counsel's Digests supplied the operative provisions, including the 30-day advance-notice
+  requirement, the evaluator reporting cycle and SB 27's compute-use limitation.
+- The founder funding statement. The LTBT's stated powers, its override clause and its current
+  membership are recorded from the company's own page, so the question "what does the founder control?"
+  no longer rests on second-hand description.
+- The IPO mischaracterisation. The gap is selling-shareholder proceeds, not expenses.
+- Publication gating. Article status is now an explicit field, and routes, RSS, the sitemap and
+  navigation all read one predicate (`src/lib/publication.ts`). Four articles are held back and provably
+  absent from the build.
+
+**Open — and genuinely blocking:**
+
+1. **Owner authorisation.** Five articles are cleared by the desk for owner review. None is approved.
+2. **Right of reply.** Five drafts prepared, none sent, none answered. Three articles depend on them.
+3. **Lobbying reconciliation.** Whether outside-firm fees sit inside the in-house figure is unresolved,
+   so the money article stays held.
+4. **The styled PDFs.** Operative wording rests on the digest. This is defensible but not final.
+5. **Rehearsed rollback.** Still not rehearsed, and still a precondition for any production deploy.
+
+**Not a blocker, but must not be misdescribed:** the repository is public. Held-back articles are
+visible in git history and on GitHub. Gating controls what a reader of the _site_ can reach; it is not
+confidentiality, and no commit should be described as confidential.
+
+## Controlled preview (prepared, not executed)
+
+See `docs/deployment.md` §6–7. Nothing external has been created: no Pages project, no token, no DNS
+record, no domain, no analytics.

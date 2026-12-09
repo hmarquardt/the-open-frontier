@@ -625,9 +625,9 @@
       "publicationDate": "2026-12-07",
       "retrievalDate": "2026-12-09",
       "quote": "The foundation model was trained using a quantity of computing power greater than 10^25 integer or floating-point operations.",
-      "summary": "The introduced text of Assembly Bill 1, published 12/07/2026 09:00 PM, version '12/07/26 - Introduced'. It defines a frontier model by a compute threshold greater than 10^25 integer or floating-point operations, counting the original training run plus fine-tuning, reinforcement learning, other material modifications and synthetic-data compute, and separately captures models with one or more dangerous capabilities regardless of compute. It defines a large frontier developer by affiliate-wide revenue and frontier research and development expenditure, creates a state-assigned embedded evaluator function, amends the Business and Professions Code frontier-AI chapter, adds a Government Code emergency provision, and amends Labor Code whistleblower provisions. It is an urgency statute.",
+      "summary": "The introduced text of Assembly Bill 1, published 12/07/2026, version 12/07/26 - Introduced. Frontier model is defined by more than 10^25 integer or floating-point operations, counting fine-tuning, reinforcement learning, material modifications and synthetic-data compute, and separately captures models with dangerous capabilities regardless of compute. Large frontier developer is defined by affiliate-wide revenue and by frontier research and development expenditure. The bill creates state-assigned embedded evaluators, adds a Government Code emergency-order section, and amends Labor Code whistleblower provisions. It is an urgency statute. The Legislative Counsel's Digest adds: recasting the TFAIA as the ASSURE Act; 30 days advance notice before first initiating training of a model likely to qualify as frontier; evaluator assignment within 30 days of that notice; an annual safety investment ratio due 1 February 2028; an unredacted evaluator compliance report due 1 April 2027 and every 90 days; access to personnel, computing resources, facilities and models; and a risk containment protocol enabling prompt suspension.",
       "verificationStatus": "verified_primary",
-      "verificationNote": "Retrieved through an authorized headless-browser session after plain HTTP to the same host returned 403 (EV-0017). Official record, not a reproduction. Plain-text retrieval loses the bill's strike-and-insert formatting, so where both an old and a new threshold appear the operative version must be confirmed from the formatted PDF before being stated as law.",
+      "verificationNote": "Retrieved through an authorized headless-browser session after plain HTTP to the same host returned 403 (EV-0017). Official record, not a reproduction. Digest facts are quoted from the same document. The HTML text carries no insertion or deletion markup (see EV-0029), so operative wording rests on the digest and on the residual punctuation of the amended sections; the styled PDF remains the confirming step.",
       "relatedRecords": [
         {
           "recordType": "legislation",
@@ -639,6 +639,11 @@
           "revision": 1,
           "date": "2026-12-09",
           "summary": "Retrieved official introduced text via headless browser; recorded thresholds and structure."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Digest provisions recorded (30-day advance notice, evaluator assignment and 90-day reporting, safety investment ratio). Formatting inspection performed: the HTML text carries no insertion/deletion markup, so operative wording rests on the digest."
         }
       ]
     },
@@ -676,9 +681,9 @@
       "publicationDate": "2026-12-07",
       "retrievalDate": "2026-12-09",
       "quote": "Very large frontier developer means a frontier developer that collectively with its affiliates incurred more than one billion dollars ($1,000,000,000) in expenditures for research, development, evaluation, security, or other activities that contributed to the research or development of one or more frontier models in the preceding 12 months",
-      "summary": "The introduced text of Senate Bill 27, whose official topic line is 'Very large frontier developers: research and development reports.' It amends Section 22757.11 and adds Sections 22757.20 to 22757.24 of the Business and Professions Code, relating to the Transparency in Frontier Artificial Intelligence Act. A very large frontier developer is defined by more than $1,000,000,000 in affiliate-wide expenditures for research, development, evaluation, security or related activities in the preceding 12 months, including compensation. It restates the frontier model compute threshold with 10^26 replaced by 10^25. It is an urgency statute.",
+      "summary": "The introduced text of Senate Bill 27, whose official topic line is Very large frontier developers: research and development reports. It amends Section 22757.11 and adds Sections 22757.20 to 22757.24 of the Business and Professions Code. A very large frontier developer is defined by more than $1,000,000,000 in affiliate-wide expenditures for research, development, evaluation, security or related activities in the preceding 12 months, including compensation, and the frontier model compute threshold is restated with 10^26 replaced by 10^25. The Digest adds: a monthly frontier visibility report due from 5 May 2027 covering capability assessment, an employee productivity survey and compute use by activity; independent verification from 1 October 2028; permitted redactions with an unredacted copy to the Office of Emergency Services; confidentiality of submitted information; and, from 1 April 2027, a limit on the share of computing power a very large frontier developer may use for certain research and development, the percentage being left unspecified, reviewed from 1 July 2027 and enforced by civil penalty.",
       "verificationStatus": "verified_primary",
-      "verificationNote": "Retrieved via an authorized headless-browser session after plain HTTP to the same host returned 403 (EV-0018). The official topic line is 'Very large frontier developers: research and development reports'; 'Keeping Human Control of AI Act' is the sponsors' name and is not the bill's topic. No waiting-period provision was found in the introduced text.",
+      "verificationNote": "Retrieved via an authorized headless-browser session after plain HTTP to the same host returned 403 (EV-0018). The official topic line is Very large frontier developers: research and development reports; Keeping Human Control of AI Act is the sponsors' name. No waiting-period provision appears in the introduced text, but the digest describes a compute-use limitation whose percentage is blank.",
       "relatedRecords": [
         {
           "recordType": "legislation",
@@ -690,6 +695,11 @@
           "revision": 1,
           "date": "2026-12-09",
           "summary": "Retrieved official introduced text; recorded the $1B expenditure threshold and the absence of a waiting-period provision."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Digest provisions recorded (monthly visibility report, compute-use cap with unspecified percentage, independent verification from 2028, civil penalty). Formatting inspection performed."
         }
       ]
     },
@@ -812,6 +822,113 @@
           "revision": 1,
           "date": "2026-12-09",
           "summary": "Retrieved the aggregate record; recorded the registrant split, the amendment exclusion and the issue-attribution caveat."
+        }
+      ]
+    },
+    {
+      "id": "EV-0026",
+      "title": "About METR - funding and conflict-of-interest policy",
+      "kind": "corporate_statement",
+      "publisher": "METR",
+      "sourceUrl": "https://metr.org/about",
+      "retrievalDate": "2026-12-09",
+      "quote": "METR has not accepted funding from AI companies, though we make use of significant free tokens, which we use for evaluations, research, and engineering, as noted above.",
+      "summary": "METR's own about page. It describes METR as a nonprofit studying advanced AI agents, lists funders including The Audacious Project at TED, individuals from Jane Street, the Sijbrandij Foundation, The Pew Charitable Trusts, Schmidt Sciences, the Packard Foundation, the LaCentra-Sumerlin Foundation, the Astralis Foundation and Expa.org, the AI Security Institute, pooled funds including Longview Philanthropy and Effektiv Spenden, recommendations by the Survival and Flourishing Fund, and several named individuals. It states METR cannot accept donations made by or at the direction of frontier AI company employees and has not accepted funding from AI companies, while making use of free tokens and access from OpenAI, Anthropic, Google DeepMind, Meta and Amazon. It publishes a conflict-of-interest policy and says unmitigated conflicts are disclosed in its reports. It names Beth Barnes as founder and chief executive.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Primary statement by the organisation about itself. It does not itemise amounts, so no dollar figure can be attributed to any funder from this source, and the absence of a named funder is not evidence that no funding exists.",
+      "relatedRecords": [
+        {
+          "recordType": "organization",
+          "id": "metr"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved and read; recorded named funders, the employee-donation bar and the token-access caveat."
+        }
+      ]
+    },
+    {
+      "id": "EV-0027",
+      "title": "The Long-Term Benefit Trust - structure, powers and amendment",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "publicationDate": "2023-09-19",
+      "retrievalDate": "2026-12-09",
+      "quote": "The Trust is an independent body of five financially disinterested members with an authority to select and remove a portion of our Board that will grow over time (ultimately, a majority of our Board).",
+      "summary": "Anthropic's 19 September 2023 description of the Long-Term Benefit Trust, updated by footnotes to October 2026. It describes an independent body of five financially disinterested members empowered to select and remove a growing portion of the board, ultimately a majority. Trustees serve one-year terms and future trustees are elected by vote of the trustees. Amendments generally require agreement of the trustees and the board or stockholders, but the design includes failsafe provisions allowing changes to the Trust and its powers without trustee consent if sufficiently large supermajorities of stockholders agree, with the required supermajority rising as the Trust's power phases in. Current trustees as of October 2026 are Neil Buddy Shah (chair), Richard Fontaine, Ben Bernanke and Christopher Stubbs. Former trustees include Jason Matheny, Paul Christiano, Kanika Bahl, Zach Robinson and Tino Cuellar, who stepped down in August 2026 to join Anthropic as Chief Global Affairs Officer.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "The company describes its own governance. The power to select and remove directors is stated by the company, not tested in any proceeding, and the failsafe override is the material limitation on that power. Voting control is not evidence of regulatory influence.",
+      "relatedRecords": [
+        {
+          "recordType": "organization",
+          "id": "long-term-benefit-trust"
+        },
+        {
+          "recordType": "organization",
+          "id": "anthropic"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved and read; recorded trustee powers, the failsafe override and current membership."
+        }
+      ]
+    },
+    {
+      "id": "EV-0028",
+      "title": "Secure AI Project - organisational homepage",
+      "kind": "corporate_statement",
+      "publisher": "Secure AI Project",
+      "sourceUrl": "https://www.secureaiproject.org/",
+      "retrievalDate": "2026-12-09",
+      "summary": "The homepage of the Secure AI Project, a policy advocacy organisation at 584 Castro Street #3160, San Francisco. It states that it develops and advocates for pragmatic policies to reduce risks of severe harm from advanced AI. Navigation indicates pages for bills supported, California and federal policies, careers, donation instructions and solicitation disclosures. The homepage names no funders, no staff and no board, and no funding statement was retrieved.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Confirms the organisation exists and describes its purpose. It establishes nothing about funding, personnel or independence; the solicitation-disclosures page was not retrieved, so the funding question stays open.",
+      "relatedRecords": [
+        {
+          "recordType": "organization",
+          "id": "secure-ai-project"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Retrieved homepage; no funding or personnel disclosure present."
+        }
+      ]
+    },
+    {
+      "id": "EV-0029",
+      "title": "Formatting inspection of the official bill-text pages (method record)",
+      "kind": "other",
+      "publisher": "The Open Frontier (own observation)",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+      "retrievalDate": "2026-12-09",
+      "summary": "A record of what our own inspection of the two official bill-text pages found, so a later reader can tell how operative wording was established. The rendered HTML pages set every text node to text-decoration none and font-style normal, so the web version carries no visual indication of insertions or deletions; screenshots were captured as a record. No PDF text extractor is available in this environment, so the styled PDF could not be read programmatically. Operative wording was therefore taken from the Legislative Counsel's Digest printed in the same documents and cross-checked against the residual punctuation of the amended sections, for example the stray full stop before the inserted expenditure clause in the large frontier developer definition.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "This is a method observation, not a source document. It records a limitation rather than resolving it: the styled PDF is still the document that distinguishes strike-through from insertion, and reading it remains an open step.",
+      "relatedRecords": [
+        {
+          "recordType": "legislation",
+          "id": "ab-1-assure-act"
+        },
+        {
+          "recordType": "legislation",
+          "id": "sb-27-keeping-human-control"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded the inspection method and its limits."
         }
       ]
     }

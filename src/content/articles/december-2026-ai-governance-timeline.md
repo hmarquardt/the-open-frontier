@@ -22,6 +22,20 @@ sources:
   ]
 socialImage: /social/og-december-2026-ai-governance-timeline.png
 draft: false
+publicationStatus: ready_for_owner_review
+knownLimitations:
+  [
+    'A chronological record of events sourced to each item; it draws no inference from sequencing.',
+  ]
+adverseClaims: []
+remainingCorrections: []
+rightOfReply:
+  {
+    'required': false,
+    'recipients': [],
+    'status': 'not_required',
+    'note': 'Records dated public events without adverse characterisation, so the policy test is not met.',
+  }
 ---
 
 This is the sequence we can document. It matters because the proposals now in front of California legislators did not appear from nowhere; they arrived on a specific calendar, next to specific technical disclosures.

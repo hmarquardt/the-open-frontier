@@ -20,6 +20,29 @@ export const ArticleSectionSchema = z.enum([
   'correction',
 ]);
 
+export const PublicationStatusSchema = z.enum([
+  'ready_for_owner_review',
+  'pending_verification',
+  'pending_right_of_reply',
+  'continuing_investigation',
+]);
+
+/**
+ * Right of reply is required for materially adverse *evidenced* claims, not for
+ * every mention of an organisation. `required: false` is a positive finding that
+ * the policy test was applied and not met, not an omission.
+ */
+export const RightOfReplySchema = z
+  .object({
+    required: z.boolean(),
+    recipients: z.array(z.string().min(2).max(120)).default([]),
+    status: z.enum(['not_required', 'draft_prepared', 'sent', 'responded', 'declined']),
+    note: z.string().max(400).optional(),
+  })
+  .strict();
+
+export type PublicationStatus = z.infer<typeof PublicationStatusSchema>;
+
 export const ArticleFrontmatterSchema = z
   .object({
     title: Text(6, 160),
@@ -41,6 +64,19 @@ export const ArticleFrontmatterSchema = z
       .regex(/^\/social\/[a-z0-9-]+\.png$/)
       .optional(),
     draft: z.boolean().default(true),
+    /**
+     * Editorial clearance. Deliberately *not* called "approved": clearance by the
+     * desk is not authorisation by the owner, and nothing here may be read as the
+     * latter. Only `ready_for_owner_review` material is eligible for a build.
+     */
+    publicationStatus: PublicationStatusSchema.default('pending_verification'),
+    /** Facts the article cannot yet establish, stated on the record. */
+    knownLimitations: z.array(z.string().min(10).max(500)).default([]),
+    /** Claims in the article that are adverse to an identified institution. */
+    adverseClaims: z.array(z.string().min(10).max(500)).default([]),
+    /** Corrections still owed before the piece is finished. */
+    remainingCorrections: z.array(z.string().min(10).max(500)).default([]),
+    rightOfReply: RightOfReplySchema.optional(),
   })
   .strict()
   .superRefine((front, ctx) => {

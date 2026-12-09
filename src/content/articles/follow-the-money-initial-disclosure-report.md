@@ -8,6 +8,28 @@ epistemicNote: 'All figures here are as disclosed by the issuer in its own closi
 sources: [EV-0014]
 socialImage: /social/og-follow-the-money-initial-disclosure-report.png
 draft: false
+publicationStatus: pending_verification
+knownLimitations:
+  [
+    'Lobbying figures come from an LDA-derived index, not from the underlying LD-2 filings, and whether outside-firm fees are already inside the client-reported figure is unresolved.',
+    'The $40 million in Public First Action contributions is company-reported; no recipient-side receipt, disbursement or expenditure record was obtained.',
+    'No institutional funding link between AI developers and EA or longtermist organisations has been documented, and none is asserted.',
+  ]
+adverseClaims:
+  [
+    "That Anthropic's reported federal lobbying spend for the first three quarters of 2026 is approximately $5.64 million in-house plus $230,000 in outside-firm fees, reported separately and not summed into a reconciled total.",
+  ]
+remainingCorrections:
+  [
+    "Retrieve at least one original LD-2 filing and its amendment to test the aggregator's figures before the numbers are presented as more than reported.",
+  ]
+rightOfReply:
+  {
+    'required': true,
+    'recipients': ['Anthropic', 'Public First Action'],
+    'status': 'draft_prepared',
+    'note': 'The lobbying figures and the use restriction on the contributions are materially adverse and evidenced, so the policy test is met.',
+  }
 ---
 
 This is a partial report. It contains one fully verified money record and three explicit gaps, and we are publishing it in that shape rather than waiting for a tidier version.

@@ -8,6 +8,20 @@ epistemicNote: 'Provisions and quotations here are documented from primary sourc
 sources: [EV-0001, EV-0002, EV-0004, EV-0009, EV-0010]
 socialImage: /social/og-from-product-safety-to-research-governance.png
 draft: false
+publicationStatus: ready_for_owner_review
+knownLimitations:
+  [
+    'An argument about regulatory framing, supported by corpus records but not itself an empirical finding.',
+  ]
+adverseClaims: []
+remainingCorrections: []
+rightOfReply:
+  {
+    'required': false,
+    'recipients': [],
+    'status': 'not_required',
+    'note': 'Analytical framing rather than a factual allegation about an institution.',
+  }
 ---
 
 Almost every AI law written before this year regulated a product: what a system outputs, who it may advise, whether it must disclose that it is a machine. The California package announced on 7 December 2026 does something different, and the difference is the story.

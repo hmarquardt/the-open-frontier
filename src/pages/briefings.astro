@@ -1,11 +1,15 @@
 ---
 import { getCollection } from 'astro:content';
+import { isPublishable } from '../lib/publication.ts';
 
 import EmptyState from '../components/EmptyState.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const briefings = (
-  await getCollection('articles', ({ data }) => !data.draft && data.section === 'briefing')
+  await getCollection(
+    'articles',
+    ({ data }) => isPublishable(data) && data.section === 'briefing',
+  )
 ).sort((a, b) =>
   a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0,
 );

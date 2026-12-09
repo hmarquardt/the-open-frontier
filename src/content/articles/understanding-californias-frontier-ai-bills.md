@@ -9,6 +9,28 @@ sources:
   [EV-0004, EV-0009, EV-0010, EV-0011, EV-0017, EV-0018, EV-0019, EV-0020, EV-0021, EV-0022]
 socialImage: /social/og-understanding-californias-frontier-ai-bills.png
 draft: false
+publicationStatus: pending_verification
+knownLimitations:
+  [
+    "The web version of the introduced bills carries no insertion or deletion markup, so the operative large frontier developer threshold rests on the Legislative Counsel's Digest rather than the styled PDF.",
+    'No committee analysis or independent fiscal estimate for either bill has been retrieved.',
+    'Whether the required reports are published publicly or filed only with the state is unresolved.',
+  ]
+adverseClaims:
+  [
+    "That no waiting-period provision appears in either California bill as introduced, which bears on a characterisation made publicly by Anthropic's chief executive.",
+  ]
+remainingCorrections:
+  [
+    'Confirm the operative AB 1 threshold against the styled PDF and replace the digest-based reading if it differs.',
+  ]
+rightOfReply:
+  {
+    'required': true,
+    'recipients': ['Anthropic'],
+    'status': 'draft_prepared',
+    'note': 'Limited to the waiting-period characterisation. The bills themselves are public records and require no right of reply.',
+  }
 ---
 
 **Status, plainly stated:** two bills were announced on 7 December 2026. Neither has become law. AB 1 "has been introduced and can be acted on after the state's 30-day in-print rule" (EV-0009).
