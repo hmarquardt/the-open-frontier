@@ -1,4 +1,7 @@
 import assert from 'node:assert/strict';
+
+import { readFrontmatter } from './helpers/frontmatter.ts';
+
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
@@ -27,35 +30,6 @@ import { loadCorpus } from '../src/lib/corpus.ts';
 
 const ARTICLE_DIR = join(import.meta.dirname, '..', 'src', 'content', 'articles');
 const SOCIAL_DIR = join(import.meta.dirname, '..', 'public', 'social');
-
-/** Minimal frontmatter reader for the fields this project actually uses. */
-const readFrontmatter = (source: string): Record<string, unknown> => {
-  const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  assert.ok(match, 'article has no frontmatter block');
-  const out: Record<string, unknown> = {};
-  for (const line of match[1]!.split(/\r?\n/)) {
-    if (!line.trim() || line.trim().startsWith('#')) continue;
-    const pair = line.match(/^([a-zA-Z]+):\s*(.*)$/);
-    if (!pair) continue;
-    const key = pair[1]!;
-    const raw = pair[2]!.trim();
-    if (raw === '') continue;
-    if (raw === '[]') {
-      out[key] = [];
-    } else if (raw.startsWith('[') && raw.endsWith(']')) {
-      out[key] = raw
-        .slice(1, -1)
-        .split(',')
-        .map((value) => value.trim().replace(/^['"]|['"]$/g, ''))
-        .filter(Boolean);
-    } else if (raw === 'true' || raw === 'false') {
-      out[key] = raw === 'true';
-    } else {
-      out[key] = raw.replace(/^['"]|['"]$/g, '');
-    }
-  }
-  return out;
-};
 
 const files = readdirSync(ARTICLE_DIR).filter((name) => name.endsWith('.md'));
 const articles = files.map((name) => {

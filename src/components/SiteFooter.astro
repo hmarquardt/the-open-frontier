@@ -1,9 +1,10 @@
 ---
-import { NAV, SITE_NAME, SITE_TAGLINE } from '../config/site.ts';
-import { analyticsEnabled } from '../config/site.ts';
+import { NAV, SITE_NAME, SITE_TAGLINE, analyticsEnabled } from '../config/site.ts';
+import { corpusStats, getCorpus } from '../lib/corpus.ts';
 
 const secondary = NAV.filter((item) => !item.primary);
 const research = NAV.filter((item) => item.primary);
+const stats = corpusStats(getCorpus());
 ---
 
 <footer class="site-footer">
@@ -45,7 +46,8 @@ const research = NAV.filter((item) => item.primary);
     </div>
     <div class="site-footer__base">
       <p>
-        Phase 0 — foundation build. The dossier is open and no findings have been published yet.
+        Last reviewed 2026-12-09 · {stats.evidence} evidence records · {stats.dossierDocumented} of
+        {' '}{stats.dossierItems} dossier items documented. Open questions are listed, not filled.
       </p>
       <p>
         {

@@ -1,4 +1,45 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "google-anthropic-placement-2026-11",
+      "funderId": "google",
+      "recipientId": "anthropic",
+      "instrument": "equity_investment",
+      "amount": null,
+      "currency": "USD",
+      "announcedDate": "2026-11-20",
+      "purpose": "Purchase of Class N common stock in Anthropic's concurrent private placement at the initial public offering price of $83.00 per share, closed alongside the initial public offering.",
+      "amountNote": "Anthropic disclosed only the aggregate private placement of 313,253,007 Class N shares for approximately $26.0 billion across seven purchasers. The allocation to any individual purchaser was not disclosed.",
+      "evidence": ["EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created; per-investor amount recorded as undisclosed rather than zero.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-anthropic-placement-2026-11",
+      "funderId": "microsoft",
+      "recipientId": "anthropic",
+      "instrument": "equity_investment",
+      "amount": null,
+      "currency": "USD",
+      "announcedDate": "2026-11-20",
+      "purpose": "Purchase of Class N common stock in Anthropic's concurrent private placement at the initial public offering price of $83.00 per share, closed alongside the initial public offering.",
+      "amountNote": "Anthropic disclosed only the aggregate private placement of 313,253,007 Class N shares for approximately $26.0 billion across seven purchasers. The allocation to any individual purchaser was not disclosed.",
+      "evidence": ["EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created; per-investor amount recorded as undisclosed rather than zero.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
 }

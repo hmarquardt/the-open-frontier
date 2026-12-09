@@ -13,7 +13,7 @@ import { STATIC_ROUTES } from '../lib/routes.ts';
  */
 export const GET: APIRoute = async () => {
   const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
-    a.data.pubDate < b.data.pubDate ? 1 : -1,
+    a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0,
   );
 
   const entries: { loc: string; lastmod?: string; changefreq: string; priority: string }[] = [

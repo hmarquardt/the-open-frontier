@@ -160,6 +160,14 @@ export const RelationTypeSchema = z.enum([
   'litigation',
   'regulatory_comment',
   'shared_investor',
+  /*
+   * Added in Phase 1 because documentary evidence required them: the Long-Term
+   * Benefit Trust elects Anthropic's board (a governance role, not a board seat),
+   * and METR assesses Anthropic's research (independent evaluation, not an
+   * advisory role). Both name a documented action; neither implies affinity.
+   */
+  'governance_role',
+  'independent_evaluation',
 ]);
 
 /** How strongly the corpus itself asserts the link. */

@@ -58,3 +58,32 @@ Recorded explicitly so that the rule is auditable rather than assumed:
 - Aggregators, newsletters, and summarising blogs.
 - The owner's own preliminary research notes and social media summaries. These are treated
   as leads to follow, never as evidence.
+
+## 5. Phase 1 additions (2026-12-09)
+
+Registered from sources actually used in the founding dossier. Full assessment lives in
+`src/data/sources.json`; the added publishers are:
+
+| ID | Publisher | Category | Tier | What it cannot establish |
+| --- | --- | --- | --- | --- |
+| `claude-changelog` | Claude product changelog (`claude.com`) | corporate primary | primary | Dated announcements only - not the full policy text, not enforcement records |
+| `dario-amodei-personal` | Dario Amodei personal site (`darioamodei.com`) | corporate primary | primary | A personal essay by a named executive, not a corporate filing; some pages show month-level dates only |
+| `openai-primary` | OpenAI (`openai.com`) | corporate primary | primary | What OpenAI published, not whether it is accurate or enforced |
+| `metr-research` | METR (`metr.org`) | academic | primary | An independent nonprofit's model-based analysis, contested even internally - not a regulator |
+| `bauer-kahan-office` | Office of Assemblymember Bauer-Kahan | legislature | primary | The author's own characterisation of her bill, not statutory text |
+| `california-oag` | California Attorney General (`oag.ca.gov`) | government record | primary | Executive-branch announcements, not enacted law |
+
+`anthropic-primary` already existed and was reused rather than duplicated.
+
+## 6. Correction: leginfo access
+
+The Phase 0 entry for `ca-leginfo` stated the source was free and required no login. That is true in
+a browser, but automated retrieval returned **HTTP 403** on 2026-12-09, and the entry has been
+corrected to say so. The record of that failure is `EV-0017` and `EV-0018`, and no access control was
+circumvented.
+
+## 7. Sources explicitly not registered as primary
+
+Social media posts (attributed only), press releases about documents we have not read (the document
+is the citation), aggregators, and the owner's preliminary notes. Two social posts are in the corpus
+as `attributed` evidence: `EV-0003` and `EV-0004`.

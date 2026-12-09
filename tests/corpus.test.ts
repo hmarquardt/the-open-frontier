@@ -32,13 +32,15 @@ describe('committed corpus', () => {
     }
   });
 
-  it('publishes no evidence records yet, and says so honestly', () => {
-    // Phase 0 collects structure, not findings. If this changes, the empty-state
-    // copy across the site must change with it.
-    assert.equal(corpus.evidence.length, 0);
-    assert.equal(corpus.relationships.length, 0);
-    assert.equal(corpus.legislation.length, 0);
-    assert.equal(corpus.financialDisclosures.length, 0);
+  it('reports the corpus size accurately, with no invented records', () => {
+    // Phase 1: the corpus contains verified research. If these counts change, the
+    // homepage counters and the Phase 1 report must change with them.
+    assert.equal(corpus.evidence.length, 18);
+    assert.equal(corpus.relationships.length, 8);
+    assert.equal(corpus.legislation.length, 2);
+    assert.equal(corpus.financialDisclosures.length, 1);
+    assert.ok(corpus.organizations.length >= 10);
+    assert.ok(corpus.people.length >= 5);
   });
 });
 
@@ -52,10 +54,14 @@ describe('founding dossier', () => {
     assert.deepEqual(sequences, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
   });
 
-  it('leaves every item open rather than implying findings', () => {
+  it('never claims a status it has not earned', () => {
     for (const item of corpus.dossierItems) {
-      assert.equal(item.status, 'not_started', `${item.id} claims a status it has not earned`);
-      assert.equal(item.evidence.length, 0, `${item.id} cites evidence that does not exist`);
+      if (item.status === 'documented') {
+        assert.ok(item.evidence.length > 0, `${item.id} claims documented with no evidence`);
+      }
+      if (item.status === 'not_started') {
+        assert.equal(item.evidence.length, 0, `${item.id} is not started but cites evidence`);
+      }
     }
   });
 

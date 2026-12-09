@@ -1,0 +1,95 @@
+# Publication Readiness — Phase 1
+
+**Verdict: technically ready to deploy; editorially not yet cleared by the owner.**
+
+Nothing here has been deployed. Deployment remains disabled.
+
+## 1. Web standard checklist
+
+| Requirement                           | Status | Evidence                                                                                                 |
+| ------------------------------------- | ------ | -------------------------------------------------------------------------------------------------------- |
+| Inline SVG favicon (`data:` URI)      | pass   | `check:build` decodes and validates it on all 33 pages                                                   |
+| Page-specific titles and descriptions | pass   | unique titles, 40–320 char descriptions, validated                                                       |
+| Canonical URLs                        | pass   | absolute, trailing-slash, no query strings, matches route                                                |
+| Open Graph + X Card                   | pass   | complete on every indexable page                                                                         |
+| Per-article 1200×630 social cards     | pass   | 9 article cards + 1 default, all verified `image/png` at exact size                                      |
+| RSS                                   | pass   | `/rss.xml`, all item links resolve                                                                       |
+| Sitemap                               | pass   | 20 canonical URLs, no drafts, no 404                                                                     |
+| robots.txt                            | pass   | declares sitemap, disallows `/api/`, `/admin/`, `/preview/`                                              |
+| Responsive typography                 | pass   | `clamp()` scale, body ≥ 16px                                                                             |
+| Accessibility                         | pass   | AA contrast computed from rendered colours; zero overflow at 6 widths; visible focus rings; 44px targets |
+| Keyboard interaction                  | pass   | 6 tab stops verified with visible rings                                                                  |
+| Heading hierarchy                     | pass   | exactly one `<h1>`, no skipped levels, all pages                                                         |
+| No empty grid artifacts               | pass   | empty states replaced by real records; remaining empties are explicit                                    |
+| Accurate dates and attribution        | pass   | every record carries `retrievalDate`; every article names author, date, epistemic note                   |
+| No broken internal links              | pass   | 33 pages crawled                                                                                         |
+
+## 2. Analytics — proposed, not activated
+
+The CFLab client is implemented, self-hosted and inert without a registered site id. **No site has
+been registered for `theopenfrontier.org`.** Recommended sequence, requiring owner authorization:
+
+1. Register `theopenfrontier.org` in CFLab and obtain an `as_…` site id.
+2. Set `PUBLIC_CFLAB_SITE_ID` **in the build environment only** — never commit it.
+3. Re-run `npm run check:build`; the analytics assertions switch from "absent" to "present on
+   indexable pages only".
+4. Verify in a browser that the 404 page emits nothing and that UTM parameters survive.
+
+## 3. Hosting recommendation
+
+**Recommendation: Cloudflare Pages, static output, no adapter.**
+
+- The build is 33 static pages plus JSON endpoints; there is no runtime.
+- Pages gives atomic deploys, instant rollback to a prior deployment, and no server to patch.
+- The domain is already registered in the existing Cloudflare account with an active zone, so no new
+  DNS provider is introduced.
+
+**Deliberately not recommended for this phase:** a Worker. Canonical-host redirects and security
+headers are worth having, but adding a Worker means adding a deploy surface, a rollback path and a
+second thing to secure. If adopted, it should be its own reviewed change.
+
+Either option requires **no new API token**: an existing account-level token or the repository's
+existing Cloudflare credentials are sufficient for Pages.
+
+## 4. Deployment plan (not executed)
+
+1. Owner authorizes deployment in writing, separately from Phase approval.
+2. Create the Pages project; connect the repository; set build command `npm run build`, output `dist`.
+3. Deploy to a **preview** hostname first; confirm `noindex` and that analytics are still inert.
+4. Run the live smoke set against the preview: 404 status, metadata, social image over HTTP
+   (`image/png`, 1200×630), robots, sitemap, RSS.
+5. Only then attach `theopenfrontier.org` and `www`, with the owner present.
+6. Record the deployed commit SHA and publish it, so post-deploy checks compare live output to a
+   known revision.
+
+## 5. Rollback
+
+Redeploy the previous known-good commit through the same path; Pages retains prior deployments, so
+rollback is an activation, not a rebuild. Rollback never alters DNS and has not yet been rehearsed —
+that rehearsal is a prerequisite for the first production deploy.
+
+## 6. Editorial readiness
+
+- 9 articles published in draft-review state; 6 are new in this phase.
+- Every analysis/briefing piece cites at least one evidence record (enforced by test).
+- **Right of reply has not been offered** to Anthropic, OpenAI or the California authors for the
+  claims in these pieces. Under our own editorial policy that is a precondition for publication, not
+  an afterthought.
+- Owner review of the six new drafts is required before any public launch.
+
+## 7. Funding disclosure (proposed)
+
+> The Open Frontier is independently founder-funded. It accepts no advertising, no sponsored
+> content, and no funding from any company or advocacy organisation whose conduct it investigates.
+> Current conflicts: none disclosed.
+
+The live `/funding/` page states this. **Owner confirmation of the wording is required** before
+publication, because it is a factual claim about the project's finances.
+
+## 8. Blocking items before public launch
+
+1. Owner review of the six new articles.
+2. Right of reply to named subjects.
+3. Owner confirmation of the funding statement.
+4. Authorization to deploy.
+5. Rehearsed rollback.

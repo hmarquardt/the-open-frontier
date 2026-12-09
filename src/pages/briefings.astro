@@ -6,7 +6,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const briefings = (
   await getCollection('articles', ({ data }) => !data.draft && data.section === 'briefing')
-).sort((a, b) => (a.data.pubDate < b.data.pubDate ? 1 : -1));
+).sort((a, b) =>
+  a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0,
+);
 ---
 
 <BaseLayout

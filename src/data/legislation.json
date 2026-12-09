@@ -1,4 +1,96 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "ab-1-assure-act",
+      "billNumber": "AB 1",
+      "title": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+      "jurisdiction": "California",
+      "chamber": "lower",
+      "session": "2027-2028",
+      "status": "introduced",
+      "statusDate": "2026-12-07",
+      "introducedDate": "2026-12-07",
+      "keyProvisions": [
+        "Expands the definition of frontier model to capture models with dangerous capabilities, and requires that recursive self-improvement cannot outpace human oversight.",
+        "Requires developers to assess, test and mitigate frontier models for catastrophic risk before internal use or release, with continuous human oversight during research, development, assessment, use and release.",
+        "Lowers the catastrophic risk threshold from 50 to 1 death or serious injury, and extends incident reporting to recent loss-of-control incidents.",
+        "Shortens critical incident reporting from 15 days to 24 hours, and to one hour where lives are at imminent risk.",
+        "Mandates state-assigned embedded evaluators to provide independent oversight of large frontier developers, described by the author as those spending more than $100M per year on frontier AI research and development.",
+        "Empowers the California Office of Emergency Services to issue emergency orders, including suspending the training, use or release of a model.",
+        "Strengthens whistleblower protections for employees, former employees, contractors, subcontractors, unpaid advisors, board members and corporate officers."
+      ],
+      "sponsors": [
+        {
+          "name": "Rebecca Bauer-Kahan",
+          "personId": "rebecca-bauer-kahan",
+          "role": "author",
+          "evidence": ["EV-0009"]
+        },
+        {
+          "name": "Robert Rivas",
+          "role": "coauthor",
+          "evidence": ["EV-0009"]
+        },
+        {
+          "name": "Steve Padilla",
+          "role": "coauthor",
+          "evidence": ["EV-0009"]
+        },
+        {
+          "name": "Encode AI, Secure AI Project and the California Attorney General (sponsors)",
+          "role": "sponsor",
+          "evidence": ["EV-0009"]
+        }
+      ],
+      "lastVerified": "2026-12-09",
+      "evidence": ["EV-0004", "EV-0009", "EV-0010", "EV-0017"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the author's announcement and the recorded refusal of the official database.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "sb-27-keeping-human-control",
+      "billNumber": "SB 27",
+      "title": "Keeping Human Control of AI Act",
+      "jurisdiction": "California",
+      "chamber": "upper",
+      "session": "2027-2028",
+      "status": "introduced",
+      "statusDate": "2026-12-07",
+      "introducedDate": "2026-12-07",
+      "keyProvisions": [
+        "Authorizes the California Office of Emergency Services to pace new AI development when capabilities outrun developers' ability to manage risk.",
+        "Adds reporting and transparency provisions, described by the Attorney General's office as important but not itemised in the announcement retrieved."
+      ],
+      "sponsors": [
+        {
+          "name": "Josh Becker",
+          "personId": "josh-becker",
+          "role": "author",
+          "evidence": ["EV-0011"]
+        },
+        {
+          "name": "Rob Bonta, Attorney General (sponsor)",
+          "role": "sponsor",
+          "evidence": ["EV-0011"]
+        }
+      ],
+      "lastVerified": "2026-12-09",
+      "evidence": ["EV-0004", "EV-0011", "EV-0018"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the Attorney General's announcement; statutory text not obtained.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    }
+  ]
 }

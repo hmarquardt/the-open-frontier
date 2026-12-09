@@ -1,4 +1,252 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic, PBC",
+      "shortName": "Anthropic",
+      "type": "company",
+      "jurisdiction": "United States",
+      "headquarters": "San Francisco, California",
+      "website": "https://www.anthropic.com",
+      "summary": "A public benefit corporation developing frontier AI models. Its board is elected by stockholders and the Long-Term Benefit Trust. It completed an initial public offering on the Nasdaq Global Select Market in November 2026 and publishes usage policies, safety research and policy proposals.",
+      "evidence": ["EV-0001", "EV-0008", "EV-0014", "EV-0015"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from company primary sources."
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "jurisdiction": "United States",
+      "website": "https://openai.com",
+      "summary": "A frontier AI developer that publishes research, usage policies and periodic transparency material, including a pretraining perplexity series and joint statements with Anthropic on cryptography and post-quantum migration.",
+      "evidence": ["EV-0006", "EV-0012", "EV-0016"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from OpenAI primary sources."
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google LLC",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "A technology company that signed the 2 December 2026 joint statement supporting US government post-quantum migration guidance and purchased Class N shares in Anthropic's concurrent private placement at the initial public offering price.",
+      "evidence": ["EV-0007", "EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from joint statement and offering announcement."
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Corporation",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "A technology company that signed the 2 December 2026 joint statement supporting US government post-quantum migration guidance and purchased Class N shares in Anthropic's concurrent private placement at the initial public offering price.",
+      "evidence": ["EV-0007", "EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from joint statement and offering announcement."
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta Platforms, Inc.",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "A technology company that signed the 2 December 2026 joint statement supporting US government guidance urging organisations to migrate to the NIST post-quantum cryptography standards.",
+      "evidence": ["EV-0007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the joint statement."
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple Inc.",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "A technology company that signed the 2 December 2026 joint statement supporting US government guidance urging organisations to migrate to the NIST post-quantum cryptography standards.",
+      "evidence": ["EV-0007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the joint statement."
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon.com, Inc.",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "A technology company that signed the 2 December 2026 joint statement supporting US government guidance urging organisations to migrate to the NIST post-quantum cryptography standards.",
+      "evidence": ["EV-0007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the joint statement."
+        }
+      ]
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Corporation",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "A technology company that signed the 2 December 2026 joint statement supporting US government guidance urging organisations to migrate to the NIST post-quantum cryptography standards.",
+      "evidence": ["EV-0007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the joint statement."
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare, Inc.",
+      "type": "company",
+      "jurisdiction": "United States",
+      "summary": "An internet infrastructure company that signed the 2 December 2026 joint statement supporting US government guidance urging organisations to migrate to the NIST post-quantum cryptography standards.",
+      "evidence": ["EV-0007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the joint statement."
+        }
+      ]
+    },
+    {
+      "id": "metr",
+      "name": "METR",
+      "type": "nonprofit",
+      "jurisdiction": "United States",
+      "website": "https://metr.org",
+      "summary": "A nonprofit research organisation that describes its work as studying the most advanced AI agents to understand whether their developers are on track to lose control of them. It publishes research notes on capability measurement, including analysis of published pretraining loss data.",
+      "evidence": ["EV-0013"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from METR's own research note."
+        }
+      ]
+    },
+    {
+      "id": "long-term-benefit-trust",
+      "name": "Anthropic Long-Term Benefit Trust",
+      "type": "other",
+      "jurisdiction": "United States",
+      "summary": "A trust whose trustees are listed by Anthropic alongside its board of directors. Anthropic states that its board is elected by stockholders and by this trust. Four trustees are named publicly: Dr. Ben Bernanke, Richard Fontaine, Neil Buddy Shah and Dr. Christopher Stubbs.",
+      "evidence": ["EV-0015"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from Anthropic's governance listing."
+        }
+      ]
+    },
+    {
+      "id": "california-legislature",
+      "name": "California State Legislature",
+      "type": "legislative_body",
+      "jurisdiction": "California, United States",
+      "website": "https://leginfo.legislature.ca.gov",
+      "summary": "The bicameral legislature of the State of California. Bills in the 2027-2028 session relevant to this corpus were announced on 7 December 2026, and the official legislative database refused automated retrieval on 9 December 2026.",
+      "evidence": ["EV-0009", "EV-0017"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from legislative announcements and the recorded access refusal."
+        }
+      ]
+    },
+    {
+      "id": "california-doj",
+      "name": "California Department of Justice, Office of the Attorney General",
+      "type": "government_agency",
+      "jurisdiction": "California, United States",
+      "website": "https://oag.ca.gov",
+      "summary": "The state's law enforcement and legal office. Attorney General Rob Bonta announced on 7 December 2026 that he is sponsoring an initial package of AI bills, including SB 27 and a bill making AI agent actions attributable to developers in enforcement actions.",
+      "evidence": ["EV-0011"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the Attorney General's announcement."
+        }
+      ]
+    },
+    {
+      "id": "california-oes",
+      "name": "California Office of Emergency Services (CalOES)",
+      "type": "government_agency",
+      "jurisdiction": "California, United States",
+      "summary": "The state emergency services agency. Under AB 1 as described by its author, CalOES would be empowered to issue emergency orders including suspending the training, use or release of a frontier model; under SB 27 as described by the Attorney General, it would be authorised to pace new AI development.",
+      "evidence": ["EV-0009", "EV-0011"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from bill descriptions; statutory text not obtained."
+        }
+      ]
+    },
+    {
+      "id": "encode-ai",
+      "name": "Encode AI",
+      "type": "advocacy_group",
+      "jurisdiction": "United States",
+      "summary": "An organisation named in the AB 1 announcement as a sponsor of the bill alongside Secure AI Project and the California Attorney General. No further information about its structure, funding or governance was collected in this phase.",
+      "evidence": ["EV-0009"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded as a named bill sponsor; organisation profile not yet researched."
+        }
+      ]
+    },
+    {
+      "id": "secure-ai-project",
+      "name": "Secure AI Project",
+      "type": "advocacy_group",
+      "jurisdiction": "United States",
+      "summary": "An organisation named in the AB 1 announcement as a sponsor of the bill alongside Encode AI and the California Attorney General. No further information about its structure, funding or governance was collected in this phase.",
+      "evidence": ["EV-0009"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded as a named bill sponsor; organisation profile not yet researched."
+        }
+      ]
+    }
+  ]
 }

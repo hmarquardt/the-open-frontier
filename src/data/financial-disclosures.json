@@ -1,4 +1,50 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "anthropic-ipo-2026-11",
+      "subjectKind": "organization",
+      "subjectId": "anthropic",
+      "disclosureType": "other",
+      "periodStart": "2026-11-18",
+      "periodEnd": "2026-11-20",
+      "filedDate": "2026-11-20",
+      "amounts": [
+        {
+          "label": "Initial public offering, aggregate gross proceeds",
+          "amount": 93500000000,
+          "currency": "USD",
+          "category": "other"
+        },
+        {
+          "label": "Initial public offering, proceeds received by Anthropic",
+          "amount": 91600000000,
+          "currency": "USD",
+          "category": "other"
+        },
+        {
+          "label": "Concurrent private placement of Class N shares, aggregate purchase price",
+          "amount": 26000000000,
+          "currency": "USD",
+          "category": "investment"
+        },
+        {
+          "label": "Aggregate gross proceeds including concurrent private placement",
+          "amount": 119500000000,
+          "currency": "USD",
+          "category": "other"
+        }
+      ],
+      "filingUrl": "https://www.anthropic.com/news/ipo-close",
+      "evidence": ["EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the issuer's closing announcement; figures as disclosed by the issuer.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
 }
