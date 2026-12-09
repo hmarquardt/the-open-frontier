@@ -41,6 +41,7 @@ const ROUTES = [
   '/follow-the-money/',
   '/legislation-tracker/',
   '/about/',
+  '/funding/',
   '/404/',
 ];
 
@@ -298,6 +299,8 @@ await page.goto(`${ORIGIN}/evidence-library/`, { waitUntil: 'load' });
 await page.screenshot({ path: join(SHOT_DIR, 'evidence-library.png'), fullPage: true });
 await page.goto(`${ORIGIN}/influence-map/`, { waitUntil: 'load' });
 await page.screenshot({ path: join(SHOT_DIR, 'influence-map.png'), fullPage: true });
+await page.goto(`${ORIGIN}/funding/`, { waitUntil: 'load' });
+await page.screenshot({ path: join(SHOT_DIR, 'funding.png'), fullPage: true });
 
 await context.close();
 await browser.close();

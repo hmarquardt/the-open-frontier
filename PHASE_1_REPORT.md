@@ -166,3 +166,37 @@ Recommendation: Cloudflare Pages, static, no adapter, no new API token.
 - Nothing was published externally: no social posts, no email, no third-party submissions.
 - No new API tokens were created, and no credentials were printed or committed.
 - No other repository, Cloudflare resource or Elastic Banana property was modified.
+
+## 13. Addendum — funding policy clarification (owner, 2026-12-09)
+
+After the initial Phase 1 commit the owner confirmed the funding position and approved a policy in
+principle. Delivered in response:
+
+- **`FUNDING_POLICY.md`** (new): sponsorship and financial conflict-of-interest policy. Acceptance
+  criteria, standard independence terms, prohibited terms, anonymity rules, refusal and return
+  handling, personal-conflict disclosure, the approval workflow, and the Phase 1 exclusion of all
+  payment and solicitation infrastructure.
+- **`src/schemas/funding.ts`** (new) + **`src/data/funding.json`**: a version-controlled funding
+  registry. One record per funding relationship, whatever its form (founder, individual donation,
+  organisational donation, sponsorship, grant, in-kind). Adding a future contribution means adding a
+  record — no architectural change.
+- **`/funding/`** rewritten to render the registry rather than describe it, with each record showing
+  amount or an explicit note, period, purpose, **basis** (`self_declaration` / `filing` / `receipt` /
+  `third_party_report`), independence terms, prohibitions and a conflicts statement.
+- **`EDITORIAL_POLICY.md` §5** and **`PROJECT_CHARTER.md` §7** updated; the `/funding/` page,
+  `/data/funding.json` and the corpus now expose the registry.
+
+Enforcement added:
+
+| Mechanism                              | Effect                                                                                                                                                                                                                   |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Schema                                 | A funding record without independence terms, prohibitions or a conflicts statement fails validation; a basis stronger than a declaration requires cited evidence; an anonymous current donation must disclose its amount |
+| 17 new tests (`tests/funding.test.ts`) | Registry integrity, schema rules, refusal of subject-funded contributions, and absence of payment infrastructure                                                                                                         |
+| `check:build` (+2 checks)              | Fails if the built funding page contains any processor, form or checkout reference, and confirms the registry is published as data                                                                                       |
+| Browser suite                          | `/funding/` added to the 13-route render sweep                                                                                                                                                                           |
+
+Recorded status: founder-funded, `self_declaration`, disclosed 2026-12-09, **not independently
+verified** — the page says so itself. Policy approved in principle; **no specific arrangement is
+approved**, and no payment processing, donation form, pricing or solicitation was implemented.
+
+Counts after this addendum: **99 unit tests**, 13 static checks, 6 browser checks over 13 routes.

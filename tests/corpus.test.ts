@@ -26,7 +26,8 @@ describe('committed corpus', () => {
 
   it('loads every dataset from disk', () => {
     const names = Object.keys(rawCorpus);
-    assert.equal(names.length, 12);
+    assert.equal(names.length, 13);
+    assert.ok(names.includes('funding'), 'the funding registry must load with the corpus');
     for (const name of names) {
       assert.ok(rawCorpus[name as keyof typeof rawCorpus], `${name} dataset missing`);
     }
@@ -154,6 +155,7 @@ const syntheticCorpus = (overrides: Partial<Corpus> = {}): Corpus => ({
   relationships: [],
   researchRestrictions: [],
   regulatoryEvents: [],
+  funding: [],
   evidence: [
     {
       id: 'EV-0001',

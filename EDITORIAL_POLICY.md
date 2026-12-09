@@ -109,16 +109,53 @@ given one. A disputed claim is more informative than a deleted one.
 
 ## 5. Conflict-of-interest disclosure
 
-Disclosed in the relevant piece **and** on the funding page:
+Disclosed in the relevant piece **and** in the funding registry at `/funding/`:
 
 - Employment, consultancy, advisory roles, and board seats the editor holds.
 - Equity or financial interests in any company covered.
 - Personal relationships with individuals covered.
 - Travel, accommodation, or hospitality accepted in the course of reporting.
-- Any grant, gift, or in-kind support from any organisation whose conduct we investigate.
+- Any grant, gift, sponsorship, donation, or in-kind support, from any source.
 
 Undisclosed conflicts are treated as a correction of the most serious kind. A piece
 affected by an undisclosed conflict is annotated and, where appropriate, withdrawn.
+
+### 5.1 Funding and sponsorship
+
+The publication is currently **entirely founder-funded** with no external supporters. It is open to
+future donations and sponsorships from compatible individuals and organisations, subject to the
+policy in [FUNDING_POLICY.md](FUNDING_POLICY.md) and to explicit owner approval of each arrangement.
+
+Every funding relationship — past, present and future — is recorded in the version-controlled funding
+registry (`src/data/funding.json`) and rendered at `/funding/`. Each record must declare its
+independence terms, the prohibitions the funder accepts, and an explicit statement of any overlap
+with subjects we cover; a record without them fails validation and cannot be published.
+
+**Support never buys editorial influence.** Specifically, no funder may:
+
+- choose, veto, or steer which subjects, companies, bills, or institutions are investigated;
+- review, approve, delay, or receive early sight of any article;
+- require a favourable finding, an embargo, or any editorial outcome;
+- be described as a partner, sponsor, or supporter inside an article without that relationship being
+  disclosed in the same article.
+
+Contributions from any organisation recorded in the research dossier are refused. Advertising and
+paid placement are never accepted.
+
+### 5.2 Attribution of sponsor-funded work
+
+Where a specific piece of work is funded by a sponsor or grant, that relationship is disclosed at the
+top of the affected article, not only on the funding page. The disclosure names the funder, the
+amount if disclosed, and confirms that the funder had no sight of the work before publication.
+
+### 5.3 What must be disclosed and what may stay private
+
+- **Always disclosed:** the fact of a contribution, its amount, its period, its purpose, its
+  independence terms, and any overlap with subjects we cover.
+- **May stay private:** the identity of an individual donor who asks not to be named. The amount is
+  still disclosed, because anonymity covers identity, not arithmetic.
+- **Never accepted:** anonymity for an organisation, or for any donor whose identity the reader would
+  need in order to judge the finding.
 
 ## 6. Consistency across institutions
 

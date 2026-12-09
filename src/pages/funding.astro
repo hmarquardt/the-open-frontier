@@ -3,99 +3,210 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCorpus } from '../lib/corpus.ts';
 
 const corpus = getCorpus();
-const externalFunders = corpus.grantsInvestments.filter(() => false);
+const contributions = [...corpus.funding].sort((a, b) =>
+  a.disclosedOn < b.disclosedOn ? 1 : a.disclosedOn > b.disclosedOn ? -1 : 0,
+);
+
+const statusLabel: Record<string, string> = {
+  current: 'Current',
+  pledged: 'Pledged',
+  completed: 'Completed',
+  declined: 'Declined',
+  returned: 'Returned',
+};
+
+const basisLabel: Record<string, string> = {
+  self_declaration: 'Declared by the publisher — not independently verified',
+  filing: 'Backed by a filed document',
+  receipt: 'Backed by a payment receipt',
+  third_party_report: 'Reported by a third party',
+};
+
+const money = (amount: number | null, currency: string): string =>
+  amount === null
+    ? 'Not disclosed'
+    : new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency,
+        maximumFractionDigits: 0,
+      }).format(amount);
+
+const accepted: [string, string, string][] = [
+  ['Individual donations', 'Accepted', 'Under the independence terms recorded below.'],
+  ['Organisational donations', 'Accepted', 'Subject to owner approval and conflict review.'],
+  ['Sponsorships', 'Accepted', 'No editorial influence, no subject veto, disclosed here.'],
+  ['Grants', 'Accepted', 'Grant-funded work is labelled in the affected articles.'],
+  ['In-kind support', 'Accepted', 'Valued and disclosed like cash support.'],
+  ['Advertising or paid placement', 'Not accepted', 'Never.'],
+  [
+    'Funding from a subject of investigation',
+    'Not accepted',
+    'Includes any company in our dossier.',
+  ],
+  [
+    'Anonymous current support',
+    'Restricted',
+    'The amount is still disclosed; anonymity covers identity, not arithmetic.',
+  ],
+];
+
+const selfDeclared = contributions.filter(
+  (record) => record.basis === 'self_declaration',
+).length;
 ---
 
 <BaseLayout
   title="Funding & Disclosures"
-  description="Who pays for The Open Frontier, the funding we refuse, the conflicts we disclose, and the rule that no funder sees a piece before a reader does."
+  description="The Open Frontier is entirely founder-funded with no external supporters. This page states what we accept, what we refuse, and every contribution we hold, in a version-controlled registry."
   path="/funding/"
 >
   <div class="wrap">
     <header class="page-head">
       <h1>Funding &amp; Disclosures</h1>
       <p class="page-head__lede">
-        A publication investigating concentration of power has an obvious vulnerability: whoever
-        pays for it. This page states where the money comes from, what it cannot buy, and what
-        we will disclose if that changes.
+        The Open Frontier is currently <strong>entirely founder-funded</strong>. It has no
+        external financial supporters, no advertising and no sponsors. We are open to future
+        donations and sponsorships on the terms below — and every contribution, present or
+        future, appears in the registry on this page.
+      </p>
+      <p class="page-head__count">
+        {contributions.length} recorded funding relationship{
+          contributions.length === 1 ? '' : 's'
+        } ·
+        {selfDeclared} self-declared · last reviewed 2026-12-09
       </p>
     </header>
 
-    <div class="table-scroll">
-      <table>
-        <caption>Current funding position at Phase 0.</caption>
-        <thead>
-          <tr>
-            <th scope="col">Source</th>
-            <th scope="col">Status</th>
-            <th scope="col">What it buys</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Founding editor (self-funded)</th>
-            <td>Current</td>
-            <td>Hosting, domain, and the editor's own time. No influence over findings.</td>
-          </tr>
-          <tr>
-            <th scope="row">Advertising and sponsored content</th>
-            <td>Not accepted</td>
-            <td>Nothing — this publication carries no advertising and no sponsored content.</td>
-          </tr>
-          <tr>
-            <th scope="row">Grants from AI developers</th>
-            <td>Not accepted</td>
-            <td>Nothing. See the independence rule below.</td>
-          </tr>
-          <tr>
-            <th scope="row">External funders</th>
-            <td
-              >{
-                externalFunders.length === 0 ? 'None' : `${externalFunders.length} disclosed`
-              }</td
-            >
-            <td>Any future funder is disclosed here with amount, date and purpose.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="prose">
-      <h2>The independence rule</h2>
-      <p>
-        This publication does not accept funding, sponsorship, gifts or in-kind support from any
-        company, trade association or advocacy organisation whose conduct it investigates. Where
-        a funder's interests could plausibly overlap with our subject matter, that is disclosed
-        on this page in the same place as the amount.
-      </p>
-      <p>
-        No funder reviews a piece before publication. No funder receives an embargo, a draft, or
-        an early copy. If a funder ever asks for any of those things, the request itself will be
-        published here.
+    <section aria-labelledby="registry">
+      <h2 id="registry">Funding registry</h2>
+      <p class="record__body">
+        One record per funding relationship, whatever its shape. The registry is
+        version-controlled with the rest of the research corpus, so every entry carries a dated
+        revision history and cannot be edited without leaving a trace.
       </p>
 
-      <h2>What we disclose</h2>
-      <ul>
-        <li>Every funder, with amount, date and stated purpose.</li>
-        <li>Any employment, consultancy or advisory relationship the editor holds.</li>
-        <li>Any equity interest in a company we cover.</li>
+      {
+        contributions.map((record) => (
+          <article class="panel">
+            <p class="empty__label">
+              {record.sourceKind.replaceAll('_', ' ')} · {statusLabel[record.status]}
+            </p>
+            <h3 style="margin-top: 0">{record.contributorName}</h3>
+            <dl class="meta-list">
+              <dt>Amount</dt>
+              <dd>
+                {money(record.amount, record.currency)}
+                {record.amountNote && (
+                  <p style="margin: var(--space-3xs) 0 0">{record.amountNote}</p>
+                )}
+              </dd>
+              <dt>Period</dt>
+              <dd>
+                From {record.periodStart}
+                {record.periodEnd ? ` to ${record.periodEnd}` : ' — ongoing'}
+              </dd>
+              <dt>Purpose</dt>
+              <dd>{record.purpose}</dd>
+              <dt>How we know</dt>
+              <dd>{basisLabel[record.basis]}</dd>
+              <dt>Disclosed</dt>
+              <dd>
+                {record.disclosedOn} · revision {record.revisions.length}
+              </dd>
+              <dt>Conflicts</dt>
+              <dd>{record.conflictsStatement}</dd>
+            </dl>
+
+            <h4>Independence terms</h4>
+            <ul>
+              {record.independenceTerms.map((term) => (
+                <li>{term}</li>
+              ))}
+            </ul>
+
+            <h4>What the funder forgoes</h4>
+            <ul>
+              {record.prohibitions.map((term) => (
+                <li>{term}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </section>
+
+    <section class="band" aria-labelledby="policy">
+      <h2 id="policy">What we accept, and what we refuse</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>
+            Sponsorship and donation policy, approved in principle. Individual arrangements
+            require owner approval before acceptance.
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Source</th>
+              <th scope="col">Position</th>
+              <th scope="col">Conditions</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              accepted.map(([source, position, condition]) => (
+                <tr>
+                  <th scope="row">{source}</th>
+                  <td>{position}</td>
+                  <td>{condition}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="independence">
+      <h2 id="independence">The independence rule</h2>
+      <p class="record__body">
+        Support buys nothing but the continued existence of the publication. It does not buy a
+        subject, a finding, a delay, an embargo, or an early copy. It does not buy silence about
+        the funder. No funder reviews a piece before publication, and no funder receives an
+        embargo.
+      </p>
+      <p class="record__body">
+        Two structural commitments make that checkable rather than merely stated. First, every
+        funding record must declare its independence terms and the prohibitions the funder
+        accepts — a record without them fails validation and cannot ship. Second, contributions
+        from any organisation recorded in our research dossier are refused outright, so the
+        people we investigate are never the people who pay for the investigation.
+      </p>
+
+      <h3>What we disclose</h3>
+      <ul class="prose">
+        <li>Every funder, with amount, period, purpose and the basis on which we know it.</li>
+        <li>Any employment, consultancy, advisory or board relationship the editor holds.</li>
+        <li>Any equity interest in an organisation we cover.</li>
         <li>Any personal relationship with a person we cover, in the piece itself.</li>
         <li>Any travel, accommodation or hospitality accepted in the course of reporting.</li>
       </ul>
 
-      <h2>Why disclose at all</h2>
-      <p>
-        Because our editorial philosophy is already public, and a disclosed prior is only useful
-        if the financial side is equally visible. A reader who knows we are accelerationists and
-        knows who pays us can decide how much to trust a given sentence — which is more than
-        most publications offer.
+      <h3>How future support will be recorded</h3>
+      <p class="record__body">
+        When a contribution is accepted, a record is added to the registry with its amount,
+        period, purpose, independence terms, prohibitions and a statement of any overlap with
+        the people we cover. Receipts and filed documents are cited where they exist; where the
+        basis is our own declaration, the page says so, as it does above.
       </p>
-
-      <h2>Current conflicts</h2>
-      <p>
-        None disclosed at Phase 0. This page will be updated before any finding is published
-        that touches a financial interest, and the update will carry a date.
+      <p class="record__body">
+        <strong>Nothing on this page is a solicitation.</strong> There is no payment processing, no
+        donation form and no sponsorship pricing on this site, and none will be added without a separate
+        owner decision.
       </p>
-    </div>
+      <p class="record__body">
+        Published data:
+        <a href="/data/funding.json">funding registry (JSON)</a> ·
+        <a href="/data/corpus.json">full corpus</a>.
+      </p>
+    </section>
   </div>
 </BaseLayout>

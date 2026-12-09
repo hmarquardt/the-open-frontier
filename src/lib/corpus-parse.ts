@@ -2,6 +2,7 @@ import corporatePoliciesRaw from '../data/corporate-policies.json' with { type: 
 import dossierItemsRaw from '../data/dossier.json' with { type: 'json' };
 import evidenceRaw from '../data/evidence.json' with { type: 'json' };
 import financialDisclosuresRaw from '../data/financial-disclosures.json' with { type: 'json' };
+import fundingRaw from '../data/funding.json' with { type: 'json' };
 import grantsInvestmentsRaw from '../data/grants-investments.json' with { type: 'json' };
 import legislationRaw from '../data/legislation.json' with { type: 'json' };
 import organizationsRaw from '../data/organizations.json' with { type: 'json' };
@@ -14,6 +15,7 @@ import sourcesRaw from '../data/sources.json' with { type: 'json' };
 import { DossierItemSchema, SourceRegistryEntrySchema } from '../schemas/dossier.ts';
 import { EvidenceRecordSchema } from '../schemas/evidence.ts';
 import { FinancialDisclosureSchema, GrantInvestmentSchema } from '../schemas/finance.ts';
+import { FundingContributionSchema } from '../schemas/funding.ts';
 import {
   OrganizationSchema,
   PersonSchema,
@@ -49,6 +51,7 @@ export const rawCorpus: RawCorpus = {
   relationships: relationshipsRaw,
   researchRestrictions: researchRestrictionsRaw,
   regulatoryEvents: regulatoryEventsRaw,
+  funding: fundingRaw,
   evidence: evidenceRaw,
   dossierItems: dossierItemsRaw,
   sources: sourcesRaw,
@@ -64,6 +67,7 @@ const collectionSpecs = [
   ['relationships', RelationshipSchema],
   ['researchRestrictions', ResearchRestrictionSchema],
   ['regulatoryEvents', RegulatoryEventSchema],
+  ['funding', FundingContributionSchema],
   ['evidence', EvidenceRecordSchema],
   ['dossierItems', DossierItemSchema],
   ['sources', SourceRegistryEntrySchema],
@@ -127,6 +131,7 @@ export const loadCorpus = (
     relationships: parsed.relationships,
     researchRestrictions: parsed.researchRestrictions,
     regulatoryEvents: parsed.regulatoryEvents,
+    funding: parsed.funding,
     evidence: parsed.evidence,
     dossierItems: parsed.dossierItems,
     sources: parsed.sources,

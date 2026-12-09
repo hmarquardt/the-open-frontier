@@ -77,14 +77,22 @@ that rehearsal is a prerequisite for the first production deploy.
   an afterthought.
 - Owner review of the six new drafts is required before any public launch.
 
-## 7. Funding disclosure (proposed)
+## 7. Funding disclosure (owner-confirmed)
 
-> The Open Frontier is independently founder-funded. It accepts no advertising, no sponsored
-> content, and no funding from any company or advocacy organisation whose conduct it investigates.
-> Current conflicts: none disclosed.
+The owner has confirmed that The Open Frontier is **entirely founder-funded** with no external
+financial supporters, and has approved opening the project to future donations and sponsorships in
+principle. The live `/funding/` page therefore states:
 
-The live `/funding/` page states this. **Owner confirmation of the wording is required** before
-publication, because it is a factual claim about the project's finances.
+> The Open Frontier is currently entirely founder-funded. It has no external financial supporters,
+> no advertising and no sponsors. It is open to future donations and sponsorships on the terms set
+> out in the funding policy and recorded in the funding registry.
+
+This is now **owner-confirmed** rather than proposed, and it is recorded as the first entry in the
+funding registry (`founder-capital`, basis `self_declaration`, disclosed 2026-12-09).
+
+Policy approved in principle; **no specific arrangement is approved** — each requires owner sign-off
+under `FUNDING_POLICY.md` §4 and §12. No payment processing, donation form, sponsorship pricing or
+solicitation exists in the build, and `check:build` fails if any of it appears.
 
 ## 8. Blocking items before public launch
 

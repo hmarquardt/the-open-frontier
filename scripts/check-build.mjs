@@ -340,6 +340,29 @@ if (shouldRun('images')) {
   );
 }
 
+// --------------------------------------------------------------- funding
+if (shouldRun('meta')) {
+  // The funding policy forbids payment processing, solicitation and pricing in
+  // Phase 1. Enforce that on the built page, not just in a document.
+  const fundingPath = join(DIST, 'funding', 'index.html');
+  const html = existsSync(fundingPath) ? readFileSync(fundingPath, 'utf8').toLowerCase() : '';
+  const forbidden = ['stripe', 'paypal', 'braintree', 'ko-fi', 'patreon', 'gofundme', '<form'];
+  const hits = forbidden.filter((term) => html.includes(term));
+  record(
+    'funding: no payment or solicitation infrastructure',
+    html.length > 0 && hits.length === 0,
+    hits.length === 0 ? 'no processor, form or checkout reference' : hits.join(', '),
+  );
+
+  const fundingJson = join(DIST, 'data', 'funding.json');
+  const registry = existsSync(fundingJson) ? readFileSync(fundingJson, 'utf8') : '';
+  record(
+    'funding: registry published as downloadable data',
+    registry.includes('"sourceKind"') && registry.includes('independenceTerms'),
+    registry.length > 0 ? `${Math.round(registry.length / 1024)}KB` : 'missing',
+  );
+}
+
 // --------------------------------------------------------------- secrets
 if (shouldRun('secrets')) {
   const patterns = [

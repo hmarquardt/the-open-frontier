@@ -23,6 +23,7 @@ const COLLECTIONS = [
   'relationships',
   'research-restrictions',
   'regulatory-events',
+  'funding',
   'dossier',
   'sources',
   'corpus',
@@ -56,6 +57,8 @@ const payloadFor = (collection: string) => {
       return { collection, schema_version: 1, records: pick(corpus.researchRestrictions) };
     case 'regulatory-events':
       return { collection, schema_version: 1, records: pick(corpus.regulatoryEvents) };
+    case 'funding':
+      return { collection, schema_version: 1, records: pick(corpus.funding) };
     case 'dossier':
       return { collection, schema_version: 1, records: pick(corpus.dossierItems) };
     case 'sources':
@@ -76,6 +79,7 @@ const payloadFor = (collection: string) => {
         relationships: corpus.relationships,
         researchRestrictions: corpus.researchRestrictions,
         regulatoryEvents: corpus.regulatoryEvents,
+        funding: corpus.funding,
         dossierItems: corpus.dossierItems,
         sources: corpus.sources,
       };

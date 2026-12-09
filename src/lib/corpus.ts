@@ -65,6 +65,7 @@ export interface CorpusStats {
   relationships: number;
   researchRestrictions: number;
   regulatoryEvents: number;
+  funding: number;
   dossierItems: number;
   dossierDocumented: number;
   sources: number;
@@ -81,6 +82,7 @@ export const corpusStats = (corpus: Corpus): CorpusStats => ({
   relationships: corpus.relationships.length,
   researchRestrictions: corpus.researchRestrictions.length,
   regulatoryEvents: corpus.regulatoryEvents.length,
+  funding: corpus.funding.length,
   dossierItems: corpus.dossierItems.length,
   dossierDocumented: corpus.dossierItems.filter((item) => item.status === 'documented').length,
   sources: corpus.sources.length,
