@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { corpusStats, getCorpus } from '../../lib/corpus.ts';
+
+const corpus = getCorpus();
+const stats = corpusStats(corpus);
+
+const statusLabel: Record<string, string> = {
+  not_started: 'Not started',
+  collecting: 'Collecting evidence',
+  documented: 'Documented',
+};
+
+const statusChip: Record<string, string> = {
+  not_started: 'chip chip--unknown',
+  collecting: 'chip chip--hypothesis',
+  documented: 'chip chip--verified',
+};
+---
+
+<BaseLayout
+  title="Founding Dossier"
+  description="The nine lines of inquiry behind The Open Frontier: what we are investigating, what would settle each question, and what evidence would prove our working hypotheses wrong."
+  path="/dossier/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Founding Dossier</h1>
+      <p class="page-head__lede">
+        Nine lines of inquiry. Each one states the question, the record types it expects to
+        produce, the claim type of any working hypothesis, and — required, not optional — the
+        evidence that would prove us wrong.
+      </p>
+      <p class="page-head__count">
+        {stats.dossierItems} items opened · {stats.dossierDocumented} documented · {
+          stats.evidence
+        } evidence records collected
+      </p>
+    </header>
+
+    <div class="empty" style="margin-bottom: var(--space-l)">
+      <p class="empty__label">Read this first</p>
+      <h2>This dossier contains questions, not findings</h2>
+      <p>
+        Every item below is at <strong>not started</strong>: no primary document has been
+        retrieved, read and recorded yet. Nothing here should be read as an assertion about any
+        person, company or institution. Where an item names a company, it is naming a <em
+          >subject of enquiry</em
+        >, not a conclusion.
+      </p>
+      <p>
+        Items originate with the owner's preliminary research brief. Preliminary notes and
+        social media summaries are treated as leads to follow, never as evidence — our evidence
+        rules reject a social media post as primary verification outright.
+      </p>
+    </div>
+
+    <ol class="records">
+      {
+        corpus.dossierItems.map((item) => (
+          <li>
+            <div class="record__head">
+              <h2 class="record__title">
+                <a href={`/dossier/${item.id}/`}>
+                  {item.sequence}. {item.title}
+                </a>
+              </h2>
+              <span class={statusChip[item.status]}>{statusLabel[item.status]}</span>
+            </div>
+            <p class="record__meta">
+              <span>{item.questions.length} questions</span>
+              <span>
+                {item.claims.length} labelled claim{item.claims.length === 1 ? '' : 's'}
+              </span>
+              <span>
+                {item.evidence.length} evidence record{item.evidence.length === 1 ? '' : 's'}
+              </span>
+              <span>Reviewed {item.lastReviewed}</span>
+            </p>
+            <p class="record__body">{item.rationale}</p>
+          </li>
+        ))
+      }
+    </ol>
+
+    <p style="margin-top: var(--space-l)">
+      <a href="/methodology/">How claims and evidence are classified</a> ·
+      <a href="/evidence-library/">Evidence Library</a>
+    </p>
+  </div>
+</BaseLayout>

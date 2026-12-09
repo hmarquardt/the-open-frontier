@@ -9,24 +9,24 @@ record, or other infrastructure has been deployed or configured.
 
 ## Summary
 
-| Field | Value |
-| --- | --- |
-| Domain | `theopenfrontier.org` |
-| Registration status | Active — registration workflow `succeeded` (`completed: true`) |
-| Registrar | Cloudflare, Inc. (IANA registrar ID `1910`) |
-| Registry | Public Interest Registry (`.org`) |
-| Registered at (UTC) | 2026-12-09T00:50:38Z |
-| Expires at (UTC) | 2027-12-09T00:50:38Z |
-| Registration term | 1 year |
-| Quoted first-year cost | USD 8.50 |
-| Renewal price (per year) | USD 11.20 |
-| Auto-renewal | Enabled |
-| WHOIS privacy | Enabled — `privacy_mode: redaction` |
-| Transfer lock | Enabled (`clientTransferProhibited`) |
-| Cloudflare zone ID | `e31a1c162d3ed1b525dbae1d2b1cf719` |
-| Zone status | `active` (activated 2026-12-09T00:50:42Z) |
-| Assigned nameservers | `fattouche.ns.cloudflare.com`, `magnolia.ns.cloudflare.com` |
-| DNS records in zone | 0 (none created) |
+| Field                    | Value                                                          |
+| ------------------------ | -------------------------------------------------------------- |
+| Domain                   | `theopenfrontier.org`                                          |
+| Registration status      | Active — registration workflow `succeeded` (`completed: true`) |
+| Registrar                | Cloudflare, Inc. (IANA registrar ID `1910`)                    |
+| Registry                 | Public Interest Registry (`.org`)                              |
+| Registered at (UTC)      | 2026-12-09T00:50:38Z                                           |
+| Expires at (UTC)         | 2027-12-09T00:50:38Z                                           |
+| Registration term        | 1 year                                                         |
+| Quoted first-year cost   | USD 8.50                                                       |
+| Renewal price (per year) | USD 11.20                                                      |
+| Auto-renewal             | Enabled                                                        |
+| WHOIS privacy            | Enabled — `privacy_mode: redaction`                            |
+| Transfer lock            | Enabled (`clientTransferProhibited`)                           |
+| Cloudflare zone ID       | `e31a1c162d3ed1b525dbae1d2b1cf719`                             |
+| Zone status              | `active` (activated 2026-12-09T00:50:42Z)                      |
+| Assigned nameservers     | `fattouche.ns.cloudflare.com`, `magnolia.ns.cloudflare.com`    |
+| DNS records in zone      | 0 (none created)                                               |
 
 ## Method
 

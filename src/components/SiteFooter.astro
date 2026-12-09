@@ -1,0 +1,59 @@
+---
+import { NAV, SITE_NAME, SITE_TAGLINE } from '../config/site.ts';
+import { analyticsEnabled } from '../config/site.ts';
+
+const secondary = NAV.filter((item) => !item.primary);
+const research = NAV.filter((item) => item.primary);
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div>
+        <h2>{SITE_NAME}</h2>
+        <p class="site-footer__statement">
+          {SITE_TAGLINE} An independent publication and AI governance research observatory. Our editorial
+          philosophy is disclosed, our evidence is public, and our corrections are dated.
+        </p>
+      </div>
+      <nav aria-label="Research sections">
+        <h2>Research</h2>
+        <ul>
+          {
+            research.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+      <nav aria-label="About this publication">
+        <h2>Publication</h2>
+        <ul>
+          {
+            secondary.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))
+          }
+          <li><a href="/rss.xml">RSS feed</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__base">
+      <p>
+        Phase 0 — foundation build. The dossier is open and no findings have been published yet.
+      </p>
+      <p>
+        {
+          analyticsEnabled
+            ? 'No cookies. Cookieless first-party analytics.'
+            : 'No cookies. No trackers. No client-side analytics.'
+        }
+      </p>
+    </div>
+  </div>
+</footer>

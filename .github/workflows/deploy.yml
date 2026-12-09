@@ -1,0 +1,46 @@
+name: Deploy (DISABLED)
+
+# ---------------------------------------------------------------------------------------------
+# THIS WORKFLOW IS INTENTIONALLY DISABLED.
+#
+# Phase 0 stops at the owner review gate. Production deployment requires explicit, separate
+# owner authorization, and enabling it is a deliberate code change reviewed in its own right —
+# not a workflow input, not a repository variable, and not something an agent may switch on.
+#
+# It is kept in the repository so that the gate is documented in the place a future contributor
+# would look, and so that "there is no deploy path" is a statement about the code rather than a
+# promise about intentions.
+#
+# There are deliberately:
+#   - no push/branch triggers,
+#   - no secrets or credential references,
+#   - no adapter, no `wrangler deploy`, no Pages upload,
+#   - no `if:` expression that could evaluate truthy by accident.
+#
+# To enable deployment (owner authorization required): add the hosting adapter, add the deploy
+# step, gate it on an environment with required reviewers, and update docs/deployment.md and
+# PHASE_0_REPORT.md in the same change.
+# ---------------------------------------------------------------------------------------------
+
+on:
+  workflow_dispatch:
+    inputs:
+      acknowledgement:
+        description: 'Type DISABLED to confirm you understand this workflow performs no deployment.'
+        required: true
+        default: 'DISABLED'
+
+permissions:
+  contents: read
+
+jobs:
+  disabled:
+    name: Deployment is disabled in Phase 0
+    # Hard floor: even a manual dispatch cannot proceed past this job.
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: This step can never run
+        run: |
+          echo "Unreachable: deployment is disabled pending explicit owner authorization."
+          exit 1

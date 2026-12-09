@@ -1,0 +1,203 @@
+---
+import { getCollection } from 'astro:content';
+
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { FOUNDING_CONVICTION, NAV, SITE_DESCRIPTION, SITE_NAME } from '../config/site.ts';
+import { corpusStats, getCorpus } from '../lib/corpus.ts';
+
+const stats = corpusStats(getCorpus());
+const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
+  a.data.pubDate < b.data.pubDate ? 1 : -1,
+);
+const latest = articles.slice(0, 3);
+
+const openItems = stats.dossierItems - stats.dossierDocumented;
+
+const recordState = [
+  {
+    label: 'Lines of inquiry opened',
+    value: String(stats.dossierItems),
+    note: 'founding dossier',
+  },
+  {
+    label: 'Inquiries documented',
+    value: String(stats.dossierDocumented),
+    note: 'evidence collected and assessed',
+  },
+  {
+    label: 'Evidence records',
+    value: String(stats.evidence),
+    note: 'dated, citable documents',
+  },
+  {
+    label: 'Relationships recorded',
+    value: String(stats.relationships),
+    note: 'typed and dated',
+  },
+  { label: 'Registered sources', value: String(stats.sources), note: 'with stated limits' },
+];
+---
+
+<BaseLayout title={SITE_NAME} description={SITE_DESCRIPTION} path="/">
+  <section class="hero wrap">
+    <p class="hero__eyebrow">Independent publication &amp; research observatory</p>
+    <h1>Intelligence belongs to everyone.</h1>
+    <p class="hero__lede">
+      We document who writes the rules for frontier AI, who benefits from them, and who is shut
+      out — and we publish the evidence for every claim, including the evidence that contradicts
+      us.
+    </p>
+    <p class="hero__meta">
+      <span>{FOUNDING_CONVICTION}</span>
+      <span>Phase 0 · foundation build</span>
+    </p>
+  </section>
+
+  <div class="wrap">
+    <section class="band" aria-labelledby="state-of-record">
+      <h2 id="state-of-record">The state of the record</h2>
+      <p class="page-head__lede">
+        These are counts of <em>our own corpus</em>, not findings about anyone. They are the
+        honest measure of how much work exists behind this publication today.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption>
+            Corpus as published in this build. An empty count means we have not yet collected
+            the records, not that nothing exists.
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Measure</th>
+              <th scope="col">Count</th>
+              <th scope="col">What it counts</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              recordState.map((row) => (
+                <tr>
+                  <th scope="row">{row.label}</th>
+                  <td>
+                    <strong>{row.value}</strong>
+                  </td>
+                  <td>{row.note}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p>
+        {openItems} of {stats.dossierItems} lines of inquiry are still open. Every one names what
+        would settle it, and what evidence would prove us wrong.
+      </p>
+      <p>
+        <a href="/dossier/">Read the founding dossier</a> ·
+        <a href="/methodology/">How we work</a>
+      </p>
+    </section>
+
+    <section class="band" aria-labelledby="what-we-do">
+      <h2 id="what-we-do">What this publication does</h2>
+      <div class="index-list">
+        <div>
+          <h3>We trace rules back to authors</h3>
+          <p>
+            Bills, rulemakings, usage policies and comment letters are public documents. We read
+            them, date them, and record who asked for what.
+          </p>
+        </div>
+        <div>
+          <h3>We separate money from motive</h3>
+          <p>
+            A disclosed grant is a fact about money. It is not evidence of coordinated action.
+            Our schemas have no field for suspicion, and relationships require documented
+            actions.
+          </p>
+        </div>
+        <div>
+          <h3>We publish our uncertainty</h3>
+          <p>
+            Where we cannot establish something, the page says <em>unknown</em> and lists the document
+            we still need. Gaps are labelled, never filled.
+          </p>
+        </div>
+        <div>
+          <h3>We bind ourselves mechanically</h3>
+          <p>
+            Claims carry types. Evidence carries tiers. A record that overstates its support
+            fails the build instead of reaching you.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="latest">
+      <h2 id="latest">From The Ledger</h2>
+      {
+        latest.length === 0 ? (
+          <EmptyState title="No editorial pieces published yet" label="Empty">
+            <p>The Ledger is empty in this build.</p>
+          </EmptyState>
+        ) : (
+          <ul class="records">
+            {latest.map((article) => (
+              <li>
+                <div class="record__head">
+                  <h3 class="record__title">
+                    <a href={`/ledger/${article.id}/`}>{article.data.title}</a>
+                  </h3>
+                </div>
+                <p class="record__meta">
+                  <span>{article.data.section}</span>
+                  <time datetime={article.data.pubDate}>{article.data.pubDate}</time>
+                  <span>{article.data.sources.length} cited evidence records</span>
+                </p>
+                <p class="record__body">{article.data.description}</p>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      <p><a href="/ledger/">All editorial pieces</a></p>
+    </section>
+
+    <section class="band" aria-labelledby="sections">
+      <h2 id="sections">Every section</h2>
+      <ul class="index-list">
+        {
+          NAV.map((item) => (
+            <li>
+              <a href={item.href}>
+                <span class="index-list__label">{item.label}</span>
+                <span class="index-list__blurb">{item.blurb}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+
+  <section class="band band--paper" aria-labelledby="philosophy">
+    <div class="wrap">
+      <h2 id="philosophy">Our philosophy, disclosed</h2>
+      <p class="page-head__lede">
+        We are effective accelerationists. We think progress, scientific freedom, individual
+        agency, open competition and broadly accessible intelligence are good — and that the
+        main risk of the coming decade is concentration of power rather than diffusion of it.
+      </p>
+      <p>
+        That conviction is on our front page because it is a debt, not a licence: every claim
+        still has to survive a reader who does not share it. Same schema, same evidence bar, for
+        every company and institution we cover.
+      </p>
+      <p>
+        <a href="/about/">Read the full editorial position</a> ·
+        <a href="/funding/">Who funds this publication</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

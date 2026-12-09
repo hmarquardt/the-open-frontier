@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "frontier-pacing-proposal",
+      "sequence": 1,
+      "title": "Anthropic's frontier pacing proposal of 30 November 2026",
+      "rationale": "A proposal to pace frontier development against externally measured capability thresholds would be the clearest available test of whether capability governance is being written before it is codified. We treat the existence, authorship, date and content of any such proposal as unverified until a primary document is retrieved and read in full.",
+      "status": "not_started",
+      "questions": [
+        "What did Anthropic publish, if anything, on or about 30 November 2026, and where is the primary document?",
+        "Does the proposal describe binding thresholds, voluntary commitments, or a recommendation that a regulator impose thresholds?",
+        "Which institutions were consulted, and is that consultation documented publicly?"
+      ],
+      "recordTypes": ["corporate_policy", "organization", "regulatory_event"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "A public proposal may exist that would pace frontier development against externally measured capability thresholds.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Retrieve the primary document and confirm its publication date from the publisher, not from summaries or reposts."
+        },
+        {
+          "id": "C-002",
+          "text": "Whether any threshold proposed was expressed in compute, in measured capability, in deployment risk, or in some combination.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "Only the primary text can settle this; secondary summaries routinely restate compute figures as capability requirements."
+        }
+      ],
+      "counterEvidenceNote": "A purely voluntary internal framework with no request for external regulation would weaken a regulatory-capture reading substantially, as would evidence that the proposal lowers barriers for smaller developers.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "compute-thresholds-and-capability-measurement",
+      "sequence": 2,
+      "title": "Subsequent statements on compute thresholds and capability measurement",
+      "rationale": "Compute thresholds are the operational hinge of most frontier regulation: they decide which developers are inside the rule. How a threshold is defined, and who measures it, distributes compliance cost unevenly across firm sizes.",
+      "status": "not_started",
+      "questions": [
+        "Which subsequent statements define a compute threshold, and what operational figure is attached to each?",
+        "Who performs the measurement, and what access does the measurer require into training runs, weights or telemetry?",
+        "Does any named threshold map onto an existing capability that a smaller developer could not reach?"
+      ],
+      "recordTypes": ["corporate_policy", "research_restriction", "regulatory_event"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "Measurement access requirements, rather than the numeric threshold itself, may carry the larger competitive effect.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Compare stated access requirements against what a small developer would need to prove compliance."
+        }
+      ],
+      "counterEvidenceNote": "A threshold set high enough that only the largest few firms are covered, combined with low compliance burden, would undercut the argument that thresholds entrench incumbents.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "california-ab1-sb27",
+      "sequence": 3,
+      "title": "California Assembly Bill 1 and Senate Bill 27",
+      "rationale": "State legislation is where frontier-AI rules first become enforceable, and where drafting choices are most visible in committee records, sponsor lists and floor analyses. Both bills must be read from the official legislative record.",
+      "status": "not_started",
+      "questions": [
+        "What is the operative text of each bill as enacted or as currently in print, and which session and chapter number applies?",
+        "What did each bill's sponsor list, committee analysis and floor vote record show?",
+        "Which provisions were narrowed, added or removed between introduction and final text, and what record explains each change?"
+      ],
+      "recordTypes": ["legislation", "person", "regulatory_event"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "Bill numbering, session and status must be confirmed against the official California Legislative Information record before any provision is described.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "Fetch the official bill page for each measure and record the chapter number and status date."
+        }
+      ],
+      "counterEvidenceNote": "Evidence that the enacted text was narrowed at the request of smaller developers, academia or civil society would contradict a capture reading; so would provisions that reduce compliance cost for new entrants.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "cryptography-usage-policy-changes",
+      "sequence": 4,
+      "title": "Anthropic's cryptography usage-policy changes of 8 December 2026",
+      "rationale": "Acceptable-use terms that restrict cryptography-adjacent work sit at the intersection of security research, scientific freedom and commercial interest. A usage-policy change is a primary document with a date, a diff and an enforcement mechanism, so it can be assessed without relying on characterisations.",
+      "status": "not_started",
+      "questions": [
+        "What exactly changed in the usage policy on 8 December 2026, expressed as a text diff against the prior version?",
+        "Which research activities are now prohibited, restricted or newly conditioned on approval?",
+        "How is the policy enforced, and what appeal or clarification path exists for a researcher who believes their work is permitted?"
+      ],
+      "recordTypes": ["corporate_policy", "research_restriction", "organization"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "A usage-policy restriction on cryptography work could raise the cost of independent security research relative to in-house research at large model developers.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Compare the prohibited scope against the research actually published by independent and in-house teams after the effective date."
+        }
+      ],
+      "counterEvidenceNote": "A narrow prohibition aimed at a specific documented misuse, with a published approval path and evidence of approvals granted, would not support a research-freedom restriction finding.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "ea-longtermist-institutional-relationships",
+      "sequence": 5,
+      "title": "Documented effective altruism and longtermist institutional relationships",
+      "rationale": "This is the item where discipline matters most. Funding, employment and shared conferences are documents about institutions, not proof of coordination on policy. We record relationships only where a source documents the specific relationship, and we record the relationship type the source supports.",
+      "status": "not_started",
+      "questions": [
+        "Which relationships between named AI developers and named effective-altruism or longtermist institutions are documented in primary sources?",
+        "For each, what is the documented relationship type: employment, board seat, grant, investment, advisory role, or co-authorship?",
+        "Where sources document joint policy action rather than affiliation, what exactly did the parties do together, and when?"
+      ],
+      "recordTypes": ["organization", "person", "relationship", "grant_or_investment"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "Institutional overlap is common across the AI sector and is not by itself evidence of coordinated policy action.",
+          "claimType": "editorial_interpretation",
+          "evidence": [],
+          "testNote": "Test by looking for the same overlap between institutions that take opposing public positions on frontier regulation."
+        },
+        {
+          "id": "C-002",
+          "text": "Which specific personnel overlaps and funding flows are documented in filings rather than inferred from public commentary.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "Collect Form 990 and grant-database records naming both institutions before asserting any flow."
+        }
+      ],
+      "counterEvidenceNote": "Documented disagreement between the same institutions on the same legislative text would directly contradict a coordination reading, and must be sought with equal effort.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "corporate-lobbying-and-philanthropy",
+      "sequence": 6,
+      "title": "Corporate lobbying and philanthropic funding",
+      "rationale": "Lobbying disclosure filings and foundation grants are among the few places where institutional influence is recorded as a matter of legal obligation rather than public relations. They are also frequently misread, so each figure needs its filing period and its statutory definition.",
+      "status": "not_started",
+      "questions": [
+        "What lobbying expenditure and which specific bills or rulemakings each major developer reported, by filing period?",
+        "Which grants to policy-oriented institutions are disclosed, at what amount, and under what stated purpose?",
+        "Where an amount is not disclosed, what does the filing say instead, and is the gap itself informative?"
+      ],
+      "recordTypes": ["financial_disclosure", "grant_or_investment", "organization"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "Reported lobbying totals may be systematically lower than the resources actually deployed on policy influence.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Compare disclosed lobbying totals against disclosed grants to policy institutions and stated in-house policy staffing."
+        }
+      ],
+      "counterEvidenceNote": "A developer that reports no federal lobbying on frontier-AI measures, corroborated by a primary filing, would weaken rather than support an influence-concentration claim and must be reported as such.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "competition-and-scientific-freedom-implications",
+      "sequence": 7,
+      "title": "Implications for competition and scientific freedom",
+      "rationale": "This item converts documented facts into labelled analysis. Every conclusion here must trace to evidence collected in items 1 to 6, and every inference must be marked as hypothesis or interpretation rather than reported as something a source established.",
+      "status": "not_started",
+      "questions": [
+        "Which documented compliance costs fall proportionally harder on smaller developers, expressed per training run or per engineer?",
+        "Which documented restrictions apply to publication, benchmarking or independent evaluation, and by whom are they imposed?",
+        "Which of these effects are measurable now, and which remain projections that should not be stated as outcomes?"
+      ],
+      "recordTypes": [
+        "relationship",
+        "research_restriction",
+        "legislation",
+        "financial_disclosure"
+      ],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "Compliance regimes calibrated to the largest developers may function as a barrier to entry even when written without protective intent.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Quantify compliance cost against organisation size using disclosed figures, and seek jurisdictions with lighter regimes as a comparison group."
+        }
+      ],
+      "counterEvidenceNote": "Evidence of smaller developers entering or expanding after a rule takes effect, or of compliance costs that scale with size rather than against it, would weaken this hypothesis.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "counterarguments-and-challenging-evidence",
+      "sequence": 8,
+      "title": "Counterarguments, exemptions and challenging evidence",
+      "rationale": "A capture thesis that is never tested is an editorial position wearing a research costume. This item exists so that disconfirming evidence is collected deliberately, published with the same prominence as supporting evidence, and allowed to change our conclusions.",
+      "status": "not_started",
+      "questions": [
+        "Which exemptions, safe harbours or tiered obligations reduce the burden on small developers or academic researchers?",
+        "Which developers have publicly opposed restrictions that would entrench incumbents, and what did they ask for instead?",
+        "Which published findings contradict a concentration-of-power interpretation of the same events?"
+      ],
+      "recordTypes": [
+        "legislation",
+        "research_restriction",
+        "corporate_policy",
+        "relationship"
+      ],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "At least some frontier-safety proposals may reduce rather than concentrate competitive advantage.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Identify proposals with explicit small-developer exemptions or open-weight carve-outs, then track their legislative fate."
+        }
+      ],
+      "counterEvidenceNote": "This item is itself the counter-evidence requirement; it fails if it collects only arguments that support the working hypothesis.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    },
+    {
+      "id": "comparable-positions-other-developers",
+      "sequence": 9,
+      "title": "Comparable positions taken by other major AI developers",
+      "rationale": "Consistent standards are the only defence against writing an indictment of one company. Every major developer that publishes a position on frontier thresholds, usage restrictions or evaluation access must be assessed against the same schema and the same evidence bar.",
+      "status": "not_started",
+      "questions": [
+        "What has each major developer published on frontier thresholds, evaluation access and usage restrictions, with dates and primary links?",
+        "Where positions differ, do they differ on regulatory ask, on technical threshold, or on both?",
+        "Which developers publish positions but not policies, and does that distinction predict anything documented?"
+      ],
+      "recordTypes": ["organization", "corporate_policy", "relationship"],
+      "claims": [
+        {
+          "id": "C-001",
+          "text": "Position convergence across competitors is more likely explained by shared regulatory incentives than by shared personnel.",
+          "claimType": "research_hypothesis",
+          "evidence": [],
+          "testNote": "Compare the timing and wording of each developer's public position against the legislative calendar."
+        }
+      ],
+      "counterEvidenceNote": "Genuine divergence between developers on the same bill, especially where one lobbied against a measure another supported, would argue against a uniform industry bloc.",
+      "evidence": [],
+      "lastReviewed": "2026-12-09",
+      "originatedWithOwner": true
+    }
+  ]
+}

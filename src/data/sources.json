@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "ca-leginfo",
+      "publisher": "California Legislative Information",
+      "domain": "leginfo.legislature.ca.gov",
+      "category": "legislature",
+      "tier": "primary",
+      "useFor": "Operative bill text, current status, chapter numbers, sponsor and coauthor lists, committee and floor analyses for California measures.",
+      "limits": "The official text and record only. It does not explain intent or real-world effect, and staff analyses can lag later amendments.",
+      "accessNotes": "Free, no login. Cite the bill page by session and bill number.",
+      "url": "https://leginfo.legislature.ca.gov"
+    },
+    {
+      "id": "us-senate-lda",
+      "publisher": "U.S. Senate Office of Public Records — Lobbying Disclosure Act database",
+      "domain": "lda.senate.gov",
+      "category": "government_record",
+      "tier": "primary",
+      "useFor": "Registered federal lobbying: registrations (LD-1) and quarterly activity reports (LD-2), including reported income and expenses by issue area.",
+      "limits": "Self-reported by the registrant. Statutory definitions and thresholds shape what appears, and grassroots or unreported influence is absent by design.",
+      "accessNotes": "Free search interface; filings are PDFs.",
+      "url": "https://lda.senate.gov"
+    },
+    {
+      "id": "sec-edgar",
+      "publisher": "U.S. Securities and Exchange Commission — EDGAR",
+      "domain": "sec.gov",
+      "category": "corporate_disclosure",
+      "tier": "primary",
+      "useFor": "Periodic reports, risk factors, material contracts, beneficial ownership and proxy statements for reporting companies.",
+      "limits": "Self-reported and legally framed. Filings establish what a company disclosed, not whether the disclosure is complete or accurate.",
+      "accessNotes": "Free; full-text search available. Respect SEC automated-access rate guidance.",
+      "url": "https://www.sec.gov/edgar"
+    },
+    {
+      "id": "propublica-nonprofit-explorer",
+      "publisher": "ProPublica Nonprofit Explorer",
+      "domain": "propublica.org",
+      "category": "nonprofit_filing",
+      "tier": "secondary",
+      "useFor": "Locating Form 990 filings, officer compensation and revenue figures for US nonprofits quickly.",
+      "limits": "A derivative index of IRS filings. Figures are summarised and can lag; confirm any number against the filed document itself."
+    },
+    {
+      "id": "federal-register",
+      "publisher": "Office of the Federal Register",
+      "domain": "federalregister.gov",
+      "category": "regulator",
+      "tier": "primary",
+      "useFor": "Proposed and final rules, notices, request-for-information documents, docket identifiers and comment periods.",
+      "limits": "Publication is not implementation. A rule's existence does not establish enforcement, guidance in practice, or agency capacity.",
+      "accessNotes": "Free API and full-text search. Docket numbers are stable citable identifiers.",
+      "url": "https://www.federalregister.gov"
+    },
+    {
+      "id": "courtlistener",
+      "publisher": "Free Law Project — CourtListener",
+      "domain": "courtlistener.com",
+      "category": "court",
+      "tier": "secondary",
+      "useFor": "Locating opinions, dockets and filings, including litigation involving AI developers.",
+      "limits": "A mirror of court records. Docket completeness varies by court; confirm dispositive filings against the court's own system.",
+      "url": "https://www.courtlistener.com"
+    },
+    {
+      "id": "anthropic-primary",
+      "publisher": "Anthropic — published policies, terms and statements",
+      "domain": "anthropic.com",
+      "category": "corporate_primary",
+      "tier": "primary",
+      "useFor": "What the company published, and when: usage policies, terms, framework documents and dated public statements.",
+      "limits": "The company's own document. It establishes what the company says and requires, not whether the policy is accurate, consistently enforced, or complete.",
+      "accessNotes": "Retrieve and archive the page on the retrieval date; corporate pages are edited in place without notice.",
+      "url": "https://www.anthropic.com"
+    },
+    {
+      "id": "openalex",
+      "publisher": "OpenAlex",
+      "domain": "openalex.org",
+      "category": "academic",
+      "tier": "secondary",
+      "useFor": "Locating scholarly works, author identities and stated institutional affiliations at scale.",
+      "limits": "Metadata index. Affiliations are self-declared or extracted and are often stale; never treat an affiliation as a current role.",
+      "url": "https://openalex.org"
+    }
+  ]
+}

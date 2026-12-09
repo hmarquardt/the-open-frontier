@@ -1,0 +1,133 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+import { relationDescriptions } from '../lib/vocabulary.ts';
+
+const corpus = getCorpus();
+const relationships = [...corpus.relationships].sort((a, b) =>
+  a.applicableFrom < b.applicableFrom ? 1 : -1,
+);
+const relationTypes = Object.entries(relationDescriptions);
+
+const assertionChip: Record<string, string> = {
+  documented: 'chip chip--verified',
+  attributed: 'chip chip--attributed',
+  disputed: 'chip chip--disputed',
+  hypothesized: 'chip chip--hypothesis',
+};
+---
+
+<BaseLayout
+  title="Influence Map"
+  description="Typed, dated, evidenced relationships between institutions and people. Every link names a documented action, a date, and a primary source. Affiliation is never rendered as coordination."
+  path="/influence-map/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Influence Map</h1>
+      <p class="page-head__lede">
+        An influence map is only worth reading if you can tell how each line was drawn. Every
+        relationship here names a specific documented action, the date it applies from, how
+        strongly the corpus asserts it, and the sources behind it.
+      </p>
+      <p class="page-head__count">{relationships.length} documented relationships</p>
+    </header>
+
+    <div class="empty" style="margin-bottom: var(--space-l)">
+      <p class="empty__label">What this map refuses to do</p>
+      <h2>Affiliation is not coordination</h2>
+      <p>
+        Shared funders, shared conference stages, shared employment history and shared
+        philosophical commitments are facts about institutions. None of them is evidence that
+        two organizations coordinated on a policy outcome. We do not draw that line, and our
+        data model cannot represent it: the relationship vocabulary below contains no type for
+        ideological alignment, and a link marked <em>documented</em> cannot rest on a single secondary
+        source.
+      </p>
+      <p>
+        Where sources document joint <em>action</em> — a comment letter signed by both parties, a
+        registered lobbying engagement, a jointly authored paper — that is recorded as that action,
+        with dates and citations.
+      </p>
+    </div>
+
+    <section aria-labelledby="recorded">
+      <h2 id="recorded">Recorded relationships</h2>
+      {
+        relationships.length === 0 ? (
+          <EmptyState
+            title="No relationships recorded yet"
+            label="Map empty"
+            pending={[
+              'Both endpoint entities exist as records with their own evidence.',
+              'A primary source documents the specific action and the dates it applies to.',
+              'The assertion level and corroboration level are set to match that evidence.',
+            ]}
+          >
+            <p>
+              The map is empty in this build. Dossier item 5 covers documented
+              effective-altruism and longtermist institutional relationships; no relationship
+              has been recorded because no primary source has been retrieved yet.
+            </p>
+          </EmptyState>
+        ) : (
+          <ul class="records">
+            {relationships.map((relationship) => (
+              <li>
+                <div class="record__head">
+                  <h2 class="record__title">
+                    {relationship.subjectId} → {relationship.objectId}
+                  </h2>
+                  <span class="chip chip--plain">
+                    {relationship.relationType.replaceAll('_', ' ')}
+                  </span>
+                  <span class={assertionChip[relationship.assertion]}>
+                    {relationship.assertion}
+                  </span>
+                </div>
+                <p class="record__meta">
+                  <span>From {relationship.applicableFrom}</span>
+                  {relationship.applicableTo && <span>To {relationship.applicableTo}</span>}
+                  <span>{relationship.corroboration.replaceAll('_', ' ')}</span>
+                </p>
+                <p class="record__body">{relationship.description}</p>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </section>
+
+    <section class="band" aria-labelledby="vocabulary">
+      <h2 id="vocabulary">The complete relationship vocabulary</h2>
+      <p class="record__body">
+        Fifteen types. This list is generated from the same schema that validates the data, so a
+        type cannot be used in the corpus without appearing here.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption>Relationship types and exactly what each one asserts.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Type</th>
+              <th scope="col">Asserts</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              relationTypes.map(([type, description]) => (
+                <tr>
+                  <th scope="row">
+                    <code>{type}</code>
+                  </th>
+                  <td>{description}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

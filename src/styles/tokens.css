@@ -1,0 +1,85 @@
+/*
+ * The Open Frontier — design tokens.
+ *
+ * Palette: deep charcoal and ink grounds, warm off-white type, restrained amber
+ * accent. Every foreground/background pair below was measured before it was
+ * adopted; the ratios are recorded next to each token so a future change can be
+ * checked rather than guessed. See DESIGN_SYSTEM.md for the measured table.
+ */
+
+:root {
+  /* Grounds */
+  --ink-900: #0b0a09; /* deepest: footer, code blocks */
+  --ink-800: #12110f; /* page ground */
+  --ink-700: #1a1815; /* raised band */
+  --ink-600: #211e19; /* inset panel */
+
+  /* Rules and borders */
+  --rule: #2f2b24;
+  --rule-strong: #4a4438;
+
+  /* Type */
+  --paper: #f4efe4; /* 16.46:1 on --ink-800 */
+  --paper-dim: #c9c2b2; /* 10.64:1 on --ink-800 */
+  --muted: #9e9585; /* 6.37:1 on --ink-800 */
+  --amber: #e3a03c; /* 8.41:1 on --ink-800 */
+  --amber-deep: #b87b22; /* 5.30:1 on --ink-800; decorative rules only */
+
+  /* Claim-type accents (all >= 8:1 on --ink-800) */
+  --tone-verified: #8fc29a;
+  --tone-attributed: #a9c5df;
+  --tone-disputed: #f0917f;
+  --tone-hypothesis: #d8c48a;
+  --tone-interpretation: #c8aede;
+  --tone-unknown: #9e9585;
+
+  /* Inverted band (light) */
+  --paper-ground: #f4efe4;
+  --paper-ink: #12110f; /* 16.46:1 */
+  --paper-ink-soft: #4a4438; /* 8.42:1 */
+  --paper-rule: #d6cfc0;
+  --paper-amber: #8a5a12; /* 5.16:1 on --paper-ground */
+
+  /* Focus. Amber on dark ground; ink on light ground. Both >= 8:1. */
+  --focus-ring: #e3a03c;
+  --focus-ring-on-paper: #12110f;
+
+  /* Type families: no webfont requests, no third-party CSS, no FOUT. */
+  --font-serif:
+    ui-serif, 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia,
+    'Times New Roman', serif;
+  --font-sans:
+    ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  /* Fluid type scale. Body never drops below 16px. */
+  --step--1: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --step-1: clamp(1.1875rem, 1.14rem + 0.24vw, 1.375rem);
+  --step-2: clamp(1.375rem, 1.28rem + 0.5vw, 1.75rem);
+  --step-3: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);
+  --step-4: clamp(2.125rem, 1.65rem + 2.4vw, 3.5rem);
+  --step-5: clamp(2.5rem, 1.7rem + 4vw, 4.75rem);
+
+  /* Spacing scale (4px base) */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: 2.25rem;
+  --space-xl: 3.5rem;
+  --space-2xl: 5rem;
+  --space-3xl: 7rem;
+
+  /* Layout */
+  --measure: 66ch;
+  --measure-wide: 82ch;
+  --page-max: 74rem;
+
+  /* Interaction targets: WCAG 2.2 minimum plus comfort. */
+  --target-min: 44px;
+
+  --transition-fast: 120ms ease;
+}

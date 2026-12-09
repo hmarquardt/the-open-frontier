@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const externalFunders = corpus.grantsInvestments.filter(() => false);
+---
+
+<BaseLayout
+  title="Funding & Disclosures"
+  description="Who pays for The Open Frontier, the funding we refuse, the conflicts we disclose, and the rule that no funder sees a piece before a reader does."
+  path="/funding/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Funding &amp; Disclosures</h1>
+      <p class="page-head__lede">
+        A publication investigating concentration of power has an obvious vulnerability: whoever
+        pays for it. This page states where the money comes from, what it cannot buy, and what
+        we will disclose if that changes.
+      </p>
+    </header>
+
+    <div class="table-scroll">
+      <table>
+        <caption>Current funding position at Phase 0.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Source</th>
+            <th scope="col">Status</th>
+            <th scope="col">What it buys</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Founding editor (self-funded)</th>
+            <td>Current</td>
+            <td>Hosting, domain, and the editor's own time. No influence over findings.</td>
+          </tr>
+          <tr>
+            <th scope="row">Advertising and sponsored content</th>
+            <td>Not accepted</td>
+            <td>Nothing — this publication carries no advertising and no sponsored content.</td>
+          </tr>
+          <tr>
+            <th scope="row">Grants from AI developers</th>
+            <td>Not accepted</td>
+            <td>Nothing. See the independence rule below.</td>
+          </tr>
+          <tr>
+            <th scope="row">External funders</th>
+            <td
+              >{
+                externalFunders.length === 0 ? 'None' : `${externalFunders.length} disclosed`
+              }</td
+            >
+            <td>Any future funder is disclosed here with amount, date and purpose.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose">
+      <h2>The independence rule</h2>
+      <p>
+        This publication does not accept funding, sponsorship, gifts or in-kind support from any
+        company, trade association or advocacy organisation whose conduct it investigates. Where
+        a funder's interests could plausibly overlap with our subject matter, that is disclosed
+        on this page in the same place as the amount.
+      </p>
+      <p>
+        No funder reviews a piece before publication. No funder receives an embargo, a draft, or
+        an early copy. If a funder ever asks for any of those things, the request itself will be
+        published here.
+      </p>
+
+      <h2>What we disclose</h2>
+      <ul>
+        <li>Every funder, with amount, date and stated purpose.</li>
+        <li>Any employment, consultancy or advisory relationship the editor holds.</li>
+        <li>Any equity interest in a company we cover.</li>
+        <li>Any personal relationship with a person we cover, in the piece itself.</li>
+        <li>Any travel, accommodation or hospitality accepted in the course of reporting.</li>
+      </ul>
+
+      <h2>Why disclose at all</h2>
+      <p>
+        Because our editorial philosophy is already public, and a disclosed prior is only useful
+        if the financial side is equally visible. A reader who knows we are accelerationists and
+        knows who pays us can decide how much to trust a given sentence — which is more than
+        most publications offer.
+      </p>
+
+      <h2>Current conflicts</h2>
+      <p>
+        None disclosed at Phase 0. This page will be updated before any finding is published
+        that touches a financial interest, and the update will carry a date.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

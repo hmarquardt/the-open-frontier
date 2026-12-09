@@ -1,0 +1,114 @@
+---
+import type { GetStaticPaths } from 'astro';
+import type { CollectionEntry } from 'astro:content';
+import { getCollection, render } from 'astro:content';
+
+import ClaimChip from '../../components/ClaimChip.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCorpus, resolveEvidence } from '../../lib/corpus.ts';
+
+interface Props {
+  article: CollectionEntry<'articles'>;
+}
+
+export const getStaticPaths: GetStaticPaths = async () => {
+  const articles = await getCollection('articles', ({ data }) => !data.draft);
+  return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
+};
+
+const { article } = Astro.props;
+const { Content } = await render(article);
+const corpus = getCorpus();
+const sources = resolveEvidence(corpus, article.data.sources);
+const sectionLabel: Record<string, string> = {
+  statement: 'Declared position',
+  analysis: 'Analysis',
+  briefing: 'Briefing',
+  methodology: 'Methodology',
+  correction: 'Correction',
+};
+---
+
+<BaseLayout
+  title={article.data.title}
+  description={article.data.description}
+  path={`/ledger/${article.id}/`}
+  ogType="article"
+  socialImage={article.data.socialImage}
+  publishedTime={`${article.data.pubDate}T00:00:00Z`}
+  modifiedTime={article.data.updatedDate ? `${article.data.updatedDate}T00:00:00Z` : undefined}
+>
+  <div class="wrap">
+    <article>
+      <header class="article-head">
+        <p class="hero__eyebrow">
+          {sectionLabel[article.data.section] ?? article.data.section}
+        </p>
+        <h1>{article.data.title}</h1>
+        <p class="page-head__lede">{article.data.description}</p>
+        <p class="article-head__meta">
+          <span>{article.data.author}</span>
+          <time datetime={article.data.pubDate}>Published {article.data.pubDate}</time>
+          {
+            article.data.updatedDate && (
+              <time datetime={article.data.updatedDate}>
+                Updated {article.data.updatedDate}
+              </time>
+            )
+          }
+          {article.data.reviewedBy && <span>Reviewed by {article.data.reviewedBy}</span>}
+        </p>
+      </header>
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      <aside class="epistemic-note" aria-label="Epistemic status of this piece">
+        <span class="epistemic-note__label">Epistemic status</span>
+        {article.data.epistemicNote}
+      </aside>
+
+      <footer class="article-foot">
+        <h2>Evidence</h2>
+        {
+          sources.length === 0 ? (
+            <p>
+              This piece cites no external evidence records. It is a statement of our own
+              position, and it asserts nothing about any third party.
+            </p>
+          ) : (
+            <ul class="records">
+              {sources.map((source) => (
+                <li>
+                  <div class="record__head">
+                    <h3 class="record__title">
+                      <a href={source.sourceUrl} rel="noopener noreferrer external">
+                        {source.title}
+                      </a>
+                    </h3>
+                  </div>
+                  <p class="record__meta">
+                    <code>{source.id}</code>
+                    <span>{source.publisher}</span>
+                    <span>{source.kind}</span>
+                  </p>
+                  <p class="record__body">{source.summary}</p>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+        <p>
+          <a href="/methodology/">How claim types and evidence tiers work</a> ·
+          <a href="/corrections/">Report an error</a>
+        </p>
+      </footer>
+    </article>
+
+    <p style="margin-top: var(--space-xl)">
+      <a href="/ledger/">← Back to The Ledger</a>
+      <ClaimChip claimType="editorial_interpretation" />
+    </p>
+  </div>
+</BaseLayout>

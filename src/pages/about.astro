@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { FOUNDING_CONVICTION, SITE_DESCRIPTION, SITE_TAGLINE } from '../config/site.ts';
+---
+
+<BaseLayout
+  title="About & Editorial Philosophy"
+  description="Who publishes The Open Frontier, the effective-accelerationist philosophy we disclose up front, and the independence commitments that constrain what we can publish."
+  path="/about/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>About The Open Frontier</h1>
+      <p class="page-head__lede">
+        An independent editorial publication and AI governance research observatory.
+        {SITE_TAGLINE}
+      </p>
+    </header>
+
+    <div class="prose">
+      <h2>What this is</h2>
+      <p>
+        {SITE_DESCRIPTION} We are not a think tank, a lobbyist, or a vendor. We do not take positions
+        on behalf of any company, and no company reviews our work before publication.
+      </p>
+      <p>
+        The publication has two halves that share one evidence base. The editorial half writes
+        about power and technology. The observatory half maintains structured, citable records
+        about institutions, money, rules and restrictions. Neither half is allowed to assert
+        something the other cannot source.
+      </p>
+
+      <h2>What we investigate</h2>
+      <ul>
+        <li>Regulatory capture: rules written by, or on behalf of, the parties they govern.</li>
+        <li>Institutional influence: who is consulted, who is funded, who is in the room.</li>
+        <li>Barriers to innovation: compliance costs that fall hardest on new entrants.</li>
+        <li>
+          Concentration of technological power: capability, compute and access consolidating.
+        </li>
+        <li>Constraints on research: publication review, measurement limits, licence terms.</li>
+      </ul>
+
+      <h2>Our editorial philosophy, in full</h2>
+      <p>
+        <strong>{FOUNDING_CONVICTION}</strong> That conviction shapes what we choose to investigate.
+        It does not shape what we are permitted to conclude.
+      </p>
+      <p>
+        We hold an effective-accelerationist view: that technological progress, scientific
+        freedom, individual agency, open competition and broadly accessible intelligence are
+        goods, and that the dominant risk of this decade is the concentration of capability
+        rather than its diffusion. We think a world with many capable actors, many jurisdictions
+        and many competing institutions is safer and more free than one with a few gatekeepers —
+        including gatekeepers who claim to act in our interest.
+      </p>
+      <p>
+        This is a contestable position and we expect to be argued with. What we will not do is
+        pretend to a neutrality we do not have. The philosophy is documented here, in the
+        <a href="/funding/">funding disclosure</a>, and in the founding statement, so that any
+        reader can discount for it.
+      </p>
+
+      <h2>What the philosophy does not license</h2>
+      <p>
+        It does not license us to assume bad faith, to treat shared funding as conspiracy, or to
+        apply a softer standard to institutions we happen to like. Three structural commitments
+        enforce that:
+      </p>
+      <ul>
+        <li>
+          Every company and institution is assessed against the same eleven record types and the
+          same evidence tiers, regardless of its politics.
+        </li>
+        <li>
+          A relationship marked <em>documented</em> requires a primary source. Affiliation, funding
+          and ideological similarity are recorded as what they are — and never upgraded into coordination.
+        </li>
+        <li>
+          Every dossier item must state, in advance, what evidence would prove it wrong. That
+          list is published, not hidden in an editor's notebook.
+        </li>
+      </ul>
+
+      <h2>Independence</h2>
+      <ul>
+        <li>No advertising, no sponsored content, no paid placement.</li>
+        <li>
+          No funder reviews a piece before publication, and no funder sees it earlier than you
+          do.
+        </li>
+        <li>
+          All funding is disclosed. See <a href="/funding/">Funding &amp; Disclosures</a>.
+        </li>
+        <li>Corrections are published with dates and the original text is retained.</li>
+      </ul>
+
+      <h2>Who publishes this</h2>
+      <p>
+        The Open Frontier is an independent project founded by Hank Marquardt, who also builds
+        software for a living and writes in public about technology, institutions and power. It
+        is not affiliated with any AI developer, standards body, or advocacy organisation, and
+        it is not funded by one.
+      </p>
+      <p>
+        Where we have a conflict — a personal relationship with someone we cover, a prior
+        employer, an investment — it is disclosed in the relevant piece and on the funding page.
+      </p>
+
+      <h2>How to hold us to this</h2>
+      <p>
+        Read <a href="/methodology/">the methodology</a> and decide whether we are following it. If
+        a piece asserts something its evidence cannot carry, that is a correction, not a matter of
+        opinion. <a href="/corrections/">The corrections process is public</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

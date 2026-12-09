@@ -1,0 +1,163 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+import { tierForKind } from '../schemas/evidence.ts';
+import { evidenceKindLabels, verificationDescriptions } from '../lib/vocabulary.ts';
+
+const corpus = getCorpus();
+const evidence = [...corpus.evidence].sort((a, b) =>
+  a.retrievalDate < b.retrievalDate ? 1 : -1,
+);
+
+const exemplar = `{
+  "id": "EV-0001",
+  "title": "<document title>",
+  "kind": "regulatory_filing",
+  "publisher": "<issuing body>",
+  "sourceUrl": "https://<official host>/<path>",
+  "publicationDate": "YYYY-MM-DD",
+  "retrievalDate": "YYYY-MM-DD",
+  "quote": "<verbatim excerpt>",
+  "summary": "<what this document establishes, in neutral language>",
+  "verificationStatus": "verified_primary",
+  "verificationNote": "<how it was checked and archived>",
+  "archiveUrl": "https://<archive>/<snapshot>",
+  "relatedRecords": [{ "recordType": "legislation", "id": "<record-id>" }],
+  "revisions": [
+    { "revision": 1, "date": "YYYY-MM-DD", "summary": "<initial retrieval and verification>" }
+  ]
+}`;
+---
+
+<BaseLayout
+  title="Evidence Library"
+  description="The primary documents behind everything The Open Frontier publishes: stable identifiers, publishers, publication and retrieval dates, verification status and revision history."
+  path="/evidence-library/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Evidence Library</h1>
+      <p class="page-head__lede">
+        Every claim we publish resolves to a record here. Each record has a permanent
+        identifier, a publisher, a publication date, the date we retrieved it, what it says, and
+        how far it has been checked.
+      </p>
+      <p class="page-head__count">
+        {evidence.length} evidence records · {corpus.sources.length} registered publishers
+      </p>
+    </header>
+
+    {
+      evidence.length === 0 ? (
+        <EmptyState
+          title="No evidence records collected yet"
+          label="Library empty"
+          pending={[
+            'A document is retrieved from its publisher and archived.',
+            'The retrieval date, publisher and any quotation are recorded exactly.',
+            'A verification status is assigned and a revision entry is written.',
+          ]}
+        >
+          <p>
+            The library is empty in this build, and every other section says so too. Nothing on
+            this site is currently presented as an established fact about any third party,
+            because no primary document has been collected yet.
+          </p>
+          <p>
+            This is the correct starting state. An impressive-looking library built from news
+            summaries would be worse than an empty one.
+          </p>
+        </EmptyState>
+      ) : (
+        <ul class="records">
+          {evidence.map((record) => (
+            <li>
+              <div class="record__head">
+                <h2 class="record__title">
+                  <a href={record.sourceUrl} rel="noopener noreferrer external">
+                    {record.title}
+                  </a>
+                </h2>
+                <span class="chip chip--plain">{tierForKind(record.kind)}</span>
+              </div>
+              <p class="record__meta">
+                <code>{record.id}</code>
+                <span>{record.publisher}</span>
+                {record.publicationDate && <span>Published {record.publicationDate}</span>}
+                <span>Retrieved {record.retrievalDate}</span>
+                <span>{record.verificationStatus.replaceAll('_', ' ')}</span>
+              </p>
+              <p class="record__body">{record.summary}</p>
+              {record.quote && <blockquote>{record.quote}</blockquote>}
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <section class="band" aria-labelledby="tiers">
+      <h2 id="tiers">Tiers are derived, never self-assigned</h2>
+      <p class="record__body">
+        A record's tier comes from what the artefact <em>is</em>. That is why a social media
+        post can never be verified as primary evidence: a post can prove something was said, not
+        that it is true. The schema rejects that combination outright.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption>Evidence kinds and the tier each one carries.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Kind</th>
+              <th scope="col">Description</th>
+              <th scope="col">Tier</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              (Object.keys(evidenceKindLabels) as (keyof typeof evidenceKindLabels)[]).map(
+                (kind) => (
+                  <tr>
+                    <th scope="row">
+                      <code>{kind}</code>
+                    </th>
+                    <td>{evidenceKindLabels[kind]}</td>
+                    <td>{tierForKind(kind)}</td>
+                  </tr>
+                ),
+              )
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="statuses">
+      <h2 id="statuses">Verification statuses</h2>
+      <dl class="meta-list">
+        {
+          (
+            Object.keys(verificationDescriptions) as (keyof typeof verificationDescriptions)[]
+          ).map((status) => (
+            <>
+              <dt>
+                <code>{status}</code>
+              </dt>
+              <dd>{verificationDescriptions[status]}</dd>
+            </>
+          ))
+        }
+      </dl>
+    </section>
+
+    <section class="band band--paper" aria-labelledby="exemplar">
+      <h2 id="exemplar">What a record looks like</h2>
+      <p>
+        This is an <strong>illustrative schema example</strong>, not a real record. It uses
+        placeholder values on purpose: publishing a filled-in example would be publishing an
+        invention.
+      </p>
+      <pre><code>{exemplar}</code></pre>
+    </section>
+  </div>
+</BaseLayout>

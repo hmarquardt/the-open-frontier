@@ -1,0 +1,79 @@
+---
+import { getCollection } from 'astro:content';
+
+import EmptyState from '../../components/EmptyState.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCorpus, resolveEvidence } from '../../lib/corpus.ts';
+
+const corpus = getCorpus();
+const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
+  a.data.pubDate < b.data.pubDate ? 1 : -1,
+);
+
+// Citations are resolved here so a broken evidence reference fails the build
+// rather than rendering a footnote that points nowhere.
+const withSources = articles.map((article) => ({
+  article,
+  sources: resolveEvidence(corpus, article.data.sources),
+}));
+
+const draftCount = (await getCollection('articles', ({ data }) => data.draft)).length;
+---
+
+<BaseLayout
+  title="The Ledger"
+  description="Every editorial piece The Open Frontier has published, newest first, with its declared section and the number of evidence records it cites."
+  path="/ledger/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>The Ledger</h1>
+      <p class="page-head__lede">
+        Every piece we publish, with its register stated up front: a declared position, an
+        analysis resting on the dossier, a methodology note, or a correction.
+      </p>
+      <p class="page-head__count">
+        {articles.length} published · {draftCount} in draft · {corpus.evidence.length} evidence records
+        in the library
+      </p>
+    </header>
+
+    {
+      withSources.length === 0 ? (
+        <EmptyState
+          title="No editorial pieces yet"
+          label="Empty"
+          pending={[
+            'A founding statement is published.',
+            'An analysis piece cites at least one evidence record.',
+          ]}
+        >
+          <p>The Ledger is empty in this build.</p>
+        </EmptyState>
+      ) : (
+        <ul class="records">
+          {withSources.map(({ article, sources }) => (
+            <li>
+              <div class="record__head">
+                <h2 class="record__title">
+                  <a href={`/ledger/${article.id}/`}>{article.data.title}</a>
+                </h2>
+                <span class="chip chip--plain">{article.data.section}</span>
+              </div>
+              <p class="record__meta">
+                <time datetime={article.data.pubDate}>{article.data.pubDate}</time>
+                <span>{article.data.author}</span>
+                <span>
+                  {sources.length === 0
+                    ? 'No external sources cited'
+                    : `${sources.length} evidence record${sources.length === 1 ? '' : 's'} cited`}
+                </span>
+              </p>
+              <p class="record__body">{article.data.description}</p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</BaseLayout>

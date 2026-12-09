@@ -1,0 +1,169 @@
+---
+import type { GetStaticPaths } from 'astro';
+
+import ClaimChip from '../../components/ClaimChip.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCorpus } from '../../lib/corpus.ts';
+import type { DossierItem } from '../../schemas/dossier.ts';
+
+interface Props {
+  item: DossierItem;
+}
+
+export const getStaticPaths: GetStaticPaths = () => {
+  const corpus = getCorpus();
+  return corpus.dossierItems.map((item) => ({
+    params: { id: item.id },
+    props: { item },
+  }));
+};
+
+const { item } = Astro.props;
+const corpus = getCorpus();
+
+const statusLabel: Record<string, string> = {
+  not_started: 'Not started — no evidence collected',
+  collecting: 'Collecting evidence',
+  documented: 'Documented',
+};
+
+const recordTypeLabel: Record<string, string> = {
+  organization: 'Organizations',
+  person: 'People and public roles',
+  legislation: 'Legislation',
+  corporate_policy: 'Corporate policy announcements',
+  financial_disclosure: 'Financial disclosures',
+  grant_or_investment: 'Grants and investments',
+  relationship: 'Documented relationships',
+  research_restriction: 'Research restrictions',
+  regulatory_event: 'Regulatory events',
+  article: 'Editorial articles',
+  dossier_item: 'Dossier items',
+};
+
+const evidence = corpus.evidence.filter((record) => item.evidence.includes(record.id));
+---
+
+<BaseLayout
+  title={`${item.sequence}. ${item.title}`}
+  description={`Dossier item ${item.sequence} of ${corpus.dossierItems.length}: ${item.questions[0] ?? item.title}`}
+  path={`/dossier/${item.id}/`}
+>
+  <div class="wrap">
+    <article>
+      <header class="article-head">
+        <p class="hero__eyebrow">Founding dossier · item {item.sequence}</p>
+        <h1>{item.title}</h1>
+        <p class="page-head__lede">{item.rationale}</p>
+        <p class="article-head__meta">
+          <span>{statusLabel[item.status]}</span>
+          <span>Reviewed {item.lastReviewed}</span>
+          <span>{item.evidence.length} evidence records</span>
+        </p>
+      </header>
+
+      <section aria-labelledby="questions">
+        <h2 id="questions">Questions</h2>
+        <ol class="prose">
+          {item.questions.map((question) => <li>{question}</li>)}
+        </ol>
+      </section>
+
+      <section aria-labelledby="claims">
+        <h2 id="claims">Labelled claims</h2>
+        <p>
+          Every claim carries its type. A hypothesis is ours, not a finding, and it is shown
+          with the test that would settle it.
+        </p>
+        {
+          item.claims.length === 0 ? (
+            <p>No claims have been drafted for this item.</p>
+          ) : (
+            <ul class="records">
+              {item.claims.map((claim) => (
+                <li>
+                  <div class="record__head">
+                    <h3 class="record__title">
+                      <code>{claim.id}</code>
+                    </h3>
+                    <ClaimChip claimType={claim.claimType} />
+                  </div>
+                  <p class="record__body">{claim.text}</p>
+                  {claim.testNote && (
+                    <dl class="meta-list">
+                      <dt>Would be settled by</dt>
+                      <dd>{claim.testNote}</dd>
+                      <dt>Supporting evidence</dt>
+                      <dd>
+                        {claim.evidence.length === 0
+                          ? 'None collected yet.'
+                          : claim.evidence.join(', ')}
+                      </dd>
+                    </dl>
+                  )}
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </section>
+
+      <section aria-labelledby="counter">
+        <h2 id="counter">What would weaken this line of inquiry</h2>
+        <p class="record__body">{item.counterEvidenceNote}</p>
+      </section>
+
+      <section aria-labelledby="expected-records">
+        <h2 id="expected-records">Record types this item will produce</h2>
+        <ul class="prose">
+          {item.recordTypes.map((type) => <li>{recordTypeLabel[type] ?? type}</li>)}
+        </ul>
+      </section>
+
+      <section aria-labelledby="item-evidence">
+        <h2 id="item-evidence">Evidence</h2>
+        {
+          evidence.length === 0 ? (
+            <div class="empty">
+              <p class="empty__label">None collected</p>
+              <h3>No primary documents recorded for this item</h3>
+              <p>
+                This is the honest state of the record: the question is open and the documents
+                to answer it have not yet been retrieved, read and recorded.
+              </p>
+            </div>
+          ) : (
+            <ul class="records">
+              {evidence.map((record) => (
+                <li>
+                  <div class="record__head">
+                    <h3 class="record__title">
+                      <a href={record.sourceUrl} rel="noopener noreferrer external">
+                        {record.title}
+                      </a>
+                    </h3>
+                    <span class="chip chip--plain">{record.kind}</span>
+                  </div>
+                  <p class="record__meta">
+                    <code>{record.id}</code>
+                    <span>{record.publisher}</span>
+                    <span>Retrieved {record.retrievalDate}</span>
+                  </p>
+                  <p class="record__body">{record.summary}</p>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </section>
+
+      <footer class="article-foot">
+        <p>
+          <a href="/dossier/">← All dossier items</a> ·
+          <a href="/methodology/">Methodology</a> ·
+          <a href="/corrections/">Challenge this</a>
+        </p>
+      </footer>
+    </article>
+  </div>
+</BaseLayout>

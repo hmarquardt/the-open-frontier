@@ -1,0 +1,106 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const events = [...corpus.regulatoryEvents].sort((a, b) => (a.date < b.date ? 1 : -1));
+
+const eventTypes: [string, string][] = [
+  ['proposed_rule', 'Agency publishes a proposed rule. The comment period usually opens here.'],
+  ['final_rule', 'A rule is finalised and published, with an effective date.'],
+  ['guidance', 'Non-binding guidance that shapes how a rule is applied in practice.'],
+  ['hearing', 'A recorded hearing, markup, or oral argument.'],
+  [
+    'comment_period',
+    'The window in which written comments are accepted, with its closing date.',
+  ],
+  ['enforcement', 'An enforcement action, settlement, or penalty.'],
+  ['legislative_action', 'A vote, signature, veto, or other legislative step.'],
+  ['study', 'A commissioned study or formal evidence-gathering exercise.'],
+  ['request_for_information', 'A formal request for information from the public.'],
+  ['withdrawal', 'A rule, guidance, or proposal is withdrawn.'],
+];
+---
+
+<BaseLayout
+  title="Regulatory Analysis"
+  description="Rulemakings, dockets, comment periods and enforcement actions affecting frontier AI, recorded with jurisdiction, date, docket identifier and primary evidence."
+  path="/regulatory-analysis/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Regulatory Analysis</h1>
+      <p class="page-head__lede">
+        Rules change behaviour long after the press coverage ends. We record the procedural
+        events that actually bind people — proposed rules, comment windows, final rules,
+        guidance and enforcement — each with a date and a docket or document identifier.
+      </p>
+      <p class="page-head__count">{events.length} regulatory events recorded</p>
+    </header>
+
+    {
+      events.length === 0 ? (
+        <EmptyState
+          title="No regulatory events recorded yet"
+          label="Empty"
+          pending={[
+            'The event is retrieved from the official publication (Federal Register, state register, agency docket).',
+            'A docket or document identifier and the event date are recorded.',
+            'Related legislation is linked where the record makes the link explicit.',
+          ]}
+        >
+          <p>
+            Publication is not implementation. A rule that exists on paper tells you what an
+            agency wrote, not what it enforces or how much capacity it has — so each event
+            record is dated, sourced, and kept separate from any interpretation of its effect.
+          </p>
+        </EmptyState>
+      ) : (
+        <ul class="records">
+          {events.map((event) => (
+            <li>
+              <div class="record__head">
+                <h2 class="record__title">{event.title}</h2>
+                <span class="chip chip--plain">{event.eventType.replaceAll('_', ' ')}</span>
+              </div>
+              <p class="record__meta">
+                <span>{event.date}</span>
+                <span>{event.body}</span>
+                <span>{event.jurisdiction}</span>
+                {event.docketId && <code>{event.docketId}</code>}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <section class="band" aria-labelledby="event-types">
+      <h2 id="event-types">Event types</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Procedural events we track, and what each one means in practice.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Type</th>
+              <th scope="col">What it means</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              eventTypes.map(([type, meaning]) => (
+                <tr>
+                  <th scope="row">
+                    <code>{type}</code>
+                  </th>
+                  <td>{meaning}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

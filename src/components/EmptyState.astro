@@ -1,0 +1,39 @@
+---
+/**
+ * Deliberate empty state.
+ *
+ * Sections with no records render this instead of an empty region, so a reader
+ * learns *why* there is nothing to show and what would change that. Never use it
+ * to stand in for a missing record that should exist.
+ */
+interface Props {
+  label?: string;
+  title: string;
+  /** What is absent and why, in plain language. */
+  children?: unknown;
+  /** What would populate this section. */
+  pending?: string[];
+}
+
+const { label = 'Nothing published yet', title, pending = [] } = Astro.props;
+---
+
+<div class="empty">
+  <p class="empty__label">{label}</p>
+  <h2>{title}</h2>
+  <slot />
+  {
+    pending.length > 0 && (
+      <dl class="meta-list">
+        <dt>Will appear when</dt>
+        <dd>
+          <ul>
+            {pending.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </dd>
+      </dl>
+    )
+  }
+</div>

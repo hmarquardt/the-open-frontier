@@ -1,0 +1,98 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDate ? 1 : -1));
+---
+
+<BaseLayout
+  title="Legislation Tracker"
+  description="Bills affecting frontier AI that The Open Frontier is tracking, with chamber, session, status date, sponsored provisions and the official record for each."
+  path="/legislation-tracker/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Legislation Tracker</h1>
+      <p class="page-head__lede">
+        Every bill we track carries its jurisdiction, chamber, session, status date, the
+        provisions we paraphrase, its sponsors, and a link to the official record. Status dates
+        are always given because "passed" without a date is not a fact a reader can check.
+      </p>
+      <p class="page-head__count">{bills.length} bills tracked</p>
+    </header>
+
+    {
+      bills.length === 0 ? (
+        <EmptyState
+          title="No bills recorded yet"
+          label="Tracker empty"
+          pending={[
+            'A bill number is confirmed against the official legislative record for its jurisdiction.',
+            'The current status and status date are read from that record.',
+            'At least one primary evidence record is attached to the bill.',
+          ]}
+        >
+          <p>
+            The tracker is intentionally empty in this build. The founding dossier includes
+            California Assembly Bill 1 and Senate Bill 27 as dossier items, but no bill record
+            has been created yet — because we have not yet retrieved and read the official text.
+          </p>
+          <p>
+            Creating a tracker row from a news summary would violate our own evidence rules, so
+            the row does not exist. See{' '}
+            <a href="/dossier/california-ab1-sb27/">that dossier item</a> for the questions we
+            intend to answer first.
+          </p>
+        </EmptyState>
+      ) : (
+        <ul class="records">
+          {bills.map((bill) => (
+            <li>
+              <div class="record__head">
+                <h2 class="record__title">
+                  {bill.billNumber} — {bill.title}
+                </h2>
+                <span class="chip chip--plain">{bill.status}</span>
+              </div>
+              <p class="record__meta">
+                <span>{bill.jurisdiction}</span>
+                <span>{bill.chamber} chamber</span>
+                <span>Session {bill.session}</span>
+                <span>Status as of {bill.statusDate}</span>
+              </p>
+              <p class="record__body">{bill.keyProvisions.join(' ')}</p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <section class="band" aria-labelledby="tracking-fields">
+      <h2 id="tracking-fields">What every tracked bill must record</h2>
+      <dl class="meta-list">
+        <dt>Jurisdiction and chamber</dt>
+        <dd>
+          A bill number alone is ambiguous. The same number exists in every state and session.
+        </dd>
+        <dt>Status and status date</dt>
+        <dd>
+          Closed vocabulary — introduced, in committee, passed one chamber, passed legislature,
+          signed, vetoed, failed, withdrawn, unknown. No free-text status.
+        </dd>
+        <dt>Key provisions</dt>
+        <dd>
+          Our paraphrase, never presented as statutory text. The official record is the
+          citation.
+        </dd>
+        <dt>Sponsors</dt>
+        <dd>Named, with a role and their own evidence, so a sponsor claim is checkable.</dd>
+        <dt>Last verified</dt>
+        <dd>
+          Bills move. A tracker row without a verification date is a stale row you cannot spot.
+        </dd>
+      </dl>
+    </section>
+  </div>
+</BaseLayout>

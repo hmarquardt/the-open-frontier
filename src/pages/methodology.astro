@@ -1,0 +1,172 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { claimDescriptions } from '../lib/vocabulary.ts';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const claimTypes = Object.entries(claimDescriptions);
+
+const checks: [string, string][] = [
+  [
+    'Per-record schemas',
+    'Every record is validated against a strict schema that rejects unknown fields.',
+  ],
+  [
+    'Referential integrity',
+    'Every evidence citation must resolve to a real evidence record, or the build fails.',
+  ],
+  [
+    'Evidence strength',
+    'A verified fact or a documented relationship requires a primary-tier source.',
+  ],
+  [
+    'Tier derivation',
+    'Tiers come from the kind of artefact; a social post can never be primary.',
+  ],
+  [
+    'Revision trails',
+    'Every record carries a revision trail starting at 1 that never moves backwards in time.',
+  ],
+  [
+    'Claim discipline',
+    'Fact-type claims need evidence; hypotheses and unknowns must state what would settle them.',
+  ],
+  [
+    'Dossier honesty',
+    'An inquiry cannot be marked documented without at least one evidence record.',
+  ],
+  [
+    'Money honesty',
+    'An undisclosed amount must carry a note; zero is never used to mean unknown.',
+  ],
+  [
+    'Route integrity',
+    'Internal links are crawled against the built output; every link must resolve.',
+  ],
+  [
+    'Metadata integrity',
+    'Canonical, Open Graph, X Card, description length, robots and sitemap are validated post-build.',
+  ],
+];
+---
+
+<BaseLayout
+  title="Methodology"
+  description="The rules behind The Open Frontier: six claim types, evidence tiers that cannot be self-assigned, relationship standards, and the checks that mechanically stop an overclaim being published."
+  path="/methodology/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Methodology</h1>
+      <p class="page-head__lede">
+        Our method is unusual in one respect: most of it is enforced by software rather than
+        trusted to discipline. This page describes the rules, and the table at the end lists
+        what the build actually refuses to let through.
+      </p>
+      <p class="page-head__count">
+        {corpus.dossierItems.length} dossier items · {corpus.sources.length} registered sources ·
+        11 record types
+      </p>
+    </header>
+
+    <section aria-labelledby="claim-types">
+      <h2 id="claim-types">Six claim types, and no seventh</h2>
+      <p class="record__body">
+        Every assertion in the corpus carries exactly one of these labels. A sentence that
+        cannot be filed under one of them does not belong in a research record.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption>Claim types are a closed vocabulary defined in the schema.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Claim type</th>
+              <th scope="col">What it means</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              claimTypes.map(([type, description]) => (
+                <tr>
+                  <th scope="row">
+                    <code>{type}</code>
+                  </th>
+                  <td>{description}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="evidence">
+      <h2 id="evidence">Evidence: stable, dated, archived</h2>
+      <p class="record__body">
+        Every evidence record requires a permanent identifier, a publisher, a source URL, the
+        date we retrieved it, a neutral summary, a verification status and a revision trail. A
+        publication date is recorded where one exists. Corporate pages are edited in place
+        without notice, so archiving a retrieved copy is standard practice here.
+      </p>
+      <p class="record__body">
+        <a href="/evidence-library/">See the tier table and a labelled schema example →</a>
+      </p>
+    </section>
+
+    <section class="band" aria-labelledby="relationships">
+      <h2 id="relationships">Relationships: actions, not affinities</h2>
+      <p class="record__body">
+        There is no relationship type for shared ideology, shared funders or general
+        association. What we record are documented actions with dates. A relationship marked <em
+          >documented</em
+        > must cite a primary source, and a single secondary source can never be sufficient. Where
+        a link is only attributed or hypothesised, the record states who asserts it.
+      </p>
+      <p class="record__body">
+        <a href="/influence-map/">See the complete relationship vocabulary →</a>
+      </p>
+    </section>
+    <section class="band" aria-labelledby="enforcement">
+      <h2 id="enforcement">What the build enforces</h2>
+      <p class="record__body">
+        These are not guidelines. Each is an automated check that fails the build or the release
+        gate, which means a violation cannot be published by accident.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption>Automated checks in Phase 0.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Check</th>
+              <th scope="col">What it prevents</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              checks.map(([check, prevents]) => (
+                <tr>
+                  <th scope="row">{check}</th>
+                  <td>{prevents}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="band band--paper" aria-labelledby="limits">
+      <h2 id="limits">What no check can enforce</h2>
+      <p>
+        Software cannot tell whether we looked hard enough for the document that would ruin our
+        argument. It cannot tell whether we were fair to an institution we distrust. It cannot
+        tell whether a source is lying in a way that is internally consistent.
+      </p>
+      <p>
+        Those remain human obligations. The only structural defence we have is that each dossier
+        item must name its disconfirming evidence in advance, in public, where a reader can hold
+        us to it.
+      </p>
+    </section>
+  </div>
+</BaseLayout>

@@ -1,0 +1,68 @@
+---
+import { getCollection } from 'astro:content';
+
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const briefings = (
+  await getCollection('articles', ({ data }) => !data.draft && data.section === 'briefing')
+).sort((a, b) => (a.data.pubDate < b.data.pubDate ? 1 : -1));
+---
+
+<BaseLayout
+  title="Briefings"
+  description="Short, dated summaries of the current state of play on frontier AI rules, written for people who need to be accurate in a meeting rather than informed in a mood."
+  path="/briefings/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Briefings</h1>
+      <p class="page-head__lede">
+        Short, dated summaries: what changed, what it binds, what is still unknown. A briefing
+        is never the only place a finding lives — every one links back to the dossier and the
+        evidence records it draws on.
+      </p>
+      <p class="page-head__count">{briefings.length} briefings published</p>
+    </header>
+
+    {
+      briefings.length === 0 ? (
+        <EmptyState
+          title="No briefings yet"
+          label="Empty"
+          pending={[
+            'At least one dossier item reaches "documented" with evidence records attached.',
+            'A dated summary is written, reviewed, and links to those records.',
+          ]}
+        >
+          <p>
+            Briefings are downstream of research, so none exist while the dossier is still open.
+            We would rather publish nothing here than a summary of other people's summaries —
+            that is precisely the failure mode this publication exists to correct.
+          </p>
+          <p>
+            Until then, the dossier is the honest statement of where the work stands:
+            <a href="/dossier/">the nine open lines of inquiry</a>.
+          </p>
+        </EmptyState>
+      ) : (
+        <ul class="records">
+          {briefings.map((briefing) => (
+            <li>
+              <div class="record__head">
+                <h2 class="record__title">
+                  <a href={`/ledger/${briefing.id}/`}>{briefing.data.title}</a>
+                </h2>
+              </div>
+              <p class="record__meta">
+                <time datetime={briefing.data.pubDate}>{briefing.data.pubDate}</time>
+                <span>{briefing.data.sources.length} evidence records cited</span>
+              </p>
+              <p class="record__body">{briefing.data.description}</p>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</BaseLayout>

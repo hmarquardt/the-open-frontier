@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { NAV } from '../config/site.ts';
+---
+
+<BaseLayout
+  title="Page not found"
+  description="That page does not exist. The Open Frontier publishes a fixed, listed set of routes, so a missing page usually means a stale link or a typo."
+  path="/404/"
+  noindex
+>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="hero__eyebrow">Error 404</p>
+      <h1>That page is not here</h1>
+      <p class="page-head__lede">
+        The address you followed does not match anything this publication publishes. We keep a
+        fixed, listed set of routes, so this is usually a stale link rather than a missing story
+        — nothing has been taken down.
+      </p>
+    </header>
+
+    <h2>Where you probably wanted to go</h2>
+    <ul class="index-list">
+      {
+        NAV.map((item) => (
+          <li>
+            <a href={item.href}>
+              <span class="index-list__label">{item.label}</span>
+              <span class="index-list__blurb">{item.blurb}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <p style="margin-top: var(--space-l)">
+      If a link from this site sent you here, that is our bug —
+      <a
+        href="https://github.com/hmarquardt/the-open-frontier/issues"
+        rel="noopener noreferrer external"
+      >
+        please report it
+      </a>.
+    </p>
+  </div>
+</BaseLayout>

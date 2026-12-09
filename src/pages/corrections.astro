@@ -1,0 +1,115 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const retracted = corpus.evidence.filter((record) => record.verificationStatus === 'retracted');
+
+const repoIssues = 'https://github.com/hmarquardt/the-open-frontier/issues';
+---
+
+<BaseLayout
+  title="Corrections"
+  description="How The Open Frontier handles errors: what counts as a correction, how disputes are reviewed, how quickly we respond, and a public log of every correction we have made."
+  path="/corrections/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Corrections</h1>
+      <p class="page-head__lede">
+        A publication that quietly edits its mistakes is unauditable. Every correction here is
+        dated, attributed to a revision, and left visible next to the claim it corrects.
+      </p>
+    </header>
+
+    <div class="prose">
+      <h2>What counts as a correction</h2>
+      <ul>
+        <li>
+          A factual claim that the evidence does not support, or supports more weakly than
+          stated.
+        </li>
+        <li>A citation that does not say what we said it says.</li>
+        <li>A statistic with the wrong period, definition, or unit.</li>
+        <li>
+          A claim type that understates uncertainty — for example, a hypothesis presented as
+          fact.
+        </li>
+        <li>An omitted fact that materially changes the reader's understanding.</li>
+      </ul>
+
+      <h2>How we handle a dispute</h2>
+      <ol>
+        <li>
+          <strong>We re-read the source.</strong> If our citation was wrong, the correction follows
+          the document, not the argument.
+        </li>
+        <li>
+          <strong>We record a revision.</strong> Every record keeps a revision trail; a correction
+          adds an entry rather than overwriting the record.
+        </li>
+        <li>
+          <strong>We state what changed.</strong> The correction note names the previous text and
+          the new text, in plain language.
+        </li>
+        <li>
+          <strong>We keep the original.</strong> Retracted evidence stays in the library, marked retracted
+          with a reason, so existing citations keep resolving.
+        </li>
+      </ol>
+      <p>
+        Where the substance of a finding is contested rather than wrong, we do not silently
+        correct it: we add the contest to the record as a <code>disputed_claim</code> and name who
+        disputes it.
+      </p>
+
+      <h2>How to tell us we are wrong</h2>
+      <p>
+        Open an issue in the public repository at
+        <a href={repoIssues} rel="noopener noreferrer external">{repoIssues}</a>. Include the
+        page, the sentence, and the document that contradicts it. A correction request that
+        comes with a primary source is actioned first — that is the entire point of the method.
+      </p>
+    </div>
+
+    <section class="band" aria-labelledby="log">
+      <h2 id="log">Correction log</h2>
+      {
+        retracted.length === 0 ? (
+          <EmptyState
+            title="No corrections issued"
+            label="Log empty"
+            pending={[
+              'A claim is found to exceed its evidence, or a citation is found to be wrong.',
+              'The affected record gains a revision entry describing the change.',
+            ]}
+          >
+            <p>
+              No corrections have been issued, because no findings have been published yet. An
+              empty correction log on a site with no findings is accurate. It would not be
+              accurate on a site with findings, and we will not let it stand as decoration once
+              there are some.
+            </p>
+          </EmptyState>
+        ) : (
+          <ul class="records">
+            {retracted.map((record) => (
+              <li>
+                <div class="record__head">
+                  <h2 class="record__title">{record.title}</h2>
+                  <span class="chip chip--disputed">Retracted</span>
+                </div>
+                <p class="record__meta">
+                  <code>{record.id}</code>
+                  <span>{record.publisher}</span>
+                </p>
+                <p class="record__body">{record.retractionNote}</p>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </section>
+  </div>
+</BaseLayout>

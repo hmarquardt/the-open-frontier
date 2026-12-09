@@ -1,0 +1,42 @@
+{
+  "name": "the-open-frontier",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The Open Frontier — an independent editorial publication and AI governance research observatory.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "typecheck": "astro check",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/",
+    "test:coverage": "node --test --experimental-test-coverage tests/",
+    "build:validate": "npm run build && npm run check:build",
+    "check:build": "node scripts/check-build.mjs",
+    "check:links": "node scripts/check-build.mjs --only=links",
+    "check:browser": "node scripts/check-browser.mjs",
+    "social:cards": "node scripts/generate-social-cards.mjs",
+    "verify:all": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run build && npm run check:build"
+  },
+  "dependencies": {
+    "astro": "^5.18.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.38.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-astro": "^0.14.1",
+    "sharp": "^0.34.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.0"
+  }
+}

@@ -1,0 +1,100 @@
+---
+import {
+  DEFAULT_SOCIAL_IMAGE,
+  FAVICON_SVG,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SOCIAL_IMAGE_HEIGHT,
+  SOCIAL_IMAGE_WIDTH,
+  THEME_COLOR,
+  analyticsEnabled,
+  analyticsSiteId,
+  assetUrl,
+  canonicalUrl,
+  faviconDataUri,
+} from '../config/site.ts';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Route path, e.g. `/about/`. Used for canonical + og:url. */
+  path: string;
+  /** Suppresses analytics and adds meta robots. */
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  socialImage?: string;
+  socialImageAlt?: string;
+  publishedTime?: string;
+  modifiedTime?: string;
+}
+
+const {
+  title,
+  description = SITE_DESCRIPTION,
+  path,
+  noindex = false,
+  ogType = 'website',
+  socialImage = DEFAULT_SOCIAL_IMAGE,
+  socialImageAlt = `${SITE_NAME} — ${SITE_TAGLINE}`,
+  publishedTime,
+  modifiedTime,
+} = Astro.props;
+
+const fullTitle =
+  title === SITE_NAME ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} — ${SITE_NAME}`;
+const canonical = canonicalUrl(path);
+const ogImage = assetUrl(socialImage);
+const withAnalytics = analyticsEnabled && !noindex;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={noindex ? undefined : canonical} />
+
+{noindex && <meta name="robots" content="noindex, follow" />}
+
+<!-- Identity -->
+<meta name="theme-color" content={THEME_COLOR} />
+<meta name="color-scheme" content="dark light" />
+<meta name="application-name" content={SITE_NAME} />
+<meta name="author" content={SITE_NAME} />
+
+<!-- Inline SVG favicon: percent-encoded data URI, no raster, no external request. -->
+<link rel="icon" href={faviconDataUri(FAVICON_SVG)} type="image/svg+xml" />
+
+<!-- Open Graph -->
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content={SITE_NAME} />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content={String(SOCIAL_IMAGE_WIDTH)} />
+<meta property="og:image:height" content={String(SOCIAL_IMAGE_HEIGHT)} />
+<meta property="og:image:alt" content={socialImageAlt} />
+{publishedTime && <meta property="article:published_time" content={publishedTime} />}
+{modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+
+<!-- X / Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImage} />
+<meta name="twitter:image:alt" content={socialImageAlt} />
+
+<!-- Discoverability -->
+<link
+  rel="alternate"
+  type="application/rss+xml"
+  title={`${SITE_NAME} — The Ledger`}
+  href="/rss.xml"
+/>
+<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+{withAnalytics && <script defer src="/assets/analytics.js" data-site={analyticsSiteId} />}
+<meta name="generator" content={Astro.generator} />

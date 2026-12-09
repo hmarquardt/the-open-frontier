@@ -1,0 +1,157 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const disclosures = [...corpus.financialDisclosures].sort((a, b) =>
+  a.periodEnd < b.periodEnd ? 1 : -1,
+);
+const grants = [...corpus.grantsInvestments].sort((a, b) =>
+  a.announcedDate < b.announcedDate ? 1 : -1,
+);
+
+const formatter = (amount: number | null, currency: string): string =>
+  amount === null
+    ? 'Not disclosed'
+    : new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency,
+        maximumFractionDigits: 0,
+      }).format(amount);
+---
+
+<BaseLayout
+  title="Follow the Money"
+  description="Disclosed lobbying, grants and investments in AI policy, recorded with their filing periods, statutory categories and the primary filings behind every figure."
+  path="/follow-the-money/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Follow the Money</h1>
+      <p class="page-head__lede">
+        Money records are only useful if you can tell which period they cover, what statute
+        required them, and whether the figure was published at all. An unpublished amount is
+        recorded as
+        <em>not disclosed</em> — never as zero.
+      </p>
+      <p class="page-head__count">
+        {disclosures.length} filed disclosures · {grants.length} grants and investments
+      </p>
+    </header>
+
+    <section aria-labelledby="disclosures">
+      <h2 id="disclosures">Financial disclosures</h2>
+      {
+        disclosures.length === 0 ? (
+          <EmptyState
+            title="No filings recorded yet"
+            label="Empty"
+            pending={[
+              'A filing is retrieved from its primary source (LDA, EDGAR, IRS Form 990, state registry).',
+              'The reporting period and filing date are recorded.',
+              'Each figure is entered with its statutory category, or marked not disclosed with a note.',
+            ]}
+          >
+            <p>
+              Lobbying reports and foundation filings are the backbone of this section, and none
+              have been collected yet. The source registry already records what each filing
+              system can and cannot establish.
+            </p>
+          </EmptyState>
+        ) : (
+          <ul class="records">
+            {disclosures.map((record) => (
+              <li>
+                <div class="record__head">
+                  <h2 class="record__title">{record.disclosureType.replaceAll('_', ' ')}</h2>
+                  <span class="chip chip--plain">
+                    {record.periodStart} – {record.periodEnd}
+                  </span>
+                </div>
+                <dl class="meta-list">
+                  <dt>Amounts</dt>
+                  <dd>
+                    <ul>
+                      {record.amounts.map((amount) => (
+                        <li>
+                          {amount.label}: {formatter(amount.amount, amount.currency)} (
+                          {amount.category})
+                        </li>
+                      ))}
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </section>
+
+    <section class="band" aria-labelledby="grants">
+      <h2 id="grants">Grants and investments</h2>
+      {
+        grants.length === 0 ? (
+          <EmptyState
+            title="No grants or investments recorded yet"
+            label="Empty"
+            pending={[
+              'A funder and recipient are recorded as organizations with their own evidence.',
+              'The instrument (grant, equity investment, donation, sponsorship) is documented, not inferred.',
+              'The announced date and disclosed amount, or an explicit "not disclosed" note, are attached.',
+            ]}
+          >
+            <p>
+              This section records transfers of money between named institutions. It does not
+              record what anyone thought, and it does not record agreement.
+            </p>
+          </EmptyState>
+        ) : (
+          <ul class="records">
+            {grants.map((grant) => (
+              <li>
+                <div class="record__head">
+                  <h2 class="record__title">{grant.purpose}</h2>
+                  <span class="chip chip--plain">{grant.instrument.replaceAll('_', ' ')}</span>
+                </div>
+                <p class="record__meta">
+                  <span>{grant.announcedDate}</span>
+                  <span>{formatter(grant.amount, grant.currency)}</span>
+                </p>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </section>
+
+    <section class="band band--paper" aria-labelledby="money-rules">
+      <h2 id="money-rules">The four rules this section follows</h2>
+      <ol class="prose">
+        <li>
+          <strong>A filing period is mandatory.</strong> An amount without a period cannot be compared
+          to another amount, so the schema refuses to store one.
+        </li>
+        <li>
+          <strong>Unknown is not zero.</strong> Where an amount is not published we store
+          <code>null</code> with a required note. "Gave nothing" and "we could not find it" are different
+          findings.
+        </li>
+        <li>
+          <strong>Money is not motive.</strong> A grant is a documented transfer. It is not evidence
+          of coordinated political action, and we do not record it as such.
+        </li>
+        <li>
+          <strong>Every figure has a tier.</strong> A filing is primary. An article <em
+            >about</em
+          > a filing is secondary, and cannot by itself support a documented relationship.
+        </li>
+      </ol>
+      <p>
+        <a href="/methodology/">Full methodology</a> ·
+        <a href="/evidence-library/">Evidence Library</a>
+      </p>
+    </section>
+  </div>
+</BaseLayout>

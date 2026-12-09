@@ -1,0 +1,29 @@
+---
+import type { ClaimType } from '../schemas/primitives.ts';
+
+/**
+ * Renders a claim type as a visible marker.
+ *
+ * The label is always spelled out, never colour-only: WCAG 1.4.1 requires that
+ * meaning not depend on colour, and a reader should be able to tell an
+ * attributed statement from a verified fact without knowing the palette.
+ */
+interface Props {
+  claimType: ClaimType;
+}
+
+const { claimType } = Astro.props;
+
+const LABELS: Record<ClaimType, { text: string; modifier: string }> = {
+  verified_fact: { text: 'Verified fact', modifier: 'verified' },
+  attributed_statement: { text: 'Attributed statement', modifier: 'attributed' },
+  disputed_claim: { text: 'Disputed claim', modifier: 'disputed' },
+  research_hypothesis: { text: 'Research hypothesis', modifier: 'hypothesis' },
+  editorial_interpretation: { text: 'Editorial interpretation', modifier: 'interpretation' },
+  unknown: { text: 'Unknown', modifier: 'unknown' },
+};
+
+const label = LABELS[claimType];
+---
+
+<span class={`chip chip--${label.modifier}`}>{label.text}</span>

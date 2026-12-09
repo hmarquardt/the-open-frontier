@@ -1,0 +1,123 @@
+---
+import EmptyState from '../components/EmptyState.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+
+const corpus = getCorpus();
+const restrictions = [...corpus.researchRestrictions].sort((a, b) =>
+  a.effectiveDate < b.effectiveDate ? 1 : -1,
+);
+
+const scopeLabels: Record<string, string> = {
+  publication_review:
+    'Publication review — a party may review or approve findings before release.',
+  api_access:
+    'API access conditions — access to a model or service restricted by terms or approval.',
+  terms_prohibition: 'Terms prohibition — activity barred by acceptable-use or usage terms.',
+  export_control: 'Export control — statutory or regulatory restriction on transfer or access.',
+  employment_agreement:
+    'Employment agreement — contractual constraint on staff speech or publication.',
+  data_access: 'Data access — restriction on access to a dataset or corpus.',
+  benchmark_restriction:
+    'Benchmark restriction — limitation on evaluating or reporting capability.',
+  instrumentation_access:
+    'Instrumentation access — restriction on inspecting weights, telemetry or internals.',
+  other: 'Other documented restriction.',
+};
+---
+
+<BaseLayout
+  title="Research Freedom"
+  description="Documented constraints on publication, model access, measurement and evaluation in AI research, recorded with the imposing institution, the affected parties and the effective date."
+  path="/research-freedom/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Research Freedom</h1>
+      <p class="page-head__lede">
+        Scientific progress depends on who is allowed to measure, publish and check the work.
+        This section records documented constraints — by whom, on whom, from when — without
+        deciding in advance whether a given restriction is legitimate.
+      </p>
+      <p class="page-head__count">{restrictions.length} documented restrictions</p>
+    </header>
+
+    {
+      restrictions.length === 0 ? (
+        <EmptyState
+          title="No restrictions recorded yet"
+          label="Empty"
+          pending={[
+            'A primary document — terms of service, policy page, statute, or contract — is retrieved and archived.',
+            'The imposing institution and affected parties are recorded.',
+            'The effective date and, where applicable, the end date are attached.',
+          ]}
+        >
+          <p>
+            Dossier item 4 covers Anthropic's December 2026 cryptography usage-policy changes,
+            and item 2 covers compute thresholds and capability measurement. Neither has
+            produced a record yet: the primary documents have not been retrieved.
+          </p>
+          <p>
+            A restriction is a finding about a document, not about intent. Our record states
+            what the document requires and who is bound by it. Whether that is justified is
+            analysis, and it is published separately and labelled as such.
+          </p>
+        </EmptyState>
+      ) : (
+        <ul class="records">
+          {restrictions.map((restriction) => (
+            <li>
+              <div class="record__head">
+                <h2 class="record__title">{restriction.scope.replaceAll('_', ' ')}</h2>
+                <span class="chip chip--plain">From {restriction.effectiveDate}</span>
+              </div>
+              <p class="record__body">{restriction.description}</p>
+              <dl class="meta-list">
+                <dt>Applies to</dt>
+                <dd>{restriction.appliesTo.join('; ')}</dd>
+                {restriction.jurisdiction && (
+                  <>
+                    <dt>Jurisdiction</dt>
+                    <dd>{restriction.jurisdiction}</dd>
+                  </>
+                )}
+              </dl>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <section class="band" aria-labelledby="scopes">
+      <h2 id="scopes">Restriction categories we record</h2>
+      <p class="record__body">
+        The vocabulary is closed so that two similar-sounding restrictions cannot be filed in
+        different places by different researchers.
+      </p>
+      <div class="table-scroll">
+        <table>
+          <caption>Each category names the mechanism, not a judgement about it.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Mechanism</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              Object.entries(scopeLabels).map(([scope, description]) => (
+                <tr>
+                  <th scope="row">
+                    <code>{scope}</code>
+                  </th>
+                  <td>{description}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
