@@ -64,14 +64,14 @@ Recorded explicitly so that the rule is auditable rather than assumed:
 Registered from sources actually used in the founding dossier. Full assessment lives in
 `src/data/sources.json`; the added publishers are:
 
-| ID | Publisher | Category | Tier | What it cannot establish |
-| --- | --- | --- | --- | --- |
-| `claude-changelog` | Claude product changelog (`claude.com`) | corporate primary | primary | Dated announcements only - not the full policy text, not enforcement records |
+| ID                      | Publisher                                      | Category          | Tier    | What it cannot establish                                                                              |
+| ----------------------- | ---------------------------------------------- | ----------------- | ------- | ----------------------------------------------------------------------------------------------------- |
+| `claude-changelog`      | Claude product changelog (`claude.com`)        | corporate primary | primary | Dated announcements only - not the full policy text, not enforcement records                          |
 | `dario-amodei-personal` | Dario Amodei personal site (`darioamodei.com`) | corporate primary | primary | A personal essay by a named executive, not a corporate filing; some pages show month-level dates only |
-| `openai-primary` | OpenAI (`openai.com`) | corporate primary | primary | What OpenAI published, not whether it is accurate or enforced |
-| `metr-research` | METR (`metr.org`) | academic | primary | An independent nonprofit's model-based analysis, contested even internally - not a regulator |
-| `bauer-kahan-office` | Office of Assemblymember Bauer-Kahan | legislature | primary | The author's own characterisation of her bill, not statutory text |
-| `california-oag` | California Attorney General (`oag.ca.gov`) | government record | primary | Executive-branch announcements, not enacted law |
+| `openai-primary`        | OpenAI (`openai.com`)                          | corporate primary | primary | What OpenAI published, not whether it is accurate or enforced                                         |
+| `metr-research`         | METR (`metr.org`)                              | academic          | primary | An independent nonprofit's model-based analysis, contested even internally - not a regulator          |
+| `bauer-kahan-office`    | Office of Assemblymember Bauer-Kahan           | legislature       | primary | The author's own characterisation of her bill, not statutory text                                     |
+| `california-oag`        | California Attorney General (`oag.ca.gov`)     | government record | primary | Executive-branch announcements, not enacted law                                                       |
 
 `anthropic-primary` already existed and was reused rather than duplicated.
 
