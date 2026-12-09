@@ -87,12 +87,28 @@ The commitments in section 5 are enforced by software in this repository:
 
 If a rule is weakened, a test fails. That is the point.
 
-## 7. Independence
+## 7. Independence and funding
 
-- No advertising, sponsored content, or paid placement.
-- No funder reviews a piece before publication or receives an early copy.
-- All funding disclosed with amount, date and purpose.
-- Conflicts of interest disclosed on the funding page and in the relevant piece.
+- Advertising is not currently accepted. Any future arrangement requires owner approval, clear
+  identification, and separation from editorial content. Paid favourable coverage and undisclosed
+  sponsored content are prohibited without exception.
+- No funder reviews a piece before publication, receives an early copy, or is granted an embargo.
+- Every funding relationship — founder capital, donations, sponsorships, grants, in-kind support — is
+  recorded in the version-controlled funding registry and rendered at `/funding/`, with its amount,
+  period, purpose, independence terms and stated conflicts.
+- A contributor who is also a subject of coverage is a potential conflict of interest, not a
+  disqualification: the relationship requires a recorded conflict review with documented safeguards,
+  page-level disclosure, and explicit owner approval before funds are held.
+- Conflicts of interest are disclosed in the funding registry **and** in the relevant piece.
+
+At the time of writing the publication is **entirely founder-funded** and holds no external
+support. It is open to future donations and sponsorships from compatible individuals and
+organisations, subject to [FUNDING_POLICY.md](FUNDING_POLICY.md) and to explicit approval of each
+individual arrangement by the owner. Approving the policy does not approve any specific arrangement.
+
+The mechanism is structural rather than promissory: a funding record that does not state its
+independence terms, the prohibitions the funder accepts, and any overlap with covered subjects fails
+schema validation, and the build stops. See `src/schemas/funding.ts`.
 
 ## 8. Scope boundaries for Phase 0
 

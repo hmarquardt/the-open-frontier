@@ -8,6 +8,17 @@ epistemicNote: 'A statement about our own disclosure practice. It contains no th
 sources: []
 socialImage: /social/og-philosophy-disclosed-not-smuggled.png
 draft: false
+publicationStatus: ready_for_owner_review
+knownLimitations: ["An essay on the publication's own epistemic commitments."]
+adverseClaims: []
+remainingCorrections: []
+rightOfReply:
+  {
+    'required': false,
+    'recipients': [],
+    'status': 'not_required',
+    'note': 'No external subject.',
+  }
 ---
 
 There is a version of this publication that would be more persuasive and less useful: one that presents itself as a neutral clearinghouse while directing every conclusion toward a single thesis. Readers are good at detecting that, eventually. By the time they do, the work is worthless.

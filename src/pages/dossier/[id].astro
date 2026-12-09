@@ -2,8 +2,10 @@
 import type { GetStaticPaths } from 'astro';
 
 import ClaimChip from '../../components/ClaimChip.astro';
+import FundingDisclosure from '../../components/FundingDisclosure.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCorpus } from '../../lib/corpus.ts';
+import { fundingDisclosuresForEvidence } from '../../lib/funding-disclosure.ts';
 import type { DossierItem } from '../../schemas/dossier.ts';
 
 interface Props {
@@ -42,6 +44,8 @@ const recordTypeLabel: Record<string, string> = {
 };
 
 const evidence = corpus.evidence.filter((record) => item.evidence.includes(record.id));
+const citedEvidenceIds = [...item.evidence, ...item.claims.flatMap((claim) => claim.evidence)];
+const funding = fundingDisclosuresForEvidence(corpus, citedEvidenceIds);
 ---
 
 <BaseLayout
@@ -61,6 +65,8 @@ const evidence = corpus.evidence.filter((record) => item.evidence.includes(recor
           <span>{item.evidence.length} evidence records</span>
         </p>
       </header>
+
+      <FundingDisclosure records={funding} context="this dossier item" />
 
       <section aria-labelledby="questions">
         <h2 id="questions">Questions</h2>

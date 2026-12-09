@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "founder-capital",
+      "sourceKind": "founder",
+      "status": "current",
+      "contributorName": "Hank Marquardt (founder)",
+      "contributorKind": "individual",
+      "amount": null,
+      "currency": "USD",
+      "amountNote": "Founder funding is not a bounded grant. Costs are met as incurred and no funds are held in advance, so no fixed sum is disclosed. No external contributions have been received.",
+      "periodStart": "2026-12-08",
+      "purpose": "Cover domain renewal, hosting, and the founder's own editorial and research time.",
+      "basis": "self_declaration",
+      "independenceTerms": [
+        "Findings are published on the evidence, including findings the founder disagrees with or would find inconvenient.",
+        "No funding source may review, approve, delay, or receive early sight of any article before publication.",
+        "Any future contribution is disclosed on this page before or at the time it is received, with its independence terms stated."
+      ],
+      "prohibitions": [
+        "No funder may specify, veto, or influence which subjects, companies, bills, or institutions are investigated.",
+        "No funder may require a favourable finding, an embargo, or any editorial outcome as a condition of support.",
+        "No funder may be described as a partner, sponsor, or supporter inside an article without that relationship being disclosed in the same article."
+      ],
+      "conflictsStatement": "None declared. The founder holds no employment, equity, advisory, or board relationship with Anthropic, OpenAI, or any other organisation currently recorded in the dossier.",
+      "disclosedOn": "2026-12-09",
+      "evidence": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded following explicit owner confirmation that the project is entirely founder-funded with no external supporters.",
+          "basis": "self_declaration"
+        }
+      ]
+    }
+  ]
+}

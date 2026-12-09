@@ -36,6 +36,7 @@ export const RecordKindSchema = z.enum([
   'relationship',
   'research_restriction',
   'regulatory_event',
+  'funding_contribution',
   'article',
   'dossier_item',
 ]);

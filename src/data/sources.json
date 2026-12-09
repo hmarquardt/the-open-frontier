@@ -8,8 +8,8 @@
       "category": "legislature",
       "tier": "primary",
       "useFor": "Operative bill text, current status, chapter numbers, sponsor and coauthor lists, committee and floor analyses for California measures.",
-      "limits": "The official text and record only. It does not explain intent or real-world effect, and staff analyses can lag later amendments.",
-      "accessNotes": "Free, no login. Cite the bill page by session and bill number.",
+      "limits": "The official text and record only. It does not explain intent or real-world effect, staff analyses can lag amendments, and automated access is blocked, which limits how mechanically this source can be monitored.",
+      "accessNotes": "Free to read in a browser. Automated retrieval was refused with HTTP 403 on 2026-12-09; use a manual browser session or an authorised data source. Never circumvent the control.",
       "url": "https://leginfo.legislature.ca.gov"
     },
     {
@@ -84,6 +84,66 @@
       "useFor": "Locating scholarly works, author identities and stated institutional affiliations at scale.",
       "limits": "Metadata index. Affiliations are self-declared or extracted and are often stale; never treat an affiliation as a current role.",
       "url": "https://openalex.org"
+    },
+    {
+      "id": "claude-changelog",
+      "publisher": "Claude by Anthropic — product changelog",
+      "domain": "claude.com",
+      "category": "corporate_primary",
+      "tier": "primary",
+      "useFor": "Dated product and policy announcements, including policy changes with stated effective dates and affected models.",
+      "limits": "A company announcement. It describes the change the company chose to describe; it is not the full policy text and not an enforcement record.",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "id": "dario-amodei-personal",
+      "publisher": "Dario Amodei — personal site",
+      "domain": "darioamodei.com",
+      "category": "corporate_primary",
+      "tier": "primary",
+      "useFor": "Long-form policy essays by Anthropic's chief executive, attributed to him personally rather than to the company.",
+      "limits": "A personal essay by a named executive. It states his position and claimed company actions; it is not a corporate filing and carries no regulatory status. Some pages show month-level dates only.",
+      "url": "https://darioamodei.com"
+    },
+    {
+      "id": "openai-primary",
+      "publisher": "OpenAI — research, policies and company statements",
+      "domain": "openai.com",
+      "category": "corporate_primary",
+      "tier": "primary",
+      "useFor": "What OpenAI published and when: research posts, usage policies, changelog entries and joint statements.",
+      "limits": "The company's own document. Establishes stated policy and published research claims, not their accuracy or enforcement.",
+      "url": "https://openai.com"
+    },
+    {
+      "id": "metr-research",
+      "publisher": "METR",
+      "domain": "metr.org",
+      "category": "academic",
+      "tier": "primary",
+      "useFor": "Independent research notes on capability measurement, evaluation design and AI R&D automation.",
+      "limits": "An independent nonprofit's analysis, not a regulator. Its estimates are model-based interpretations of other parties' disclosed data and are frequently contested, including within METR.",
+      "url": "https://metr.org"
+    },
+    {
+      "id": "bauer-kahan-office",
+      "publisher": "Office of Assemblymember Rebecca Bauer-Kahan",
+      "domain": "bauer-kahan.asmdc.org",
+      "category": "legislature",
+      "tier": "primary",
+      "useFor": "Bill announcements, plain-language explainers and factual sheets issued by the authoring office, including stated thresholds and provision summaries.",
+      "limits": "The author's own characterisation of her bill. It establishes what the author says the bill does; it is not statutory text and may not survive amendment.",
+      "url": "https://bauer-kahan.asmdc.org"
+    },
+    {
+      "id": "california-oag",
+      "publisher": "California Department of Justice, Office of the Attorney General",
+      "domain": "oag.ca.gov",
+      "category": "government_record",
+      "tier": "primary",
+      "useFor": "Official announcements of sponsored legislation, enforcement priorities and statements by the Attorney General.",
+      "limits": "An executive-branch announcement. It states the office position and its summaries of bills it sponsors, not the bills as enacted.",
+      "url": "https://oag.ca.gov"
     }
   ]
 }

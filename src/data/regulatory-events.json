@@ -1,4 +1,23 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "us-pqc-migration-guidance",
+      "jurisdiction": "United States (federal)",
+      "body": "U.S. government",
+      "eventType": "guidance",
+      "title": "US government guidance urging organisations to migrate to NIST post-quantum cryptography standards",
+      "date": "2026-12-02",
+      "status": "announced",
+      "evidence": ["EV-0006", "EV-0007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from two company statements describing the guidance; the government document itself was not retrieved.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    }
+  ]
 }

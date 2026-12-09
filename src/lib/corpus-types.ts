@@ -1,6 +1,7 @@
 import type { DossierItem, SourceRegistryEntry } from '../schemas/dossier.ts';
 import type { EvidenceRecord } from '../schemas/evidence.ts';
 import type { FinancialDisclosure, GrantInvestment } from '../schemas/finance.ts';
+import type { FundingContribution } from '../schemas/funding.ts';
 import type { Organization, Person, Relationship } from '../schemas/organizations.ts';
 import type {
   CorporatePolicy,
@@ -28,6 +29,7 @@ export interface RawCorpus {
   relationships: unknown;
   researchRestrictions: unknown;
   regulatoryEvents: unknown;
+  funding: unknown;
   evidence: unknown;
   dossierItems: unknown;
   sources: unknown;
@@ -44,6 +46,7 @@ export interface Corpus {
   relationships: Relationship[];
   researchRestrictions: ResearchRestriction[];
   regulatoryEvents: RegulatoryEvent[];
+  funding: FundingContribution[];
   evidence: EvidenceRecord[];
   dossierItems: DossierItem[];
   sources: SourceRegistryEntry[];

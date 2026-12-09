@@ -559,6 +559,24 @@ main {
   max-width: var(--measure-wide);
 }
 
+/* Filled record panel: same geometry as .empty, but for content that exists.
+   Used by the funding registry, which must never look like an empty state. */
+.panel {
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--amber);
+  background: var(--ink-700);
+  padding: var(--space-m);
+  max-width: var(--measure-wide);
+}
+
+.panel h4 {
+  margin-top: var(--space-m);
+}
+
+.panel dl {
+  margin-bottom: 0;
+}
+
 .empty h2 {
   margin-top: 0;
   font-size: var(--step-1);

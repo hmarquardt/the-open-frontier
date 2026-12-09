@@ -1,4 +1,126 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "anthropic-ipo-2026-11",
+      "subjectKind": "organization",
+      "subjectId": "anthropic",
+      "disclosureType": "other",
+      "periodStart": "2026-11-18",
+      "periodEnd": "2026-11-20",
+      "filedDate": "2026-11-25",
+      "amounts": [
+        {
+          "label": "Gross proceeds, all 1,127,000,000 Class A shares at $83.00 (derived)",
+          "amount": 93541000000,
+          "currency": "USD",
+          "category": "other"
+        },
+        {
+          "label": "Proceeds to Anthropic on 1,103,351,354 shares sold by the issuer (derived)",
+          "amount": 91578162382,
+          "currency": "USD",
+          "category": "other"
+        },
+        {
+          "label": "Proceeds to selling stockholders on 23,648,646 shares (derived; the company received none of this)",
+          "amount": 1962837618,
+          "currency": "USD",
+          "category": "other"
+        },
+        {
+          "label": "Concurrent private placement, 313,253,007 Class N shares at $83.00 (derived)",
+          "amount": 25999999581,
+          "currency": "USD",
+          "category": "investment"
+        },
+        {
+          "label": "Aggregate gross proceeds, IPO plus private placement, before underwriting discounts and expenses",
+          "amount": 119500000000,
+          "currency": "USD",
+          "category": "other"
+        }
+      ],
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+      "evidence": ["EV-0014", "EV-0024"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the issuer's closing announcement; figures as disclosed by the issuer.",
+          "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Corrected: the difference between gross offering proceeds and issuer proceeds is the selling stockholders' shares, not underwriting expenses. Amounts re-derived from disclosed share counts and price and validated against the Form 8-K.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-lobbying-2026",
+      "subjectKind": "organization",
+      "subjectId": "anthropic",
+      "disclosureType": "federal_lobbying_report",
+      "periodStart": "2026-01-01",
+      "periodEnd": "2026-09-30",
+      "amounts": [
+        {
+          "label": "In-house lobbying expenses, Q1-Q3 2026",
+          "amount": 5640000,
+          "currency": "USD",
+          "category": "lobbying"
+        },
+        {
+          "label": "Outside firm (Fierce Government Relations) reported income, Q1-Q3 2026",
+          "amount": 230000,
+          "currency": "USD",
+          "category": "lobbying"
+        },
+        {
+          "label": "Combined reported spend, Q1-Q3 2026",
+          "amount": 5870000,
+          "currency": "USD",
+          "category": "lobbying"
+        }
+      ],
+      "filingUrl": "https://openamerica.io/lobbying/client/59201/",
+      "evidence": ["EV-0025"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from an LDA-derived aggregate; underlying LD-2 filings not individually retrieved. A filing restated by amendment is excluded by the source.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-lobbying-2025",
+      "subjectKind": "organization",
+      "subjectId": "anthropic",
+      "disclosureType": "federal_lobbying_report",
+      "periodStart": "2025-01-01",
+      "periodEnd": "2025-12-31",
+      "amounts": [
+        {
+          "label": "Reported federal lobbying spend, 2025",
+          "amount": 3170000,
+          "currency": "USD",
+          "category": "lobbying"
+        }
+      ],
+      "filingUrl": "https://openamerica.io/lobbying/client/59201/",
+      "evidence": ["EV-0025"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from an LDA-derived aggregate for the 2025 reporting year.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    }
+  ]
 }

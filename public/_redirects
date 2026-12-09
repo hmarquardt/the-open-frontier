@@ -1,0 +1,2 @@
+# www -> apex, permanently. Handled by Pages so no Worker or zone rule is needed.
+https://www.theopenfrontier.org/*  https://theopenfrontier.org/:splat  301!

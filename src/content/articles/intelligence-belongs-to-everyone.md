@@ -8,6 +8,20 @@ epistemicNote: 'This is a statement of position, not a finding. It reports no th
 sources: []
 socialImage: /social/og-intelligence-belongs-to-everyone.png
 draft: false
+publicationStatus: ready_for_owner_review
+knownLimitations:
+  [
+    'A declared statement of founding conviction, labelled as such and not presented as evidence.',
+  ]
+adverseClaims: []
+remainingCorrections: []
+rightOfReply:
+  {
+    'required': false,
+    'recipients': [],
+    'status': 'not_required',
+    'note': 'Statement; no factual claim about an institution.',
+  }
 ---
 
 Two things are happening at once, and almost nobody is writing them down in the same place.
@@ -23,6 +37,8 @@ The Open Frontier is an independent editorial publication and a research observa
 We are not neutral about the outcome. We are strict about the method.
 
 ## What we believe, on the record
+
+**Artificial intelligence should democratize power, not concentrate it.** That is the founding conviction, and everything below is a consequence of it.
 
 Our editorial philosophy is effective accelerationism: we think technological progress, scientific freedom, individual agency, open competition and broadly accessible intelligence are good, and that the main risk of the coming decade is not that intelligence becomes too widely available but that it becomes too concentrated. That conviction is disclosed here, in our charter, and on our funding page, because a publication that hides its priors is asking to be trusted on credit.
 
@@ -46,6 +62,8 @@ We will not apply this standard only to institutions we distrust. The same schem
 
 ## Where we are
 
-We are at the beginning. The founding dossier is open and empty: nine lines of inquiry, zero verified findings, and a public list of the documents we still need to obtain. You can watch it fill.
+We are at the beginning, and the beginning is no longer empty. The founding dossier holds nine lines of inquiry, **six of them now documented**. Behind them sit 85 research records and 29 evidence records, 25 of them primary-tier, gathered from official legislative records, SEC filings, company disclosures and organisational documents. Four articles remain deliberately held back, because their claims await a reply or a document.
+
+We publish the numbers because they are checkable, not because they are impressive. Two of the nine lines remain open, and one of them is the one we most want to close.
 
 That is the honest starting state. Anything more impressive would be an invention, and inventing it would make us exactly the kind of publication this one exists to check.

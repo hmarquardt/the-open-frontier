@@ -10,6 +10,11 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 - **Status:** Phase 0 complete — foundation only. No findings published, by design.
 - **Editorial position:** disclosed effective accelerationism. See [PROJECT_CHARTER.md](PROJECT_CHARTER.md).
 
+> **Production status (2026-12-09):** the code, editorial corrections and CI/CD pipeline are merged to
+> `main`. The site is **not yet publicly live**: deployment awaits two Cloudflare repository secrets
+> (`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`). See `PRODUCTION_LAUNCH_REPORT.md` for the exact
+> five-minute sequence, and `docs/deployment.md` for the architecture, rollback and costs.
+
 ## What is in this repository
 
 | Path                 | What it is                                                                                               |

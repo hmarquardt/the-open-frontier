@@ -4,170 +4,334 @@
     {
       "id": "frontier-pacing-proposal",
       "sequence": 1,
-      "title": "Anthropic's frontier pacing proposal of 30 November 2026",
-      "rationale": "A proposal to pace frontier development against externally measured capability thresholds would be the clearest available test of whether capability governance is being written before it is codified. We treat the existence, authorship, date and content of any such proposal as unverified until a primary document is retrieved and read in full.",
-      "status": "not_started",
+      "title": "Dario Amodei's 'We Must Pace the Frontier, Part 2'",
+      "rationale": "A proposal to pace frontier development against measured capability is the clearest available test of whether capability governance is being written before it is codified. The essay exists and has been read; the five proposed principles sit in a section that automated retrieval could not capture in full, so they are described here only at the level the retrieved text supports.",
+      "status": "documented",
       "questions": [
-        "What did Anthropic publish, if anything, on or about 30 November 2026, and where is the primary document?",
-        "Does the proposal describe binding thresholds, voluntary commitments, or a recommendation that a regulator impose thresholds?",
-        "Which institutions were consulted, and is that consultation documented publicly?"
+        "What principles does the essay propose for AI legislation, in the author's own words?",
+        "Does it describe binding thresholds, voluntary commitments, or a recommendation that a regulator impose thresholds?",
+        "Which voluntary internal actions does it claim Anthropic has already taken?"
       ],
       "recordTypes": ["corporate_policy", "organization", "regulatory_event"],
       "claims": [
         {
           "id": "C-001",
-          "text": "A public proposal may exist that would pace frontier development against externally measured capability thresholds.",
-          "claimType": "research_hypothesis",
-          "evidence": [],
-          "testNote": "Retrieve the primary document and confirm its publication date from the publisher, not from summaries or reposts."
+          "text": "Dario Amodei published an essay in November 2026 titled We Must Pace the Frontier, Part 2, proposing five central elements for AI safety legislation.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
         },
         {
           "id": "C-002",
-          "text": "Whether any threshold proposed was expressed in compute, in measured capability, in deployment risk, or in some combination.",
+          "text": "Principle 1, risk assessment, requires assessments each time a company commences training or internal deployment of a new frontier model, public disclosure of serious incidents, and sharing of key sensitive information with independent evaluators and regulators.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-003",
+          "text": "Principle 2, testing and auditing, gives government the ability to block commercial releases and internal frontier training or deployments presenting unacceptable risk, subject to a well-defined administrative process to avoid arbitrary judgement calls.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-004",
+          "text": "Principle 3, embedded evaluators, requires roughly employee-like access for evaluators who verify that safety practices and risk controls operate as described; evaluators may come from government or from government-licensed private organisations.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001", "EV-0002"]
+        },
+        {
+          "id": "C-005",
+          "text": "Principle 4 proposes a waiting period set at perhaps 60 to 90 days initially, with agency discretion to extend it substantially, during which a model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier models.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-006",
+          "text": "Principle 5 would establish capability thresholds and safety requirements empowering an agency to block training or deployment of models that are too capable and lack safety requirements in the abstract, not only those posing imminent risk.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-007",
+          "text": "The essay states the rules should apply only to companies at or relatively close to the frontier, and that regulation supported by Anthropic has applied entirely or disproportionately to frontier companies.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-008",
+          "text": "The essay argues any federal bill should be a floor rather than a ceiling, that states should be free to go further in most areas, and that compliance should not shield companies from existing tort liability.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-009",
+          "text": "Anthropic states it adopted an experimental 14-day internal waiting period after training each frontier-advancing model, shorter than the 60-plus days it proposes, and delayed pretraining of its next model by at least six weeks from November to January.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0001"]
+        },
+        {
+          "id": "C-010",
+          "text": "Whether the proposed 60 to 90 day waiting period appears in any California bill as introduced.",
           "claimType": "unknown",
           "evidence": [],
-          "testNote": "Only the primary text can settle this; secondary summaries routinely restate compute figures as capability requirements."
+          "testNote": "Neither AB 1 nor SB 27 as introduced contains a waiting-period provision; the claim in the CEO public post is uncorroborated and needs a bill or draft containing such a section."
         }
       ],
-      "counterEvidenceNote": "A purely voluntary internal framework with no request for external regulation would weaken a regulatory-capture reading substantially, as would evidence that the proposal lowers barriers for smaller developers.",
-      "evidence": [],
+      "counterEvidenceNote": "A purely voluntary internal framework with no request for external regulation would weaken a capture reading, as would evidence that the proposal lowers barriers for smaller developers. The author's own footnotes argue for narrow safety-testing exceptions.",
+      "evidence": ["EV-0001", "EV-0002"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
     {
       "id": "compute-thresholds-and-capability-measurement",
       "sequence": 2,
-      "title": "Subsequent statements on compute thresholds and capability measurement",
-      "rationale": "Compute thresholds are the operational hinge of most frontier regulation: they decide which developers are inside the rule. How a threshold is defined, and who measures it, distributes compliance cost unevenly across firm sizes.",
-      "status": "not_started",
+      "title": "Compute thresholds and the measurement of capability",
+      "rationale": "Compute thresholds decide which developers are inside a rule, and who measures capability decides who absorbs compliance cost. December 2026 produced an unusually concrete public exchange on this point: OpenAI published a perplexity series, Anthropic published its own loss curve, and both argued about what such a measure can bear.",
+      "status": "documented",
       "questions": [
-        "Which subsequent statements define a compute threshold, and what operational figure is attached to each?",
-        "Who performs the measurement, and what access does the measurer require into training runs, weights or telemetry?",
-        "Does any named threshold map onto an existing capability that a smaller developer could not reach?"
+        "Which metric does each major developer propose as the pacing measure, and what does each concede it cannot capture?",
+        "What numeric thresholds appear in proposals and in bills, and how do they interact with size thresholds?",
+        "Who performs measurement, and what access does compliance require?"
       ],
-      "recordTypes": ["corporate_policy", "research_restriction", "regulatory_event"],
+      "recordTypes": ["corporate_policy", "legislation", "research_restriction"],
       "claims": [
         {
           "id": "C-001",
-          "text": "Measurement access requirements, rather than the numeric threshold itself, may carry the larger competitive effect.",
-          "claimType": "research_hypothesis",
+          "text": "OpenAI published its pretraining perplexity trend and argued for perplexity as a shared metric to inform pacing standards.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0012"]
+        },
+        {
+          "id": "C-002",
+          "text": "Anthropic published its own pretraining loss curve and argued that loss alone is an inadequate pacing gate, citing missed reinforcement-learning gains, gameability, and the risk of pushing effort into reinforcement learning.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0002"]
+        },
+        {
+          "id": "C-003",
+          "text": "Anthropic's co-founder states that most Claude models released in 2026 were trained with less than 1e26 FLOPs, and that Anthropic has proposed covering large developers' models from 1e25 since June 2026.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0002", "EV-0003"]
+        },
+        {
+          "id": "C-004",
+          "text": "The actual training compute used by any developer.",
+          "claimType": "unknown",
           "evidence": [],
-          "testNote": "Compare stated access requirements against what a small developer would need to prove compliance."
+          "testNote": "Third-party verification would require training-run telemetry that no public source in this corpus provides; only company self-reports are available."
         }
       ],
-      "counterEvidenceNote": "A threshold set high enough that only the largest few firms are covered, combined with low compliance burden, would undercut the argument that thresholds entrench incumbents.",
-      "evidence": [],
+      "counterEvidenceNote": "A threshold set high enough that only the largest few firms are covered, combined with low compliance burden, would undercut the argument that thresholds entrench incumbents. Anthropic's own statement that a lower threshold would hit it harder than peers points the other way.",
+      "evidence": ["EV-0002", "EV-0003", "EV-0012", "EV-0013"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
     {
       "id": "california-ab1-sb27",
       "sequence": 3,
-      "title": "California Assembly Bill 1 and Senate Bill 27",
-      "rationale": "State legislation is where frontier-AI rules first become enforceable, and where drafting choices are most visible in committee records, sponsor lists and floor analyses. Both bills must be read from the official legislative record.",
-      "status": "not_started",
+      "title": "California AB 1 (ASSURE Act) and SB 27 (Keeping Human Control of AI Act)",
+      "rationale": "State legislation is where frontier-AI rules first become enforceable, and where drafting choices are most visible. Both bills were announced on 7 December 2026. The state's own legislative database refused automated retrieval, so provision descriptions here rest on the author's and Attorney General's published summaries rather than operative statutory text, and that distinction is maintained throughout.",
+      "status": "documented",
       "questions": [
-        "What is the operative text of each bill as enacted or as currently in print, and which session and chapter number applies?",
-        "What did each bill's sponsor list, committee analysis and floor vote record show?",
-        "Which provisions were narrowed, added or removed between introduction and final text, and what record explains each change?"
+        "What is the operative text of each bill, and which session and chapter numbers apply?",
+        "How are frontier model, large frontier developer and catastrophic risk defined, and what exemptions exist?",
+        "What do the evaluator independence, appeal and due-process provisions actually say?"
       ],
       "recordTypes": ["legislation", "person", "regulatory_event"],
       "claims": [
         {
           "id": "C-001",
-          "text": "Bill numbering, session and status must be confirmed against the official California Legislative Information record before any provision is described.",
+          "text": "AB 1 in the 2027-2028 session was introduced on 7 December 2026 by Assembly Member Bauer-Kahan, principal coauthor Senator Padilla and coauthor Assembly Member Rivas, and is recorded as an active bill pending referral with a two-thirds vote requirement and urgency.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0020"]
+        },
+        {
+          "id": "C-002",
+          "text": "AB 1 defines a frontier model by more than 10^25 integer or floating-point operations, counting fine-tuning, reinforcement learning, material modifications and synthetic-data compute, and separately captures models with dangerous capabilities regardless of compute.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0019"]
+        },
+        {
+          "id": "C-003",
+          "text": "AB 1 defines a large frontier developer by affiliate-wide revenue and by frontier research and development expenditure; the sponsor states the strongest requirements apply to firms spending more than $100M per year on frontier AI research and development.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0010", "EV-0019"]
+        },
+        {
+          "id": "C-004",
+          "text": "SB 27 has the official topic line Very large frontier developers: research and development reports; the sponsors name Keeping Human Control of AI Act is not the statutory topic. It defines a very large frontier developer by more than $1,000,000,000 in affiliate-wide expenditures in the preceding 12 months.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0021", "EV-0022"]
+        },
+        {
+          "id": "C-005",
+          "text": "Neither bill has been enacted. Both were introduced on 7 December 2026 and may be acted on from 7 January 2027, the 31st day in print.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0020", "EV-0022"]
+        },
+        {
+          "id": "C-006",
+          "text": "Which threshold in AB 1 is operative once the introduced version formatting is applied: the affiliate-wide revenue test, the frontier research and development expenditure test, or both in the alternative.",
           "claimType": "unknown",
           "evidence": [],
-          "testNote": "Fetch the official bill page for each measure and record the chapter number and status date."
+          "testNote": "Plain-text retrieval loses strike-and-insert markup; the formatted bill PDF settles this without further research."
+        },
+        {
+          "id": "C-007",
+          "text": "Whether either bill as introduced contains a waiting period before a model may be used to improve future models.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "A search of both introduced texts found no waiting-period provision; a later version or a different bill may contain one."
         }
       ],
-      "counterEvidenceNote": "Evidence that the enacted text was narrowed at the request of smaller developers, academia or civil society would contradict a capture reading; so would provisions that reduce compliance cost for new entrants.",
-      "evidence": [],
+      "counterEvidenceNote": "Evidence that the enacted text was narrowed at the request of smaller developers, academia or civil society would contradict a capture reading, as would provisions reducing compliance cost for new entrants. The author's stated $100M per year research threshold is precisely such a carve-out and must be read as one.",
+      "evidence": ["EV-0009", "EV-0010", "EV-0011", "EV-0019", "EV-0020", "EV-0021", "EV-0022"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
     {
       "id": "cryptography-usage-policy-changes",
       "sequence": 4,
-      "title": "Anthropic's cryptography usage-policy changes of 8 December 2026",
-      "rationale": "Acceptable-use terms that restrict cryptography-adjacent work sit at the intersection of security research, scientific freedom and commercial interest. A usage-policy change is a primary document with a date, a diff and an enforcement mechanism, so it can be assessed without relying on characterisations.",
-      "status": "not_started",
+      "title": "Anthropic's December 2026 cryptography usage-policy change",
+      "rationale": "Acceptable-use terms that reach mathematical work sit at the intersection of security research, scientific freedom and commercial interest. The announcement, the policy's effective date and a joint statement from two labs together give a documented record of what was prohibited, by whom, and why.",
+      "status": "documented",
       "questions": [
-        "What exactly changed in the usage policy on 8 December 2026, expressed as a text diff against the prior version?",
-        "Which research activities are now prohibited, restricted or newly conditioned on approval?",
-        "How is the policy enforced, and what appeal or clarification path exists for a researcher who believes their work is permitted?"
+        "What exactly is prohibited, and does it reach mathematical discovery or only applied cryptanalysis?",
+        "Which models and customers are affected, and what exceptions are stated?",
+        "Is the restriction contractual, technical or legally mandated, and how is it enforced?"
       ],
       "recordTypes": ["corporate_policy", "research_restriction", "organization"],
       "claims": [
         {
           "id": "C-001",
-          "text": "A usage-policy restriction on cryptography work could raise the cost of independent security research relative to in-house research at large model developers.",
-          "claimType": "research_hypothesis",
+          "text": "Anthropic's Usage Policy, effective 8 December 2026, prohibits using Claude to develop novel or improved methods to break widely used cryptography or to solve the mathematical problems its security relies on.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0005", "EV-0008"]
+        },
+        {
+          "id": "C-002",
+          "text": "Anthropic states the change is not intended to restrict adding encryption to an application, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code, and that it may block some non-violative work including the design of new cryptography.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0005"]
+        },
+        {
+          "id": "C-003",
+          "text": "Anthropic and OpenAI state that they separately found weaknesses in widely used cryptography while testing unreleased models, reported them to the US government, restricted access to the findings, and are not publishing methods or exact discovery timelines.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0006"]
+        },
+        {
+          "id": "C-004",
+          "text": "Anthropic states the expanded safeguards are expected to affect less than 0.006% of sessions on Opus.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0005"]
+        },
+        {
+          "id": "C-005",
+          "text": "The rate of false positives, the number of blocked requests, and whether any appeal from a researcher has been granted.",
+          "claimType": "unknown",
           "evidence": [],
-          "testNote": "Compare the prohibited scope against the research actually published by independent and in-house teams after the effective date."
+          "testNote": "Anthropic publishes no enforcement-count or appeal data; obtainable only through a transparency report or a direct request."
         }
       ],
-      "counterEvidenceNote": "A narrow prohibition aimed at a specific documented misuse, with a published approval path and evidence of approvals granted, would not support a research-freedom restriction finding.",
-      "evidence": [],
+      "counterEvidenceNote": "A narrow prohibition aimed at a specific documented misuse, with a published approval path and evidence of approvals granted, would not support a research-freedom restriction finding. The stated exceptions and the Cyber Verification Program are exactly such mitigating mechanisms.",
+      "evidence": ["EV-0005", "EV-0006", "EV-0008"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
     {
       "id": "ea-longtermist-institutional-relationships",
       "sequence": 5,
-      "title": "Documented effective altruism and longtermist institutional relationships",
-      "rationale": "This is the item where discipline matters most. Funding, employment and shared conferences are documents about institutions, not proof of coordination on policy. We record relationships only where a source documents the specific relationship, and we record the relationship type the source supports.",
-      "status": "not_started",
+      "title": "Documented institutional relationships and governance arrangements",
+      "rationale": "This is the item where discipline matters most. Funding, employment and shared conferences are documents about institutions, not proof of coordination on policy. This phase established the governance layer - Anthropic's board and the trust that elects part of it - and found no primary evidence of funding flows between AI developers and effective-altruism or longtermist institutions.",
+      "status": "collecting",
       "questions": [
         "Which relationships between named AI developers and named effective-altruism or longtermist institutions are documented in primary sources?",
-        "For each, what is the documented relationship type: employment, board seat, grant, investment, advisory role, or co-authorship?",
-        "Where sources document joint policy action rather than affiliation, what exactly did the parties do together, and when?"
+        "For each, what is the documented relationship type, and what are its dates?",
+        "Where sources document joint policy action rather than affiliation, what exactly did the parties do together?"
       ],
       "recordTypes": ["organization", "person", "relationship", "grant_or_investment"],
       "claims": [
         {
           "id": "C-001",
-          "text": "Institutional overlap is common across the AI sector and is not by itself evidence of coordinated policy action.",
-          "claimType": "editorial_interpretation",
-          "evidence": [],
-          "testNote": "Test by looking for the same overlap between institutions that take opposing public positions on frontier regulation."
+          "text": "Anthropic states that its board of directors is elected by stockholders and by the Long-Term Benefit Trust, and names four trustees: Ben Bernanke, Richard Fontaine, Neil Buddy Shah and Christopher Stubbs.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0015"]
         },
         {
           "id": "C-002",
-          "text": "Which specific personnel overlaps and funding flows are documented in filings rather than inferred from public commentary.",
+          "text": "Anthropic's chief executive and its co-founder chief science officer are documented in the company's own publications.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0002", "EV-0015"]
+        },
+        {
+          "id": "C-003",
+          "text": "Any funding flow, grant or investment between Anthropic principals and effective-altruism or longtermist institutions.",
           "claimType": "unknown",
           "evidence": [],
-          "testNote": "Collect Form 990 and grant-database records naming both institutions before asserting any flow."
+          "testNote": "Requires Form 990 filings, grant-database records and investor disclosures naming both parties; none were retrieved in this phase, and no flow is asserted."
+        },
+        {
+          "id": "C-004",
+          "text": "Institutional overlap across the AI sector is common and is not by itself evidence of coordinated policy action.",
+          "claimType": "editorial_interpretation",
+          "evidence": [],
+          "testNote": "Testable by checking whether institutions with similar overlap take opposing public positions on the same bill."
         }
       ],
-      "counterEvidenceNote": "Documented disagreement between the same institutions on the same legislative text would directly contradict a coordination reading, and must be sought with equal effort.",
-      "evidence": [],
+      "counterEvidenceNote": "Documented disagreement between overlapping institutions on the same legislative text would contradict a coordination reading and must be sought with equal effort. The trust's charter and appointment powers - which could either constrain or entrench management - were not retrieved and are a material gap.",
+      "evidence": ["EV-0002", "EV-0013", "EV-0015"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
     {
       "id": "corporate-lobbying-and-philanthropy",
       "sequence": 6,
-      "title": "Corporate lobbying and philanthropic funding",
-      "rationale": "Lobbying disclosure filings and foundation grants are among the few places where institutional influence is recorded as a matter of legal obligation rather than public relations. They are also frequently misread, so each figure needs its filing period and its statutory definition.",
-      "status": "not_started",
+      "title": "Corporate lobbying, political spending and philanthropy",
+      "rationale": "Lobbying filings and foundation grants are among the few places where institutional influence is recorded as a legal obligation rather than as public relations. This phase verified Anthropic's capital formation in detail and found no lobbying filing, no political contribution record and no grant record: the money question is answered for equity and open for influence spending.",
+      "status": "collecting",
       "questions": [
-        "What lobbying expenditure and which specific bills or rulemakings each major developer reported, by filing period?",
+        "What lobbying expenditure and which specific bills or rulemakings has each major developer reported, by filing period?",
         "Which grants to policy-oriented institutions are disclosed, at what amount, and under what stated purpose?",
-        "Where an amount is not disclosed, what does the filing say instead, and is the gap itself informative?"
+        "What per-investor allocations sit behind the aggregate private placement?"
       ],
       "recordTypes": ["financial_disclosure", "grant_or_investment", "organization"],
       "claims": [
         {
           "id": "C-001",
-          "text": "Reported lobbying totals may be systematically lower than the resources actually deployed on policy influence.",
-          "claimType": "research_hypothesis",
+          "text": "Anthropic's initial public offering closed on 20 November 2026 with aggregate gross proceeds of approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic, plus a concurrent private placement of approximately $26.0 billion.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0014"]
+        },
+        {
+          "id": "C-002",
+          "text": "The per-investor allocation of the Class N private placement among the seven named purchasers.",
+          "claimType": "unknown",
           "evidence": [],
-          "testNote": "Compare disclosed lobbying totals against disclosed grants to policy institutions and stated in-house policy staffing."
+          "testNote": "Anthropic disclosed only the aggregate amount; the allocation may appear in the registration statement or later filings."
+        },
+        {
+          "id": "C-003",
+          "text": "Anthropic reported approximately $5,870,000 in federal lobbying spend for the first three quarters of 2026 through an LDA-derived index, comprising about $5,640,000 in house and $230,000 in outside firm fees.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0025"],
+          "testNote": "Requires the Lobbying Disclosure Act database, which was not queried successfully in this phase."
+        },
+        {
+          "id": "C-004",
+          "text": "Anthropic reports two donations to Public First Action totalling $40 million in 2026, restricted to public education and policy work and prohibited from use to influence candidate elections.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0023"]
+        },
+        {
+          "id": "C-005",
+          "text": "Whether Public First Action received, disbursed or expended those contributions as described.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "Requires recipient-side filings or audited accounts; none were obtained, and company-reported contributions are not independently verified receipt."
         }
       ],
-      "counterEvidenceNote": "A developer that reports no federal lobbying on frontier-AI measures, corroborated by a primary filing, would weaken rather than support an influence-concentration claim and must be reported as such.",
-      "evidence": [],
+      "counterEvidenceNote": "A developer that reports no federal lobbying on frontier-AI measures, corroborated by a primary filing, would weaken rather than support an influence-concentration claim and must be reported as such. Absence of a filing in this corpus is not evidence of absence of lobbying.",
+      "evidence": ["EV-0014", "EV-0023", "EV-0024", "EV-0025"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
@@ -175,30 +339,38 @@
       "id": "competition-and-scientific-freedom-implications",
       "sequence": 7,
       "title": "Implications for competition and scientific freedom",
-      "rationale": "This item converts documented facts into labelled analysis. Every conclusion here must trace to evidence collected in items 1 to 6, and every inference must be marked as hypothesis or interpretation rather than reported as something a source established.",
-      "status": "not_started",
+      "rationale": "This item converts documented facts into labelled analysis. Every conclusion here must trace to evidence collected in items 1 to 6, and every inference must be marked as a hypothesis rather than reported as something a source established.",
+      "status": "collecting",
       "questions": [
-        "Which documented compliance costs fall proportionally harder on smaller developers, expressed per training run or per engineer?",
-        "Which documented restrictions apply to publication, benchmarking or independent evaluation, and by whom are they imposed?",
-        "Which of these effects are measurable now, and which remain projections that should not be stated as outcomes?"
+        "Which documented compliance costs fall proportionally harder on smaller developers?",
+        "Which documented restrictions apply to publication, benchmarking or independent evaluation, and who imposes them?",
+        "Which of these effects are measurable now, and which remain projections?"
       ],
-      "recordTypes": [
-        "relationship",
-        "research_restriction",
-        "legislation",
-        "financial_disclosure"
-      ],
+      "recordTypes": ["research_restriction", "legislation", "relationship"],
       "claims": [
         {
           "id": "C-001",
           "text": "Compliance regimes calibrated to the largest developers may function as a barrier to entry even when written without protective intent.",
           "claimType": "research_hypothesis",
           "evidence": [],
-          "testNote": "Quantify compliance cost against organisation size using disclosed figures, and seek jurisdictions with lighter regimes as a comparison group."
+          "testNote": "Quantify compliance cost against organisation size using disclosed figures, and compare jurisdictions with lighter regimes."
+        },
+        {
+          "id": "C-002",
+          "text": "Anthropic states that a bill combining a reduced compute threshold with a spending or revenue threshold would keep most startups exempt while covering Anthropic and other large players.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0004"]
+        },
+        {
+          "id": "C-003",
+          "text": "Whether the restrictions announced in December 2026 measurably reduced independent cryptographic or mathematical research output.",
+          "claimType": "unknown",
+          "evidence": [],
+          "testNote": "Requires publication counts and venue data over a period after the effective date, compared against a pre-period baseline."
         }
       ],
-      "counterEvidenceNote": "Evidence of smaller developers entering or expanding after a rule takes effect, or of compliance costs that scale with size rather than against it, would weaken this hypothesis.",
-      "evidence": [],
+      "counterEvidenceNote": "Evidence of smaller developers entering or expanding after a rule takes effect, or of compliance costs that scale with size rather than against it, would weaken this hypothesis. The stated small-developer carve-outs in AB 1 are exactly such evidence and are recorded above.",
+      "evidence": ["EV-0004", "EV-0009", "EV-0010"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
@@ -206,56 +378,80 @@
       "id": "counterarguments-and-challenging-evidence",
       "sequence": 8,
       "title": "Counterarguments, exemptions and challenging evidence",
-      "rationale": "A capture thesis that is never tested is an editorial position wearing a research costume. This item exists so that disconfirming evidence is collected deliberately, published with the same prominence as supporting evidence, and allowed to change our conclusions.",
-      "status": "not_started",
+      "rationale": "A capture thesis that is never tested is an editorial position wearing a research costume. This item collects the strongest evidence against the working hypothesis, including the subjects' own arguments that a stricter regime would hurt them more than their competitors.",
+      "status": "documented",
       "questions": [
         "Which exemptions, safe harbours or tiered obligations reduce the burden on small developers or academic researchers?",
         "Which developers have publicly opposed restrictions that would entrench incumbents, and what did they ask for instead?",
-        "Which published findings contradict a concentration-of-power interpretation of the same events?"
+        "Which published findings complicate a concentration-of-power interpretation?"
       ],
-      "recordTypes": [
-        "legislation",
-        "research_restriction",
-        "corporate_policy",
-        "relationship"
-      ],
+      "recordTypes": ["legislation", "research_restriction", "corporate_policy"],
       "claims": [
         {
           "id": "C-001",
-          "text": "At least some frontier-safety proposals may reduce rather than concentrate competitive advantage.",
-          "claimType": "research_hypothesis",
-          "evidence": [],
-          "testNote": "Identify proposals with explicit small-developer exemptions or open-weight carve-outs, then track their legislative fate."
+          "text": "Anthropic's Responsible Scaling Officer states that a lower compute threshold would likely hit Anthropic harder than most peers, because Anthropic believes it trains more efficiently than its competitors.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0003"]
+        },
+        {
+          "id": "C-002",
+          "text": "AB 1's strongest requirements are described by its author as applying only to large frontier developers spending more than $100M per year on frontier AI research and development.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0010"]
+        },
+        {
+          "id": "C-003",
+          "text": "OpenAI's usage policies provide an appeal route for enforcement decisions, a due-process mechanism that a purely discretionary regime would lack.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0016"]
+        },
+        {
+          "id": "C-004",
+          "text": "Public replies to the chief executive's post on the California bills argued that the position amounts to gatekeeping frontier access.",
+          "claimType": "attributed_statement",
+          "evidence": ["EV-0004"]
         }
       ],
-      "counterEvidenceNote": "This item is itself the counter-evidence requirement; it fails if it collects only arguments that support the working hypothesis.",
-      "evidence": [],
+      "counterEvidenceNote": "This item is itself the counter-evidence requirement; it fails if it collects only arguments that support the working hypothesis. Reader replies are recorded as evidence of public contestation only, never as evidence of the company's intent.",
+      "evidence": ["EV-0003", "EV-0004", "EV-0010", "EV-0016"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     },
     {
       "id": "comparable-positions-other-developers",
       "sequence": 9,
-      "title": "Comparable positions taken by other major AI developers",
-      "rationale": "Consistent standards are the only defence against writing an indictment of one company. Every major developer that publishes a position on frontier thresholds, usage restrictions or evaluation access must be assessed against the same schema and the same evidence bar.",
-      "status": "not_started",
+      "title": "Comparable positions taken by other AI developers",
+      "rationale": "Consistent standards are the only defence against writing an indictment of one company. This phase applied the same schema to OpenAI, to the nine signatories of the post-quantum statement, and to the institutional investors in Anthropic's concurrent placement.",
+      "status": "documented",
       "questions": [
-        "What has each major developer published on frontier thresholds, evaluation access and usage restrictions, with dates and primary links?",
+        "What has each major developer published on frontier thresholds, evaluation access and usage restrictions, with dates?",
         "Where positions differ, do they differ on regulatory ask, on technical threshold, or on both?",
-        "Which developers publish positions but not policies, and does that distinction predict anything documented?"
+        "Which developers publish positions but not policies?"
       ],
       "recordTypes": ["organization", "corporate_policy", "relationship"],
       "claims": [
         {
           "id": "C-001",
-          "text": "Position convergence across competitors is more likely explained by shared regulatory incentives than by shared personnel.",
-          "claimType": "research_hypothesis",
+          "text": "Nine companies - Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle - signed a joint statement on 2 December 2026 supporting US government post-quantum migration guidance.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0007"]
+        },
+        {
+          "id": "C-002",
+          "text": "OpenAI's usage policies, effective 20 November 2026, prohibit malicious or abusive cyber activity and provide an appeal route, and the retrieved sections contain no cryptanalysis-specific research prohibition.",
+          "claimType": "verified_fact",
+          "evidence": ["EV-0016"]
+        },
+        {
+          "id": "C-003",
+          "text": "Whether OpenAI's complete usage policies contain a cryptanalysis- or mathematics-specific prohibition comparable to Anthropic's 8 December 2026 change.",
+          "claimType": "unknown",
           "evidence": [],
-          "testNote": "Compare the timing and wording of each developer's public position against the legislative calendar."
+          "testNote": "The OpenAI policy page was truncated during retrieval; a full-text retrieval and version comparison is required before any comparative claim is made."
         }
       ],
-      "counterEvidenceNote": "Genuine divergence between developers on the same bill, especially where one lobbied against a measure another supported, would argue against a uniform industry bloc.",
-      "evidence": [],
+      "counterEvidenceNote": "Genuine divergence between developers on the same bill, especially where one lobbied against a measure another supported, would argue against a uniform industry bloc. No lobbying filings were obtained, so divergence on legislative positions remains untested.",
+      "evidence": ["EV-0007", "EV-0012", "EV-0016"],
       "lastReviewed": "2026-12-09",
       "originatedWithOwner": true
     }

@@ -1,4 +1,133 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "ab-1-assure-act",
+      "billNumber": "AB 1",
+      "title": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act",
+      "jurisdiction": "California",
+      "chamber": "lower",
+      "session": "2027-2028",
+      "status": "introduced",
+      "statusDate": "2026-12-07",
+      "introducedDate": "2026-12-07",
+      "keyProvisions": [
+        "Frontier model is defined by a compute threshold greater than 10^25 integer or floating-point operations, counting the original training run plus fine-tuning, reinforcement learning, other material modifications and synthetic-data compute; models with one or more dangerous capabilities are captured regardless of compute.",
+        "Large frontier developer is defined by affiliate-wide annual gross revenue and by frontier research and development expenditure; the ASSURE Act explainer states the strongest requirements apply to firms spending more than $100M per year on frontier AI R&D.",
+        "Creates a state-assigned embedded evaluator function, with an assignment and replacement process, access to the developer's records, and a duty to report critical safety incidents.",
+        "Amends the Business and Professions Code frontier-AI chapter (Sections 22757.10 to 22757.16), adds Government Code Section 8586.51, and amends and re-adds Labor Code whistleblower provisions (Sections 1107, 1107.1, 1107.2).",
+        "Urgency statute: two-thirds vote required, takes effect immediately.",
+        "Procedural posture as filed: 'Active Bill - Pending Referral'; 31st day in print 01/07/27; may be heard in committee from 7 January 2027. Not law.",
+        "Large frontier developer must notify the Office of Emergency Services at least 30 days before first initiating training of a foundation model reasonably likely to qualify as a frontier model; the office must assign embedded evaluators within 30 days of that notice, in consultation with the Government Operations Agency.",
+        "Embedded evaluator receives timely access to information, personnel, computing resources, facilities and frontier models, including performing evaluations at the evaluator's direction, and submits an unredacted compliance report on or before 1 April 2027 and at least every 90 days thereafter.",
+        "Requires an annual safety investment ratio published on or before 1 February 2028, and a risk containment protocol enabling prompt suspension and reporting of a critical safety incident.",
+        "Recasts the Transparency in Frontier Artificial Intelligence Act as the ASSURE Act and limits the transparency-report duty to large frontier developers.",
+        "Operative wording caveat: the web version of the introduced text carries no insertion or deletion markup, so the reading rests on the Legislative Counsel's Digest; the styled PDF is the confirming document (EV-0029)."
+      ],
+      "sponsors": [
+        {
+          "name": "Rebecca Bauer-Kahan",
+          "personId": "rebecca-bauer-kahan",
+          "role": "author",
+          "evidence": ["EV-0020"]
+        },
+        {
+          "name": "Steve Padilla",
+          "role": "coauthor",
+          "evidence": ["EV-0020"]
+        },
+        {
+          "name": "Robert Rivas",
+          "role": "coauthor",
+          "evidence": ["EV-0020"]
+        },
+        {
+          "name": "Encode AI, Secure AI Project and the California Attorney General (sponsors)",
+          "role": "sponsor",
+          "evidence": ["EV-0009"]
+        }
+      ],
+      "lastVerified": "2026-12-09",
+      "evidence": ["EV-0004", "EV-0009", "EV-0010", "EV-0017", "EV-0019", "EV-0020", "EV-0029"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the author's announcement and the recorded refusal of the official database.",
+          "verificationStatus": "verified_secondary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Statutory text and status retrieved from the official record; provisions restated from the introduced text.",
+          "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 3,
+          "date": "2026-12-09",
+          "summary": "Digest provisions added (30-day notice, evaluator assignment, 90-day reporting, safety investment ratio, risk containment protocol) and the formatting limitation recorded.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "sb-27-keeping-human-control",
+      "billNumber": "SB 27",
+      "title": "Very large frontier developers: research and development reports",
+      "jurisdiction": "California",
+      "chamber": "upper",
+      "session": "2027-2028",
+      "status": "introduced",
+      "statusDate": "2026-12-07",
+      "introducedDate": "2026-12-07",
+      "keyProvisions": [
+        "Official topic line is 'Very large frontier developers: research and development reports.' The sponsors' name, 'Keeping Human Control of AI Act', is not the bill's statutory topic.",
+        "Very large frontier developer is defined by more than $1,000,000,000 in affiliate-wide expenditures for research, development, evaluation, security or other activities contributing to frontier model research or development in the preceding 12 months, including compensation.",
+        "Restates the frontier model compute threshold, replacing 10^26 with 10^25.",
+        "Amends Section 22757.11 and adds Sections 22757.20 to 22757.24 of the Business and Professions Code, relating to the Transparency in Frontier Artificial Intelligence Act.",
+        "Urgency statute: two-thirds vote required, takes effect immediately.",
+        "Procedural posture as filed: introduced, read first time and referred to the Committee on Rules on 12/07/26; 'Active Bill - Pending Referral'; 31st day in print 01/07/27. Not law. No waiting-period provision was found in the introduced text.",
+        "Requires a monthly frontier visibility report published on or before 5 May 2027, covering the assessed capabilities of the most capable frontier model, an employee survey on productivity effects, total computing power used and its allocation by activity category, and the measurement methodology.",
+        "From 1 October 2028 the report must be verified by an independent verification organisation; redactions are permitted for trade secrets, cybersecurity, public safety or national security, provided the character and justification are described, an unredacted copy goes to the Office of Emergency Services and is retained five years; information submitted to the office is confidential.",
+        "From 1 April 2027 a very large frontier developer may not use more than an unspecified percentage of the total computing power it uses for certain research and development activities; the office must review that limit from 1 July 2027 and every three months thereafter, and may adopt regulations modifying or replacing it.",
+        "Noncompliance is punishable by a civil penalty enforced by the Attorney General.",
+        "Operative wording caveat: the compute-limit percentage is left blank in the introduced text as reproduced, and the web version carries no insertion or deletion markup (EV-0029)."
+      ],
+      "sponsors": [
+        {
+          "name": "Josh Becker",
+          "personId": "josh-becker",
+          "role": "author",
+          "evidence": ["EV-0022"]
+        },
+        {
+          "name": "Rob Bonta, Attorney General (sponsor)",
+          "role": "sponsor",
+          "evidence": ["EV-0011"]
+        }
+      ],
+      "lastVerified": "2026-12-09",
+      "evidence": ["EV-0004", "EV-0011", "EV-0018", "EV-0021", "EV-0022", "EV-0029"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the Attorney General's announcement; statutory text not obtained.",
+          "verificationStatus": "verified_secondary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-09",
+          "summary": "Statutory text and status retrieved from the official record; recorded that the statutory topic differs from the sponsors' name.",
+          "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 3,
+          "date": "2026-12-09",
+          "summary": "Digest provisions added (monthly visibility report, compute-use limit with blank percentage, independent verification, civil penalty).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
 }

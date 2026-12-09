@@ -8,6 +8,18 @@ epistemicNote: 'A description of our own internal process. It makes no claims ab
 sources: []
 socialImage: /social/og-evidence-before-argument.png
 draft: false
+publicationStatus: ready_for_owner_review
+knownLimitations:
+  ["Describes the publication's own method and makes no claim about any third party."]
+adverseClaims: []
+remainingCorrections: []
+rightOfReply:
+  {
+    'required': false,
+    'recipients': [],
+    'status': 'not_required',
+    'note': 'Method statement; no external subject, so right of reply does not apply.',
+  }
 ---
 
 Most publications have a methodology. Fewer have one that a computer can enforce. This piece describes ours in plain language; the [methodology page](/methodology/) lists the machine-readable rules.

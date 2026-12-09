@@ -1,4 +1,43 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "anthropic-usage-policy-2026-12-08",
+      "organizationId": "anthropic",
+      "title": "Anthropic Usage Policy — 8 December 2026 revision",
+      "policyType": "usage_policy",
+      "announcedDate": "2026-12-08",
+      "effectiveDate": "2026-12-08",
+      "url": "https://www.anthropic.com/legal/aup",
+      "changeSummary": "Anthropic states that its Usage Policy now prohibits using Claude to develop novel or improved methods to break widely used cryptography or to solve the mathematical problems its security relies on. The same announcement describes expanded real-time cyber safeguards, a new 'cryptanalysis' reporting category, application to all customers including Cyber Verification Program participants, and states that the changes are not intended to restrict adding encryption to an application, developing non-cryptographic quantum algorithms, or fixing bugs in cryptography code.",
+      "evidence": ["EV-0005", "EV-0008"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the changelog and the policy's effective-date metadata.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "openai-usage-policies-2026-11-20",
+      "organizationId": "openai",
+      "title": "OpenAI Usage Policies — effective 20 November 2026",
+      "policyType": "usage_policy",
+      "announcedDate": "2026-10-21",
+      "effectiveDate": "2026-11-20",
+      "url": "https://openai.com/policies/usage-policies/",
+      "changeSummary": "OpenAI's changelog entry dated 21 October 2026 describes clarifying restrictions on using OpenAI models and outputs to train other models, clarifying protections for children and teens, requirements for high-stakes uses, approval requirements for national security and law enforcement uses and for model-access intermediaries, with the changes effective 20 November 2026. The retrieved policy text includes a general prohibition on malicious or abusive cyber activity and an appeal route for enforcement decisions; no cryptanalysis- or mathematics-specific research prohibition appears in the retrieved sections.",
+      "evidence": ["EV-0016"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the policy page and its changelog; partial retrieval noted.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
 }

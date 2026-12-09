@@ -1,0 +1,48 @@
+---
+import type { FundingContribution } from '../schemas/funding.ts';
+
+/**
+ * Page-level funding disclosure.
+ *
+ * Renders nothing when there is no active relationship, so pages do not carry
+ * empty disclosure furniture. When there is one, it states the relationship, the
+ * amount or why it is undisclosed, and whether an enhanced conflict review exists.
+ */
+interface Props {
+  records: FundingContribution[];
+  /** What this page is about, used for the heading. */
+  context?: string;
+}
+
+const { records, context = 'this page' } = Astro.props;
+
+const money = (amount: number | null, currency: string): string =>
+  amount === null
+    ? 'amount not disclosed'
+    : new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency,
+        maximumFractionDigits: 0,
+      }).format(amount);
+---
+
+{
+  records.length > 0 && (
+    <aside class="epistemic-note" aria-label="Funding disclosure">
+      <span class="epistemic-note__label">Funding disclosure</span>
+      {records.map((record) => (
+        <p>
+          {record.contributorName} is a financial supporter of this publication (
+          {record.sourceKind.replaceAll('_', ' ')}, {money(record.amount, record.currency)},
+          since {record.periodStart}).
+          {record.conflictReview
+            ? ' An enhanced conflict review is recorded for this relationship, with documented safeguards.'
+            : ' No conflict review is recorded for this relationship.'}{' '}
+          The relationship does not affect the findings on {context}; the evidence stands on its
+          own.
+          <a href="/funding/">Full funding registry</a>.
+        </p>
+      ))}
+    </aside>
+  )
+}

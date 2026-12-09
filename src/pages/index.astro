@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { isPublishable } from '../lib/publication.ts';
 
 import EmptyState from '../components/EmptyState.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -7,35 +8,45 @@ import { FOUNDING_CONVICTION, NAV, SITE_DESCRIPTION, SITE_NAME } from '../config
 import { corpusStats, getCorpus } from '../lib/corpus.ts';
 
 const stats = corpusStats(getCorpus());
-const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
-  a.data.pubDate < b.data.pubDate ? 1 : -1,
+const corpus = getCorpus();
+const articles = (await getCollection('articles', ({ data }) => isPublishable(data))).sort(
+  (a, b) => (a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0),
 );
 const latest = articles.slice(0, 3);
-
-const openItems = stats.dossierItems - stats.dossierDocumented;
+const latestEvidence = [...corpus.evidence]
+  .sort((a, b) =>
+    a.retrievalDate < b.retrievalDate ? 1 : a.retrievalDate > b.retrievalDate ? -1 : 0,
+  )
+  .slice(0, 6);
 
 const recordState = [
-  {
-    label: 'Lines of inquiry opened',
-    value: String(stats.dossierItems),
-    note: 'founding dossier',
-  },
-  {
-    label: 'Inquiries documented',
-    value: String(stats.dossierDocumented),
-    note: 'evidence collected and assessed',
-  },
   {
     label: 'Evidence records',
     value: String(stats.evidence),
     note: 'dated, citable documents',
   },
   {
-    label: 'Relationships recorded',
+    label: 'Organizations',
+    value: String(stats.organizations),
+    note: 'with their own evidence',
+  },
+  { label: 'People and public roles', value: String(stats.people), note: 'role plus citation' },
+  {
+    label: 'Legislation tracked',
+    value: String(stats.legislation),
+    note: 'proposed, not enacted',
+  },
+  {
+    label: 'Documented relationships',
     value: String(stats.relationships),
     note: 'typed and dated',
   },
   { label: 'Registered sources', value: String(stats.sources), note: 'with stated limits' },
+  {
+    label: 'Dossier items documented',
+    value: String(stats.dossierDocumented),
+    note: 'of ' + stats.dossierItems + ' opened',
+  },
 ];
 ---
 
@@ -50,11 +61,89 @@ const recordState = [
     </p>
     <p class="hero__meta">
       <span>{FOUNDING_CONVICTION}</span>
-      <span>Phase 0 · foundation build</span>
+      <span>{stats.evidence} evidence records · reviewed 2026-12-09</span>
     </p>
   </section>
 
   <div class="wrap">
+    <section class="band" aria-labelledby="findings">
+      <h2 id="findings">What the record now shows</h2>
+      <p class="page-head__lede">
+        Findings from the founding dossier, each resting on a primary document we retrieved and
+        read. Every one links to its evidence.
+      </p>
+      <ul class="records">
+        <li>
+          <div class="record__head">
+            <h3 class="record__title">
+              <a href="/dossier/frontier-pacing-proposal/"
+                >A frontier lab has published, and says it used, internal pacing</a
+              >
+            </h3>
+            <span class="chip chip--verified">Verified</span>
+          </div>
+          <p class="record__body">
+            Anthropic's chief executive published principles he proposes for AI legislation, and
+            states that the company blocked pretraining of its next generation of models "until
+            we could meet desired safety and security goals".
+          </p>
+          <p class="record__meta"><code>EV-0001</code><span>30 Nov 2026</span></p>
+        </li>
+        <li>
+          <div class="record__head">
+            <h3 class="record__title">
+              <a href="/dossier/cryptography-usage-policy-changes/"
+                >A commercial usage policy now reaches mathematical research</a
+              >
+            </h3>
+            <span class="chip chip--verified">Verified</span>
+          </div>
+          <p class="record__body">
+            Effective 8 December 2026, Anthropic's Usage Policy bars using Claude to develop
+            "novel or improved methods to break widely used cryptography, or to solve the
+            mathematical problems its security relies on". It is a contract term, not a statute.
+          </p>
+          <p class="record__meta">
+            <code>EV-0005</code><code>EV-0008</code><span>8 Dec 2026</span>
+          </p>
+        </li>
+        <li>
+          <div class="record__head">
+            <h3 class="record__title">
+              <a href="/dossier/california-ab1-sb27/"
+                >California proposes state power over training and release</a
+              >
+            </h3>
+            <span class="chip chip--attributed">Sponsors' description</span>
+          </div>
+          <p class="record__body">
+            AB 1 (ASSURE Act) would require 30 days' advance notice before training a likely
+            frontier model, state-assigned embedded evaluators with access to staff and
+            computing resources, an annual safety investment ratio and emergency suspension
+            powers. Read from the introduced text and its Legislative Counsel's Digest.
+          </p>
+          <p class="record__meta">
+            <code>EV-0019</code><code>EV-0020</code><span>7 Dec 2026</span>
+          </p>
+        </li>
+        <li>
+          <div class="record__head">
+            <h3 class="record__title">
+              <a href="/follow-the-money/"
+                >The capital is disclosed; the influence spending is not</a
+              >
+            </h3>
+            <span class="chip chip--verified">Verified</span>
+          </div>
+          <p class="record__body">
+            Anthropic's November 2026 offering raised about $93.5bn gross, plus a $26.0bn
+            private placement. Lobbying figures are reported separately pending reconciliation
+            against the underlying filings, so the full analysis is held back from publication.
+          </p>
+          <p class="record__meta"><code>EV-0014</code><span>20 Nov 2026</span></p>
+        </li>
+      </ul>
+    </section>
     <section class="band" aria-labelledby="state-of-record">
       <h2 id="state-of-record">The state of the record</h2>
       <p class="page-head__lede">
@@ -90,13 +179,46 @@ const recordState = [
         </table>
       </div>
       <p>
-        {openItems} of {stats.dossierItems} lines of inquiry are still open. Every one names what
-        would settle it, and what evidence would prove us wrong.
+        {stats.dossierDocumented} of {stats.dossierItems} lines of inquiry are documented. The rest
+        are open, and each one names what would settle it and what evidence would prove us wrong.
       </p>
       <p>
         <a href="/dossier/">Read the founding dossier</a> ·
+        <a href="/data/corpus.json">Download the corpus</a> ·
         <a href="/methodology/">How we work</a>
       </p>
+    </section>
+
+    <section class="band" aria-labelledby="latest-evidence">
+      <h2 id="latest-evidence">Latest evidence</h2>
+      <p class="page-head__lede">
+        Every record is dated, attributed and classified by artefact type. Social media posts
+        are recorded as attributed statements, never as verified fact.
+      </p>
+      <ul class="records">
+        {
+          latestEvidence.map((record) => (
+            <li>
+              <div class="record__head">
+                <h3 class="record__title">
+                  <a href={record.sourceUrl} rel="noopener noreferrer external">
+                    {record.title}
+                  </a>
+                </h3>
+                <span class="chip chip--plain">{record.kind.replaceAll('_', ' ')}</span>
+              </div>
+              <p class="record__meta">
+                <code>{record.id}</code>
+                <span>{record.publisher}</span>
+                {record.publicationDate && <span>{record.publicationDate}</span>}
+                <span>{record.verificationStatus.replaceAll('_', ' ')}</span>
+              </p>
+              <p class="record__body">{record.summary.slice(0, 240)}…</p>
+            </li>
+          ))
+        }
+      </ul>
+      <p><a href="/evidence-library/">All {stats.evidence} evidence records</a></p>
     </section>
 
     <section class="band" aria-labelledby="what-we-do">

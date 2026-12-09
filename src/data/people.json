@@ -1,4 +1,147 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "summary": "Chief executive of Anthropic and a member of its board of directors. He published 'We Must Pace the Frontier, Part 2' in November 2026 setting out principles he proposes for AI legislation and describing voluntary internal pacing actions, and commented publicly on the California AI bills in December 2026.",
+      "roles": [
+        {
+          "title": "Chief Executive Officer and director",
+          "organizationId": "anthropic",
+          "evidence": ["EV-0001", "EV-0015"]
+        }
+      ],
+      "publicProfiles": ["https://darioamodei.com", "https://x.com/DarioAmodei"],
+      "evidence": ["EV-0001", "EV-0004", "EV-0015"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from company page and authored publications."
+        }
+      ]
+    },
+    {
+      "id": "sam-mccandlish",
+      "name": "Sam McCandlish",
+      "summary": "Described on his public account as Anthropic's Responsible Scaling Officer and co-founder. He published a public statement in December 2026 on training compute, the 1e26 threshold and Anthropic's proposal to cover large developers' models from 1e25.",
+      "roles": [
+        {
+          "title": "Responsible Scaling Officer and co-founder",
+          "organizationId": "anthropic",
+          "evidence": ["EV-0003"]
+        }
+      ],
+      "publicProfiles": ["https://x.com/Sam_McCandlish"],
+      "evidence": ["EV-0003"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Role recorded from a public profile label; awaits primary verification."
+        }
+      ]
+    },
+    {
+      "id": "jakub-pachocki",
+      "name": "Jakub Pachocki",
+      "summary": "Chief Scientist at OpenAI. He published 'Perplexity and Intelligence' on 22 November 2026, proposing perplexity as a shared capability metric for pacing and publishing OpenAI's internal pretraining loss trend.",
+      "roles": [
+        {
+          "title": "Chief Scientist",
+          "organizationId": "openai",
+          "evidence": ["EV-0012"]
+        }
+      ],
+      "evidence": ["EV-0012"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the byline on OpenAI's own publication."
+        }
+      ]
+    },
+    {
+      "id": "jared-kaplan",
+      "name": "Jared Kaplan",
+      "summary": "Anthropic co-founder and chief science officer. He published 'Measuring model capabilities for pacing the frontier' on 4 December 2026, publishing Anthropic's pretraining loss curve and arguing for combining several capability measures, including embedded evaluators.",
+      "roles": [
+        {
+          "title": "Co-founder and Chief Science Officer",
+          "organizationId": "anthropic",
+          "evidence": ["EV-0002"]
+        }
+      ],
+      "evidence": ["EV-0002"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the byline on Anthropic's own publication."
+        }
+      ]
+    },
+    {
+      "id": "rebecca-bauer-kahan",
+      "name": "Rebecca Bauer-Kahan",
+      "summary": "Assemblymember representing California's 16th Assembly District and chair of the Assembly Privacy and Consumer Protection Committee. She introduced AB 1, the ASSURE Act, on 7 December 2026 with coauthors Assembly Speaker Rivas and Senator Padilla.",
+      "roles": [
+        {
+          "title": "Assemblymember, District 16; Chair, Privacy and Consumer Protection Committee",
+          "organizationId": "california-legislature",
+          "evidence": ["EV-0009"]
+        }
+      ],
+      "evidence": ["EV-0009"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the official bill announcement."
+        }
+      ]
+    },
+    {
+      "id": "josh-becker",
+      "name": "Josh Becker",
+      "summary": "California State Senator (D-Menlo Park) who authored SB 27, the Keeping Human Control of AI Act, announced on 7 December 2026 with the Attorney General as sponsor. He described the bill as establishing transparency, accountability and a mechanism to pace AI development.",
+      "roles": [
+        {
+          "title": "State Senator",
+          "organizationId": "california-legislature",
+          "evidence": ["EV-0011"]
+        }
+      ],
+      "evidence": ["EV-0011"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the Attorney General's announcement."
+        }
+      ]
+    },
+    {
+      "id": "ben-bernanke",
+      "name": "Ben Bernanke",
+      "summary": "Listed by Anthropic as a trustee of its Long-Term Benefit Trust, the body that together with stockholders elects Anthropic's board of directors. No term dates or appointment mechanics are published on the page retrieved.",
+      "roles": [
+        {
+          "title": "Trustee, Long-Term Benefit Trust",
+          "organizationId": "long-term-benefit-trust",
+          "evidence": ["EV-0015"]
+        }
+      ],
+      "evidence": ["EV-0015"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from Anthropic's governance listing."
+        }
+      ]
+    }
+  ]
 }

@@ -77,6 +77,10 @@ export const relationDescriptions = {
   regulatory_comment:
     'A party submitted a comment or position to a named docket, per the docket record.',
   shared_investor: 'The same named investor holds documented equity in both organizations.',
+  governance_role:
+    'A body holds a documented governance power over an organization, such as electing its board.',
+  independent_evaluation:
+    'One organization is documented as assessing another organization’s models, research or claims from outside it.',
 } as const;
 
 export type RelationTypeName = keyof typeof relationDescriptions;

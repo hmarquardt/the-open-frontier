@@ -1,4 +1,26 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "anthropic-cryptanalysis-prohibition",
+      "organizationId": "anthropic",
+      "scope": "terms_prohibition",
+      "description": "Anthropic's Usage Policy, as described in its own 8 December 2026 announcement, prohibits using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. Anthropic states that the restriction covers research aimed at finding new ways to break widely used cryptography, including attacks on standard algorithms, their post-quantum replacements, and the design of secure communication protocols, and that it applies to all customers including Cyber Verification Program participants. Anthropic also states the changes are not intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code, while acknowledging that the safeguards may block some non-violative work.",
+      "appliesTo": [
+        "All Anthropic customers and users, including Cyber Verification Program participants",
+        "Users of Claude Opus 5.5, Fable 5.2 and Mythos 5.2 where the expanded safeguards are live"
+      ],
+      "effectiveDate": "2026-12-08",
+      "jurisdiction": "Contractual terms applying to Anthropic's commercial services worldwide",
+      "evidence": ["EV-0005", "EV-0006", "EV-0008"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from Anthropic's policy announcement and joint statement.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
 }

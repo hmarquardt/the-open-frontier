@@ -1,13 +1,14 @@
 ---
 import { getCollection } from 'astro:content';
+import { isPublishable } from '../../lib/publication.ts';
 
 import EmptyState from '../../components/EmptyState.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCorpus, resolveEvidence } from '../../lib/corpus.ts';
 
 const corpus = getCorpus();
-const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort((a, b) =>
-  a.data.pubDate < b.data.pubDate ? 1 : -1,
+const articles = (await getCollection('articles', ({ data }) => isPublishable(data))).sort(
+  (a, b) => (a.data.pubDate < b.data.pubDate ? 1 : a.data.pubDate > b.data.pubDate ? -1 : 0),
 );
 
 // Citations are resolved here so a broken evidence reference fails the build

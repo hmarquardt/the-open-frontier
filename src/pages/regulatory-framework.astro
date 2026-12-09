@@ -1,0 +1,132 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+import { DIMENSIONS } from '../lib/regulatory-framework.ts';
+
+const corpus = getCorpus();
+const bills = corpus.legislation;
+const evidenceOf = (ids: string[]) =>
+  corpus.evidence.filter((record) => ids.includes(record.id));
+---
+
+<BaseLayout
+  title="Regulatory Analysis Framework"
+  description="A descriptive, source-linked framework for assessing frontier AI legislation: twelve dimensions applied to California AB 1 and SB 27, separating what the text requires from what anyone has shown."
+  path="/regulatory-framework/"
+>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Regulatory Analysis Framework</h1>
+      <p class="page-head__lede">
+        A method for reading a frontier-AI bill without scoring it. Each dimension separates
+        four things usually mixed together: what the text requires, what has been demonstrated,
+        what it is estimated to cost, and what we merely suspect.
+      </p>
+      <p class="page-head__count">
+        {DIMENSIONS.length} dimensions · applied to {bills.length} bills · no composite scores, no
+        rankings
+      </p>
+    </header>
+
+    <div class="empty" style="margin-bottom: var(--space-l)">
+      <p class="empty__label">Why there is no score</p>
+      <h2>Capture is a finding, not a metric</h2>
+      <p>
+        A framework that turns regulatory quality into a number ends up arguing about the
+        number. We publish dimensions with citations and no aggregate, so a reader can follow
+        the provisions that would concentrate power and reach their own conclusion.
+      </p>
+      <p>
+        Nothing here is an observed effect. Neither bill is law, no firm has been regulated
+        under either, and no cost estimate in our corpus is independent. Where we hold a view,
+        it is labelled as a hypothesis.
+      </p>
+    </div>
+
+    <section aria-labelledby="bills">
+      <h2 id="bills">The measures under analysis</h2>
+      {
+        bills.map((bill) => (
+          <div class="panel" style="margin-bottom: var(--space-m)">
+            <h3 style="margin-top: 0">
+              {bill.billNumber} — {bill.title}
+            </h3>
+            <p class="record__meta">
+              <span>{bill.jurisdiction}</span>
+              <span>Session {bill.session}</span>
+              <span>{bill.status}</span>
+              <span>Status date {bill.statusDate}</span>
+              <span>Verified {bill.lastVerified}</span>
+            </p>
+            <p class="record__body">
+              Not law. Posture as filed: active bill pending referral, actionable from 7 January
+              2027.
+            </p>
+          </div>
+        ))
+      }
+    </section>
+
+    <section aria-labelledby="dimensions">
+      <h2 id="dimensions">The twelve dimensions</h2>
+      {
+        DIMENSIONS.map((dimension) => (
+          <article class="band" aria-labelledby={dimension.id}>
+            <h3 id={dimension.id}>{dimension.name}</h3>
+            <p class="record__body">
+              <em>{dimension.question}</em>
+            </p>
+            <dl class="meta-list">
+              <dt>AB 1 — text</dt>
+              <dd>
+                {dimension.ab1.text}{' '}
+                {evidenceOf(dimension.ab1.evidence).map((record) => (
+                  <a href={record.sourceUrl} rel="noopener noreferrer external">
+                    <code>{record.id}</code>
+                  </a>
+                ))}
+              </dd>
+              <dt>SB 27 — text</dt>
+              <dd>
+                {dimension.sb27.text}{' '}
+                {evidenceOf(dimension.sb27.evidence).map((record) => (
+                  <a href={record.sourceUrl} rel="noopener noreferrer external">
+                    <code>{record.id}</code>
+                  </a>
+                ))}
+              </dd>
+              <dt>Demonstrated</dt>
+              <dd>{dimension.demonstrated}</dd>
+              <dt>Estimated cost</dt>
+              <dd>{dimension.estimated}</dd>
+              <dt>Hypothesis</dt>
+              <dd>
+                <span class="chip chip--hypothesis">Not established</span>{' '}
+                {dimension.hypothesis}
+              </dd>
+            </dl>
+          </article>
+        ))
+      }
+    </section>
+
+    <section class="band band--paper" aria-labelledby="resolve">
+      <h2 id="resolve">What would resolve the open questions</h2>
+      <ol class="prose">
+        <li>The formatted bill PDFs, to fix which threshold in AB 1 is operative.</li>
+        <li>
+          Committee analyses, which usually state a bill's fiscal effect in plain language.
+        </li>
+        <li>Whether the required reports are published, or filed only with the state.</li>
+        <li>Whether any bill text contains a cooling-off period for evaluators.</li>
+        <li>Whether a waiting period appears in a later version or a different measure.</li>
+        <li>An independent compliance-cost estimate, if any economist has published one.</li>
+      </ol>
+      <p>
+        <a href="/dossier/california-ab1-sb27/">Underlying dossier item</a> ·
+        <a href="/evidence-library/">Evidence library</a> ·
+        <a href="/methodology/">Methodology</a>
+      </p>
+    </section>
+  </div>
+</BaseLayout>

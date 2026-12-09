@@ -1,4 +1,195 @@
 {
   "schema_version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "amodei-anthropic-ceo",
+      "subjectKind": "person",
+      "subjectId": "dario-amodei",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "executive_role",
+      "description": "Listed by Anthropic on its own company page as a director, and identified as the company's chief executive in his own published essay. No appointment date is published on the page retrieved, so the link is recorded as documented at the retrieval date.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-12-09",
+      "evidence": ["EV-0001", "EV-0015"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the governance listing and authored essay.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "kaplan-anthropic-cso",
+      "subjectKind": "person",
+      "subjectId": "jared-kaplan",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "executive_role",
+      "description": "The byline on Anthropic's own research publication identifies Jared Kaplan as co-founder and chief science officer, in a piece dated 4 December 2026.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-12-04",
+      "evidence": ["EV-0002"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the byline of a company publication.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "pachocki-openai-chief-scientist",
+      "subjectKind": "person",
+      "subjectId": "jakub-pachocki",
+      "objectKind": "organization",
+      "objectId": "openai",
+      "relationType": "executive_role",
+      "description": "The byline on OpenAI's own publication identifies Jakub Pachocki as chief scientist at OpenAI, in a piece dated 22 November 2026.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-11-22",
+      "evidence": ["EV-0012"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the byline of a company publication.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "mccandlish-anthropic-rso",
+      "subjectKind": "person",
+      "subjectId": "sam-mccandlish",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "executive_role",
+      "description": "The role of Responsible Scaling Officer and co-founder is asserted by the profile label on the public account that published the statements recorded here. It is not corroborated by a company publication in this phase, so the link is recorded as attributed rather than documented.",
+      "assertion": "attributed",
+      "assertedBy": "Public profile label on the posting account (Sam McCandlish, X)",
+      "corroboration": "single_secondary_source",
+      "applicableFrom": "2026-12-04",
+      "evidence": ["EV-0003"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created and marked attributed pending primary confirmation.",
+          "verificationStatus": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "google-anthropic-equity",
+      "subjectKind": "organization",
+      "subjectId": "google",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "equity_investment",
+      "description": "Google LLC is named by Anthropic as a purchaser of Class N common stock in the concurrent private placement that closed with its initial public offering on 20 November 2026, at the public offering price of $83.00 per share.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-11-20",
+      "evidence": ["EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the issuer's offering announcement.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-anthropic-equity",
+      "subjectKind": "organization",
+      "subjectId": "microsoft",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "equity_investment",
+      "description": "Microsoft Corporation is named by Anthropic as a purchaser of Class N common stock in the concurrent private placement that closed with its initial public offering on 20 November 2026, at the public offering price of $83.00 per share.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-11-20",
+      "evidence": ["EV-0014"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the issuer's offering announcement.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "ltbt-anthropic-governance",
+      "subjectKind": "organization",
+      "subjectId": "long-term-benefit-trust",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "governance_role",
+      "description": "Anthropic states on its own company page that its board of directors is elected by stockholders and by the Long-Term Benefit Trust, and lists the trust's trustees beside the board. The trust's charter, appointment powers and removal mechanics are not described on that page and were not retrieved.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-12-09",
+      "evidence": ["EV-0015"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created from the company's governance statement.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "metr-anthropic-evaluation",
+      "subjectKind": "organization",
+      "subjectId": "metr",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "independent_evaluation",
+      "description": "METR's research note refers to a recent METR assessment of AI research and development acceleration at Anthropic. That assessment was not retrieved in this phase, so the link is recorded as attributed to METR's own note rather than as a documented evaluation backed by a published report.",
+      "assertion": "attributed",
+      "assertedBy": "METR research note dated 24 November 2026",
+      "corroboration": "primary_document",
+      "applicableFrom": "2026-11-24",
+      "evidence": ["EV-0013"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Initial record created; the underlying assessment was not retrieved.",
+          "verificationStatus": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "metr-anthropic-evaluation-access",
+      "subjectKind": "organization",
+      "subjectId": "metr",
+      "objectKind": "organization",
+      "objectId": "anthropic",
+      "relationType": "independent_evaluation",
+      "description": "METR describes having partnered with Anthropic, OpenAI, Google DeepMind, Meta and Amazon to pilot frontier risk assessments, and says it uses free tokens and access from those companies for evaluations and engineering while stating it has not accepted funding from AI companies. Recorded as evaluation access, not as funding.",
+      "assertion": "documented",
+      "corroboration": "primary_document",
+      "evidence": ["EV-0026"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-09",
+          "summary": "Recorded from METR own account as evaluation access, explicitly not as a funding relationship."
+        }
+      ],
+      "applicableFrom": "2023-01-01"
+    }
+  ]
 }

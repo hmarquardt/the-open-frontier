@@ -31,6 +31,8 @@ export const idIndex = (corpus: Corpus, kind: RecordKind): Set<string> => {
       return ids(corpus.researchRestrictions);
     case 'regulatory_event':
       return ids(corpus.regulatoryEvents);
+    case 'funding_contribution':
+      return ids(corpus.funding);
     case 'dossier_item':
       return ids(corpus.dossierItems);
     case 'article':
@@ -84,6 +86,9 @@ const collectEvidenceRefs = (corpus: Corpus): EvidenceRefCheck[] => {
   }
   for (const record of corpus.regulatoryEvents) {
     add('regulatoryEvents', record.id, record.evidence);
+  }
+  for (const record of corpus.funding) {
+    add('funding', record.id, record.evidence);
   }
   for (const record of corpus.dossierItems) {
     add('dossierItems', record.id, record.evidence);
@@ -162,6 +167,16 @@ const collectEntityRefs = (corpus: Corpus): EntityRefCheck[] => {
       });
     }
   }
+  for (const record of corpus.funding) {
+    if (record.contributorId) {
+      entities.push({
+        scope: 'funding',
+        where: record.id,
+        kind: 'organization',
+        id: record.contributorId,
+      });
+    }
+  }
   for (const record of corpus.regulatoryEvents) {
     for (const related of record.relatedLegislation) {
       entities.push({
@@ -218,6 +233,7 @@ export const checkReferentialIntegrity = (corpus: Corpus): ValidationIssue[] => 
     ['relationships', corpus.relationships],
     ['researchRestrictions', corpus.researchRestrictions],
     ['regulatoryEvents', corpus.regulatoryEvents],
+    ['funding', corpus.funding],
     ['evidence', corpus.evidence],
     ['dossierItems', corpus.dossierItems],
     ['sources', corpus.sources],
