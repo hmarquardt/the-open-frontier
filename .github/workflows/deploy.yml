@@ -98,6 +98,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.135.0'
           command: deploy --config wrangler.ci.json
 
       - name: Smoke test production
@@ -106,12 +107,22 @@ jobs:
         run: |
           set -euo pipefail
           test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/")" = "200" || { echo "::error::Homepage not 200"; exit 1; }
-          curl -fsS "$SITE/version.json" | jq -e --arg sha "$DEPLOYED_SHA" '.commit == $sha' >/dev/null || { echo "::error::Deployed commit does not match $DEPLOYED_SHA"; exit 1; }
+          # The active version can reach each edge after Wrangler reports success.
+          for attempt in {1..10}; do
+            if curl -fsS --max-time 10 "$SITE/version.json" |
+                 jq -e --arg sha "$DEPLOYED_SHA" '.commit == $sha' >/dev/null &&
+               [[ "$(curl -sS --max-time 10 -o /dev/null -w '%{http_code}' "https://www.theopenfrontier.org/")" == "301" ]]; then
+              break
+            fi
+            if [[ "$attempt" == "10" ]]; then
+              echo "::error::The expected revision or www redirect did not reach the production edge"
+              exit 1
+            fi
+            sleep 5
+          done
           test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/robots.txt")" = "200" || { echo "::error::robots.txt missing"; exit 1; }
           # Publication gating: a held article must 404 in production.
           test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/ledger/who-evaluates-the-evaluators/")" = "404" || { echo "::error::Held article reachable - gating failed"; exit 1; }
-          # www must permanently redirect to the apex.
-          test "$(curl -s -o /dev/null -w '%{http_code}' https://www.theopenfrontier.org/)" = "301" || { echo "::error::www not redirecting"; exit 1; }
           curl -s "$SITE/" | grep -qi 'noindex' && { echo "::error::Production emits noindex"; exit 1; } || true
           echo "Smoke tests passed: apex 200, manifest matches, held article 404, www 301, indexable."
 
