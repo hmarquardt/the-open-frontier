@@ -107,47 +107,53 @@ const readFrontmatter = (source) => {
   return out;
 };
 
-const cards = [
-  {
-    file: 'og-default.png',
-    title: 'Intelligence belongs to everyone.',
-    eyebrow: 'Independent publication & research observatory',
-    footnote: 'Phase 0 — foundation build.',
-  },
-];
-
-for (const name of readdirSync(ARTICLE_DIR)
-  .filter((file) => file.endsWith('.md'))
-  .sort()) {
-  const front = readFrontmatter(readFileSync(join(ARTICLE_DIR, name), 'utf8'));
-  if (!front.title) continue;
-  cards.push({
-    file: `og-${name.replace(/\.md$/, '')}.png`,
-    title: front.title,
-    eyebrow: front.section ? front.section : 'The Open Frontier',
-    footnote: front.pubDate ? `Published ${front.pubDate}` : 'theopenfrontier.org',
-  });
-}
-
-mkdirSync(OUT_DIR, { recursive: true });
-
-let written = 0;
-for (const card of cards) {
-  const svg = buildSvg(card);
-  const png = await sharp(Buffer.from(svg))
+export async function renderCard(card) {
+  return sharp(Buffer.from(buildSvg(card)))
     .png({ compressionLevel: 9, adaptiveFiltering: true })
     .toBuffer();
-  const meta = await sharp(png).metadata();
-  if (meta.width !== WIDTH || meta.height !== HEIGHT) {
-    throw new Error(
-      `${card.file}: expected ${WIDTH}x${HEIGHT}, got ${meta.width}x${meta.height}`,
-    );
-  }
-  writeFileSync(join(OUT_DIR, card.file), png);
-  written += 1;
-  console.log(
-    `wrote ${OUT_DIR}/${card.file} (${png.length} bytes, ${meta.width}x${meta.height})`,
-  );
 }
 
-console.log(`\n${written} social card(s) written. Commit them; the build only reads them.`);
+async function generateAll() {
+  const cards = [
+    {
+      file: 'og-default.png',
+      title: 'Intelligence belongs to everyone.',
+      eyebrow: 'Independent publication & research observatory',
+      footnote: 'Phase 0 — foundation build.',
+    },
+  ];
+
+  for (const name of readdirSync(ARTICLE_DIR)
+    .filter((file) => file.endsWith('.md'))
+    .sort()) {
+    const front = readFrontmatter(readFileSync(join(ARTICLE_DIR, name), 'utf8'));
+    if (!front.title) continue;
+    cards.push({
+      file: `og-${name.replace(/\.md$/, '')}.png`,
+      title: front.title,
+      eyebrow: front.section ? front.section : 'The Open Frontier',
+      footnote: front.pubDate ? `Published ${front.pubDate}` : 'theopenfrontier.org',
+    });
+  }
+
+  mkdirSync(OUT_DIR, { recursive: true });
+
+  let written = 0;
+  for (const card of cards) {
+    const png = await renderCard(card);
+    const meta = await sharp(png).metadata();
+    if (meta.width !== WIDTH || meta.height !== HEIGHT) {
+      throw new Error(
+        `${card.file}: expected ${WIDTH}x${HEIGHT}, got ${meta.width}x${meta.height}`,
+      );
+    }
+    writeFileSync(join(OUT_DIR, card.file), png);
+    written += 1;
+    console.log(
+      `wrote ${OUT_DIR}/${card.file} (${png.length} bytes, ${meta.width}x${meta.height})`,
+    );
+  }
+
+  console.log(`\n${written} social card(s) written. Commit them; the build only reads them.`);
+}
+if (import.meta.main) await generateAll();

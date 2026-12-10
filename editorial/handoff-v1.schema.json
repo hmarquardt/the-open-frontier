@@ -1,0 +1,489 @@
+{
+  "$ref": "#/definitions/EditorialHandoffV1",
+  "definitions": {
+    "EditorialHandoffV1": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "type": "number",
+          "const": 1
+        },
+        "storyId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 72,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9999
+        },
+        "revisionNote": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 500
+        },
+        "eventAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,3})?Z$"
+            }
+          ]
+        },
+        "discoveredAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,3})?Z$"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "legislation",
+            "regulation",
+            "finance",
+            "institutional",
+            "open-weight-research"
+          ]
+        },
+        "disposition": {
+          "type": "string",
+          "enum": ["news_dispatch", "research_investigation", "verification_queue"]
+        },
+        "headline": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 160
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 72,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 40,
+          "maxLength": 320
+        },
+        "epistemicNote": {
+          "type": "string",
+          "minLength": 40,
+          "maxLength": 600
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^C-\\d{3,5}$"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 600
+              },
+              "claimType": {
+                "type": "string",
+                "enum": [
+                  "verified_fact",
+                  "attributed_statement",
+                  "disputed_claim",
+                  "research_hypothesis",
+                  "editorial_interpretation",
+                  "unknown"
+                ]
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EV-\\d{4,6}$"
+                },
+                "default": []
+              },
+              "testNote": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 400
+              }
+            },
+            "required": ["id", "text", "claimType"],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 60
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^EV-\\d{4,6}$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 300
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "primary_document",
+                  "public_record",
+                  "regulatory_filing",
+                  "financial_disclosure",
+                  "corporate_statement",
+                  "legal_filing",
+                  "dataset",
+                  "interview_transcript",
+                  "news_report",
+                  "social_media_post",
+                  "other"
+                ]
+              },
+              "publisher": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 200
+              },
+              "sourceUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "publicationDate": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "retrievalDate": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 700
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 20,
+                "maxLength": 1200
+              },
+              "verificationStatus": {
+                "type": "string",
+                "enum": [
+                  "verified_primary",
+                  "verified_secondary",
+                  "attributed",
+                  "disputed",
+                  "unverified",
+                  "retracted"
+                ]
+              },
+              "verificationNote": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 600
+              },
+              "archiveUrl": {
+                "type": "string",
+                "format": "uri"
+              },
+              "language": {
+                "type": "string",
+                "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$",
+                "default": "en"
+              },
+              "accessRestricted": {
+                "type": "boolean",
+                "default": false
+              },
+              "relatedRecords": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "recordType": {
+                      "type": "string",
+                      "enum": [
+                        "organization",
+                        "person",
+                        "legislation",
+                        "corporate_policy",
+                        "financial_disclosure",
+                        "grant_or_investment",
+                        "relationship",
+                        "research_restriction",
+                        "regulatory_event",
+                        "funding_contribution",
+                        "article",
+                        "dossier_item"
+                      ]
+                    },
+                    "id": {
+                      "type": "string",
+                      "minLength": 2,
+                      "maxLength": 80
+                    }
+                  },
+                  "required": ["recordType", "id"],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "retractionNote": {
+                "type": "string",
+                "minLength": 8,
+                "maxLength": 600
+              },
+              "revisions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "revision": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "date": {
+                      "type": "string",
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    "summary": {
+                      "type": "string",
+                      "minLength": 8,
+                      "maxLength": 600
+                    },
+                    "verificationStatus": {
+                      "type": "string",
+                      "enum": [
+                        "verified_primary",
+                        "verified_secondary",
+                        "attributed",
+                        "disputed",
+                        "unverified",
+                        "retracted"
+                      ]
+                    }
+                  },
+                  "required": ["revision", "date", "summary"],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "kind",
+              "publisher",
+              "sourceUrl",
+              "retrievalDate",
+              "summary",
+              "verificationStatus",
+              "revisions"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 40
+        },
+        "anchorEvidence": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^EV-\\d{4,6}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recordUpdates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "recordType": {
+                "type": "string",
+                "enum": [
+                  "organization",
+                  "person",
+                  "legislation",
+                  "corporate_policy",
+                  "financial_disclosure",
+                  "grant_or_investment",
+                  "relationship",
+                  "research_restriction",
+                  "regulatory_event",
+                  "funding_contribution",
+                  "article",
+                  "dossier_item"
+                ]
+              },
+              "recordKey": {
+                "type": "string",
+                "minLength": 3,
+                "maxLength": 72,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              "proposedChange": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 600
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^EV-\\d{4,6}$"
+                },
+                "minItems": 1
+              }
+            },
+            "required": ["recordType", "recordKey", "proposedChange", "evidence"],
+            "additionalProperties": false
+          },
+          "maxItems": 40
+        },
+        "relatedStories": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 72,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+          },
+          "maxItems": 30
+        },
+        "knownLimitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "maxItems": 30
+        },
+        "unresolvedQuestions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "maxItems": 30
+        },
+        "adverseClaims": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "maxItems": 30
+        },
+        "rightOfReply": {
+          "type": "object",
+          "properties": {
+            "required": {
+              "type": "boolean"
+            },
+            "recipients": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 2,
+                "maxLength": 120
+              },
+              "maxItems": 20
+            },
+            "status": {
+              "type": "string",
+              "enum": ["not_required", "draft_prepared", "sent", "responded", "declined"]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 400
+            }
+          },
+          "required": ["required", "recipients", "status", "note"],
+          "additionalProperties": false
+        },
+        "socialCard": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 6,
+              "maxLength": 100
+            }
+          },
+          "required": ["title"],
+          "additionalProperties": false
+        },
+        "distributionCopy": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "channel": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60
+              },
+              "text": {
+                "type": "string",
+                "minLength": 10,
+                "maxLength": 1000
+              }
+            },
+            "required": ["channel", "text"],
+            "additionalProperties": false
+          },
+          "maxItems": 10
+        },
+        "publicDisclosureConfirmed": {
+          "type": "boolean",
+          "const": true
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "storyId",
+        "revision",
+        "revisionNote",
+        "eventAt",
+        "discoveredAt",
+        "category",
+        "disposition",
+        "headline",
+        "slug",
+        "summary",
+        "epistemicNote",
+        "body",
+        "evidence",
+        "anchorEvidence",
+        "recordUpdates",
+        "relatedStories",
+        "knownLimitations",
+        "unresolvedQuestions",
+        "adverseClaims",
+        "rightOfReply",
+        "socialCard",
+        "distributionCopy",
+        "publicDisclosureConfirmed"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

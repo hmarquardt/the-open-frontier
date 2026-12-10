@@ -1,0 +1,81 @@
+name: Editorial intake
+on:
+  issues:
+    types: [opened]
+  push:
+    branches: ['intake/**']
+    paths: ['intake/handoff.json']
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: Repository-owner issue number containing the handoff
+        type: string
+        required: true
+
+permissions: {}
+concurrency:
+  group: editorial-intake
+  queue: max
+
+jobs:
+  validate:
+    if: >-
+      github.repository == 'hmarquardt/the-open-frontier' &&
+      github.actor == github.repository_owner &&
+      (github.event_name != 'issues' || github.event.issue.title == 'Editorial handoff v1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'push' && 'integration/editorial-intake' || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - name: Validate and prepare isolated Git tree
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: node scripts/editorial/process.mjs
+      - run: npm run verify:all
+      - run: npx playwright install chromium && npm run check:browser
+      - name: Verify draft exclusion
+        run: |
+          slug=$(jq -er '.slug' "$RUNNER_TEMP/editorial-output/result.json")
+          test ! -e "dist/ledger/$slug" && test ! -e "dist/social/og-$slug.png"
+          ! grep -F "/ledger/$slug/" dist/rss.xml dist/sitemap.xml
+      - uses: actions/upload-artifact@v5
+        with:
+          name: validated-editorial
+          path: |
+            ${{ runner.temp }}/editorial-output/result.json
+            ${{ runner.temp }}/editorial-output/candidate.bundle
+          retention-days: 7
+  draft:
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event_name == 'push' && 'integration/editorial-intake' || github.sha }}
+          fetch-depth: 0
+      - uses: actions/download-artifact@v5
+        with:
+          name: validated-editorial
+          path: ${{ runner.temp }}/editorial-output
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/editorial/push-draft.sh

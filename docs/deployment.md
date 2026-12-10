@@ -1,5 +1,7 @@
 # Deployment & rollback runbook
 
+> **Current operational note, December 10, 2026.** On December 10, 2026 the apex, RSS and sitemap responded over HTTPS. The live version manifest returned HTTP 404. The most recent production workflow on main failed at the Worker deployment step, so the commit serving readers is unverified. The active workflow runs Wrangler with the Worker configuration after green main CI or manual dispatch. Earlier phase notes below describe the state at the time.
+
 **Status: DISABLED.** Nothing in this repository deploys to production. This document records
 the intended procedure so that enabling it later is a deliberate, reviewable act rather than an
 improvisation.

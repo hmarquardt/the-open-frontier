@@ -30,7 +30,7 @@ how good it looks.
 
 ## 3. Deployment and credentials
 
-- `.github/workflows/deploy.yml` is **disabled by design**. Do not add triggers, secrets,
+- `.github/workflows/deploy.yml` is **an active production workflow on main**. Do not add triggers, secrets,
   deployment steps, or a Cloudflare adapter to make it work.
 - Production deployment requires **explicit, separate owner authorization**. Phase approval is
   not deployment approval.

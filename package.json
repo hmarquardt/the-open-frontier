@@ -37,6 +37,8 @@
     "prettier-plugin-astro": "^0.14.1",
     "sharp": "^0.34.4",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.46.0"
+    "typescript-eslint": "^8.46.0",
+    "yaml": "2.9.1",
+    "zod-to-json-schema": "3.25.2"
   }
 }
