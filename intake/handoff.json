@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storyId": "trace-act-ai-platform-registration",
-  "revision": 0,
+  "revision": 1,
   "revisionNote": "Initial dispatch on the announcement and recorded House action.",
   "eventAt": "2026-12-09",
   "discoveredAt": "2026-12-10T14:47:09Z",
@@ -16,35 +16,25 @@
       "id": "C-001",
       "text": "Representatives Josh Gottheimer and John Moolenaar announced the TRACE Act on December 9. Congress records Gottheimer as the sponsor of H.R. 11301 and Moolenaar as an original cosponsor.",
       "claimType": "verified_fact",
-      "evidence": [
-        "EV-113010",
-        "EV-113011",
-        "EV-113012"
-      ]
+      "evidence": ["EV-113010", "EV-113011", "EV-113012"]
     },
     {
       "id": "C-002",
       "text": "The House referred the bill to the Committee on Energy and Commerce on the day of introduction. Its recorded title describes collecting and keeping registration information from people who upload or download certain AI models, agents and tools.",
       "claimType": "verified_fact",
-      "evidence": [
-        "EV-113011"
-      ]
+      "evidence": ["EV-113011"]
     },
     {
       "id": "C-003",
-      "text": "Gottheimer\u2019s office says the proposal would cover platforms hosting certain tools developed by foreign adversaries and names GitHub and Hugging Face as examples. That description comes from the sponsors.",
+      "text": "Gottheimer’s office says the proposal would cover platforms hosting certain tools developed by foreign adversaries and names GitHub and Hugging Face as examples. That description comes from the sponsors.",
       "claimType": "attributed_statement",
-      "evidence": [
-        "EV-113010"
-      ]
+      "evidence": ["EV-113010"]
     },
     {
       "id": "C-004",
       "text": "On December 10, the Congress.gov text endpoint listed zero versions of H.R. 11301. The statutory definitions, exceptions and enforcement provisions remain open questions for this dispatch.",
       "claimType": "verified_fact",
-      "evidence": [
-        "EV-113013"
-      ]
+      "evidence": ["EV-113013"]
     }
   ],
   "evidence": [
@@ -127,15 +117,11 @@
       "recordType": "legislation",
       "recordKey": "us-119-hr-11301",
       "proposedChange": "Add introduction and committee referral dated December 9. Reserve analysis of exemptions and enforcement until text is available.",
-      "evidence": [
-        "EV-113011"
-      ]
+      "evidence": ["EV-113011"]
     }
   ],
   "relatedStories": [],
-  "knownLimitations": [
-    "The official bill text endpoint returned no versions at retrieval."
-  ],
+  "knownLimitations": ["The official bill text endpoint returned no versions at retrieval."],
   "unresolvedQuestions": [
     "Which platforms, transfers and model capabilities fall within the proposed definitions?",
     "What exceptions, retention periods and enforcement mechanisms does the text specify?"
@@ -153,7 +139,7 @@
   "distributionCopy": [
     {
       "channel": "manual",
-      "text": "H.R. 11301 reached the House Energy and Commerce Committee. Our dispatch separates the record of introduction from the sponsors\u2019 description of platform registration."
+      "text": "H.R. 11301 reached the House Energy and Commerce Committee. Our dispatch separates the record of introduction from the sponsors’ description of platform registration."
     }
   ],
   "publicDisclosureConfirmed": true
