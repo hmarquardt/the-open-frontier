@@ -2,7 +2,7 @@
 
 House bill proposes registration for transfers of certain AI models
 
-Revision 1 · Initial dispatch on the announcement and recorded House action.
+Revision 2 · Add the separate House actions record as a direct citation for introduction and committee referral.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -24,7 +24,11 @@ Status: not_required. Recipients: none.
 
 ## Proposed record changes
 
-- legislation / us-119-hr-11301 — Add introduction and committee referral dated December 9. Reserve analysis of exemptions and enforcement until text is available. (EV-113011)
+- legislation / us-119-hr-11301 — Add introduction and committee referral dated December 9. Reserve analysis of exemptions and enforcement until text is available. (EV-113011, EV-113014)
+
+## Draft distribution copy
+
+manual — H.R. 11301 reached the House Energy and Commerce Committee. Our dispatch separates the record of introduction from the sponsors’ description of platform registration. https://theopenfrontier.org/ledger/trace-act-ai-platform-registration/
 
 ## Decision
 

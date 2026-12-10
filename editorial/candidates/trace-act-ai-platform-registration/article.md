@@ -10,6 +10,7 @@ sources:
   - EV-113011
   - EV-113012
   - EV-113013
+  - EV-113014
 socialImage: /social/og-trace-act-ai-platform-registration.png
 draft: true
 publicationStatus: ready_for_owner_review
@@ -26,7 +27,7 @@ rightOfReply:
 
 **verified fact** — Representatives Josh Gottheimer and John Moolenaar announced the TRACE Act on December 9. Congress records Gottheimer as the sponsor of H.R. 11301 and Moolenaar as an original cosponsor. [EV-113010](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) [EV-113011](https://www.congress.gov/bill/119th-congress/house-bill/11301) [EV-113012](https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors)
 
-**verified fact** — The House referred the bill to the Committee on Energy and Commerce on the day of introduction. Its recorded title describes collecting and keeping registration information from people who upload or download certain AI models, agents and tools. [EV-113011](https://www.congress.gov/bill/119th-congress/house-bill/11301)
+**verified fact** — The House referred the bill to the Committee on Energy and Commerce on the day of introduction. Its recorded title describes collecting and keeping registration information from people who upload or download certain AI models, agents and tools. [EV-113011](https://www.congress.gov/bill/119th-congress/house-bill/11301) [EV-113014](https://www.congress.gov/bill/119th-congress/house-bill/11301/all-actions)
 
 **attributed statement** — Gottheimer’s office says the proposal would cover platforms hosting certain tools developed by foreign adversaries and names GitHub and Hugging Face as examples. That description comes from the sponsors. [EV-113010](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools)
 
