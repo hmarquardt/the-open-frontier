@@ -1,0 +1,45 @@
+name: Verify released editorial candidates
+on:
+  workflow_run:
+    workflows: [Deploy production]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Identify the commit named in the production job manifest
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          # The deploy workflow can target a CI SHA older than its own workflow_run head.
+          # Read the version manifest it wrote during the build before checking the live copy.
+          sha=$(gh run view "$DEPLOY_RUN" -R "$GITHUB_REPOSITORY" --log | sed -nE 's/^.*"commit": "([0-9a-f]{40})",.*$/\1/p' | sort -u)
+          [[ "$sha" =~ ^[a-f0-9]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ steps.release.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - run: npx playwright install chromium
+      - name: Verify canonical URLs, feed, sitemap, cards and revision
+        env:
+          RELEASE_SHA: ${{ steps.release.outputs.sha }}
+        shell: bash
+        run: node scripts/editorial/verify-release.mjs "$RELEASE_SHA" | tee editorial-verification.json
+      - uses: actions/upload-artifact@v5
+        with:
+          name: editorial-publication-verification
+          path: editorial-verification.json

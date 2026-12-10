@@ -32,15 +32,24 @@ jobs:
          startsWith(github.event.pull_request.head.ref, 'editorial/')))
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      processor: ${{ steps.processor.outputs.sha }}
     permissions:
       contents: read
       issues: read
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.pull_request.base.sha || (github.event_name == 'push' && 'integration/editorial-intake') || github.sha }}
+          ref: ${{ github.event.pull_request.base.sha || (github.event_name == 'push' && 'main') || github.sha }}
           fetch-depth: 0
           persist-credentials: false
+      - name: Pin the trusted processor for both jobs
+        id: processor
+        run: |
+          if [[ ! -f scripts/editorial/process.mjs ]]; then
+            git switch --detach origin/integration/editorial-intake
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
@@ -78,7 +87,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.pull_request.base.sha || (github.event_name == 'push' && 'integration/editorial-intake') || github.sha }}
+          ref: ${{ needs.validate.outputs.processor }}
           fetch-depth: 0
       - uses: actions/download-artifact@v5
         with:
