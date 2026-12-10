@@ -52,7 +52,7 @@ const withAnalytics = analyticsEnabled && !noindex;
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
-<link rel="canonical" href={noindex ? undefined : canonical} />
+{!noindex && <link rel="canonical" href={canonical} />}
 
 {noindex && <meta name="robots" content="noindex, follow" />}
 

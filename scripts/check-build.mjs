@@ -12,6 +12,7 @@
  * Usage: node scripts/check-build.mjs [--only=links|meta|secrets|images]
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { join, relative, sep } from 'node:path';
 
 const DIST = 'dist';
@@ -42,6 +43,21 @@ if (!existsSync(DIST)) {
   process.exit(1);
 }
 
+if (shouldRun('version')) {
+  const head = execFileSync('git', ['rev-parse', '--verify', 'HEAD'], {
+    encoding: 'utf8',
+  }).trim();
+  const manifest = JSON.parse(readFileSync(join(DIST, 'version.json'), 'utf8'));
+  record(
+    'version manifest matches the checkout',
+    /^[0-9a-f]{40}$/.test(head) &&
+      manifest.commit === head &&
+      manifest.short === head.slice(0, 7) &&
+      manifest.version === JSON.parse(readFileSync('package.json', 'utf8')).version &&
+      Number.isFinite(Date.parse(manifest.built)),
+    head,
+  );
+}
 const files = walk(DIST);
 const htmlFiles = files.filter((file) => file.endsWith('.html'));
 const pageUrl = (file) => {
@@ -119,7 +135,8 @@ if (shouldRun('meta')) {
     if (isErrorPage) {
       const robots = metaTag(html, 'name', 'robots') ?? '';
       if (!robots.includes('noindex')) problems.push(`${url}: 404 page must be noindex`);
-      if (canonical) problems.push(`${url}: 404 page must not declare a canonical URL`);
+      if (/<link\b[^>]*rel="canonical"/i.test(html))
+        problems.push(`${url}: 404 page must not declare a canonical URL`);
       if (/analytics\.js/.test(html)) problems.push(`${url}: 404 page must not load analytics`);
       continue;
     }

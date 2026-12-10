@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "storyId": "trace-act-ai-platform-registration",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the announcement and recorded House action.",
+  "eventAt": "2026-12-09",
+  "discoveredAt": "2026-12-10T14:47:09Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "House bill proposes registration for transfers of certain AI models",
+  "slug": "trace-act-ai-platform-registration",
+  "summary": "The House referred H.R. 11301 to Energy and Commerce. Its sponsors call it the TRACE Act. The official text endpoint listed no bill text at the time of review.",
+  "epistemicNote": "House records establish introduction, sponsorship and referral. The sponsors describe the intended coverage. The statutory details await review of the bill text.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Representatives Josh Gottheimer and John Moolenaar announced the TRACE Act on December 9. Congress records Gottheimer as the sponsor of H.R. 11301 and Moolenaar as an original cosponsor.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113010", "EV-113011", "EV-113012"]
+    },
+    {
+      "id": "C-002",
+      "text": "The House referred the bill to the Committee on Energy and Commerce on the day of introduction. Its recorded title describes collecting and keeping registration information from people who upload or download certain AI models, agents and tools.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113011"]
+    },
+    {
+      "id": "C-003",
+      "text": "Gottheimer’s office says the proposal would cover platforms hosting certain tools developed by foreign adversaries and names GitHub and Hugging Face as examples. That description comes from the sponsors.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-113010"]
+    },
+    {
+      "id": "C-004",
+      "text": "On December 10, the Congress.gov text endpoint listed zero versions of H.R. 11301. The statutory definitions, exceptions and enforcement provisions remain open questions for this dispatch.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113013"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-113010",
+      "title": "Gottheimer office announcement of the TRACE Act",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Josh Gottheimer",
+      "sourceUrl": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "retrievalDate": "2026-12-10",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/announcement.txt",
+      "summary": "The office describes a proposal to register people who transfer certain foreign-developed AI models, agents and tools through open platforms.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113011",
+      "title": "H.R. 11301, 119th Congress, bill record",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "retrievalDate": "2026-12-10",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/bill.json",
+      "summary": "The bill record identifies Gottheimer as sponsor, gives a December 9 introduction date and records referral to the House Committee on Energy and Commerce.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113012",
+      "title": "H.R. 11301, original cosponsors",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors",
+      "retrievalDate": "2026-12-10",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/cosponsors.json",
+      "summary": "The official cosponsor list records John Moolenaar as an original cosponsor on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113013",
+      "title": "H.R. 11301, available text versions",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/text",
+      "retrievalDate": "2026-12-10",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/text.json",
+      "summary": "The Congress.gov API returned an empty list of text versions when checked on December 10, 2026.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-113010",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-hr-11301",
+      "proposedChange": "Add introduction and committee referral dated December 9. Reserve analysis of exemptions and enforcement until text is available.",
+      "evidence": ["EV-113011"]
+    }
+  ],
+  "relatedStories": [],
+  "knownLimitations": ["The official bill text endpoint returned no versions at retrieval."],
+  "unresolvedQuestions": [
+    "Which platforms, transfers and model capabilities fall within the proposed definitions?",
+    "What exceptions, retention periods and enforcement mechanisms does the text specify?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The article reports public legislative actions and attributes the proposed scope. It makes no materially adverse claim about a platform."
+  },
+  "socialCard": {
+    "title": "House introduces AI registration bill"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "H.R. 11301 reached the House Energy and Commerce Committee. Our dispatch separates the record of introduction from the sponsors’ description of platform registration."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}

@@ -30,12 +30,14 @@ how good it looks.
 
 ## 3. Deployment and credentials
 
-- `.github/workflows/deploy.yml` is **disabled by design**. Do not add triggers, secrets,
+- `.github/workflows/deploy.yml` is **an active production workflow on main**. Do not add triggers, secrets,
   deployment steps, or a Cloudflare adapter to make it work.
 - Production deployment requires **explicit, separate owner authorization**. Phase approval is
   not deployment approval.
-- Do not purchase domains, register analytics sites, add paid services, or change production
-  DNS. Do not modify any other repository or any existing Elastic Banana infrastructure.
+- Do not purchase domains, add paid services, or change production DNS. The owner authorized
+  the existing CFLab Analytics registration for this publication. Any additional registration
+  requires separate authorization. Do not modify any other repository or any existing
+  Elastic Banana infrastructure.
 - Reuse existing authorized credentials where they exist; never print them, commit them, or
   paste them into logs. `npm run check:build` fails if a credential pattern reaches `dist/`.
 

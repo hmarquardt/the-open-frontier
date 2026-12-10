@@ -99,7 +99,7 @@
         path: String(window.location.pathname || '/').slice(0, 300),
         session: id,
         event_uid: token('e_'),
-        referrer: document.referrer || undefined,
+        referrer: document.referrer ? new URL(document.referrer).origin : undefined,
         utm: utm(),
       };
       if (props) payload.props = props;
