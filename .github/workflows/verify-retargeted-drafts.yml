@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: refs/pull/${{ matrix.pr }}/merge
+          ref: main
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v5
@@ -33,8 +33,14 @@ jobs:
           event="$RUNNER_TEMP/retarget.json"
           gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" |
             jq -e '{pull_request: .} | select(.pull_request.base.ref == "main" and .pull_request.draft and .pull_request.merged == false)' > "$event"
-          test "$(git rev-parse HEAD^1)" = "$(jq -r .pull_request.base.sha "$event")"
-          test "$(git rev-parse HEAD^2)" = "$(jq -r .pull_request.head.sha "$event")"
+          head=$(jq -er '.pull_request.head.sha | select(test("^[a-f0-9]{40}$"))' "$event")
+          branch=$(jq -er '.pull_request.head.ref | select(test("^editorial/[a-z0-9-]+$"))' "$event")
+          git diff --name-only "HEAD...$head" | awk -v slug="${branch#editorial/}" '
+            $0 == "intake/" slug ".json" || index($0,"editorial/candidates/" slug "/")==1 { next }
+            { print "Unexpected file:",$0; exit 1 }
+          '
+          git -c user.name='GitHub validation' -c user.email='validation@example.invalid' merge --no-edit --no-ff "$head"
+          echo "Validated merge of $(git rev-parse HEAD^2) into $(git rev-parse HEAD^1)"
           GITHUB_EVENT_PATH="$event" GITHUB_EVENT_NAME=pull_request node scripts/editorial/process.mjs
           jq -e '.duplicate and .statusEligible and .base == "main"' "$RUNNER_TEMP/editorial-output/result.json"
       - run: npm run verify:all
