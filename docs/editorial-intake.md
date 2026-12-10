@@ -2,6 +2,8 @@
 
 Use GitHub repository **hmarquardt/the-open-frontier**. Every issue, commit, draft and attachment is public on submission. Submit only material cleared for public disclosure. Keep correspondence, credentials, private conversations and licensed copies out of submissions. An external agent must read the primary artifacts and check existing coverage before preparing a handoff.
 
+**Current production-free submission route.** Use the file-and-draft-PR operation below when the connector supports it. Actions can update that PR with the repository’s current settings.
+
 ## Choose the operation your connector supports
 
 | Transport       | Operation and trigger                                                                                                                                                                                                                                                          | Permission and availability                                                                   |
@@ -24,7 +26,7 @@ A news dispatch needs a verified factual event with primary evidence. It can car
 
 Locate the **Editorial intake** run for the submission SHA or issue event. Its validation job checks schema and evidence, coverage, revision continuity, generated frontmatter and PNG dimensions, the repository validation suite, browser checks and build exclusion. A red step identifies the failed rule. Correct an unaccepted submission and retry. After a successful write the summary links the draft PR. Search PRs by head `editorial/<storyId>`. On the pilot base, the target is `integration/editorial-intake`. Once the processor lands on main, new stories target main. Keep active reviews on their original base through the transition.
 
-On repositories where GitHub forbids Actions from creating PRs, the validated branch is pushed first. The write job reports the compare URL. The authorized submitting connector can create a **draft** PR with that head and the base reported in the run, linking the packet at `editorial/candidates/<storyId>/REVIEW.md`, and its opening triggers validation on that PR. This fallback requires Pull requests write. Never approve, merge or post automatically. A successful connector call alone means submission, not acceptance.
+On repositories where GitHub forbids Actions from creating PRs, the validated branch is pushed first. The write job reports the compare URL. The authorized submitting connector can create a **draft** PR with that head and the base reported in the run, linking the packet at `editorial/candidates/<storyId>/REVIEW.md`, and its opening triggers validation on that PR. This fallback requires Pull requests write. Never approve, merge or post automatically. A successful connector call only acknowledges submission. Look for the **Editorial intake / validated draft** commit status on the current PR head and open its linked run. GitHub can request approval for an additional run created by a bot-authored update. The head-specific validation status links to the run that actually produced the packet.
 
 Each validated branch carries the article, PNG, native evidence envelope, complete handoff, immutable revision snapshots and approval packet. They are outside Astro content, public assets and the published corpus. The packet identifies unresolved questions, reply status, proposed database changes and draft distribution copy. No external reply or social post is part of intake.
 

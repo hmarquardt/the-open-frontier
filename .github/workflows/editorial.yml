@@ -67,6 +67,8 @@ jobs:
       - name: Verify draft exclusion
         run: |
           slug=$(jq -er '.slug' "$RUNNER_TEMP/editorial-output/result.json")
+          test ! -e dist/editorial
+          test ! -e dist/intake
           test ! -e "dist/ledger/$slug"
           test ! -e "dist/social/og-$slug.png"
           ! grep -F "/ledger/$slug/" dist/rss.xml dist/sitemap.xml
@@ -84,6 +86,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      statuses: write
     steps:
       - uses: actions/checkout@v5
         with:

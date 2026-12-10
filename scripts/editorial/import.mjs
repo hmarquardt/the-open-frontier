@@ -75,14 +75,24 @@ export function validate(
     urlOf(e.sourceUrl);
     assert.ok(e.archiveUrl, 'Provide an archive or immutable source permalink for each record');
     urlOf(e.archiveUrl);
+    const byId = corpus.find((c) => c.id === e.id);
+    const byUrl = corpus.find((c) => c.sourceUrl === e.sourceUrl);
+    assert.ok(!byUrl || byUrl.id === e.id, 'Existing source has a different permanent ID');
+    const existing = byId && EvidenceRecordSchema.parse(byId);
     assert.ok(
-      e.relatedRecords.length === 0,
-      'Attach proposed record changes through recordUpdates',
+      isDeepStrictEqual(e.relatedRecords, existing?.relatedRecords ?? []),
+      'Preserve existing related records and propose new changes through recordUpdates',
     );
-    const existing = corpus.find((c) => c.id === e.id || c.sourceUrl === e.sourceUrl);
-    if (existing) {
-      assert.equal(existing.id, e.id, 'Existing source has a different permanent ID');
-      evidenceHistory(EvidenceRecordSchema.parse(existing), e);
+    if (existing && !isDeepStrictEqual(existing, e)) {
+      assert.ok(
+        e.sourceUrl === existing.sourceUrl &&
+          e.revisions.length > existing.revisions.length &&
+          isDeepStrictEqual(
+            existing.revisions,
+            e.revisions.slice(0, existing.revisions.length),
+          ),
+        'Proposed evidence must extend the existing corpus history',
+      );
     }
   }
   for (const claim of h.body) {

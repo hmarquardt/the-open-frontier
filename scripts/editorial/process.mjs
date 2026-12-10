@@ -221,6 +221,7 @@ writeFileSync(
     base: branchBase,
     parent: sha,
     duplicate,
+    statusEligible: !duplicate || history.at(-1)?.revision === h.revision,
   }) + '\n',
 );
 appendFileSync(

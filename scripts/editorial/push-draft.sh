@@ -9,8 +9,10 @@ if ! jq -e --arg base "$base" 'all(.[]; .state == "OPEN" and .isDraft and .baseR
   echo "::error::An existing review has closed or left draft state. Owner reconciliation required."
   exit 1
 fi
+verified=$(jq -er .parent "$result")
 if ! jq -e .duplicate "$result" >/dev/null; then
   git fetch "$RUNNER_TEMP/editorial-output/candidate.bundle" refs/heads/prepared-candidate
+  verified=$(git rev-parse FETCH_HEAD)
   git push origin "FETCH_HEAD:refs/heads/$branch"
 fi
 url=$(jq -r '.[0].url // empty' <<<"$prs")
@@ -27,3 +29,12 @@ BODY
   fi
 fi
 echo "Draft PR: $url" >> "$GITHUB_STEP_SUMMARY"
+
+# Token-authored commits do not reliably trigger PR CI. Attach this exact validation
+# to the reviewed head so the owner can open its run from the PR checks.
+if jq -e .statusEligible "$result" >/dev/null; then
+  gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$verified" \
+    -f state=success -f context='Editorial intake / validated draft' \
+    -f description='Schema, evidence, build, browser and draft isolation passed' \
+    -f target_url="https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >/dev/null
+fi

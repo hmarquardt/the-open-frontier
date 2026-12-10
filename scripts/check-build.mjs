@@ -119,7 +119,8 @@ if (shouldRun('meta')) {
     if (isErrorPage) {
       const robots = metaTag(html, 'name', 'robots') ?? '';
       if (!robots.includes('noindex')) problems.push(`${url}: 404 page must be noindex`);
-      if (canonical) problems.push(`${url}: 404 page must not declare a canonical URL`);
+      if (/<link\b[^>]*rel="canonical"/i.test(html))
+        problems.push(`${url}: 404 page must not declare a canonical URL`);
       if (/analytics\.js/.test(html)) problems.push(`${url}: 404 page must not load analytics`);
       continue;
     }
