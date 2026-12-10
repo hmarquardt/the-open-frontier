@@ -1,0 +1,3 @@
+# Preserve the external submitter's JSON bytes. The intake validator and the
+# repository tests validate their decoded content. Generated packets are formatted.
+/intake/*.json

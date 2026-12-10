@@ -10,7 +10,7 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 On December 10, 2026 the apex, RSS and sitemap responded over HTTPS. The live version manifest returned HTTP 404. The most recent production workflow on main failed at the Worker deployment step, so the commit serving readers is unverified.
 
-External research agents can submit public editorial candidates through the [GitHub intake contract](docs/editorial-intake.md).
+ChatGPT exercised the [GitHub intake contract](docs/editorial-intake.md) in draft PR #4. Each static build now emits a full-commit version manifest. The live bootstrap still requires an authorized deployment to serve it.
 
 ## What is in this repository
 

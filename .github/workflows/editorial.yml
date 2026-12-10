@@ -1,7 +1,7 @@
 name: Editorial intake
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [opened, synchronize, reopened, edited]
     branches: [main, integration/editorial-intake]
   issues:
     types: [opened]
@@ -25,6 +25,7 @@ jobs:
     if: >-
       github.repository == 'hmarquardt/the-open-frontier' &&
       github.actor == github.repository_owner &&
+      (github.event.action != 'edited' || github.event.changes.base != null) &&
       (github.event_name != 'issues' || github.event.issue.title == 'Editorial handoff v1') &&
       (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main') &&
       (github.event_name != 'pull_request' ||

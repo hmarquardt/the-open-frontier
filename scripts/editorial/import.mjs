@@ -258,6 +258,7 @@ export async function prepare(h) {
     '',
     '## Proposed record changes',
     '',
+    ...(h.recordUpdates.length ? [] : ['No record changes proposed.']),
     ...h.recordUpdates.map(
       (r) =>
         '- ' +

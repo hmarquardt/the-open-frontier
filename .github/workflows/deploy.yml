@@ -10,7 +10,7 @@ name: Deploy production
 # enabled on this project, this workflow must be deleted in the same change.
 #
 # Required repository secrets (Settings -> Secrets and variables -> Actions):
-#   CLOUDFLARE_API_TOKEN   scoped to "Cloudflare Pages: Edit" for the owning account
+#   CLOUDFLARE_API_TOKEN   scoped for Workers Scripts: Edit on the target account
 #   CLOUDFLARE_ACCOUNT_ID  the account id shown in the Cloudflare dashboard
 #
 # If either is absent the deploy job fails at preflight with the exact remedy, rather than
@@ -35,7 +35,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Deploy to Cloudflare Pages
+    name: Deploy to Cloudflare Workers
     if: >
       github.event_name == 'workflow_dispatch' ||
       github.event.workflow_run.conclusion == 'success'
@@ -44,6 +44,7 @@ jobs:
       name: production
       url: https://theopenfrontier.org
     env:
+      PUBLIC_CFLAB_SITE_ID: ${{ vars.PUBLIC_CFLAB_SITE_ID }}
       DEPLOYED_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
     steps:
       - name: Preflight - credentials present
@@ -80,13 +81,12 @@ jobs:
       - name: Validate the build we are about to publish
         run: npm run check:build
 
-      - name: Write version manifest
+      - name: Verify release revision and record manifest
         run: |
-          mkdir -p dist
-          node -e "const fs=require('fs');const p=require('./package.json');fs.writeFileSync('dist/version.json',JSON.stringify({commit:process.env.DEPLOYED_SHA,short:process.env.DEPLOYED_SHA.slice(0,7),built:new Date().toISOString(),version:p.version},null,2)+'\n')"
+          jq -e --arg sha "$DEPLOYED_SHA" '.commit == $sha' dist/version.json >/dev/null
           cat dist/version.json
 
-      - name: Deploy to Cloudflare Pages
+      - name: Deploy to Cloudflare Workers
         id: deploy
         uses: cloudflare/wrangler-action@v3
         with:
@@ -100,7 +100,7 @@ jobs:
         run: |
           set -euo pipefail
           test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/")" = "200" || { echo "::error::Homepage not 200"; exit 1; }
-          curl -sf "$SITE/version.json" | grep -q "${DEPLOYED_SHA:0:7}" || { echo "::error::Deployed commit does not match $DEPLOYED_SHA"; exit 1; }
+          curl -fsS "$SITE/version.json" | jq -e --arg sha "$DEPLOYED_SHA" '.commit == $sha' >/dev/null || { echo "::error::Deployed commit does not match $DEPLOYED_SHA"; exit 1; }
           test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/robots.txt")" = "200" || { echo "::error::robots.txt missing"; exit 1; }
           # Publication gating: a held article must 404 in production.
           test "$(curl -s -o /dev/null -w '%{http_code}' "$SITE/ledger/who-evaluates-the-evaluators/")" = "404" || { echo "::error::Held article reachable - gating failed"; exit 1; }

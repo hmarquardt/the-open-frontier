@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { it } from 'node:test';
 import { parse } from 'yaml';
 import sharp from 'sharp';
@@ -10,6 +10,16 @@ import { schema } from '../scripts/editorial/schema.mjs';
 import { prepare, validate } from '../scripts/editorial/import.mjs';
 
 const sample = () => JSON.parse(readFileSync('editorial/examples/trace-act.json', 'utf8'));
+// On a draft PR targeting main, CI also checks the original connector input.
+for (const file of existsSync('intake') ? readdirSync('intake') : []) {
+  if (!file.endsWith('.json')) continue;
+  it('validates submitted handoff ' + file, () => {
+    const raw = readFileSync('intake/' + file);
+    assert.ok(raw.length <= 60000);
+    const h = Handoff.parse(JSON.parse(raw.toString('utf8')));
+    if (file !== 'handoff.json') assert.equal(file, h.storyId + '.json');
+  });
+}
 it('keeps the connector schema in sync with repository validators', () => {
   assert.deepEqual(
     JSON.parse(readFileSync('editorial/handoff-v1.schema.json', 'utf8')),
