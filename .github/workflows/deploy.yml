@@ -10,7 +10,7 @@ name: Deploy production
 # enabled on this project, this workflow must be deleted in the same change.
 #
 # Required repository secrets (Settings -> Secrets and variables -> Actions):
-#   CLOUDFLARE_API_TOKEN   scoped for Workers Scripts: Edit on the target account
+#   CLOUDFLARE_API_TOKEN   Individual Workers Editor scoped to the-open-frontier
 #   CLOUDFLARE_ACCOUNT_ID  the account id shown in the Cloudflare dashboard
 #
 # If either is absent the deploy job fails at preflight with the exact remedy, rather than
@@ -86,13 +86,19 @@ jobs:
           jq -e --arg sha "$DEPLOYED_SHA" '.commit == $sha' dist/version.json >/dev/null
           cat dist/version.json
 
+      - name: Prepare the code and asset deployment
+        run: |
+          # The existing Custom Domains are managed outside this release.
+          # Omitting routes prevents Wrangler from attempting to edit those domains.
+          jq 'del(.routes) + {workers_dev:false, preview_urls:false}' wrangler.json > wrangler.ci.json
+
       - name: Deploy to Cloudflare Workers
         id: deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy --config wrangler.json
+          command: deploy --config wrangler.ci.json
 
       - name: Smoke test production
         env:

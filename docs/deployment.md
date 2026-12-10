@@ -4,7 +4,7 @@ The canonical origin is `https://theopenfrontier.org`. On December 10, 2026 the 
 
 ## Current release mechanism
 
-The authoritative configuration is [deploy.yml](../.github/workflows/deploy.yml) and [wrangler.json](../wrangler.json). Wrangler deploys the `the-open-frontier` Worker and the static `dist/` assets. The configuration declares apex and www custom domains. Live HTTP does not establish which credentials or configuration produced the current installation.
+The authoritative configuration is [deploy.yml](../.github/workflows/deploy.yml) and [wrangler.json](../wrangler.json). Wrangler deploys the `the-open-frontier` Worker and the static `dist/` assets. The configuration records the apex and www custom domains. CI deploys code and assets to the existing Worker without submitting a domain or route change. Live HTTP does not establish which credentials or configuration produced the current installation.
 
 A successful **CI** run on main triggers **Deploy production**. A manual dispatch can also start it. The production environment had no GitHub required reviewers at inspection. Obtain explicit editorial approval and separate owner authorization for the exact release **before merging to main or dispatching deployment**. PR validation is isolated from that release path. Earlier launch approvals applied to their own releases.
 
@@ -25,6 +25,6 @@ The [launch report](../PRODUCTION_LAUNCH_REPORT.md) and [Phase 0 report](../PHAS
 
 Every normal Astro build emits the version manifest from the Git checkout. The deploy job compares the complete SHA before uploading and again at the live endpoint. The bootstrap deployment did not include this file. A live repair requires an authorized release of a validated build; the artifact from CI supplies pre-release evidence.
 
-The most recent main deployment was denied access to the `the-open-frontier` Worker. Confirm an authorized `CLOUDFLARE_API_TOKEN` with Workers Scripts Edit for this account and the existing target before authorizing the production merge. The known scoped credential still receives HTTP 403 reading the named service. The bootstrap OAuth session is a local operator credential.
+The most recent main deployment was denied access to the `the-open-frontier` Worker. Confirm an authorized `CLOUDFLARE_API_TOKEN` with Individual Workers Editor scoped to the existing `the-open-frontier` Worker before authorizing the production merge. The original scoped credential received HTTP 403 reading the named service. The bootstrap OAuth session is a local operator credential.
 
-The existing CFLab collector uses `PUBLIC_CFLAB_SITE_ID`, a public GitHub Actions repository variable shared by CI and the production build. On December 10, an authorized query of the live CFLab site and domain registry found no match for the publication, apex or www alias. Leave the variable unset until an authorized registration provides its public ID. The production CSP allows the existing collector origin, the client sends only the referrer origin, and the 404 page excludes the client.
+The existing CFLab collector uses `PUBLIC_CFLAB_SITE_ID`, a public GitHub Actions repository variable shared by CI and the production build. The owner-approved registration covers `theopenfrontier.org` as the primary hostname and `www.theopenfrontier.org` as its alias. It uses 90-day raw retention and honors DNT and GPC. The production CSP allows the existing collector origin, the client sends only the referrer origin, and the 404 page excludes the client.
