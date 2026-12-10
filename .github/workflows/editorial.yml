@@ -1,5 +1,8 @@
 name: Editorial intake
 on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main, integration/editorial-intake]
   issues:
     types: [opened]
   push:
@@ -22,7 +25,11 @@ jobs:
     if: >-
       github.repository == 'hmarquardt/the-open-frontier' &&
       github.actor == github.repository_owner &&
-      (github.event_name != 'issues' || github.event.issue.title == 'Editorial handoff v1')
+      (github.event_name != 'issues' || github.event.issue.title == 'Editorial handoff v1') &&
+      (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main') &&
+      (github.event_name != 'pull_request' ||
+        (github.event.pull_request.draft && github.event.pull_request.head.repo.full_name == github.repository &&
+         startsWith(github.event.pull_request.head.ref, 'editorial/')))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -31,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event_name == 'push' && 'integration/editorial-intake' || github.sha }}
+          ref: ${{ github.event.pull_request.base.sha || (github.event_name == 'push' && 'integration/editorial-intake') || github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v5
@@ -51,7 +58,8 @@ jobs:
       - name: Verify draft exclusion
         run: |
           slug=$(jq -er '.slug' "$RUNNER_TEMP/editorial-output/result.json")
-          test ! -e "dist/ledger/$slug" && test ! -e "dist/social/og-$slug.png"
+          test ! -e "dist/ledger/$slug"
+          test ! -e "dist/social/og-$slug.png"
           ! grep -F "/ledger/$slug/" dist/rss.xml dist/sitemap.xml
       - uses: actions/upload-artifact@v5
         with:
@@ -70,7 +78,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event_name == 'push' && 'integration/editorial-intake' || github.sha }}
+          ref: ${{ github.event.pull_request.base.sha || (github.event_name == 'push' && 'integration/editorial-intake') || github.sha }}
           fetch-depth: 0
       - uses: actions/download-artifact@v5
         with:

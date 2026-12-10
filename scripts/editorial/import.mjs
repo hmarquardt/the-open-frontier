@@ -261,6 +261,18 @@ export async function prepare(h) {
         ')',
     ),
     '',
+    '## Draft distribution copy',
+    '',
+    ...h.distributionCopy.map(
+      (item) =>
+        literal(item.channel) +
+        ' — ' +
+        literal(item.text) +
+        ' https://theopenfrontier.org/ledger/' +
+        h.slug +
+        '/',
+    ),
+    '',
     '## Decision',
     '',
     'Review the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.',

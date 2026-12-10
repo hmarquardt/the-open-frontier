@@ -25,11 +25,18 @@ const refs = (prefix) =>
 const read = (ref, path) => JSON.parse(git('show', ref + ':' + path));
 const basePath = 'editorial/candidates/';
 const statePath = '/handoff.json';
-const branchBase = exists('origin/main:scripts/editorial/process.mjs')
+let branchBase = exists('origin/main:scripts/editorial/process.mjs')
   ? 'main'
   : 'integration/editorial-intake';
-const base = 'origin/' + branchBase;
 const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
+if (event.pull_request) {
+  branchBase = event.pull_request.base.ref;
+  assert.ok(
+    ['main', 'integration/editorial-intake'].includes(branchBase),
+    'Unsupported draft base',
+  );
+}
+const base = 'origin/' + branchBase;
 const limit = 60_000;
 let raw;
 if (process.env.GITHUB_EVENT_NAME === 'push') {
@@ -48,6 +55,23 @@ if (process.env.GITHUB_EVENT_NAME === 'push') {
   );
   raw = git('show', event.after + ':intake/handoff.json');
   assert.equal(JSON.parse(raw).storyId, key, 'Branch and story ID must match');
+} else if (event.pull_request) {
+  const pr = event.pull_request;
+  assert.ok(pr.draft && pr.head.repo.full_name === process.env.GITHUB_REPOSITORY);
+  const story = StoryKey.parse(pr.head.ref.replace(/^editorial\//, ''));
+  assert.equal(pr.head.ref, 'editorial/' + story);
+  assert.match(pr.head.sha, /^[a-f0-9]{40}$/);
+  // A connector may put the handoff and the draft PR in GitHub in one submission.
+  // It can also open the already-generated candidate when Actions cannot create PRs.
+  const submitted = 'intake/' + story + '.json';
+  const generated = basePath + story + statePath;
+  const source = exists(pr.head.sha + ':' + submitted) ? submitted : generated;
+  assert.ok(
+    Number(git('cat-file', '-s', pr.head.sha + ':' + source)) <= limit * 2,
+    'Oversize handoff',
+  );
+  raw = git('show', pr.head.sha + ':' + source);
+  assert.equal(JSON.parse(raw).storyId, story, 'PR branch and story ID must match');
 } else {
   let issue = event.issue;
   if (!issue) {
@@ -106,11 +130,34 @@ const { h, duplicate } = validate(input, {
   corpus,
 });
 if (parent === remote) {
-  // Bot owns this branch. Preserve a human edit by refusing to write over it.
+  // Bot owns the packet; an authorized connector may update its fixed input file. Preserve a human edit by refusing to write over it.
   const mergeBase = git('merge-base', base, remote);
+  const allowed = new Set([
+    'intake/' + h.storyId + '.json',
+    ...['article.md', 'card.png', 'evidence.json', 'handoff.json', 'REVIEW.md'].map(
+      (f) => dir + '/' + f,
+    ),
+  ]);
+  for (const path of git('diff', '--name-only', mergeBase + '..' + remote)
+    .split('\n')
+    .filter(Boolean)) {
+    assert.ok(
+      allowed.has(path) ||
+        (path.startsWith(dir + '/revisions/') &&
+          /^\d{4}\.json$/.test(path.slice((dir + '/revisions/').length))),
+      'Unexpected file on the editorial branch',
+    );
+    assert.match(
+      git('ls-tree', remote, '--', path),
+      /^100644 blob /,
+      'Expected a regular generated file',
+    );
+  }
   for (const commit of git('rev-list', mergeBase + '..' + remote)
     .split('\n')
     .filter(Boolean)) {
+    const changes = git('diff-tree', '--no-commit-id', '--name-only', '-r', commit).split('\n');
+    if (changes.length === 1 && changes[0] === 'intake/' + input.storyId + '.json') continue;
     assert.equal(
       git('show', '-s', '--format=%ae', commit),
       '41898282+github-actions[bot]@users.noreply.github.com',
