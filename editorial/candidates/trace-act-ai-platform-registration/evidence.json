@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-113010",
+      "title": "Gottheimer office announcement of the TRACE Act",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Josh Gottheimer",
+      "sourceUrl": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "retrievalDate": "2026-12-10",
+      "summary": "The office describes a proposal to register people who transfer certain foreign-developed AI models, agents and tools through open platforms.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/announcement.txt",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113011",
+      "title": "H.R. 11301, 119th Congress, bill record",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "retrievalDate": "2026-12-10",
+      "summary": "The bill record identifies Gottheimer as sponsor, gives a December 9 introduction date and records referral to the House Committee on Energy and Commerce.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/bill.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113012",
+      "title": "H.R. 11301, original cosponsors",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors",
+      "retrievalDate": "2026-12-10",
+      "summary": "The official cosponsor list records John Moolenaar as an original cosponsor on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/cosponsors.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113013",
+      "title": "H.R. 11301, available text versions",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/text",
+      "retrievalDate": "2026-12-10",
+      "summary": "The Congress.gov API returned an empty list of text versions when checked on December 10, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/text.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    }
+  ]
+}
