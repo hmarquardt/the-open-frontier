@@ -4,7 +4,7 @@ result="$RUNNER_TEMP/editorial-output/result.json"
 story=$(jq -er '.storyId | select(test("^[a-z][a-z0-9]*(-[a-z0-9]+)*$"))' "$result")
 base=$(jq -er '.base | select(. == "main" or . == "integration/editorial-intake")' "$result")
 branch="editorial/$story"
-prs=$(gh pr list --state all --head "$branch" --json number,state,isDraft,url,baseRefName)
+prs=$(gh api --method GET "repos/$GITHUB_REPOSITORY/pulls" -f state=all -f "head=$GITHUB_REPOSITORY_OWNER:$branch" --jq 'map({number, state: (.state | ascii_upcase), isDraft: .draft, url: .html_url, baseRefName: .base.ref})')
 if ! jq -e --arg base "$base" 'all(.[]; .state == "OPEN" and .isDraft and .baseRefName == $base)' <<<"$prs" >/dev/null; then
   echo "::error::An existing review has closed or left draft state. Owner reconciliation required."
   exit 1

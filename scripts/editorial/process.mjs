@@ -5,6 +5,9 @@ import { format, resolveConfig } from 'prettier';
 import { dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parse } from 'yaml';
+import sharp from 'sharp';
+import { ArticleFrontmatterSchema } from '../../src/schemas/article.ts';
+import { isPublishable } from '../../src/lib/publication.ts';
 import { Handoff, StoryKey } from '../../src/schemas/editorial-handoff.ts';
 import { validate, prepare } from './import.mjs';
 
@@ -172,11 +175,31 @@ mkdirSync(out, { recursive: true });
 const files = await prepare(h);
 const config = await resolveConfig('README.md');
 for (const [file, content] of files) {
-  if (typeof content === 'string')
+  if (duplicate) {
+    const bytes = execFileSync('git', ['show', parent + ':' + dir + '/' + file]);
+    files.set(file, file === 'card.png' ? bytes : bytes.toString('utf8'));
+  } else if (typeof content === 'string') {
     files.set(file, await format(content, { ...config, filepath: file }));
+  }
 }
+const current = duplicate ? history.at(-1) : h;
+assert.deepEqual(Handoff.parse(JSON.parse(files.get('handoff.json'))), current);
+assert.deepEqual(JSON.parse(files.get('evidence.json')), {
+  schema_version: 1,
+  records: current.evidence,
+});
+const article = parse(files.get('article.md').match(/^---\r?\n([\s\S]+?)\r?\n---/)[1]);
+const front = ArticleFrontmatterSchema.parse(article);
+assert.ok(front.draft && !isPublishable(front), 'Reviewed article must remain a draft');
+assert.equal(front.title, current.headline);
+assert.deepEqual(
+  front.sources,
+  current.evidence.map((e) => e.id),
+);
+const card = await sharp(files.get('card.png')).metadata();
+assert.deepEqual([card.format, card.width, card.height], ['png', 1200, 630]);
 files.set(
-  'revisions/' + String(h.revision).padStart(4, '0') + '.json',
+  'revisions/' + String(current.revision).padStart(4, '0') + '.json',
   files.get('handoff.json'),
 );
 for (const [file, content] of files) {
