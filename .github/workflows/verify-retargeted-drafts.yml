@@ -1,0 +1,47 @@
+name: Verify retargeted editorial drafts
+on:
+  push:
+    branches: [ops/verify-retargeted-drafts]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  verify:
+    if: github.repository == 'hmarquardt/the-open-frontier' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        pr: [3, 4]
+    env:
+      PUBLIC_CFLAB_SITE_ID: ${{ vars.PUBLIC_CFLAB_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: refs/pull/${{ matrix.pr }}/merge
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci
+      - name: Validate the retargeted head and reproduce intake
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ matrix.pr }}
+        run: |
+          set -euo pipefail
+          event="$RUNNER_TEMP/retarget.json"
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$PR" |
+            jq -e '{pull_request: .} | select(.pull_request.base.ref == "main" and .pull_request.draft and .pull_request.merged == false)' > "$event"
+          test "$(git rev-parse HEAD^1)" = "$(jq -r .pull_request.base.sha "$event")"
+          test "$(git rev-parse HEAD^2)" = "$(jq -r .pull_request.head.sha "$event")"
+          GITHUB_EVENT_PATH="$event" GITHUB_EVENT_NAME=pull_request node scripts/editorial/process.mjs
+          jq -e '.duplicate and .statusEligible and .base == "main"' "$RUNNER_TEMP/editorial-output/result.json"
+      - run: npm run verify:all
+      - run: npx playwright install chromium && npm run check:browser
+      - name: Confirm candidate exclusion
+        run: |
+          slug=$(jq -er '.slug' "$RUNNER_TEMP/editorial-output/result.json")
+          test ! -e "dist/ledger/$slug"
+          test ! -e "dist/social/og-$slug.png"
+          ! grep -F "/ledger/$slug/" dist/rss.xml dist/sitemap.xml
