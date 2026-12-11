@@ -8,7 +8,7 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 **Public site:** https://theopenfrontier.org/
 
-The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process.
+The Open Frontier entered its **version 1.0 feature freeze** on December 11, 2026. Infrastructure and feature development resume only when a material defect is found. The [production closeout](docs/deployment.md#version-10-infrastructure-closeout) records the verified release, deployment gate, and accepted analytics exception. The [GitHub intake contract](docs/editorial-intake.md) governs editorial drafts and release approval.
 
 The [Civic Response guide](docs/civic-response.md) covers the policy library, directory sources, client-side correspondence and optional editorial metadata. The [January transition runbook](docs/congressional-transition.md) covers directory rollover and draft maintenance.
 
@@ -23,7 +23,7 @@ The [Civic Response guide](docs/civic-response.md) covers the policy library, di
 | `src/styles/`        | The design system (tokens + rules), hand-authored, no framework                                             |
 | `scripts/`           | Social card generator, static build validator, browser verifier                                             |
 | `tests/`             | Tests for schema rules, corpus integrity, content and vocabulary                                            |
-| `.github/workflows/` | Validation, editorial intake and gated production deployment                                                |
+| `.github/workflows/` | Validation, editorial intake, congressional maintenance and gated production deployment                     |
 
 Policy documents: [PROJECT_CHARTER](PROJECT_CHARTER.md) · [EDITORIAL_POLICY](EDITORIAL_POLICY.md) ·
 [RESEARCH_METHODOLOGY](RESEARCH_METHODOLOGY.md) · [ARCHITECTURE](ARCHITECTURE.md) ·
