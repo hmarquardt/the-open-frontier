@@ -6,6 +6,7 @@ import {
   SITE_NAME,
   SITE_TAGLINE,
   SOCIAL_IMAGE_HEIGHT,
+  SOCIAL_IMAGE_VERSION,
   SOCIAL_IMAGE_WIDTH,
   THEME_COLOR,
   THEME_COLOR_IVORY,
@@ -45,7 +46,7 @@ const {
 const fullTitle =
   title === SITE_NAME ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} — ${SITE_NAME}`;
 const canonical = canonicalUrl(path);
-const ogImage = assetUrl(socialImage);
+const ogImage = `${assetUrl(socialImage)}?v=${SOCIAL_IMAGE_VERSION}`;
 const withAnalytics = analyticsEnabled && !noindex;
 ---
 

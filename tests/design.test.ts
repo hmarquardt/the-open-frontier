@@ -301,6 +301,18 @@ describe('social cards', () => {
     );
   });
 
+  it('versions card URLs so a release is not masked by a cached preview', () => {
+    const config = readFileSync('src/config/site.ts', 'utf8');
+    const version = config.match(/SOCIAL_IMAGE_VERSION = '(\d+)'/);
+    assert.ok(version, 'SOCIAL_IMAGE_VERSION must be declared');
+    assert.ok(
+      Number(version[1]) >= 2,
+      'the card family changed artwork, so the version is >= 2',
+    );
+    const head = readFileSync('src/components/BaseHead.astro', 'utf8');
+    assert.match(head, /\?v=\$\{SOCIAL_IMAGE_VERSION\}/);
+  });
+
   it('is referenced by the pages that carry a bespoke card', () => {
     const pages = {
       'src/pages/civic-response.astro': 'og-civic-response.png',

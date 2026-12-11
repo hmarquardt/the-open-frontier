@@ -181,6 +181,10 @@ Guards:
   importer, defaulting to the `article` variant.
 - Legibility at thumbnail size: titles are 58–72px serif on ivory (≥15:1), labels ≥18px mono-
   spaced sans, and no information is carried by colour alone.
+- **Cache refresh:** `/social/*` is served with a seven-day cache, so a card whose artwork changes
+  at a stable path can stay stale in social previews. `SOCIAL_IMAGE_VERSION` is appended to the
+  `og:image` and `twitter:image` URLs (`?v=2`); bump it whenever the committed artwork changes.
+  The build validator fails if a referenced card is unversioned.
 
 **Honest caveat:** text is rasterised through librsvg, which resolves fonts via the host font
 database. Regenerating on a machine without Georgia/Times will produce different glyphs. That

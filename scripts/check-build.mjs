@@ -385,11 +385,21 @@ if (shouldRun('images')) {
       ),
     ),
   );
-  const missing = [...referenced].filter((path) => !existsSync(join(DIST, path)));
+  // Cards keep stable paths and carry a version query so platforms refetch new
+  // artwork; existence is checked against the path, not the query.
+  const unversioned = [...referenced].filter((path) => !path.includes('?v='));
+  const missing = [...referenced]
+    .map((path) => path.split(/[?#]/)[0])
+    .filter((path) => !existsSync(join(DIST, path)));
   record(
     'social images: every referenced image exists',
     missing.length === 0,
     missing.length === 0 ? `${referenced.size} referenced` : missing.join('; '),
+  );
+  record(
+    'social images: references are versioned for cache refresh',
+    unversioned.length === 0,
+    unversioned.length === 0 ? `${referenced.size} versioned` : unversioned.join('; '),
   );
 }
 
