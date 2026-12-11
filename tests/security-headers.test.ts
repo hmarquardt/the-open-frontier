@@ -66,6 +66,18 @@ describe('content security policy', () => {
     assert.deepEqual(sources('img-src'), ["'self'", 'data:']);
   });
 
+  it('keeps the 404 page analytics-free with a page-level policy', () => {
+    const page = readFileSync('src/pages/404.astro', 'utf8');
+    assert.match(
+      page,
+      /<meta http-equiv="Content-Security-Policy" content="script-src 'self'" \/>/,
+      'the 404 page must refuse the edge-injected beacon',
+    );
+    const layout = readFileSync('src/layouts/BaseLayout.astro', 'utf8');
+    assert.match(layout, /<slot name="head" \/>/, 'the layout must expose a head slot');
+    assert.doesNotMatch(page, /unsafe-inline|unsafe-eval/);
+  });
+
   it('preserves every other security header', () => {
     for (const header of [
       'X-Content-Type-Options: nosniff',

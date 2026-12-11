@@ -9,6 +9,15 @@ import { NAV } from '../config/site.ts';
   path="/404/"
   noindex
 >
+  <Fragment slot="head">
+    <!--
+      The 404 page is analytics-free by policy. Cloudflare injects its Web
+      Analytics beacon into every HTML response at the edge; CSP policies
+      combine, so this page-level policy refuses third-party scripts on this page
+      only while the site-wide header keeps the beacon available everywhere else.
+    -->
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self'" />
+  </Fragment>
   <div class="wrap">
     <header class="page-head">
       <p class="hero__eyebrow">Error 404</p>
