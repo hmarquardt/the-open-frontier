@@ -27,4 +27,18 @@ Every normal Astro build emits the version manifest from the Git checkout. The d
 
 The most recent main deployment was denied access to the `the-open-frontier` Worker. Confirm an authorized `CLOUDFLARE_API_TOKEN` with Individual Workers Editor scoped to the existing `the-open-frontier` Worker before authorizing the production merge. The original scoped credential received HTTP 403 reading the named service. The bootstrap OAuth session is a local operator credential.
 
+### Two analytics systems, two mechanisms
+
+- **CFLab collector** (first-party, opt-in): `PUBLIC_CFLAB_SITE_ID` builds `analyticsEnabled`; the client is `/assets/analytics.js` and posts to `https://analytics.aismallbizguru.com/collect`, which is why that origin is the only third-party `connect-src` entry.
+- **Cloudflare Web Analytics** (zone-level automatic injection): Cloudflare appends a `<script type="module">` for `https://static.cloudflareinsights.com/beacon.min.js/<version>` with `data-cf-beacon` carrying the zone's site token. It is not in `dist/`; it arrives at the edge. Automatic injection reports to **same-origin** `/cdn-cgi/rum`, so `connect-src 'self'` is sufficient.
+
+Because of the injection, `script-src` carries exactly one third-party origin:
+`https://static.cloudflareinsights.com`. It is written as an origin rather than the documented
+file path (`…/beacon.min.js`) because Cloudflare appends a version segment, and CSP path matches
+are exact unless the source ends in `/`; a file-level source would silently stop matching on the
+next beacon release. `tests/security-headers.test.ts` pins the whole policy, forbids wildcards and
+`'unsafe-inline'`/`'unsafe-eval'` in `script-src`, and `check:build` fails if the shipped
+`dist/_headers` loses the origin or gains a wildcard. Disabling the beacon in the Cloudflare
+dashboard (or turning off automatic injection) allows the origin to be removed again.
+
 The existing CFLab collector uses `PUBLIC_CFLAB_SITE_ID`, a public GitHub Actions repository variable shared by CI and the production build. The owner-approved registration covers `theopenfrontier.org` as the primary hostname and `www.theopenfrontier.org` as its alias. It uses 90-day raw retention and honors DNT and GPC. The production CSP allows the existing collector origin, the client sends only the referrer origin, and the 404 page excludes the client.

@@ -403,6 +403,37 @@ if (shouldRun('images')) {
   );
 }
 
+// ------------------------------------------------------- security headers
+if (shouldRun('meta')) {
+  const shipped = join(DIST, '_headers');
+  const problems = [];
+  if (!existsSync(shipped)) problems.push('dist/_headers is missing');
+  else {
+    const text = readFileSync(shipped, 'utf8');
+    const csp = text
+      .split('\n')
+      .find((line) => line.trim().toLowerCase().startsWith('content-security-policy:'));
+    if (!csp) problems.push('no Content-Security-Policy shipped');
+    else {
+      const script = csp
+        .split(';')
+        .map((p) => p.trim())
+        .find((p) => p.startsWith('script-src'));
+      if (!script?.includes("'self'")) problems.push('script-src lost self');
+      if (!script?.includes('https://static.cloudflareinsights.com'))
+        problems.push('script-src is missing the analytics beacon origin');
+      if (/\*/.test(script ?? '')) problems.push('script-src gained a wildcard');
+      if (/'unsafe-(inline|eval)'/.test(script ?? ''))
+        problems.push('script-src gained unsafe-inline/unsafe-eval');
+    }
+  }
+  record(
+    'security: edge headers ship the reviewed CSP',
+    problems.length === 0,
+    problems.join('; ') || 'CSP copied to dist with the single beacon origin',
+  );
+}
+
 // --------------------------------------------------------------- funding
 if (shouldRun('meta')) {
   // The funding policy forbids payment processing, solicitation and pricing in
