@@ -20,6 +20,20 @@ export const checkEvidentiaryRules = (corpus: Corpus): ValidationIssue[] => {
       return item ? tierForKind(item.kind) === 'primary' : false;
     });
 
+  // A bill's official-record link must be the document it cites. The reader is
+  // told the link is the source; if the citation resolves somewhere else, that
+  // statement is false even when both URLs are plausible.
+  for (const record of corpus.legislation) {
+    const cited = record.officialRecord.evidence.map((ref) => evidenceById.get(ref));
+    if (!cited.some((item) => item && item.sourceUrl === record.officialRecord.url)) {
+      issues.push({
+        scope: 'legislation',
+        path: `${record.id}.officialRecord`,
+        message: 'The official record URL must match one of its cited evidence records',
+      });
+    }
+  }
+
   // A documented relationship must rest on at least one primary-tier source.
   // Two secondary sources that quote each other are not corroboration.
   for (const record of corpus.relationships) {

@@ -1,6 +1,6 @@
 # Phase 0 Report — Project Foundation
 
-> **Operational note, December 11, 2026.** The December 10 production infrastructure release serves a full-commit version manifest over HTTPS. The Civic Response feature and its congressional transition workflow are prepared for review in a separate branch. Earlier phase notes below describe the state at the time.
+> **Operational note, December 11, 2026.** The December 10 production infrastructure release serves a full-commit version manifest over HTTPS. The Civic Response feature and its congressional transition workflow are on `main` (merged from `feature/civic-response`, with the shortcut-contrast fix). A usability correction that moves the feature into the primary navigation and into the legislation pages is open for owner review and has not been merged or deployed. Earlier phase notes below describe the state at the time.
 
 **Project:** The Open Frontier — independent publication and AI governance research observatory
 **Phase:** 0 (foundation) — **STOPPED AT OWNER REVIEW GATE**

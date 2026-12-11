@@ -97,6 +97,20 @@
   font-size: var(--step-1);
 }
 
+/* Office names and topic titles are headings, not the small uppercase label the
+   global h4 style provides. */
+.civic-offices h4,
+.civic-topic-card h4 {
+  margin: 0 0 var(--space-s);
+  font-family: var(--font-serif);
+  font-size: var(--step-1);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.012em;
+  text-transform: none;
+  color: var(--paper);
+}
+
 .civic-offices {
   padding: 0;
   list-style: none;
@@ -122,7 +136,7 @@
   font: 600 var(--step-0) / 1.4 var(--font-sans);
 }
 
-.civic-hub input:not([type='checkbox']),
+.civic-hub input:not([type='checkbox']):not([type='radio']),
 .civic-hub textarea,
 .civic-hub select {
   width: 100%;
@@ -156,4 +170,305 @@
   height: 22px;
   flex: 0 0 22px;
   accent-color: var(--amber);
+}
+
+/* ---------- Find my legislators ---------- */
+
+.civic-lookup {
+  display: grid;
+  gap: var(--space-s);
+  margin-block: var(--space-s);
+  padding: var(--space-m);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+  border-left: 4px solid var(--amber);
+}
+
+.civic-lookup__label {
+  margin: 0;
+  font: 650 var(--step-1) / 1.35 var(--font-serif);
+}
+
+.civic-fields--primary {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.civic-fields--primary select {
+  font-size: var(--step-0);
+}
+
+.civic-results {
+  display: grid;
+  gap: var(--space-s);
+}
+
+.civic-group-heading {
+  margin: 0;
+  font-size: var(--step-1);
+  letter-spacing: 0.01em;
+}
+
+.civic-state-primary {
+  margin-block: var(--space-s);
+  padding: var(--space-m);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+  border-left: 4px solid var(--amber);
+}
+
+.civic-state-primary h3 {
+  margin-top: 0;
+  font-size: var(--step-2);
+}
+
+.civic-federal {
+  margin-block: var(--space-s);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-federal > summary {
+  min-height: var(--target-min);
+  padding: var(--space-xs) var(--space-s);
+  cursor: pointer;
+  font: 650 var(--step-1) / 1.35 var(--font-serif);
+}
+
+.civic-federal > summary:hover {
+  color: var(--amber);
+}
+
+.civic-federal > :not(summary) {
+  margin-inline: var(--space-s);
+}
+
+.civic-federal > :last-child {
+  margin-bottom: var(--space-s);
+}
+
+.civic-jurisdiction {
+  margin-block: var(--space-s);
+  padding: var(--space-s);
+  background: var(--ink-700);
+  border-left: 3px solid var(--amber-deep);
+}
+
+.civic-jurisdiction h3 {
+  margin-top: 0;
+  font-size: var(--step-1);
+}
+
+.civic-channels {
+  padding-left: 1.2em;
+}
+
+.civic-channels li + li {
+  margin-top: var(--space-2xs);
+}
+
+.civic-advanced {
+  margin-block: var(--space-l);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-advanced > summary {
+  min-height: var(--target-min);
+  padding: var(--space-xs) var(--space-s);
+  cursor: pointer;
+  font: 650 var(--step-0) / 1.45 var(--font-sans);
+}
+
+.civic-advanced > summary:hover {
+  color: var(--amber);
+}
+
+.civic-advanced > :not(summary) {
+  margin-inline: var(--space-s);
+}
+
+.civic-advanced > :last-child {
+  margin-bottom: var(--space-s);
+}
+
+/* ---------- Bill context in the composer ---------- */
+
+.civic-bill-context {
+  margin-block: var(--space-m);
+  padding: var(--space-m);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+  border-top: 4px solid var(--amber);
+}
+
+.civic-bill-context__title {
+  margin-top: 0;
+  font-size: var(--step-2);
+}
+
+.civic-provisions,
+.civic-facts {
+  padding-left: 1.2em;
+}
+
+.civic-provisions li + li,
+.civic-facts li + li {
+  margin-top: var(--space-2xs);
+}
+
+.civic-bill-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: var(--space-s);
+  align-items: start;
+}
+
+.civic-topic-card {
+  padding: var(--space-s);
+  background: var(--ink-800);
+  border: 1px solid var(--rule);
+}
+
+.civic-question-groups {
+  display: grid;
+  gap: var(--space-s);
+}
+
+.civic-question-group {
+  margin-block: var(--space-s);
+  padding: var(--space-xs) var(--space-s) var(--space-s);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-question-group legend {
+  padding-inline: var(--space-3xs);
+  font: 650 var(--step-0) / 1.4 var(--font-sans);
+}
+
+.civic-question {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  gap: var(--space-2xs);
+  align-items: center;
+  padding-block: var(--space-2xs);
+  min-height: var(--target-min);
+}
+
+.civic-question input[type='checkbox'] {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: var(--amber);
+}
+
+.civic-question__check {
+  cursor: pointer;
+  font: 600 var(--step--1) / 1.35 var(--font-sans);
+  color: var(--muted);
+}
+
+.civic-question textarea {
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target-min);
+  padding: var(--space-2xs);
+  color: var(--paper);
+  background: var(--ink-800);
+  border: 1px solid var(--muted);
+  font: 400 1rem / 1.5 var(--font-sans);
+  resize: vertical;
+}
+
+/* ---------- Article civic action panel ---------- */
+
+.civic-article {
+  max-width: var(--measure-wide);
+  margin-block: var(--space-l);
+  padding: var(--space-m);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-article--intro {
+  border-left: 4px solid var(--amber);
+}
+
+.civic-article--end {
+  margin-top: var(--space-xl);
+  border-top: 4px solid var(--amber);
+}
+
+.civic-article h2 {
+  margin-block: 0 var(--space-2xs);
+  font-size: var(--step-2);
+}
+
+.civic-article h3 {
+  margin-block: var(--space-m) var(--space-2xs);
+  font-size: var(--step-1);
+}
+
+.civic-article__eyebrow {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--step--1);
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+.civic-article__bill {
+  margin-block: 0 var(--space-2xs);
+  font-size: var(--step-1);
+}
+
+.civic-article ul {
+  padding-left: 1.2em;
+}
+
+.civic-article small {
+  color: var(--muted);
+}
+
+.civic-article__topics li + li,
+.civic-article__sources li + li {
+  margin-top: var(--space-3xs);
+}
+
+.civic-actions--primary {
+  margin-block: var(--space-s);
+}
+
+.civic-actions--primary .civic-button {
+  border-color: var(--amber-deep);
+}
+
+.civic-actions--bills {
+  align-items: center;
+}
+
+.civic-actions--record {
+  margin-block: var(--space-s) var(--space-2xs);
+}
+
+.civic-stance,
+.civic-topic-select {
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-s);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-stance legend,
+.civic-topic-select legend {
+  padding-inline: var(--space-3xs);
+  font: 650 var(--step-1) / 1.4 var(--font-serif);
+}
+
+.civic-topic-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0 var(--space-s);
 }

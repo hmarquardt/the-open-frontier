@@ -10,15 +10,22 @@ import {
   isStale,
   mailDraft,
   officeIsStale,
+  stanceSentence,
 } from '../src/lib/civic-browser.ts';
 import { civicDirectory as directory } from '../src/lib/civic-directory.ts';
-import { civicLibrary, validateCivicResponse } from '../src/lib/civic.ts';
+import { civicJurisdictions, civicLibrary, validateCivicResponse } from '../src/lib/civic.ts';
 import {
   congressionalIdentifier,
   currentCongress,
+  PROCEEDING_MESSAGES,
+  proceedingIsActive,
   proceedingStatus,
 } from '../src/lib/congress.ts';
-import { CivicResponseSchema, DirectorySchema } from '../src/schemas/civic.ts';
+import {
+  CivicJurisdictionsSchema,
+  CivicResponseSchema,
+  DirectorySchema,
+} from '../src/schemas/civic.ts';
 import type { CivicSnapshot, CongressionalProceeding } from '../src/schemas/civic.ts';
 import { validate, prepare } from '../scripts/editorial/import.mjs';
 import { parse } from 'yaml';
@@ -250,24 +257,49 @@ describe('correspondence', () => {
     position: '',
     context: '',
     question: '',
-    questions: [],
+    questions: [] as string[],
     length: 'standard' as const,
     subject: '',
   };
-  it('does not insert a stance by default and uses only selected questions and reader text', () => {
+  it('does not insert a stance or a question the reader did not choose', () => {
     assert.equal(buildDraft(basic), '');
     const text = buildDraft({
       ...basic,
       position: 'My own position.',
-      questions: [['What is measured?', 'What about costs?']],
+      questions: ['What is measured?', 'What about costs?'],
     });
     assert.match(text, /My own position/);
-    assert.match(text, /What is measured/);
-    assert.doesNotMatch(text, /What about costs/);
+    assert.match(text, /What is measured\?/);
+    assert.doesNotMatch(text, /I support/);
+    assert.doesNotMatch(text, /concerns about/);
     assert.match(
       buildDraft({ ...basic, subject: 'Public comments', context: 'I live locally.' }, true),
       /calling about Public comments/,
     );
+  });
+
+  it('includes only the selected questions, up to the chosen length', () => {
+    const questions = ['One?', 'Two?', 'Three?', 'Four?', 'Five?'];
+    const brief = buildDraft({ ...basic, questions, length: 'brief' });
+    assert.match(brief, /Two\?/);
+    assert.doesNotMatch(brief, /Three\?/);
+    const detailed = buildDraft({ ...basic, questions, length: 'detailed' });
+    assert.match(detailed, /Five\?/);
+    assert.equal(
+      buildDraft({ ...basic, questions: ['  ', ''] }),
+      '',
+      'Blank questions must not create a draft',
+    );
+  });
+
+  it('adds a stance sentence only when the reader selects one', () => {
+    assert.equal(stanceSentence('', 'H.R. 1'), '');
+    assert.equal(stanceSentence('own', 'H.R. 1'), '');
+    assert.equal(stanceSentence('support', ''), '');
+    assert.equal(stanceSentence('support', 'H.R. 1'), 'I support H.R. 1.');
+    const concern = buildDraft({ ...basic, stance: 'concern', identifier: 'H.R. 1' });
+    assert.match(concern, /I have concerns about H\.R\. 1\./);
+    assert.doesNotMatch(concern, /support/i);
   });
 
   it('encodes a single mail draft with no header injection', () => {
@@ -280,5 +312,103 @@ describe('correspondence', () => {
     assert.equal(url.pathname, 'office@example.gov');
     assert.equal(url.searchParams.has('bcc'), false);
     assert.equal(url.searchParams.get('body'), 'Line 1\r\nLine 2 & more');
+  });
+
+  describe('jurisdiction lookups', () => {
+    const channel = {
+      office: 'California Legislature',
+      label: 'Find your California Assembly and Senate representatives',
+      kind: 'website',
+      value: 'https://findyourrep.legislature.ca.gov/',
+      verifiedOn: '2026-12-11',
+      evidence: 'EV-10008',
+    };
+    const lookup = (overrides: Record<string, unknown> = {}) => ({
+      schema_version: 1,
+      records: [
+        {
+          jurisdiction: 'California',
+          kind: 'state_legislature',
+          name: 'California State Legislature',
+          channels: [channel],
+          revisions: [
+            { revision: 1, date: '2026-12-11', summary: 'Recorded the verified state lookup.' },
+          ],
+          ...overrides,
+        },
+      ],
+    });
+
+    it('accepts a verified state lookup and rejects a duplicate jurisdiction', () => {
+      assert.equal(CivicJurisdictionsSchema.safeParse(lookup()).success, true);
+      const record = lookup().records[0];
+      assert.equal(
+        CivicJurisdictionsSchema.safeParse({ schema_version: 1, records: [record, record] })
+          .success,
+        false,
+        'two lookups for one jurisdiction would make the recipient path ambiguous',
+      );
+    });
+
+    it('rejects an unverified or non-government channel target', () => {
+      assert.equal(
+        CivicJurisdictionsSchema.safeParse(
+          lookup({ channels: [{ ...channel, value: 'https://example.com/lookup' }] }),
+        ).success,
+        false,
+      );
+      assert.equal(
+        CivicJurisdictionsSchema.safeParse(
+          lookup({
+            channels: [{ ...channel, value: 'http://findyourrep.legislature.ca.gov/' }],
+          }),
+        ).success,
+        false,
+      );
+    });
+
+    it('ships only lookups whose evidence is a verified primary record', () => {
+      const evidence = new Map(civicLibrary.evidence.map((record) => [record.id, record]));
+      for (const record of civicJurisdictions.records) {
+        for (const item of record.channels) {
+          assert.equal(
+            evidence.get(item.evidence)?.verificationStatus,
+            'verified_primary',
+            `${record.jurisdiction} must cite a verified primary source`,
+          );
+          assert.equal(evidence.get(item.evidence)?.sourceUrl, item.value);
+        }
+      }
+      assert.deepEqual(
+        civicJurisdictions.records.map((record) => record.jurisdiction),
+        ['California'],
+        'the registry covers the jurisdictions the tracker actually records',
+      );
+    });
+  });
+
+  describe('proceeding lifecycle', () => {
+    it('treats only a pending proceeding as active legislative business', () => {
+      assert.equal(proceedingIsActive('pending'), true);
+      for (const state of ['closed', 'historical', 'future', 'unverified'] as const) {
+        assert.equal(proceedingIsActive(state), false, `${state} must not render as active`);
+        assert.ok(PROCEEDING_MESSAGES[state].length > 20);
+      }
+      assert.match(PROCEEDING_MESSAGES.historical, /historical legislative record/);
+    });
+
+    it('addresses a state legislator when no office has been selected', () => {
+      const text = buildDraft({
+        office: 'state legislator',
+        position: 'My own position.',
+        context: '',
+        question: '',
+        questions: [],
+        length: 'standard',
+        subject: 'AB 1',
+      });
+      assert.match(text, /^Dear state legislator,$/m);
+      assert.doesNotMatch(text, /office staff/);
+    });
   });
 });

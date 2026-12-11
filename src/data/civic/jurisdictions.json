@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "jurisdiction": "California",
+      "kind": "state_legislature",
+      "name": "California State Legislature",
+      "channels": [
+        {
+          "office": "California Legislature",
+          "label": "Find your California Assembly and Senate representatives",
+          "kind": "website",
+          "value": "https://findyourrep.legislature.ca.gov/",
+          "verifiedOn": "2026-12-11",
+          "evidence": "EV-10008"
+        }
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Recorded the verified California representative lookup already cited as civic evidence, so every California bill resolves the same official resource.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
+}

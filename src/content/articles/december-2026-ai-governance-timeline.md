@@ -44,6 +44,7 @@ rightOfReply:
   }
 civicResponse:
   version: 1
+  billId: ab-1-assure-act
   identifier: 'AB 1 (2027–2028), ASSURE Act'
   jurisdiction:
     kind: state_legislature

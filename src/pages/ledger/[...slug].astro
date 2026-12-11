@@ -8,8 +8,11 @@ import CivicResponse from '../../components/civic/CivicResponse.astro';
 import ClaimChip from '../../components/ClaimChip.astro';
 import FundingDisclosure from '../../components/FundingDisclosure.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { civicCoverage, buildCivicBillView } from '../../lib/civic-context.ts';
+import type { CivicArticleRef } from '../../lib/civic-context.ts';
 import { getCorpus, resolveEvidence } from '../../lib/corpus.ts';
 import { fundingDisclosuresForEvidence } from '../../lib/funding-disclosure.ts';
+import '../../styles/civic.css';
 
 interface Props {
   article: CollectionEntry<'articles'>;
@@ -25,6 +28,36 @@ const { Content } = await render(article);
 const corpus = getCorpus();
 const sources = resolveEvidence(corpus, article.data.sources);
 const funding = fundingDisclosuresForEvidence(corpus, article.data.sources);
+
+/**
+ * The civic panel is built from the article's Civic Response metadata joined to
+ * its tracker record on the stable bill id. A metadata block that names no
+ * tracked bill fails the build here rather than rendering an action that leads
+ * nowhere.
+ */
+const published = await getCollection('articles', ({ data }) => isPublishable(data));
+const coverageRefs: CivicArticleRef[] = published.map((entry) => ({
+  slug: entry.id,
+  title: entry.data.title,
+  civicResponse: entry.data.civicResponse,
+}));
+const civic = (() => {
+  const response = article.data.civicResponse;
+  if (!response) return undefined;
+  const bill = corpus.legislation.find((record) => record.id === response.billId);
+  if (!bill) {
+    throw new Error(
+      `${article.id}: civicResponse names bill "${response.billId}", which the tracker does not record`,
+    );
+  }
+  return buildCivicBillView(
+    corpus,
+    bill,
+    response,
+    civicCoverage(bill.id, coverageRefs, article.id),
+  );
+})();
+
 const sectionLabel: Record<string, string> = {
   statement: 'Declared position',
   analysis: 'Analysis',
@@ -65,9 +98,13 @@ const sectionLabel: Record<string, string> = {
         </p>
       </header>
 
+      {civic && <CivicResponse view={civic} variant="intro" />}
+
       <div class="prose">
         <Content />
       </div>
+
+      {civic && <CivicResponse view={civic} variant="end" />}
 
       <FundingDisclosure records={funding} context="this article" />
 
@@ -75,12 +112,6 @@ const sectionLabel: Record<string, string> = {
         <span class="epistemic-note__label">Epistemic status</span>
         {article.data.epistemicNote}
       </aside>
-
-      {
-        article.data.civicResponse && (
-          <CivicResponse response={article.data.civicResponse} corpus={corpus} />
-        )
-      }
 
       <footer class="article-foot">
         <h2>Evidence</h2>
@@ -125,3 +156,7 @@ const sectionLabel: Record<string, string> = {
     </p>
   </div>
 </BaseLayout>
+
+<script>
+  import '../../scripts/civic-lifecycle.ts';
+</script>

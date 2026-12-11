@@ -5,6 +5,7 @@ import { readFrontmatter } from './helpers/frontmatter.ts';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, it } from 'node:test';
+import { parse } from 'yaml';
 
 import { ArticleFrontmatterSchema } from '../src/schemas/article.ts';
 import { EvidenceKindSchema } from '../src/schemas/evidence.ts';
@@ -17,6 +18,7 @@ import {
   verificationDescriptions,
 } from '../src/lib/vocabulary.ts';
 import { loadCorpus } from '../src/lib/corpus.ts';
+import { isPublishable } from '../src/lib/publication.ts';
 
 /**
  * Editorial content and published vocabulary.
@@ -104,6 +106,27 @@ describe('committed articles', () => {
       for (const id of sources) {
         assert.ok(known.has(id), `${article.name} cites unknown evidence ${id}`);
       }
+    }
+  });
+
+  it('binds every Civic Response block to a tracked bill by stable id', () => {
+    const { corpus } = loadCorpus();
+    for (const article of articles) {
+      const match = article.body.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+      assert.ok(match, `${article.name} has no frontmatter block`);
+      const front = ArticleFrontmatterSchema.parse(parse(match[1]!));
+      const civic = front.civicResponse;
+      if (!civic || !isPublishable(front)) continue;
+      assert.ok(civic.billId, `${article.name} must name the tracker bill it acts on`);
+      const bill = corpus.legislation.find((record) => record.id === civic.billId);
+      assert.ok(
+        bill,
+        `${article.name} names bill ${civic.billId}, which the tracker does not record`,
+      );
+      assert.ok(
+        civic.identifier.includes(bill.billNumber),
+        `${article.name} identifier "${civic.identifier}" does not name ${bill.billNumber}`,
+      );
     }
   });
 });

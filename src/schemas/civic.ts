@@ -37,6 +37,21 @@ const channelFields = {
   verifiedOn: IsoDateSchema,
 };
 
+/**
+ * An official participation channel. Shared by article metadata and the
+ * jurisdiction registry so a state lookup verified once can serve every tracked
+ * bill in that jurisdiction without being copied into each article.
+ */
+const CivicChannel = z
+  .object({
+    ...channelFields,
+    office: Text(2, 150),
+    label: Text(2, 120),
+    evidence: EvidenceIdSchema,
+  })
+  .strict()
+  .refine(validChannel, { message: 'Invalid official contact target' });
+
 const DirectoryChannel = z
   .object({ ...channelFields, source: OfficialUrl })
   .strict()
@@ -202,6 +217,12 @@ const CongressionalProceeding = z
 export const CivicResponseSchema = z
   .object({
     version: z.literal(1),
+    /**
+     * Stable legislative identifier of the tracker record this metadata belongs
+     * to (`src/data/legislation.json`). Articles, tracker rows and the
+     * correspondence context are joined on this value, never on a title string.
+     */
+    billId: EntityIdSchema.optional(),
     identifier: Text(2, 120),
     jurisdiction: z
       .object({
@@ -223,19 +244,7 @@ export const CivicResponseSchema = z
       .array(z.object({ text: Text(8, 400), evidence: EvidenceRefsSchema }).strict())
       .max(15),
     topics: z.array(EntityIdSchema).min(1).max(10),
-    channels: z
-      .array(
-        z
-          .object({
-            ...channelFields,
-            office: Text(2, 150),
-            label: Text(2, 120),
-            evidence: EvidenceIdSchema,
-          })
-          .strict()
-          .refine(validChannel, { message: 'Invalid official contact target' }),
-      )
-      .max(12),
+    channels: z.array(CivicChannel).max(12),
     deadlines: z
       .array(
         z
@@ -252,6 +261,57 @@ export const CivicResponseSchema = z
   .strict();
 
 export type CivicResponse = z.infer<typeof CivicResponseSchema>;
+export type CivicChannel = z.infer<typeof CivicChannel>;
+
+/**
+ * Verified official lookup resources, keyed by the jurisdiction name recorded on
+ * a tracker bill.
+ *
+ * This exists so the appropriate lookup is chosen by *jurisdiction*, not by
+ * whether an article happened to carry metadata: every California bill resolves
+ * the California Legislature's own lookup, with the evidence record and the date
+ * we checked it. It makes no claim about a bill.
+ */
+export const CivicJurisdictionsSchema = z
+  .object({
+    schema_version: z.literal(1),
+    records: z
+      .array(
+        z
+          .object({
+            jurisdiction: Text(2, 80),
+            kind: z.enum(['state_legislature', 'federal_legislature', 'other']),
+            name: Text(2, 100),
+            channels: z.array(CivicChannel).min(1).max(6),
+            revisions: RevisionTrailSchema,
+          })
+          .strict(),
+      )
+      .min(1),
+  })
+  .strict()
+  .superRefine(({ records }, context) => {
+    const seen = new Set<string>();
+    records.forEach((record, index) => {
+      if (seen.has(record.jurisdiction)) {
+        context.addIssue({
+          code: 'custom',
+          path: ['records', index],
+          message: `Duplicate lookup for ${record.jurisdiction}`,
+        });
+      }
+      seen.add(record.jurisdiction);
+      if (record.kind === 'state_legislature' && record.channels.length === 0) {
+        context.addIssue({
+          code: 'custom',
+          path: ['records', index],
+          message: 'A state lookup needs at least one official channel',
+        });
+      }
+    });
+  });
+
+export type CivicJurisdictions = z.infer<typeof CivicJurisdictionsSchema>;
 export type CongressionalProceeding = z.infer<typeof CongressionalProceeding>;
 export type CivicDirectory = z.infer<typeof DirectorySchema>;
 export type CivicSnapshot = CivicDirectory['snapshots'][number];

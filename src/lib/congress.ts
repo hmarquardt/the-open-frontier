@@ -35,3 +35,21 @@ export function proceedingStatus(
     return 'closed';
   return 'pending';
 }
+
+/**
+ * The honest sentence for each lifecycle state. Kept in one place so the server
+ * render, the browser re-check and the tests cannot disagree about what a reader
+ * is told after a congressional rollover.
+ */
+export const PROCEEDING_MESSAGES = {
+  unverified: 'The Congress for this dated record is unverified. Consult the official source.',
+  future: 'The recorded Congress has not begun.',
+  historical: 'This Congress has ended. This is a historical legislative record.',
+  closed: 'This proceeding is closed. Consult the official record for its outcome.',
+  pending: 'Check the official record for the latest action and participation details.',
+} as const;
+
+export type ProceedingState = keyof typeof PROCEEDING_MESSAGES;
+
+/** Only a pending proceeding may present itself as active legislative business. */
+export const proceedingIsActive = (status: ProceedingState): boolean => status === 'pending';

@@ -1,0 +1,90 @@
+{
+  "$comment": "Test fixture. This is not a research record and is never published or imported by src/. It exists so the federal branch of the civic context (Congress, a federal bill identifier, no state lookup channel) is exercised with a self-consistent shape: one bill, one civic response, one evidence record, all marked as fixtures. The state branch is covered by the real AB 1 article.",
+  "schemaVersion": 1,
+  "bill": {
+    "id": "fixture-hr-11301",
+    "billNumber": "H.R. 11301",
+    "title": "Fixture bill used only by the civic context tests",
+    "jurisdiction": "United States",
+    "chamber": "lower",
+    "session": "119-2",
+    "status": "introduced",
+    "statusDate": "2026-12-09",
+    "introducedDate": "2026-12-09",
+    "keyProvisions": [
+      "Fixture provision: a registration duty described here only to exercise the federal context path."
+    ],
+    "sponsors": [
+      {
+        "name": "Fixture sponsor",
+        "role": "author",
+        "evidence": ["EV-990001"]
+      }
+    ],
+    "officialRecord": {
+      "label": "Fixture official record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "evidence": ["EV-990001"]
+    },
+    "lastVerified": "2026-12-10",
+    "evidence": ["EV-990001"],
+    "revisions": [
+      {
+        "revision": 1,
+        "date": "2026-12-10",
+        "summary": "Fixture record created to exercise the federal civic context path.",
+        "verificationStatus": "verified_primary"
+      }
+    ]
+  },
+  "response": {
+    "version": 1,
+    "billId": "fixture-hr-11301",
+    "identifier": "H.R. 11301 (119th Congress, session 2)",
+    "jurisdiction": {
+      "kind": "federal_legislature",
+      "code": "US",
+      "name": "U.S. House of Representatives"
+    },
+    "status": "Fixture status: introduced and referred. Not a research record.",
+    "congressional": {
+      "congress": 119,
+      "session": 2,
+      "measure": "hr",
+      "number": 11301,
+      "state": "pending"
+    },
+    "verifiedOn": "2026-12-10",
+    "evidence": ["EV-990001"],
+    "provisions": [
+      {
+        "text": "Fixture provision: a registration duty described here only to exercise the federal context path.",
+        "evidence": ["EV-990001"]
+      }
+    ],
+    "topics": ["privacy-civil-liberties"],
+    "channels": [],
+    "deadlines": []
+  },
+  "evidence": [
+    {
+      "id": "EV-990001",
+      "title": "Fixture committee referral notice (test only)",
+      "kind": "public_record",
+      "publisher": "Test fixture",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-10",
+      "summary": "A fixture record with no research content, used to validate the federal civic context path.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Fixture evidence record created for the civic context tests.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
+}

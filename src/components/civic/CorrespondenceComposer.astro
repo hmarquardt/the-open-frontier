@@ -1,22 +1,80 @@
 ---
 import { CONGRESSIONAL_SWITCHBOARD, HOUSE_DIRECTORY } from '../../lib/civic-browser.ts';
 import { civicLibrary } from '../../lib/civic.ts';
+
+/**
+ * The composer. It carries whatever bill context the reader arrived with and
+ * renders it *before* the form: identifier, jurisdiction, status, provisions,
+ * sources, and evidence-linked discussion points whose suggested questions are
+ * editable and unchecked. No stance, argument or question is preselected, and
+ * nothing is submitted or transmitted: drafts exist only in this page until the
+ * reader copies, downloads or opens them in their own mail app.
+ */
 ---
 
 <section id="composer" class="civic-section" aria-labelledby="composer-title">
-  <h2 id="composer-title">Write to an office</h2>
-  <p>
-    Choose your questions and write your position in your own words. Drafts stay in this page
-    until you copy, download or open them in your mail app.
+  <h2 id="composer-title">Prepare a message</h2>
+  <p class="civic-lede">
+    Choose the questions you want to ask and write your position in your own words. A draft
+    stays in this page until you copy it, download it or open it in your mail app. Nothing is
+    sent automatically, and no draft is stored.
   </p>
+
+  <p id="civic-context-status" class="civic-meta" role="status"></p>
+
+  <div id="civic-bill-context" class="civic-bill-context" hidden>
+    <h3 class="civic-bill-context__title">
+      Your message is about <span id="civic-bill-identifier"></span>
+    </h3>
+    <p id="civic-bill-meta" class="civic-meta"></p>
+    <p id="civic-bill-status" class="civic-meta"></p>
+    <p id="civic-bill-lifecycle" class="civic-meta" role="status"></p>
+    <p id="civic-bill-freshness" class="civic-meta"></p>
+    <p id="civic-bill-coverage" class="civic-meta" hidden></p>
+    <div class="civic-actions">
+      <a id="civic-bill-record" class="civic-button" rel="noopener noreferrer external" hidden
+      ></a>
+    </div>
+    <h3>Provisions and sources</h3>
+    <ul id="civic-bill-provisions" class="civic-provisions"></ul>
+    <h3>Discussion points and suggested questions</h3>
+    <p class="civic-meta">
+      Each point below comes from an evidence record we cite. The questions are suggestions:
+      nothing is selected, and every question is editable before you include it.
+    </p>
+    <div id="civic-bill-topics" class="civic-bill-topics"></div>
+  </div>
+
   <div data-civic-composer hidden>
     <p class="civic-meta">
       Recipient · <strong id="civic-recipient">No office selected</strong> · <a
-        href="#directory">Find an office</a
+        href="#directory">Find my legislators</a
       >
     </p>
+    <p id="civic-recipient-note" class="civic-meta" hidden></p>
     <div class="civic-compose">
       <div class="civic-form">
+        <fieldset class="civic-stance">
+          <legend>What do you want to say?</legend>
+          <p class="civic-meta">
+            Optional. Nothing is selected for you, and the sentence this adds is a plain
+            statement of your choice that you can edit afterwards.
+          </p>
+          <label class="civic-check"
+            ><input type="radio" name="civic-stance" value="support" /> I support this bill</label
+          >
+          <label class="civic-check"
+            ><input type="radio" name="civic-stance" value="concern" /> I have concerns about this
+            bill</label
+          >
+          <label class="civic-check"
+            ><input type="radio" name="civic-stance" value="clarification" /> I am asking for clarification</label
+          >
+          <label class="civic-check"
+            ><input type="radio" name="civic-stance" value="own" /> I will state my own position in
+            my own words</label
+          >
+        </fieldset>
         <label
           >Subject <input
             id="civic-subject"
@@ -38,37 +96,37 @@ import { civicLibrary } from '../../lib/civic.ts';
           ></textarea></label
         >
         <label
-          >Length of suggested questions
+          >Number of suggested questions included
           <select id="civic-length"
-            ><option value="brief">Brief</option><option value="standard" selected
-              >Standard</option
-            ><option value="detailed">Detailed</option></select
+            ><option value="brief">Brief (up to 2)</option><option value="standard" selected
+              >Standard (up to 4)</option
+            ><option value="detailed">All selected questions</option></select
           >
         </label>
-        <details class="civic-topic">
-          <summary>Choose topics <span id="civic-topic-count">· 0 selected</span></summary>
-          <div class="civic-topic-body" role="group" aria-label="Policy topics">
+        <fieldset class="civic-topic-select">
+          <legend>Policy topics</legend>
+          <p class="civic-meta">
+            Tick a topic to see its suggested questions below. The questions stay out of your
+            draft until you tick them.
+          </p>
+          <div class="civic-topic-list">
             {
               civicLibrary.records.map((topic) => (
                 <label class="civic-check">
-                  <input
-                    type="checkbox"
-                    value={topic.id}
-                    data-civic-topic
-                    data-questions={JSON.stringify(topic.questions)}
-                  />
+                  <input type="checkbox" value={topic.id} data-civic-topic />
                   {topic.title}
                 </label>
               ))
             }
           </div>
-        </details>
-        <p class="civic-meta">Building a new draft replaces the editable text.</p>
+        </fieldset>
+        <div id="civic-question-groups" class="civic-question-groups"></div>
+        <p class="civic-meta">Building a draft replaces the editable message.</p>
         <div class="civic-actions">
           <button type="button" class="civic-button" id="civic-build">Build a message</button>
-          <button type="button" class="civic-button" id="civic-phone"
-            >Build a phone script</button
-          >
+          <button type="button" class="civic-button" id="civic-phone">
+            Build a phone script
+          </button>
         </div>
       </div>
       <div class="civic-form civic-draft">
@@ -106,7 +164,8 @@ import { civicLibrary } from '../../lib/civic.ts';
   </div>
   <noscript
     ><p>
-      Write in your own editor and use an official contact link from the directory.
+      Write in your own editor and use an official contact link from the list of legislators
+      above.
     </p></noscript
   >
 </section>

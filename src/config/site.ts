@@ -68,6 +68,13 @@ export const NAV: readonly NavItem[] = [
     primary: true,
   },
   {
+    href: '/civic-response/',
+    label: 'Contact Your Legislators',
+    blurb:
+      'Find your senators and representative, read the evidence behind a bill, and draft your own message.',
+    primary: true,
+  },
+  {
     href: '/follow-the-money/',
     label: 'Follow the Money',
     blurb: 'Disclosed lobbying, grants and investments, with filing periods.',
@@ -78,11 +85,6 @@ export const NAV: readonly NavItem[] = [
     label: 'Influence Map',
     blurb: 'Typed, dated relationships. Affiliation is never rendered as coordination.',
     primary: true,
-  },
-  {
-    href: '/civic-response/',
-    label: 'Civic Response',
-    blurb: 'Compare policy questions, find public offices and draft your own correspondence.',
   },
   {
     href: '/regulatory-framework/',

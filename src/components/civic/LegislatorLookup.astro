@@ -1,0 +1,156 @@
+---
+import {
+  CONGRESSIONAL_SWITCHBOARD,
+  HOUSE_DIRECTORY,
+  HOUSE_LOOKUP,
+  SENATE_CONTACTS,
+} from '../../lib/civic-browser.ts';
+import { civicDirectory } from '../../lib/civic-directory.ts';
+
+/**
+ * Constituent lookup, by jurisdiction.
+ *
+ * For a state bill the reader's own state legislature is the recipient path: the
+ * verified jurisdiction lookup is the first thing in this section, and drafting a
+ * message does not require choosing a federal office. The congressional directory
+ * is preserved as a separately identified resource below it, never as the default
+ * recipient selector for state legislation.
+ *
+ * The client keeps every safeguard: the directory snapshot must be the active
+ * Congress, dated sources are labelled, vacancies are named rather than filled,
+ * and a rollover clears the selection.
+ */
+const states = Object.entries(civicDirectory.states).sort(([, a], [, b]) => a.localeCompare(b));
+---
+
+<section id="directory" class="civic-section civic-find" aria-labelledby="directory-title">
+  <h2 id="directory-title">Find my legislators</h2>
+  <p id="civic-lookup-lede" class="civic-lede">
+    Choose your state and your confirmed House district to see your two U.S. senators and your
+    representative. We never ask for a street address or ZIP code, and no location data is read
+    from your device.
+  </p>
+
+  <div id="civic-state-context" class="civic-state-primary" hidden>
+    <h3 id="civic-state-context-title">Your state legislature</h3>
+    <p id="civic-state-context-note" class="civic-meta"></p>
+    <ul id="civic-state-channels" class="civic-channels" aria-label="Official state lookup">
+    </ul>
+    <div class="civic-actions civic-actions--primary">
+      <a class="civic-button" id="civic-state-compose" href="#composer">
+        Prepare a message about this bill
+      </a>
+    </div>
+    <p class="civic-meta">
+      You do not need to select a federal office to write to your state legislators. The draft
+      is written, edited and copied on this page.
+    </p>
+  </div>
+
+  <details id="civic-federal" class="civic-federal" open>
+    <summary id="civic-federal-summary">
+      Federal offices: find your senators and representative
+    </summary>
+    <p id="civic-federal-note" class="civic-meta" hidden></p>
+
+    <div class="civic-lookup" role="group" aria-labelledby="civic-lookup-label">
+      <p id="civic-lookup-label" class="civic-lookup__label">Your state and district</p>
+      <div class="civic-fields civic-fields--primary">
+        <label
+          >State or territory
+          <select id="civic-state">
+            <option value="">Select your state or territory</option>{
+              states.map(([code, name]) => <option value={code}>{name}</option>)
+            }
+          </select>
+        </label>
+        <label
+          >Confirmed House district
+          <select id="civic-district" disabled>
+            <option value="">Select a state or territory first</option>
+          </select>
+        </label>
+      </div>
+      <p class="civic-meta">
+        A ZIP code can cross district lines. Confirm yours with the {''}
+        <a href={HOUSE_LOOKUP} rel="noopener noreferrer external"
+          >official House district lookup</a
+        >
+        before you write.
+      </p>
+
+      <p id="civic-directory-sources" class="civic-meta"></p>
+      <p id="civic-directory-status" class="civic-meta" role="status"></p>
+      <p id="civic-results-status" class="civic-meta" role="status"></p>
+      <div id="civic-results" class="civic-results" aria-label="Federal offices"></div>
+      <button id="civic-more" class="civic-button" type="button" hidden
+        >Show more offices</button
+      >
+      <label class="civic-check"
+        ><input id="civic-remember" type="checkbox" /> Remember only my state and district in this
+        browser</label
+      >
+      <p id="civic-storage" class="civic-meta" role="status"></p>
+
+      <div class="civic-actions">
+        <a class="civic-button" href={HOUSE_LOOKUP} rel="noopener noreferrer external"
+          >Official House district lookup</a
+        >
+        <a class="civic-button" href={SENATE_CONTACTS} rel="noopener noreferrer external"
+          >Official Senate contact list</a
+        >
+        <a class="civic-button" href={`tel:${CONGRESSIONAL_SWITCHBOARD}`}
+          >U.S. Capitol Switchboard · (202) 224-3121</a
+        >
+      </div>
+
+      <details id="civic-advanced" class="civic-advanced">
+        <summary>Advanced: committees and the complete congressional directory</summary>
+        <p class="civic-meta">
+          Committee membership does not establish jurisdiction over a bill. These filters are
+          for browsing; you do not need them to find your own offices.
+        </p>
+        <div class="civic-fields">
+          <label
+            >Chamber
+            <select id="civic-chamber">
+              <option value="">Both chambers</option><option value="house">House</option><option
+                value="senate">Senate</option
+              >
+            </select>
+          </label>
+          <label
+            >Committee
+            <select id="civic-committee"><option value="">All committees</option></select>
+          </label>
+          <label
+            >Officeholder name <input
+              id="civic-search"
+              type="search"
+              maxlength="80"
+              autocomplete="off"
+            /></label
+          >
+        </div>
+        <div class="civic-actions">
+          <button id="civic-all" class="civic-button" type="button">Show all offices</button>
+          <a class="civic-button" href={HOUSE_DIRECTORY} rel="noopener noreferrer external"
+            >Official House directory</a
+          >
+          <a class="civic-button" href={SENATE_CONTACTS} rel="noopener noreferrer external"
+            >Official Senate list</a
+          >
+        </div>
+      </details>
+    </div>
+
+    <noscript>
+      <p>
+        Use the <a href={HOUSE_LOOKUP}>official House district lookup</a>, the <a
+          href={SENATE_CONTACTS}>Senate contact list</a
+        > or the <a href={HOUSE_DIRECTORY}>House directory</a> to find your federal offices. A state
+        bill's official state lookup is listed with the bill on the Legislation Tracker.
+      </p>
+    </noscript>
+  </details>
+</section>

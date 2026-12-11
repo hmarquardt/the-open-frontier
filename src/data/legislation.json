@@ -47,6 +47,11 @@
           "evidence": ["EV-0009"]
         }
       ],
+      "officialRecord": {
+        "label": "AB 1 as introduced — official text",
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+        "evidence": ["EV-0019"]
+      },
       "lastVerified": "2026-12-09",
       "evidence": ["EV-0004", "EV-0009", "EV-0010", "EV-0017", "EV-0019", "EV-0020", "EV-0029"],
       "revisions": [
@@ -66,6 +71,12 @@
           "revision": 3,
           "date": "2026-12-09",
           "summary": "Digest provisions added (30-day notice, evaluator assignment, 90-day reporting, safety investment ratio, risk containment protocol) and the formatting limitation recorded.",
+          "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 4,
+          "date": "2026-12-11",
+          "summary": "Recorded the official bill page already cited as evidence so tracker rows can link to the record they describe.",
           "verificationStatus": "verified_primary"
         }
       ]
@@ -106,6 +117,11 @@
           "evidence": ["EV-0011"]
         }
       ],
+      "officialRecord": {
+        "label": "SB 27 as introduced — official text",
+        "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27",
+        "evidence": ["EV-0021"]
+      },
       "lastVerified": "2026-12-09",
       "evidence": ["EV-0004", "EV-0011", "EV-0018", "EV-0021", "EV-0022", "EV-0029"],
       "revisions": [
@@ -125,6 +141,12 @@
           "revision": 3,
           "date": "2026-12-09",
           "summary": "Digest provisions added (monthly visibility report, compute-use limit with blank percentage, independent verification, civil penalty).",
+          "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 4,
+          "date": "2026-12-11",
+          "summary": "Recorded the official bill page already cited as evidence so tracker rows can link to the record they describe.",
           "verificationStatus": "verified_primary"
         }
       ]

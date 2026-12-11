@@ -16,11 +16,53 @@ import {
 } from '../lib/civic-browser.ts';
 import { congressStart, currentCongress } from '../lib/congress.ts';
 import type { DraftInput } from '../lib/civic-browser.ts';
+import type { CivicBillView } from '../lib/civic-context.ts';
 import type { CivicDirectory, CivicOffice } from '../schemas/civic.ts';
 
-// The server component validates this same checked-in snapshot at build time.
+/**
+ * Civic Response browser behaviour.
+ *
+ * Two jobs, in the order a reader meets them:
+ *   1. find the reader's own offices from a state and a confirmed district, and
+ *   2. carry the bill they arrived with into an editable correspondence draft.
+ *
+ * Constraints that must survive any refactor here: no address, ZIP code or
+ * geolocation; only state and district may be stored, and only on request; no
+ * composer value is written to storage; building, editing, copying and
+ * downloading issue no network requests; only a current, dated roster row can
+ * become a recipient; and a congressional rollover invalidates the selection.
+ */
+
+interface BillIndex {
+  bills: CivicBillView[];
+}
+interface TopicIndexEntry {
+  id: string;
+  title: string;
+  questions: string[];
+}
+
 const directory = snapshots as CivicDirectory;
 const element = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
+const readIndex = <T>(id: string, fallback: T): T => {
+  const data = document.getElementById(id);
+  if (!data?.textContent) return fallback;
+  try {
+    return JSON.parse(data.textContent) as T;
+  } catch {
+    return fallback;
+  }
+};
+
+const billIndex = readIndex<BillIndex>('civic-bill-index', { bills: [] });
+const topicIndex = readIndex<{ topics: TopicIndexEntry[] }>('civic-topic-index', {
+  topics: [],
+});
+const requestedBill = new URLSearchParams(location.search).get('bill') ?? '';
+const activeBill = billIndex.bills.find((bill) => bill.id === requestedBill);
+const topicById = (id: string) => topicIndex.topics.find((topic) => topic.id === id);
+
 const state = element<HTMLSelectElement>('civic-state');
 const district = element<HTMLSelectElement>('civic-district');
 const chamber = element<HTMLSelectElement>('civic-chamber');
@@ -34,20 +76,126 @@ const directoryStatus = element('civic-directory-status');
 const directorySources = element('civic-directory-sources');
 const storageStatus = element('civic-storage');
 const draftStatus = element('civic-draft-status');
+const contextStatus = element('civic-context-status');
 const recipientName = element('civic-recipient');
 const subject = element<HTMLInputElement>('civic-subject');
+const position = element<HTMLTextAreaElement>('civic-position');
+const personalContext = element<HTMLTextAreaElement>('civic-context');
+const ownQuestion = element<HTMLTextAreaElement>('civic-question');
+const lengthSelect = element<HTMLSelectElement>('civic-length');
 const message = element<HTMLTextAreaElement>('civic-message');
 const formLink = element<HTMLAnchorElement>('civic-form');
 const phoneLink = element<HTMLAnchorElement>('civic-call');
 const emailButton = element<HTMLButtonElement>('civic-email');
+const questionContainer = element('civic-question-groups');
 const topicInputs = [...document.querySelectorAll<HTMLInputElement>('[data-civic-topic]')];
 const preferenceKey = 'tof.civic.directory.v1';
 const step = 12;
 let shown = step;
+let browseAll = false;
 let recipient: CivicOffice | undefined;
 let term = currentCongress();
 let snapshot = activeSnapshot(directory);
 let timer: ReturnType<typeof setTimeout>;
+
+/* ------------------------------------------------------------------ helpers */
+
+function node<K extends keyof HTMLElementTagNameMap>(
+  tag: K,
+  className?: string,
+  text?: string,
+): HTMLElementTagNameMap[K] {
+  const created = document.createElement(tag);
+  if (className) created.className = className;
+  if (text !== undefined) created.textContent = text;
+  return created;
+}
+
+function addLink(parent: HTMLElement, url: string, label: string, primary = false) {
+  const link = document.createElement('a');
+  link.href = url;
+  link.textContent = label;
+  link.rel = 'noopener noreferrer';
+  if (primary) link.className = 'civic-button';
+  parent.append(link);
+  return link;
+}
+
+/** A source citation: the evidence id and the document it points at. */
+function addSource(parent: HTMLElement, source: { id: string; title: string; url: string }) {
+  addLink(parent, source.url, `${source.id} · ${source.title}`);
+}
+
+/* -------------------------------------------------------------- jurisdiction */
+
+const FEDERAL_SUMMARY = 'Federal offices: find your senators and representative';
+const FEDERAL_SEPARATE_SUMMARY =
+  'Federal directory — a separate resource (not your state legislature)';
+const LOOKUP_LEDE =
+  'Choose your state and your confirmed House district to see your two U.S. senators and your representative. We never ask for a street address or ZIP code, and no location data is read from your device.';
+
+/**
+ * Which recipient path this page presents.
+ *
+ * A state bill routes to the verified state lookup first; the congressional
+ * directory stays available as a separately identified resource and never offers
+ * itself as the recipient selector for state legislation.
+ */
+function federalModeFor(bill?: CivicBillView) {
+  return !bill || bill.recipientMode !== 'state_legislature';
+}
+
+function renderJurisdiction(bill?: CivicBillView) {
+  const box = element('civic-state-context');
+  const title = element('civic-state-context-title');
+  const note = element('civic-state-context-note');
+  const list = element<HTMLUListElement>('civic-state-channels');
+  const federal = element<HTMLDetailsElement>('civic-federal');
+  const federalSummary = element('civic-federal-summary');
+  const federalNote = element('civic-federal-note');
+  const lede = element('civic-lookup-lede');
+  list.replaceChildren();
+
+  if (federalModeFor(bill)) {
+    // Federal or no bill: the congressional directory is the primary path.
+    box.hidden = true;
+    federal.open = true;
+    federalSummary.textContent = FEDERAL_SUMMARY;
+    federalNote.hidden = true;
+    federalNote.textContent = '';
+    lede.textContent = LOOKUP_LEDE;
+    return;
+  }
+
+  // State legislation.
+  const stateBill = bill!;
+  box.hidden = false;
+  federal.open = false;
+  federalSummary.textContent = FEDERAL_SEPARATE_SUMMARY;
+  federalNote.hidden = false;
+  federalNote.textContent = `This bill is ${stateBill.jurisdictionName} legislation. Federal offices are not the recipients for it. This directory is our general congressional resource if you also want to contact federal representatives.`;
+  lede.textContent = `This bill is state legislation. Your state legislators are the recipients; the federal directory below is a separate resource.`;
+
+  if (stateBill.channels.length > 0) {
+    title.textContent = `${stateBill.jurisdictionName}: official lookup`;
+    note.textContent = `The verified official lookup for ${stateBill.jurisdictionName}, with the date we checked it and the evidence record behind it. It applies to every ${stateBill.jurisdictionName} bill we track.`;
+    for (const channel of stateBill.channels) {
+      const item = document.createElement('li');
+      item.dataset.civicChannelChecked = channel.verifiedOn;
+      const link = addLink(item, channelHref(channel.kind, channel.value), channel.label);
+      link.rel = 'noopener noreferrer external';
+      item.append(` · ${channel.office} · checked ${channel.verifiedOn} · `);
+      addSource(item, channel.source);
+      list.append(item);
+    }
+    return;
+  }
+
+  title.textContent = `${stateBill.jurisdictionName}: official lookup`;
+  note.textContent = `No official state lookup is recorded for ${stateBill.jurisdictionName} yet. We do not substitute an unverified link; use the state legislature's own site to confirm your state representatives. You can still write and copy your message below without selecting a federal office.`;
+}
+
+/* ------------------------------------------------------- recipient discovery */
 
 function fillDistricts(preferred = '') {
   const known = (
@@ -56,7 +204,10 @@ function fillDistricts(preferred = '') {
     .filter((office) => office.state === state.value && office.district !== undefined)
     .map((office) => office.district!);
   district.replaceChildren(
-    new Option(state.value ? 'All districts' : 'Select a state or territory first', ''),
+    new Option(
+      state.value ? 'All districts in this state' : 'Select a state or territory first',
+      '',
+    ),
   );
   for (const number of [...new Set(known)].sort((a, b) => a - b)) {
     district.add(new Option(districtName(number), String(number)));
@@ -87,15 +238,6 @@ function currentChannels(office: CivicOffice) {
   return !snapshot || !snapshot.offices.includes(office) || officeIsStale(snapshot, office)
     ? []
     : office.channels.filter((channel) => !isStale(channel.verifiedOn));
-}
-
-function addLink(parent: HTMLElement, url: string, label: string, primary = false) {
-  const link = document.createElement('a');
-  link.href = url;
-  link.textContent = label;
-  link.rel = 'noopener noreferrer';
-  if (primary) link.className = 'civic-button';
-  parent.append(link);
 }
 
 function updateRecipient(office: CivicOffice) {
@@ -192,11 +334,11 @@ function checkClock() {
   timer = setTimeout(checkClock, Math.min(congressStart(term + 1) - Date.now(), 2_147_000_000));
 }
 
-function officeCard(office: CivicOffice) {
+function officeCard(office: CivicOffice, level: 3 | 4, allowRecipient = true) {
   const roster = snapshot!;
   const stale = officeIsStale(roster, office);
   const card = document.createElement('li');
-  const heading = document.createElement('h3');
+  const heading = document.createElement(`h${level}`) as HTMLHeadingElement;
   heading.textContent = office.name;
   const label = document.createElement('p');
   label.className = 'civic-meta';
@@ -241,8 +383,16 @@ function officeCard(office: CivicOffice) {
   choose.className = 'civic-button';
   choose.type = 'button';
   choose.textContent = 'Use in composer';
-  choose.addEventListener('click', () => updateRecipient(office));
-  actions.append(choose);
+  if (allowRecipient) {
+    choose.addEventListener('click', () => updateRecipient(office));
+    actions.append(choose);
+  } else {
+    const note = document.createElement('p');
+    note.className = 'civic-meta';
+    note.textContent =
+      'This bill is state legislation, so a federal office is not its recipient. The official link above is for reference.';
+    card.append(note);
+  }
   card.append(actions);
   if (office.address && !stale) {
     const postal = document.createElement('p');
@@ -268,6 +418,13 @@ function officeCard(office: CivicOffice) {
   return card;
 }
 
+function officeList(label: string) {
+  const list = document.createElement('ul');
+  list.className = 'civic-offices';
+  list.setAttribute('aria-label', label);
+  return list;
+}
+
 function renderDirectory(reset = true) {
   if (checkTerm()) return;
   if (reset) {
@@ -282,8 +439,10 @@ function renderDirectory(reset = true) {
     search: search.value.trim(),
   };
   more.hidden = true;
-  if (!Object.values(filter).some(Boolean)) {
-    resultsStatus.textContent = 'Choose a filter to browse offices.';
+  const allowRecipient = federalModeFor(activeBill);
+  if (!browseAll && !Object.values(filter).some(Boolean)) {
+    resultsStatus.textContent =
+      'Choose your state and confirmed district to see your senators and representative, or open the advanced filters to browse.';
     return;
   }
   const offices = filterOffices(snapshot?.offices ?? [], filter);
@@ -296,40 +455,255 @@ function renderDirectory(reset = true) {
   const vacancyNote = vacant
     ? ' The snapshot lists this House seat as vacant. Check the official House directory.'
     : '';
+  const hint =
+    filter.state && !filter.district
+      ? ' Choose a district to narrow this to your own representative.'
+      : '';
+
+  if (filter.state && filter.district && !browseAll) {
+    const senate = offices.filter((office) => office.chamber === 'senate');
+    const house = offices.filter((office) => office.chamber === 'house');
+    resultsStatus.textContent = `${senate.length} ${senate.length === 1 ? 'senator' : 'senators'} and ${house.length} ${house.length === 1 ? 'representative' : 'representatives'} for ${directory.states[filter.state] ?? filter.state}.${vacancyNote}`;
+    for (const [label, list] of [
+      ['Your U.S. senators', senate],
+      ['Your U.S. representative', house],
+    ] as const) {
+      if (!list.length) continue;
+      results.append(node('h3', 'civic-group-heading', label));
+      const group = officeList(label);
+      for (const office of list) group.append(officeCard(office, 4, allowRecipient));
+      results.append(group);
+    }
+    return;
+  }
+
   resultsStatus.textContent =
     (offices.length
       ? `Showing ${Math.min(shown, offices.length)} of ${offices.length} ${offices.length === 1 ? 'office' : 'offices'}.`
       : 'No verified offices match these filters. Use the official chamber links for current information.') +
+    hint +
     vacancyNote;
-  const previouslyShown = results.children.length;
-  results.append(...offices.slice(previouslyShown, shown).map(officeCard));
+  const list = results.querySelector('ul') ?? officeList('Matching offices');
+  if (!list.isConnected) results.append(list);
+  const previouslyShown = list.children.length;
+  list.append(
+    ...offices
+      .slice(previouslyShown, shown)
+      .map((office) => officeCard(office, 3, allowRecipient)),
+  );
   more.hidden = shown >= offices.length;
   if (!reset)
-    (results.children.item(previouslyShown)?.querySelector('a') as HTMLElement | null)?.focus();
+    (list.children.item(previouslyShown)?.querySelector('a') as HTMLElement | null)?.focus();
 }
 
-function updateTopicCount() {
-  element('civic-topic-count').textContent =
-    `· ${topicInputs.filter((item) => item.checked).length} selected`;
+/* ---------------------------------------------------------- bill context ---- */
+
+function questionGroup(topic: { id: string; title: string; questions: string[] }) {
+  const group = document.createElement('fieldset');
+  group.className = 'civic-question-group';
+  group.dataset.topic = topic.id;
+  const legend = document.createElement('legend');
+  legend.textContent = topic.title;
+  group.append(legend);
+  topic.questions.forEach((question, index) => {
+    const row = document.createElement('div');
+    row.className = 'civic-question';
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    checkbox.id = `civic-q-${topic.id}-${index}`;
+    checkbox.dataset.civicQuestion = '';
+    checkbox.dataset.topic = topic.id;
+    checkbox.setAttribute(
+      'aria-label',
+      `Include question ${index + 1} about ${topic.title} in my message`,
+    );
+    const label = document.createElement('label');
+    label.className = 'civic-question__check';
+    label.htmlFor = checkbox.id;
+    label.textContent = 'Include';
+    const text = document.createElement('textarea');
+    text.rows = 3;
+    text.value = question;
+    text.maxLength = 300;
+    text.dataset.civicQuestionText = '';
+    text.setAttribute(
+      'aria-label',
+      `Suggested question ${index + 1} about ${topic.title}, editable`,
+    );
+    row.append(checkbox, label, text);
+    group.append(row);
+  });
+  return group;
+}
+
+function renderBillContext(bill: CivicBillView) {
+  contextStatus.textContent = '';
+  const box = element('civic-bill-context');
+  box.hidden = false;
+  element('civic-bill-identifier').textContent = bill.identifier;
+  element('civic-bill-meta').textContent =
+    `${bill.jurisdictionName} · Session ${bill.session} · ${bill.billNumber}`;
+  element('civic-bill-status').textContent = bill.statusText;
+  const lifecycle = element('civic-bill-lifecycle');
+  lifecycle.textContent = bill.lifecycleMessage ?? '';
+  lifecycle.hidden = !bill.lifecycleMessage;
+  // Only a congressional record has a lifecycle to re-check at the rollover. A
+  // state bill must never be labelled with an unverified Congress.
+  if (bill.congressional) {
+    box.dataset.civicCongress = String(bill.congressional.congress);
+    box.dataset.civicProceeding = bill.congressional.state;
+    if (bill.congressional.endsAt) box.dataset.civicEndsAt = bill.congressional.endsAt;
+    box.dataset.civicVerified = bill.verifiedOn;
+    lifecycle.dataset.civicProceedingStatus = '';
+  }
+  element('civic-bill-freshness').textContent =
+    bill.contextSource === 'editorial'
+      ? `Civic metadata verified ${bill.verifiedOn}; the tracker record was last verified ${bill.lastVerified}.` +
+        (isStale(bill.verifiedOn)
+          ? ' This status is dated. Check the official record before relying on it.'
+          : '')
+      : `No article has recorded Civic Response metadata for this bill yet, so this view comes from the tracker record alone, last verified ${bill.lastVerified}.`;
+
+  // A state bill is written to its own legislature, so the draft names a state
+  // legislator until the reader picks an office at the official lookup. No federal
+  // office is required, and none is selected for them.
+  const stateMode = !federalModeFor(bill);
+  if (stateMode) {
+    recipientName.textContent = 'Your state legislators';
+    const note = element('civic-recipient-note');
+    note.hidden = false;
+    note.textContent = `${bill.jurisdictionName} bill. Choose your own state legislators at the official lookup above; no federal office is needed to prepare, copy or edit this message.`;
+  }
+
+  const record = element<HTMLAnchorElement>('civic-bill-record');
+  record.href = bill.officialRecord.url;
+  record.textContent = bill.officialRecord.label;
+  record.rel = 'noopener noreferrer external';
+  record.hidden = false;
+
+  const provisions = element<HTMLUListElement>('civic-bill-provisions');
+  provisions.replaceChildren();
+  for (const provision of bill.provisions) {
+    const item = document.createElement('li');
+    item.append(provision.text, ' ');
+    for (const source of provision.sources) {
+      addSource(item, source);
+      item.append(' ');
+    }
+    provisions.append(item);
+  }
+
+  const coverage = element('civic-bill-coverage');
+  coverage.replaceChildren();
+  if (bill.coverage.length > 0) {
+    coverage.append(node('strong', undefined, 'Related coverage: '));
+    bill.coverage.forEach((item, index) => {
+      if (index > 0) coverage.append(' · ');
+      addLink(coverage, item.href, item.title);
+    });
+  }
+  coverage.hidden = bill.coverage.length === 0;
+
+  const topics = element('civic-bill-topics');
+  topics.replaceChildren();
+  if (bill.topics.length === 0) {
+    topics.append(
+      node(
+        'p',
+        'civic-meta',
+        'No evidence-linked policy topics are recorded for this bill yet. We do not invent them: you can still write your own message, and the policy library below shows topics we do have evidence for.',
+      ),
+    );
+  }
+  for (const topic of bill.topics) {
+    const card = document.createElement('article');
+    card.className = 'civic-topic-card';
+    card.dataset.topic = topic.id;
+    const heading = document.createElement('h4');
+    heading.textContent = topic.title;
+    card.append(heading, node('p', 'civic-topic-card__explanation', topic.explanation));
+    const factsHeading = node('p', 'civic-meta');
+    const factsLabel = document.createElement('strong');
+    factsLabel.textContent = 'What the evidence shows';
+    factsHeading.append(factsLabel);
+    card.append(factsHeading);
+    const facts = document.createElement('ul');
+    facts.className = 'civic-facts';
+    for (const fact of topic.facts) {
+      const item = document.createElement('li');
+      item.append(fact.text, ' ');
+      for (const source of fact.sources) {
+        addSource(item, source);
+        item.append(' ');
+      }
+      facts.append(item);
+    }
+    card.append(facts);
+    card.append(node('p', 'civic-meta', `Limitations: ${topic.limitations}`));
+    card.append(questionGroup(topic));
+    topics.append(card);
+  }
+
+  // The lifecycle script owns staleness and rollover for the panel; let it see the
+  // DOM this renderer just created.
+  window.dispatchEvent(new Event('pageshow'));
+}
+
+/* ------------------------------------------------------- question selection */
+
+const topicGroups = new Map<string, HTMLElement>();
+
+/** Checked topics get their questions rendered once, unchecked ones lose them. */
+function syncTopicQuestions() {
+  for (const input of topicInputs) {
+    const existing = topicGroups.get(input.value);
+    if (input.checked && !existing) {
+      const topic = topicById(input.value);
+      if (!topic) continue;
+      const group = questionGroup(topic);
+      topicGroups.set(input.value, group);
+      questionContainer.append(group);
+    } else if (!input.checked && existing) {
+      existing.remove();
+      topicGroups.delete(input.value);
+    }
+  }
+}
+
+function selectedQuestions() {
+  return [...document.querySelectorAll<HTMLInputElement>('[data-civic-question]:checked')]
+    .map(
+      (checkbox) =>
+        checkbox
+          .closest('.civic-question')
+          ?.querySelector<HTMLInputElement>('[data-civic-question-text]')?.value ?? '',
+    )
+    .filter((text) => text.trim().length > 0);
+}
+
+function selectedStance() {
+  return (document.querySelector<HTMLInputElement>('input[name="civic-stance"]:checked')
+    ?.value ?? '') as DraftInput['stance'];
 }
 
 function createDraft(phone = false) {
   checkTerm();
   const input: DraftInput = {
     subject: subject.value,
-    office: recipient?.name ?? '',
-    context: element<HTMLTextAreaElement>('civic-context').value,
-    position: element<HTMLTextAreaElement>('civic-position').value,
-    question: element<HTMLTextAreaElement>('civic-question').value,
-    questions: topicInputs
-      .filter((item) => item.checked)
-      .map((item) => JSON.parse(item.dataset.questions ?? '[]')),
-    length: element<HTMLSelectElement>('civic-length').value as DraftInput['length'],
+    office:
+      recipient?.name ?? (activeBill && !federalModeFor(activeBill) ? 'state legislator' : ''),
+    context: personalContext.value,
+    position: position.value,
+    question: ownQuestion.value,
+    questions: selectedQuestions(),
+    length: lengthSelect.value as DraftInput['length'],
+    stance: selectedStance(),
+    identifier: activeBill?.identifier ?? '',
   };
   const result = buildDraft(input, phone);
   if (!result) {
     draftStatus.textContent =
-      'Add your own text or choose at least one topic to build a draft.';
+      'Add your own text, choose how you want to begin, or tick at least one question to build a draft.';
     return;
   }
   message.value = result;
@@ -338,6 +712,8 @@ function createDraft(phone = false) {
     : 'Message ready to edit or copy.';
   message.focus();
 }
+
+/* ---------------------------------------------------------------- start-up */
 
 try {
   const raw = localStorage.getItem(preferenceKey);
@@ -355,7 +731,18 @@ try {
 }
 if (!state.value) fillDistricts();
 refreshSources();
+renderDirectory();
+
+if (activeBill) {
+  renderBillContext(activeBill);
+  renderJurisdiction(activeBill);
+  if (!subject.value) subject.value = activeBill.identifier.slice(0, 160);
+} else if (requestedBill) {
+  contextStatus.textContent = `No tracked bill has the identifier “${requestedBill.slice(0, 60)}”. Choose a bill from the Legislation Tracker, or write a message without one.`;
+}
+
 state.addEventListener('change', () => {
+  browseAll = false;
   fillDistricts();
   savePreference();
   renderDirectory();
@@ -365,38 +752,40 @@ district.addEventListener('change', () => {
   renderDirectory();
 });
 remember.addEventListener('change', savePreference);
-chamber.addEventListener('change', () => renderDirectory());
-committee.addEventListener('change', () => renderDirectory());
-search.addEventListener('input', () => renderDirectory());
+chamber.addEventListener('change', () => {
+  browseAll = false;
+  renderDirectory();
+});
+committee.addEventListener('change', () => {
+  browseAll = false;
+  renderDirectory();
+});
+search.addEventListener('input', () => {
+  browseAll = false;
+  renderDirectory();
+});
 more.addEventListener('click', () => {
   shown += step;
   renderDirectory(false);
 });
-renderDirectory();
-checkClock();
-window.addEventListener('pageshow', checkClock);
-document.addEventListener('visibilitychange', checkClock);
-document.addEventListener(
-  'click',
-  (event) => {
-    // Recheck before a contact action can follow a link from a suspended tab.
-    if (
-      checkTerm() &&
-      event.target instanceof HTMLElement &&
-      event.target.closest('#civic-results, #civic-form, #civic-call, #civic-email')
-    ) {
-      event.preventDefault();
-      event.stopPropagation();
-    }
-  },
-  true,
-);
-for (const topic of topicInputs) topic.addEventListener('change', updateTopicCount);
+element('civic-all').addEventListener('click', () => {
+  browseAll = true;
+  state.value = '';
+  fillDistricts();
+  savePreference();
+  chamber.value = '';
+  committee.value = '';
+  search.value = '';
+  renderDirectory();
+});
+for (const topic of topicInputs) topic.addEventListener('change', syncTopicQuestions);
 for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-add-topic]')) {
   link.addEventListener('click', () => {
     const input = topicInputs.find((item) => item.value === link.dataset.addTopic);
-    if (input) input.checked = true;
-    updateTopicCount();
+    if (input && !input.checked) {
+      input.checked = true;
+      syncTopicQuestions();
+    }
   });
 }
 
@@ -441,8 +830,26 @@ emailButton.addEventListener('click', () => {
   else
     draftStatus.textContent = 'An official constituent email address and a draft are required.';
 });
-document.querySelector<HTMLElement>('[data-civic-directory]')!.hidden = false;
+
 document.querySelector<HTMLElement>('[data-civic-composer]')!.hidden = false;
+checkClock();
+window.addEventListener('pageshow', checkClock);
+document.addEventListener('visibilitychange', checkClock);
+document.addEventListener(
+  'click',
+  (event) => {
+    // Recheck before a contact action can follow a link from a suspended tab.
+    if (
+      checkTerm() &&
+      event.target instanceof HTMLElement &&
+      event.target.closest('#civic-results, #civic-form, #civic-call, #civic-email')
+    ) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+  },
+  true,
+);
 
 const openTopic = () => {
   const target = document.getElementById(location.hash.slice(1));

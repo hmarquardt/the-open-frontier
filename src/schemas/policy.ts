@@ -38,6 +38,26 @@ export const SponsorSchema = z
   })
   .strict();
 
+/**
+ * The official record a reader can open to check a bill for themselves.
+ *
+ * Deliberately not derived from the evidence list at render time: a tracker row
+ * must name the document it is linking to, and the same citation must resolve to
+ * that exact URL (`checkEvidentiaryRules`). A government domain is required, so
+ * an aggregator or a news summary cannot be labelled as the official record.
+ */
+const OfficialRecordSchema = z
+  .object({
+    /** What the reader is opening, e.g. "AB 1 as introduced — official text". */
+    label: Text(4, 160),
+    url: HttpsUrlSchema.refine((value) => {
+      const url = new URL(value);
+      return url.hostname.endsWith('.gov') && !url.username && !url.password;
+    }, 'The official record must be a government HTTPS URL'),
+    evidence: EvidenceRefsSchema,
+  })
+  .strict();
+
 export const LegislationSchema = z
   .object({
     id: EntityIdSchema,
@@ -52,6 +72,8 @@ export const LegislationSchema = z
     /** Plain-language provisions. Paraphrase, not statutory text. */
     keyProvisions: z.array(Text(10, 400)).min(1),
     sponsors: z.array(SponsorSchema).min(1),
+    /** The official bill page. Every row can be read at the source. */
+    officialRecord: OfficialRecordSchema,
     relatedRegulatoryEvents: z.array(EntityIdSchema).default([]),
     lastVerified: IsoDateSchema,
     evidence: EvidenceRefsSchema,
@@ -72,6 +94,15 @@ export const LegislationSchema = z
         path: ['lastVerified'],
         message: 'lastVerified cannot predate the status it claims to reflect',
       });
+    }
+    for (const ref of bill.officialRecord.evidence) {
+      if (!bill.evidence.includes(ref)) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ['officialRecord', 'evidence'],
+          message: `The official record citation ${ref} must also be cited by the bill`,
+        });
+      }
     }
   });
 
