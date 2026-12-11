@@ -35,6 +35,7 @@ export async function checkCivicBrowser(browser, origin, shots) {
         path: join(shots, `civic-response-${width}.png`),
         fullPage: true,
       });
+      await checkShortcutContrast(page);
       assert.equal(await page.locator('[data-civic-topic]:checked').count(), 0);
       assert.equal(await page.locator('#civic-message').inputValue(), '');
       await page.locator('#civic-build').click();
@@ -208,6 +209,108 @@ export async function checkCivicBrowser(browser, origin, shots) {
   } finally {
     await context.close();
   }
+}
+
+function relativeLuminance(color) {
+  const [red, green, blue] = color
+    .match(/\d+(?:\.\d+)?/g)
+    .slice(0, 3)
+    .map((channel) => {
+      const sRGB = Number(channel) / 255;
+      return sRGB <= 0.04045 ? sRGB / 12.92 : ((sRGB + 0.055) / 1.055) ** 2.4;
+    });
+  return 0.2126 * red + 0.7152 * green + 0.0722 * blue;
+}
+
+async function checkShortcutPaints(link, event, interact, describe) {
+  // Read the synchronous paint values from the event and keep sampling frames
+  // past the site's 120 ms link transition in both directions.
+  await link.evaluate((element, type) => {
+    element.shortcutPaints = new Promise((resolve) => {
+      element.addEventListener(
+        type,
+        () => {
+          const start = window.performance.now();
+          const paints = [];
+          const sample = () => {
+            const style = getComputedStyle(element);
+            paints.push({
+              text: style.color,
+              background: style.backgroundColor,
+              focusVisible: element.matches(':focus-visible'),
+              outlineStyle: style.outlineStyle,
+              outlineWidth: Number.parseFloat(style.outlineWidth),
+              transition: style.transitionProperty,
+            });
+            if (window.performance.now() - start >= 170) resolve(paints);
+            else window.requestAnimationFrame(sample);
+          };
+          sample();
+        },
+        { once: true },
+      );
+    });
+  }, event);
+  await interact();
+  const paints = await link.evaluate((element) =>
+    Promise.race([
+      element.shortcutPaints,
+      new Promise((_, reject) =>
+        window.setTimeout(() => reject(new Error('Missing shortcut interaction')), 2000),
+      ),
+    ]),
+  );
+  const label = `${describe} ${await link.textContent()} (${event})`;
+  const lowest = Math.min(
+    ...paints.map(({ text, background }) => {
+      const a = relativeLuminance(text);
+      const b = relativeLuminance(background);
+      return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    }),
+  );
+  assert.ok(lowest >= 4.5, `${label} dropped to ${lowest.toFixed(2)}:1`);
+  assert.ok(
+    paints.every(({ transition }) => transition === 'none'),
+    `${label} must switch colors together`,
+  );
+  if (event === 'focus') {
+    assert.ok(
+      paints.every(
+        ({ focusVisible, outlineStyle, outlineWidth }) =>
+          focusVisible && outlineStyle === 'solid' && outlineWidth >= 2,
+      ),
+      `${label} must keep its visible keyboard focus ring`,
+    );
+  }
+}
+
+async function checkShortcutContrast(page) {
+  const shortcuts = page
+    .getByRole('navigation', { name: 'Civic Response sections' })
+    .getByRole('link');
+  assert.equal(await shortcuts.count(), 3);
+  for (const reducedMotion of ['no-preference', 'reduce']) {
+    await page.emulateMedia({ reducedMotion });
+    assert.equal(
+      await page.evaluate(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches),
+      reducedMotion === 'reduce',
+    );
+    for (const link of await shortcuts.all()) {
+      await checkShortcutPaints(link, 'pointerenter', () => link.hover(), reducedMotion);
+      await checkShortcutPaints(
+        link,
+        'pointerleave',
+        () => page.mouse.move(0, 0),
+        reducedMotion,
+      );
+    }
+    await shortcuts.first().focus();
+    await page.keyboard.press('Shift+Tab');
+    for (const link of await shortcuts.all()) {
+      await checkShortcutPaints(link, 'focus', () => page.keyboard.press('Tab'), reducedMotion);
+    }
+  }
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
 }
 
 async function checkRollover(browser, origin, shots) {

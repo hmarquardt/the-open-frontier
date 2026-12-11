@@ -33,6 +33,11 @@
   text-decoration: none;
 }
 
+/* Swap shortcut text and background colors in the same frame. */
+.civic-hub .page-head .civic-button {
+  transition: none;
+}
+
 .civic-button:hover,
 .civic-button:active {
   color: var(--ink-900);
