@@ -2,6 +2,7 @@ import libraryJson from '../data/civic/library.json' with { type: 'json' };
 import { CivicLibrarySchema, civicEvidenceIds } from '../schemas/civic.ts';
 import type { CivicResponse } from '../schemas/civic.ts';
 import type { EvidenceRecord } from '../schemas/evidence.ts';
+import { congressStart } from './congress.ts';
 
 const library = CivicLibrarySchema.parse(libraryJson);
 const topics = new Map(library.records.map((topic) => [topic.id, topic]));
@@ -39,6 +40,21 @@ export function validateCivicResponse(
   }
   if (response.topics.some((topic) => !topics.has(topic))) {
     throw new Error('Civic response contains an unknown library topic');
+  }
+  const proceeding = response.congressional;
+  if (proceeding) {
+    const start = congressStart(proceeding.congress);
+    const end = congressStart(proceeding.congress + 1);
+    const cutoff = proceeding.endsAt && Date.parse(proceeding.endsAt);
+    if (
+      response.jurisdiction.kind !== 'federal_legislature' ||
+      response.jurisdiction.code !== 'US' ||
+      (cutoff && (cutoff < start || cutoff > end)) ||
+      response.verifiedOn < new Date(start).toISOString().slice(0, 10)
+    )
+      throw new Error(
+        'Congressional references and cutoffs must match the recorded federal term',
+      );
   }
   if (
     response.verifiedOn > latestDate ||

@@ -1,6 +1,7 @@
 ---
 import { civicLibrary, validateCivicResponse } from '../../lib/civic.ts';
 import { channelHref, deadlineStatus, isStale } from '../../lib/civic-browser.ts';
+import { congressionalIdentifier } from '../../lib/congress.ts';
 import type { CivicResponse } from '../../schemas/civic.ts';
 import type { Corpus } from '../../lib/corpus.ts';
 
@@ -9,6 +10,8 @@ interface Props {
   corpus: Corpus;
 }
 const { response, corpus } = Astro.props;
+const federal = response.jurisdiction.kind === 'federal_legislature';
+const proceeding = response.congressional;
 const { topics, evidence } = validateCivicResponse(
   response,
   [...corpus.evidence, ...civicLibrary.evidence],
@@ -16,10 +19,19 @@ const { topics, evidence } = validateCivicResponse(
 );
 ---
 
-<section class="civic-article" aria-labelledby="article-civic">
+<section
+  class="civic-article"
+  aria-labelledby="article-civic"
+  data-civic-congress={federal ? (proceeding?.congress ?? '') : undefined}
+  data-civic-proceeding={proceeding?.state}
+  data-civic-ends-at={proceeding?.endsAt}
+  data-civic-verified={response.verifiedOn}
+>
   <h2 id="article-civic">Civic Response</h2>
   <p><strong>{response.identifier}</strong> · {response.jurisdiction.name}</p>
+  {proceeding && <p>{congressionalIdentifier(proceeding)}</p>}
   <p>
+    {federal && 'Recorded status: '}
     {response.status}
     <span data-civic-freshness={response.verifiedOn}
       >{
@@ -32,6 +44,13 @@ const { topics, evidence } = validateCivicResponse(
       Status verified <time datetime={response.verifiedOn}>{response.verifiedOn}</time>.</small
     >
   </p>
+  {
+    federal && (
+      <p data-civic-proceeding-status aria-live="polite">
+        This is a dated legislative record. Check the official sources for current activity.
+      </p>
+    )
+  }
   {
     response.provisions.length > 0 && (
       <ul>
@@ -58,11 +77,11 @@ const { topics, evidence } = validateCivicResponse(
   </ul>
   {
     response.channels.length > 0 && (
-      <>
+      <div data-civic-proceeding-actions hidden={federal}>
         <h3>Official participation channels</h3>
         <ul>
           {response.channels.map((item) => (
-            <li>
+            <li data-civic-channel-checked={item.verifiedOn}>
               <a href={channelHref(item.kind, item.value)} rel="noopener noreferrer external">
                 {item.label}
               </a>
@@ -75,12 +94,12 @@ const { topics, evidence } = validateCivicResponse(
             </li>
           ))}
         </ul>
-      </>
+      </div>
     )
   }
   {
     response.deadlines.length > 0 && (
-      <>
+      <div data-civic-proceeding-actions hidden={federal}>
         <h3>Consultation deadlines</h3>
         <ul>
           {response.deadlines.map((deadline) => (
@@ -99,7 +118,7 @@ const { topics, evidence } = validateCivicResponse(
             </li>
           ))}
         </ul>
-      </>
+      </div>
     )
   }
   <h3>Civic sources</h3>
@@ -115,25 +134,98 @@ const { topics, evidence } = validateCivicResponse(
       ))
     }
   </ul>
-  <p><a href="/civic-response/#composer">Draft correspondence in Civic Response</a></p>
+  <p>
+    <a href={federal ? '/civic-response/#directory' : '/civic-response/#composer'}>
+      {
+        federal
+          ? 'Find current congressional offices'
+          : 'Draft correspondence in Civic Response'
+      }
+    </a>
+  </p>
 </section>
 
 <script>
   import { deadlineStatus, isStale } from '../../lib/civic-browser.ts';
-  for (const item of document.querySelectorAll<HTMLElement>('[data-civic-deadline]')) {
-    const status = deadlineStatus(item.dataset.civicDeadline ?? '');
-    item.textContent =
-      status === 'passed'
-        ? 'Deadline passed'
-        : status === 'today'
-          ? 'Listed for today. Confirm the cutoff with the office.'
-          : 'Confirm the cutoff with the office';
+  import { congressStart, proceedingStatus } from '../../lib/congress.ts';
+  import type { CongressionalProceeding } from '../../schemas/civic.ts';
+
+  let timer: ReturnType<typeof setTimeout>;
+  function checkProceedings() {
+    clearTimeout(timer);
+    const now = Date.now();
+    let checkAt = now + 60_000;
+    for (const item of document.querySelectorAll<HTMLElement>('[data-civic-deadline]')) {
+      const status = deadlineStatus(item.dataset.civicDeadline ?? '');
+      item.textContent =
+        status === 'passed'
+          ? 'Deadline passed'
+          : status === 'today'
+            ? 'Listed for today. Confirm the cutoff with the office.'
+            : 'Confirm the cutoff with the office';
+    }
+    for (const item of document.querySelectorAll<HTMLElement>('[data-civic-freshness]')) {
+      item.textContent = isStale(item.dataset.civicFreshness ?? '')
+        ? 'This status is dated. Check the official record before relying on it.'
+        : '';
+    }
+    for (const section of document.querySelectorAll<HTMLElement>('[data-civic-congress]')) {
+      const notice = section.querySelector<HTMLElement>('[data-civic-proceeding-status]')!;
+      const congress = Number(section.dataset.civicCongress);
+      const state = section.dataset.civicProceeding as CongressionalProceeding['state'];
+      const endsAt = section.dataset.civicEndsAt;
+      const status = congress
+        ? proceedingStatus({ congress, state, endsAt }, now)
+        : 'unverified';
+      for (const boundary of [
+        congressStart(congress),
+        congressStart(congress + 1),
+        Date.parse(endsAt ?? ''),
+      ]) {
+        if (boundary > now) checkAt = Math.min(checkAt, boundary);
+      }
+      const messages = {
+        unverified:
+          'The Congress for this dated record is unverified. Consult the official source.',
+        future: 'The recorded Congress has not begun.',
+        historical: 'This Congress has ended. This is a historical legislative record.',
+        closed: 'This proceeding is closed. Consult the official record for its outcome.',
+        pending: 'Check the official record for the latest action and participation details.',
+      };
+      const fresh = !isStale(section.dataset.civicVerified ?? '', now);
+      notice.textContent =
+        status === 'pending' && !fresh
+          ? 'Current proceedings could not be verified. Check the official record.'
+          : messages[status];
+      for (const actions of section.querySelectorAll<HTMLElement>(
+        '[data-civic-proceeding-actions]',
+      ))
+        actions.hidden = status !== 'pending' || !fresh;
+      for (const channel of section.querySelectorAll<HTMLElement>(
+        '[data-civic-channel-checked]',
+      ))
+        channel.hidden = isStale(channel.dataset.civicChannelChecked ?? '', now);
+    }
+    timer = setTimeout(checkProceedings, Math.max(1, checkAt - now));
   }
-  for (const item of document.querySelectorAll<HTMLElement>('[data-civic-freshness]')) {
-    item.textContent = isStale(item.dataset.civicFreshness ?? '')
-      ? 'This status is dated. Check the official record before relying on it.'
-      : '';
-  }
+  checkProceedings();
+  window.addEventListener('pageshow', checkProceedings);
+  document.addEventListener('visibilitychange', checkProceedings);
+  document.addEventListener(
+    'click',
+    (event) => {
+      if (!(event.target instanceof Element)) return;
+      const actions = event.target.closest<HTMLElement>('[data-civic-proceeding-actions]');
+      if (!actions) return;
+      checkProceedings();
+      if (
+        actions.hidden ||
+        event.target.closest<HTMLElement>('[data-civic-channel-checked]')?.hidden
+      )
+        event.preventDefault();
+    },
+    true,
+  );
 </script>
 
 <style>

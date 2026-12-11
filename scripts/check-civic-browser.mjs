@@ -1,10 +1,15 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import snapshot from '../src/data/civic/directory.json' with { type: 'json' };
+import directory from '../src/data/civic/directory.json' with { type: 'json' };
+import { activeSnapshot, officeIsStale } from '../src/lib/civic-browser.ts';
 
-const verifiedTime = new Date(snapshot.verifiedOn + 'T12:00:00Z');
-const staleTime = new Date(verifiedTime.getTime() + 45 * 86_400_000);
+const snapshot = directory.snapshots.find((item) => item.congress === 119);
+const rollover = Date.parse(snapshot.effectiveUntil);
+const verifiedTime = new Date(
+  Math.min(Date.parse(snapshot.recordedOn + 'T18:00:00Z'), rollover - 3_600_000),
+);
+const staleTime = new Date(rollover - 60_000);
 const houseOffice = snapshot.offices.find(
   (office) =>
     office.chamber === 'house' &&
@@ -38,7 +43,10 @@ export async function checkCivicBrowser(browser, origin, shots) {
         /choose at least one/,
       );
       await page.locator('#civic-search').fill('no office has this name');
-      assert.match(await page.locator('#civic-results-status').innerText(), /No offices match/);
+      assert.match(
+        await page.locator('#civic-results-status').innerText(),
+        /No verified offices match/,
+      );
       await page.locator('#civic-search').fill('');
       if (vacancy) {
         await page.locator('#civic-state').selectOption(vacancy.state);
@@ -137,6 +145,7 @@ export async function checkCivicBrowser(browser, origin, shots) {
   }
 
   await checkAnalyticsIsolation(browser, origin);
+  await checkRollover(browser, origin, shots);
 
   const context = await browser.newContext();
   try {
@@ -155,14 +164,23 @@ export async function checkCivicBrowser(browser, origin, shots) {
       /preferences are unavailable/,
     );
     await page.locator('#civic-state').selectOption('AK');
-    assert.match(await page.locator('#civic-results').innerText(), /roster may be out of date/);
-    assert.equal(await page.locator('#civic-results a[href^="tel:"]').count(), 0);
-    assert.ok(
-      await page
-        .locator('#civic-results')
-        .getByRole('link', { name: 'Official chamber directory' })
-        .count(),
-    );
+    if (
+      snapshot.offices
+        .filter((office) => office.state === 'AK')
+        .every((office) => officeIsStale(snapshot, office, +staleTime))
+    ) {
+      assert.match(
+        await page.locator('#civic-results').innerText(),
+        /roster may be out of date/,
+      );
+      assert.equal(await page.locator('#civic-results a[href^="tel:"]').count(), 0);
+      assert.ok(
+        await page
+          .locator('#civic-results')
+          .getByRole('link', { name: 'Official chamber directory' })
+          .count(),
+      );
+    }
     await page.locator('#civic-position').fill('Still usable.');
     await page.locator('#civic-build').click();
     assert.match(await page.locator('#civic-message').inputValue(), /Still usable/);
@@ -189,6 +207,73 @@ export async function checkCivicBrowser(browser, origin, shots) {
     }
   } finally {
     await context.close();
+  }
+}
+
+async function checkRollover(browser, origin, shots) {
+  const page = await browser.newPage();
+  try {
+    const before = new Date(rollover - 120_000);
+    await page.clock.install({ time: new Date(+before - 5000) });
+    await page.clock.pauseAt(before);
+    await page.goto(origin + '/civic-response/', { waitUntil: 'networkidle' });
+    await page.locator('#civic-state').selectOption(houseOffice.state);
+    await page.locator('#civic-district').selectOption(String(houseOffice.district));
+    await page.locator('#civic-chamber').selectOption('house');
+    assert.equal(await page.locator('#civic-results h3').textContent(), houseOffice.name);
+    await page.getByRole('button', { name: 'Use in composer' }).click();
+    await page.locator('#civic-message').fill('Preserve this unsent draft across noon.');
+    await page.clock.runFor(120_000);
+    const incoming = activeSnapshot(directory, rollover);
+    const names = await page.locator('#civic-results h3').allTextContents();
+    assert.ok(names.every((name) => incoming?.offices.some((office) => office.name === name)));
+    assert.match(
+      await page.locator('#civic-directory-sources').textContent(),
+      /120th Congress/,
+    );
+    assert.equal(await page.locator('#civic-recipient').textContent(), 'No office selected');
+    assert.equal(await page.locator('#civic-form').isVisible(), false);
+    assert.equal(
+      await page.locator('#civic-message').inputValue(),
+      'Preserve this unsent draft across noon.',
+    );
+    if (!incoming?.sources.house) {
+      assert.equal(names.length, 0);
+      assert.match(
+        await page.locator('#civic-directory-status').textContent(),
+        /incoming House roster/,
+      );
+      assert.ok(
+        await page.getByRole('link', { name: 'Official House district lookup' }).isVisible(),
+      );
+    }
+    await page.locator('#directory').screenshot({ path: join(shots, 'civic-rollover.png') });
+    await page.clock.setSystemTime(before);
+    await page.goto(origin + '/ledger/december-2026-ai-governance-timeline/');
+    await page.evaluate(() => {
+      const section = document.createElement('section');
+      section.dataset.civicCongress = '119';
+      section.dataset.civicProceeding = 'pending';
+      section.dataset.civicVerified = '2027-01-02';
+      const status = document.createElement('p');
+      status.dataset.civicProceedingStatus = '';
+      const actions = document.createElement('div');
+      actions.dataset.civicProceedingActions = '';
+      actions.textContent = 'Test congressional action';
+      section.append(status, actions);
+      document.body.append(section);
+      window.dispatchEvent(new Event('pageshow'));
+    });
+    const actions = page.getByText('Test congressional action');
+    assert.equal(await actions.isVisible(), true);
+    await page.clock.runFor(120_000);
+    assert.equal(await actions.isVisible(), false);
+    assert.match(
+      await page.locator('[data-civic-proceeding-status]').textContent(),
+      /historical legislative record/,
+    );
+  } finally {
+    await page.close();
   }
 }
 

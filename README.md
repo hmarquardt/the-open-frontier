@@ -10,7 +10,7 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process.
 
-The [Civic Response guide](docs/civic-response.md) covers the policy library, directory sources, client-side correspondence and optional editorial metadata.
+The [Civic Response guide](docs/civic-response.md) covers the policy library, directory sources, client-side correspondence and optional editorial metadata. The [January transition runbook](docs/congressional-transition.md) covers directory rollover and draft maintenance.
 
 ## What is in this repository
 

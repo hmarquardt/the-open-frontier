@@ -1,11 +1,11 @@
-import type { CivicDirectory, CivicOffice } from '../schemas/civic.ts';
+import type { CivicDirectory, CivicOffice, CivicSnapshot } from '../schemas/civic.ts';
 
 export const HOUSE_LOOKUP = 'https://www.house.gov/representatives/find-your-representative';
 export const SENATE_CONTACTS = 'https://www.senate.gov/senators/senators-contact.htm';
 export const HOUSE_DIRECTORY = 'https://www.house.gov/representatives';
 export const HOUSE_SOURCE = 'https://clerk.house.gov/xml/lists/MemberData.xml';
 export const SENATE_COMMITTEES =
-  'https://www.senate.gov/legislative/LIS_MEMBER/cvc_member_data.xml';
+  'https://www.senate.gov/general/committee_assignments/assignments.htm';
 export const CONGRESSIONAL_SWITCHBOARD = '+12022243121';
 const DAY_MS = 86_400_000;
 
@@ -14,19 +14,30 @@ export function isStale(date: string, now = Date.now()) {
   return !Number.isFinite(checked) || now < checked || now - checked >= 31 * DAY_MS;
 }
 
-export function officeIsStale(
-  directory: CivicDirectory,
-  office: CivicOffice,
+export function officeIsStale(snapshot: CivicSnapshot, office: CivicOffice, now = Date.now()) {
+  const source = snapshot.sources[office.chamber];
+  return (
+    now < Date.parse(snapshot.effectiveFrom) ||
+    now >= Date.parse(snapshot.effectiveUntil) ||
+    !source ||
+    isStale(source.publishedOn, now) ||
+    isStale(source.verifiedOn, now)
+  );
+}
+
+export function activeSnapshot(directory: CivicDirectory, now = Date.now()) {
+  return directory.snapshots.find(
+    (item) => now >= Date.parse(item.effectiveFrom) && now < Date.parse(item.effectiveUntil),
+  );
+}
+
+export function committeesAreCurrent(
+  snapshot: CivicSnapshot,
+  chamber: CivicOffice['chamber'],
   now = Date.now(),
 ) {
-  const nextCongress = Date.UTC(2027 + (directory.congress - 119) * 2, 0, 3, 17);
-  return (
-    now >= nextCongress ||
-    [
-      directory.verifiedOn,
-      office.chamber === 'house' ? directory.housePublishedOn : directory.senatePublishedOn,
-    ].some((date) => isStale(date, now))
-  );
+  const source = snapshot.sources[chamber === 'house' ? 'house' : 'senateCommittees'];
+  return source && !isStale(source.publishedOn, now) && !isStale(source.verifiedOn, now);
 }
 
 export function deadlineStatus(date: string, now = new Date()) {

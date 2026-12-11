@@ -3,13 +3,10 @@ import {
   CONGRESSIONAL_SWITCHBOARD,
   HOUSE_DIRECTORY,
   HOUSE_LOOKUP,
-  HOUSE_SOURCE,
-  SENATE_COMMITTEES,
   SENATE_CONTACTS,
 } from '../../lib/civic-browser.ts';
 import { civicDirectory } from '../../lib/civic-directory.ts';
 const states = Object.entries(civicDirectory.states).sort(([, a], [, b]) => a.localeCompare(b));
-const committees = [...civicDirectory.committees].sort((a, b) => a.name.localeCompare(b.name));
 ---
 
 <section id="directory" class="civic-section" aria-labelledby="directory-title">
@@ -26,18 +23,9 @@ const committees = [...civicDirectory.committees].sort((a, b) => a.name.localeCo
       >Official Senate contacts</a
     >
   </div>
-  <p class="civic-meta">
-    {civicDirectory.congress}th Congress · Retrieved <time datetime={civicDirectory.verifiedOn}
-      >{civicDirectory.verifiedOn}</time
-    > ·
-    <a href={HOUSE_SOURCE}>House roster</a>
-    {civicDirectory.housePublishedOn} ·
-    <a href={SENATE_CONTACTS}>Senate contacts</a>
-    {civicDirectory.senatePublishedOn} ·
-    <a href={SENATE_COMMITTEES}>Senate assignments</a>
-    {civicDirectory.senateCommitteesOn}
-  </p>
   <div data-civic-directory hidden>
+    <p id="civic-directory-sources" class="civic-meta"></p>
+    <p id="civic-directory-status" class="civic-meta" role="status"></p>
     <div class="civic-fields">
       <label
         >State or territory
@@ -63,15 +51,7 @@ const committees = [...civicDirectory.committees].sort((a, b) => a.name.localeCo
       </label>
       <label
         >Committee
-        <select id="civic-committee"
-          ><option value="">All committees</option>{
-            committees.map((item) => (
-              <option value={item.id}>
-                {item.chamber === 'house' ? 'House' : 'Senate'} · {item.name}
-              </option>
-            ))
-          }</select
-        >
+        <select id="civic-committee"><option value="">All committees</option></select>
       </label>
       <label
         >Officeholder name <input

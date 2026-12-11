@@ -1,20 +1,25 @@
-import snapshot from '../data/civic/directory.json';
+import snapshots from '../data/civic/directory.json';
 import {
+  activeSnapshot,
   buildDraft,
   channelHref,
+  committeesAreCurrent,
   districtName,
   filterOffices,
   HOUSE_DIRECTORY,
+  HOUSE_SOURCE,
   isStale,
   mailDraft,
   officeIsStale,
   SENATE_CONTACTS,
+  SENATE_COMMITTEES,
 } from '../lib/civic-browser.ts';
+import { congressStart, currentCongress } from '../lib/congress.ts';
 import type { DraftInput } from '../lib/civic-browser.ts';
 import type { CivicDirectory, CivicOffice } from '../schemas/civic.ts';
 
 // The server component validates this same checked-in snapshot at build time.
-const directory = snapshot as CivicDirectory;
+const directory = snapshots as CivicDirectory;
 const element = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const state = element<HTMLSelectElement>('civic-state');
 const district = element<HTMLSelectElement>('civic-district');
@@ -25,6 +30,8 @@ const remember = element<HTMLInputElement>('civic-remember');
 const results = element<HTMLUListElement>('civic-results');
 const more = element<HTMLButtonElement>('civic-more');
 const resultsStatus = element('civic-results-status');
+const directoryStatus = element('civic-directory-status');
+const directorySources = element('civic-directory-sources');
 const storageStatus = element('civic-storage');
 const draftStatus = element('civic-draft-status');
 const recipientName = element('civic-recipient');
@@ -38,9 +45,14 @@ const preferenceKey = 'tof.civic.directory.v1';
 const step = 12;
 let shown = step;
 let recipient: CivicOffice | undefined;
+let term = currentCongress();
+let snapshot = activeSnapshot(directory);
+let timer: ReturnType<typeof setTimeout>;
 
 function fillDistricts(preferred = '') {
-  const known = [...directory.offices, ...directory.vacancies]
+  const known = (
+    snapshot ? [...snapshot.offices, ...snapshot.vacancies, ...snapshot.pendingOffices] : []
+  )
     .filter((office) => office.state === state.value && office.district !== undefined)
     .map((office) => office.district!);
   district.replaceChildren(
@@ -49,7 +61,7 @@ function fillDistricts(preferred = '') {
   for (const number of [...new Set(known)].sort((a, b) => a - b)) {
     district.add(new Option(districtName(number), String(number)));
   }
-  district.disabled = !state.value;
+  district.disabled = !state.value || !known.length;
   if (known.some((number) => String(number) === preferred)) district.value = preferred;
 }
 
@@ -72,7 +84,7 @@ function savePreference() {
 }
 
 function currentChannels(office: CivicOffice) {
-  return officeIsStale(directory, office)
+  return !snapshot || !snapshot.offices.includes(office) || officeIsStale(snapshot, office)
     ? []
     : office.channels.filter((channel) => !isStale(channel.verifiedOn));
 }
@@ -87,6 +99,7 @@ function addLink(parent: HTMLElement, url: string, label: string, primary = fals
 }
 
 function updateRecipient(office: CivicOffice) {
+  if (checkTerm()) return;
   recipient = office;
   recipientName.textContent = office.name;
   const channels = currentChannels(office);
@@ -111,7 +124,77 @@ function updateRecipient(office: CivicOffice) {
   subject.focus();
 }
 
+function clearRecipient() {
+  if (!recipient) return;
+  recipient = undefined;
+  recipientName.textContent = 'No office selected';
+  for (const control of [formLink, phoneLink, emailButton]) control.hidden = true;
+  formLink.href = HOUSE_DIRECTORY;
+  phoneLink.removeAttribute('href');
+  draftStatus.textContent =
+    'Congress has changed. Choose a current office before contacting it.';
+}
+
+function refreshSources() {
+  directorySources.textContent = `${term}th Congress`;
+  const sources = [
+    ['House roster', HOUSE_SOURCE, snapshot?.sources.house],
+    ['Senate contacts', SENATE_CONTACTS, snapshot?.sources.senate],
+    ['Senate assignments', SENATE_COMMITTEES, snapshot?.sources.senateCommittees],
+  ] as const;
+  for (const [label, url, source] of sources) {
+    directorySources.append(' · ');
+    addLink(directorySources, url, label);
+    if (source)
+      directorySources.append(` ${source.publishedOn} · checked ${source.verifiedOn}`);
+  }
+  const notices = [];
+  if (!snapshot?.sources.house)
+    notices.push('The incoming House roster has not been verified.');
+  if (!snapshot?.sources.senate)
+    notices.push('The incoming Senate roster has not been verified.');
+  if (snapshot?.pendingOffices.length)
+    notices.push('Some incoming seats are awaiting official confirmation.');
+  if (snapshot?.sources.senate && !committeesAreCurrent(snapshot, 'senate'))
+    notices.push('Current Senate committee assignments are unavailable.');
+  if (notices.length) notices.push('Use the official chamber links for current information.');
+  directoryStatus.textContent = notices.join(' ');
+
+  const selected = committee.value;
+  const committees = (snapshot?.committees ?? [])
+    .filter((item) => snapshot && committeesAreCurrent(snapshot, item.chamber))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  committee.replaceChildren(new Option('All committees', ''));
+  for (const item of committees) {
+    committee.add(
+      new Option(`${item.chamber === 'house' ? 'House' : 'Senate'} · ${item.name}`, item.id),
+    );
+  }
+  if (committees.some((item) => item.id === selected)) committee.value = selected;
+  committee.disabled = committees.length === 0;
+}
+
+function checkTerm() {
+  const current = currentCongress();
+  if (term === current) return false;
+  term = current;
+  snapshot = activeSnapshot(directory);
+  clearRecipient();
+  fillDistricts(district.value);
+  refreshSources();
+  renderDirectory();
+  return true;
+}
+
+function checkClock() {
+  checkTerm();
+  clearTimeout(timer);
+  timer = setTimeout(checkClock, Math.min(congressStart(term + 1) - Date.now(), 2_147_000_000));
+}
+
 function officeCard(office: CivicOffice) {
+  const roster = snapshot!;
+  const stale = officeIsStale(roster, office);
   const card = document.createElement('li');
   const heading = document.createElement('h3');
   heading.textContent = office.name;
@@ -120,9 +203,9 @@ function officeCard(office: CivicOffice) {
   label.textContent = `${directory.states[office.state]} · ${office.district === undefined ? 'U.S. Senate' : 'U.S. House · ' + districtName(office.district)}`;
   card.append(heading, label);
   const channels = currentChannels(office);
-  if (officeIsStale(directory, office) || !channels.length) {
+  if (stale || !channels.length) {
     const notice = document.createElement('p');
-    notice.textContent = officeIsStale(directory, office)
+    notice.textContent = stale
       ? 'This roster may be out of date. Confirm the current office on the chamber website.'
       : 'No current contact details are listed. Use the official chamber directory.';
     card.append(notice);
@@ -161,7 +244,7 @@ function officeCard(office: CivicOffice) {
   choose.addEventListener('click', () => updateRecipient(office));
   actions.append(choose);
   card.append(actions);
-  if (office.address && !officeIsStale(directory, office)) {
+  if (office.address && !stale) {
     const postal = document.createElement('p');
     postal.className = 'civic-meta';
     postal.textContent = 'Washington office · ' + office.address;
@@ -170,7 +253,7 @@ function officeCard(office: CivicOffice) {
   const sources = document.createElement('p');
   sources.className = 'civic-meta';
   addLink(sources, office.source, 'Roster source');
-  sources.append(` · Retrieved ${directory.verifiedOn}`);
+  sources.append(` · Retrieved ${roster.sources[office.chamber]!.verifiedOn}`);
   for (const channel of [contact, website, phone]) {
     if (!channel) continue;
     sources.append(' · ');
@@ -186,6 +269,7 @@ function officeCard(office: CivicOffice) {
 }
 
 function renderDirectory(reset = true) {
+  if (checkTerm()) return;
   if (reset) {
     shown = step;
     results.replaceChildren();
@@ -202,11 +286,11 @@ function renderDirectory(reset = true) {
     resultsStatus.textContent = 'Choose a filter to browse offices.';
     return;
   }
-  const offices = filterOffices(directory.offices, filter);
+  const offices = filterOffices(snapshot?.offices ?? [], filter);
   const vacant =
     filter.district &&
     filter.chamber !== 'senate' &&
-    directory.vacancies.some(
+    snapshot?.vacancies.some(
       (seat) => seat.state === filter.state && String(seat.district) === filter.district,
     );
   const vacancyNote = vacant
@@ -215,7 +299,8 @@ function renderDirectory(reset = true) {
   resultsStatus.textContent =
     (offices.length
       ? `Showing ${Math.min(shown, offices.length)} of ${offices.length} ${offices.length === 1 ? 'office' : 'offices'}.`
-      : 'No offices match these filters.') + vacancyNote;
+      : 'No verified offices match these filters. Use the official chamber links for current information.') +
+    vacancyNote;
   const previouslyShown = results.children.length;
   results.append(...offices.slice(previouslyShown, shown).map(officeCard));
   more.hidden = shown >= offices.length;
@@ -229,6 +314,7 @@ function updateTopicCount() {
 }
 
 function createDraft(phone = false) {
+  checkTerm();
   const input: DraftInput = {
     subject: subject.value,
     office: recipient?.name ?? '',
@@ -268,6 +354,7 @@ try {
     'Saved preferences are unavailable. You can still use the directory.';
 }
 if (!state.value) fillDistricts();
+refreshSources();
 state.addEventListener('change', () => {
   fillDistricts();
   savePreference();
@@ -286,6 +373,24 @@ more.addEventListener('click', () => {
   renderDirectory(false);
 });
 renderDirectory();
+checkClock();
+window.addEventListener('pageshow', checkClock);
+document.addEventListener('visibilitychange', checkClock);
+document.addEventListener(
+  'click',
+  (event) => {
+    // Recheck before a contact action can follow a link from a suspended tab.
+    if (
+      checkTerm() &&
+      event.target instanceof HTMLElement &&
+      event.target.closest('#civic-results, #civic-form, #civic-call, #civic-email')
+    ) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+  },
+  true,
+);
 for (const topic of topicInputs) topic.addEventListener('change', updateTopicCount);
 for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-add-topic]')) {
   link.addEventListener('click', () => {
@@ -328,6 +433,7 @@ element('civic-download').addEventListener('click', () => {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 emailButton.addEventListener('click', () => {
+  if (checkTerm()) return;
   const address =
     recipient && currentChannels(recipient).find((channel) => channel.kind === 'email');
   if (address && message.value.trim())
