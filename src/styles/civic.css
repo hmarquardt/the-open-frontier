@@ -25,9 +25,9 @@
   justify-content: center;
   min-height: var(--target-min);
   padding: var(--space-2xs) var(--space-s);
-  color: var(--paper);
-  background: var(--ink-700);
-  border: 1px solid var(--muted);
+  color: var(--text-primary);
+  background: var(--surface-field);
+  border: 1px solid var(--border-control);
   font: 600 1rem var(--font-sans);
   text-align: center;
   text-decoration: none;
@@ -40,9 +40,9 @@
 
 .civic-button:hover,
 .civic-button:active {
-  color: var(--ink-900);
-  background: var(--amber);
-  border-color: var(--amber);
+  color: var(--text-on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .civic-button[hidden] {
@@ -83,7 +83,7 @@
 }
 
 .civic-topic summary:hover {
-  color: var(--amber);
+  color: var(--accent-text);
 }
 
 .civic-topic-body,
@@ -142,9 +142,9 @@
   width: 100%;
   min-width: 0;
   min-height: var(--target-min);
-  border: 1px solid var(--muted);
-  color: var(--paper);
-  background: var(--ink-800);
+  border: 1px solid var(--border-control);
+  color: var(--text-primary);
+  background: var(--surface-field);
   font: 400 1rem / 1.5 var(--font-sans);
   padding: var(--space-2xs);
 }
@@ -235,7 +235,7 @@
 }
 
 .civic-federal > summary:hover {
-  color: var(--amber);
+  color: var(--accent-text);
 }
 
 .civic-federal > :not(summary) {
@@ -280,7 +280,7 @@
 }
 
 .civic-advanced > summary:hover {
-  color: var(--amber);
+  color: var(--accent-text);
 }
 
 .civic-advanced > :not(summary) {
@@ -325,8 +325,8 @@
 
 .civic-topic-card {
   padding: var(--space-s);
-  background: var(--ink-800);
-  border: 1px solid var(--rule);
+  background: var(--surface-inset);
+  border: 1px solid var(--border-subtle);
 }
 
 .civic-question-groups {
@@ -373,9 +373,9 @@
   min-width: 0;
   min-height: var(--target-min);
   padding: var(--space-2xs);
-  color: var(--paper);
-  background: var(--ink-800);
-  border: 1px solid var(--muted);
+  color: var(--text-primary);
+  background: var(--surface-field);
+  border: 1px solid var(--border-control);
   font: 400 1rem / 1.5 var(--font-sans);
   resize: vertical;
 }
@@ -416,7 +416,7 @@
   font-weight: 650;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--amber);
+  color: var(--accent-text);
 }
 
 .civic-article__bill {

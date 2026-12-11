@@ -207,6 +207,37 @@ if (shouldRun('meta')) {
     problems.slice(0, 12).join('; '),
   );
 
+  // Appearance and script hygiene: the theme is resolved before the stylesheet
+  // loads (no flash of the wrong appearance), and nothing executable is inline
+  // (the production CSP is script-src 'self').
+  const appearanceProblems = [];
+  for (const file of htmlFiles) {
+    const html = readFileSync(file, 'utf8');
+    const url = pageUrl(file);
+    const themeScript = html.search(/<script[^>]*src="\/theme\.js"[^>]*><\/script>/i);
+    const firstStylesheet = html.search(/<link[^>]*rel="stylesheet"/i);
+    if (themeScript === -1) appearanceProblems.push(`${url}: no theme script`);
+    else if (firstStylesheet !== -1 && themeScript > firstStylesheet)
+      appearanceProblems.push(`${url}: theme script loads after the stylesheet`);
+    const themeColours = [...html.matchAll(/<meta[^>]*name="theme-color"[^>]*>/gi)].length;
+    if (themeColours !== 2)
+      appearanceProblems.push(`${url}: expected 2 theme-color metas, found ${themeColours}`);
+    if (!/<meta[^>]*name="color-scheme"[^>]*content="light dark"/i.test(html))
+      appearanceProblems.push(`${url}: missing color-scheme meta`);
+    for (const tag of html.matchAll(/<script\b([^>]*)>/gi)) {
+      const attributes = tag[1] ?? '';
+      if (/\bsrc=/.test(attributes)) continue;
+      if (/type="application\/(ld\+)?json"/.test(attributes)) continue;
+      appearanceProblems.push(`${url}: inline executable script violates script-src 'self'`);
+    }
+  }
+  record(
+    'appearance: theme resolved first, no inline scripts',
+    appearanceProblems.length === 0,
+    appearanceProblems.slice(0, 6).join('; ') ||
+      `${htmlFiles.length} pages, ivory default, CSP-safe scripts`,
+  );
+
   // Analytics must be absent when no public site id is configured.
   const configured = Boolean((process.env.PUBLIC_CFLAB_SITE_ID ?? '').trim());
   const withAnalytics = publicPages.filter((page) => /analytics\.js/.test(page.html));

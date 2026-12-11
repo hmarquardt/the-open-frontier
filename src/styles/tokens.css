@@ -1,48 +1,109 @@
 /*
  * The Open Frontier — design tokens.
  *
- * Palette: deep charcoal and ink grounds, warm off-white type, restrained amber
- * accent. Every foreground/background pair below was measured before it was
- * adopted; the ratios are recorded next to each token so a future change can be
- * checked rather than guessed. See DESIGN_SYSTEM.md for the measured table.
+ * Two appearances, one editorial identity:
+ *
+ *   hybrid (default)  warm ivory reading surfaces, charcoal masthead and footer,
+ *                     muted bronze and amber accents, charcoal editorial bands.
+ *   dark              the original charcoal and ink grounds, warm off-white type,
+ *                     amber accent.
+ *
+ * Colour is expressed as semantic roles first (`--surface-*`, `--text-*`,
+ * `--border-*`, `--accent*`) and only then aliased to the historical names
+ * (`--ink-800`, `--paper`, …) so existing rules flip with the theme instead of
+ * being rewritten twice. Every foreground/surface pair below was measured; the
+ * ratios for both themes are recorded in DESIGN_SYSTEM.md and re-measured at
+ * runtime by `npm run check:browser`.
  */
 
 :root {
-  /* Grounds */
-  --ink-900: #0b0a09; /* deepest: footer, code blocks */
-  --ink-800: #12110f; /* page ground */
-  --ink-700: #1a1815; /* raised band */
-  --ink-600: #211e19; /* inset panel */
+  /* ---------- Brand constants (never themed) ---------- */
+  --charcoal-900: #0b0a09;
+  --charcoal-800: #12110f;
+  --charcoal-700: #1a1815;
+  --charcoal-600: #211e19;
+  --amber: #e3a03c; /* brand accent: fills, rules, marks */
+  --amber-deep: #b87b22;
+  --ivory-50: #fbf7ee;
+  --ivory-100: #f6f1e4;
+  --ivory-200: #efe7d6;
+  --ivory-300: #e7ddc9;
+  --ivory-400: #dcd2be;
+  --ivory-500: #c4b79e;
 
-  /* Rules and borders */
-  --rule: #2f2b24;
-  --rule-strong: #4a4438;
+  /* ---------- Hybrid appearance (default) ---------- */
+  color-scheme: light;
 
-  /* Type */
-  --paper: #f4efe4; /* 16.46:1 on --ink-800 */
-  --paper-dim: #c9c2b2; /* 10.64:1 on --ink-800 */
-  --muted: #9e9585; /* 6.37:1 on --ink-800 */
-  --amber: #e3a03c; /* 8.41:1 on --ink-800 */
-  --amber-deep: #b87b22; /* 5.30:1 on --ink-800; decorative rules only */
+  /* Surfaces */
+  --surface-page: var(--ivory-100); /* 15.53:1 with --text-primary */
+  --surface-raised: var(--ivory-50); /* cards, records, civic panels */
+  --surface-inset: var(--ivory-200); /* fields, code, small wells */
+  --surface-sunken: var(--ivory-300); /* preformatted specimens */
+  --surface-field: #fffdf8; /* text inputs, selects, textareas */
+  --surface-masthead: var(--charcoal-800); /* always charcoal */
+  --surface-footer: var(--charcoal-900); /* always charcoal */
+  --surface-contrast: #16130f; /* editorial band: featured content */
+  --surface-contrast-raised: var(--charcoal-600);
+  --surface-accent: var(--amber); /* filled accent control */
 
-  /* Claim-type accents (all >= 8:1 on --ink-800) */
-  --tone-verified: #8fc29a;
-  --tone-attributed: #a9c5df;
-  --tone-disputed: #f0917f;
-  --tone-hypothesis: #d8c48a;
-  --tone-interpretation: #c8aede;
-  --tone-unknown: #9e9585;
+  /* Text */
+  --text-primary: #1c1915; /* 15.53:1 page · 16.38:1 raised */
+  --text-secondary: #443d32; /* 9.50:1 page · 10.02:1 raised */
+  --text-muted: #5f5748; /* 6.33:1 page · 6.67:1 raised · 5.80:1 inset */
+  --text-on-accent: var(--charcoal-900); /* 8.82:1 on amber */
+  --text-on-dark: #f4efe4; /* 16.46:1 on charcoal */
+  --text-on-dark-muted: #c9c2b2; /* 10.64:1 on charcoal */
 
-  /* Inverted band (light) */
-  --paper-ground: #f4efe4;
-  --paper-ink: #12110f; /* 16.46:1 */
-  --paper-ink-soft: #4a4438; /* 8.42:1 */
-  --paper-rule: #d6cfc0;
-  --paper-amber: #8a5a12; /* 5.16:1 on --paper-ground */
+  /* Editorial contrast band (charcoal in hybrid) */
+  --text-contrast: var(--text-on-dark);
+  --text-contrast-secondary: var(--text-on-dark-muted);
 
-  /* Focus. Amber on dark ground; ink on light ground. Both >= 8:1. */
-  --focus-ring: #e3a03c;
-  --focus-ring-on-paper: #12110f;
+  /* Borders */
+  --border-subtle: var(--ivory-400); /* decorative separator */
+  --border-strong: var(--ivory-500); /* decorative separator */
+  --border-control: #7a7060; /* 4.32:1 page · 4.55:1 raised: UI boundary */
+  --border-inverse: #3a352c; /* separator inside the contrast band */
+  --border-masthead: #2f2b24;
+
+  /* Accent roles */
+  --accent: var(--amber); /* fills and marks (both themes) */
+  --accent-text: #8a5a12; /* 5.24:1 page · 5.53:1 raised · 4.81:1 inset */
+  --accent-strong: #6e460c; /* 7.32:1 page: hover and active text */
+  --accent-underline: #8a5a12; /* 5.24:1 page: decorative rules and markers */
+  --accent-contrast: var(--amber); /* 8.41:1 on the charcoal band */
+
+  /* Links */
+  --link: var(--text-primary);
+  --link-hover: var(--accent-strong);
+  --link-active: var(--accent-strong);
+
+  /* Focus. 15.53:1 against the page; amber inside the charcoal band. */
+  --focus-ring: var(--text-primary);
+  --focus-ring-on-paper: var(--amber);
+
+  /* Claim-type accents (each >= 5.17:1 on every hybrid surface) */
+  --tone-verified: #2e6b45; /* 5.63:1 page */
+  --tone-attributed: #2b4e73; /* 7.63:1 page */
+  --tone-disputed: #8a3324; /* 7.22:1 page */
+  --tone-hypothesis: #6b4e12; /* 6.84:1 page */
+  --tone-interpretation: #4e3a78; /* 8.46:1 page */
+  --tone-unknown: var(--text-muted);
+
+  /* ---------- Historical names, mapped to the roles above ---------- */
+  --ink-900: var(--surface-sunken);
+  --ink-800: var(--surface-page);
+  --ink-700: var(--surface-raised);
+  --ink-600: var(--surface-inset);
+  --rule: var(--border-subtle);
+  --rule-strong: var(--border-strong);
+  --paper: var(--text-primary);
+  --paper-dim: var(--text-secondary);
+  --muted: var(--text-muted);
+  --paper-ground: var(--surface-contrast);
+  --paper-ink: var(--text-contrast);
+  --paper-ink-soft: var(--text-contrast-secondary);
+  --paper-rule: var(--border-inverse);
+  --paper-amber: var(--accent-contrast);
 
   /* Type families: no webfont requests, no third-party CSS, no FOUT. */
   --font-serif:
@@ -82,4 +143,70 @@
   --target-min: 44px;
 
   --transition-fast: 120ms ease;
+}
+
+/*
+ * Dark appearance: the original identity, offered as a reading preference.
+ * Set by /assets/theme.js before first paint, so there is no flash.
+ */
+html[data-theme='dark'] {
+  color-scheme: dark;
+
+  --surface-page: var(--charcoal-800);
+  --surface-raised: var(--charcoal-700);
+  --surface-inset: var(--charcoal-600);
+  --surface-sunken: var(--charcoal-900);
+  --surface-field: var(--charcoal-800);
+  --surface-contrast: var(--ivory-100); /* the light band becomes the contrast band */
+  --surface-contrast-raised: #fffdf7;
+  --surface-accent: var(--amber);
+
+  --text-primary: #f4efe4; /* 16.46:1 on --surface-page */
+  --text-secondary: #c9c2b2; /* 10.64:1 */
+  --text-muted: #9e9585; /* 6.37:1 */
+  --text-on-accent: var(--charcoal-900);
+  --text-on-dark: #f4efe4;
+  --text-on-dark-muted: #c9c2b2;
+
+  --text-contrast: #12110f; /* 16.46:1 on the ivory band */
+  --text-contrast-secondary: #4a4438; /* 8.42:1 */
+
+  --border-subtle: #2f2b24;
+  --border-strong: #4a4438;
+  --border-control: #9e9585; /* 6.37:1 on the page */
+  --border-inverse: #d6cfc0;
+  --border-masthead: #2f2b24;
+
+  --accent: var(--amber);
+  --accent-text: var(--amber); /* 8.41:1 on the page */
+  --accent-strong: #f0b45c;
+  --accent-underline: var(--amber-deep); /* 5.30:1 on the page */
+  --accent-contrast: #8a5a12; /* 5.16:1 on the ivory band */
+
+  --link: var(--text-primary);
+  --link-hover: var(--accent);
+  --link-active: var(--accent-strong);
+
+  --focus-ring: var(--amber); /* 8.41:1 on the page */
+  --focus-ring-on-paper: #12110f; /* 16.46:1 on the ivory band */
+
+  --tone-verified: #8fc29a; /* 9.30:1 */
+  --tone-attributed: #a9c5df; /* 10.55:1 */
+  --tone-disputed: #f0917f; /* 8.14:1 */
+  --tone-hypothesis: #d8c48a; /* 10.95:1 */
+  --tone-interpretation: #c8aede; /* 9.49:1 */
+  --tone-unknown: #9e9585;
+}
+
+/*
+ * System accessibility preference: stronger separation, without changing the
+ * palette or the layout. Borders become control-grade and muted text steps up.
+ */
+@media (prefers-contrast: more) {
+  :root,
+  html[data-theme='dark'] {
+    --border-subtle: var(--border-control);
+    --border-strong: var(--border-control);
+    --text-muted: var(--text-secondary);
+  }
 }

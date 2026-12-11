@@ -1,6 +1,7 @@
 ---
 import { NAV, SITE_NAME, SITE_TAGLINE, analyticsEnabled } from '../config/site.ts';
 import { corpusStats, getCorpus } from '../lib/corpus.ts';
+import ThemePreference from './ThemePreference.astro';
 
 const secondary = NAV.filter((item) => !item.primary);
 const research = NAV.filter((item) => item.primary);
@@ -43,6 +44,7 @@ const stats = corpusStats(getCorpus());
           <li><a href="/sitemap.xml">Sitemap</a></li>
         </ul>
       </nav>
+      <ThemePreference />
     </div>
     <div class="site-footer__base">
       <p>

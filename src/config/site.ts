@@ -23,7 +23,9 @@ export const SOCIAL_IMAGE_WIDTH = 1200;
 export const SOCIAL_IMAGE_HEIGHT = 630;
 
 export const LOCALE = 'en';
+/** Brand palette. The masthead stays charcoal in both appearances. */
 export const THEME_COLOR = '#12110F';
+export const THEME_COLOR_IVORY = '#F6F1E4';
 
 /**
  * Brand mark geometry, shared by the header component and the inline favicon so

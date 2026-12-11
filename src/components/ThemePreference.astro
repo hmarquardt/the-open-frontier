@@ -1,0 +1,31 @@
+---
+/**
+ * Reading appearance control.
+ *
+ * Three explicit choices, defaulting to the hybrid ivory appearance. The initial
+ * attribute is set by /theme.js before first paint; this component only
+ * records the reader's choice and re-applies it, so there is no flash and no
+ * hidden state. Stored in this browser only.
+ */
+const choices = [
+  { value: 'light', label: 'Ivory', hint: 'Warm paper, charcoal type. The default.' },
+  { value: 'dark', label: 'Charcoal', hint: 'The original dark reading surface.' },
+  { value: 'system', label: 'Match system', hint: 'Follow this device’s colour preference.' },
+];
+---
+
+<fieldset class="theme-choice" id="theme-choice">
+  <legend>Reading appearance</legend>
+  <div class="theme-choice__options">
+    {
+      choices.map((choice) => (
+        <label class="theme-choice__option">
+          <input type="radio" name="theme" value={choice.value} />
+          <span class="theme-choice__label">{choice.label}</span>
+          <span class="theme-choice__hint">{choice.hint}</span>
+        </label>
+      ))
+    }
+  </div>
+  <p class="theme-choice__status" id="theme-status" role="status"></p>
+</fieldset>
