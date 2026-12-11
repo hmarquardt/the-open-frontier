@@ -427,6 +427,28 @@ if (shouldRun('meta')) {
         problems.push('script-src gained unsafe-inline/unsafe-eval');
     }
   }
+  // The 404 page must stay analytics-free even though the edge injects the
+  // beacon into every HTML response, so it carries its own tightening policy.
+  const notFoundPath = join(DIST, '404.html');
+  const notFound = existsSync(notFoundPath) ? readFileSync(notFoundPath, 'utf8') : '';
+  const notFoundPolicy = notFound.includes(
+    '<meta http-equiv="Content-Security-Policy" content="script-src \'self\'">',
+  );
+  const elsewhere = htmlFiles.filter(
+    (file) =>
+      !file.endsWith(join(DIST, '404.html')) &&
+      readFileSync(file, 'utf8').includes('http-equiv="Content-Security-Policy"'),
+  );
+  record(
+    'security: 404 carries a page-level policy that refuses third-party scripts',
+    notFoundPolicy && elsewhere.length === 0,
+    notFoundPolicy
+      ? elsewhere.length
+        ? 'policy leaked to ' + elsewhere[0]
+        : 'only on 404'
+      : 'missing on 404',
+  );
+
   record(
     'security: edge headers ship the reviewed CSP',
     problems.length === 0,
