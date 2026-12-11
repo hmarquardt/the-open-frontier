@@ -218,7 +218,7 @@ def house_records(feeds, now, states, snapshots):
         ident = value(info, "bioguideID")
         name = value(info, "official-name")
         if not ident or not name:
-            if not staging and not ident and re.search(r"\bvacan(?:t|cy)\b", value(info, "footnote"), re.I):
+            if not staging and not ident and re.match(r"^(?:Vacancy|Vacant)\b", value(info, "footnote"), re.I):
                 vacancies.append(dict(state=state, district=district))
             continue
         if not re.fullmatch(r"[A-Z]\d{6}", ident):

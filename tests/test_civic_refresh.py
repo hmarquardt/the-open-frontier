@@ -28,7 +28,7 @@ def house(congress=120, date_label="January 3, 2027"):
       <member><statedistrict>CA02</statedistrict><member-info><bioguideID>T000002</bioguideID>
       <official-name>Test Member-Elect</official-name><sworn-date date="" /></member-info></member>
       <member><statedistrict>CA03</statedistrict><member-info><footnote>Vacancy due to resignation.</footnote></member-info></member>
-      <member><statedistrict>CA04</statedistrict><member-info /></member>
+      <member><statedistrict>CA04</statedistrict><member-info><footnote>The vacancy election is under review.</footnote></member-info></member>
       </members></MemberData>''')
 
 
