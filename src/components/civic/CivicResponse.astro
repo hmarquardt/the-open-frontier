@@ -1,0 +1,153 @@
+---
+import { civicLibrary, validateCivicResponse } from '../../lib/civic.ts';
+import { channelHref, deadlineStatus, isStale } from '../../lib/civic-browser.ts';
+import type { CivicResponse } from '../../schemas/civic.ts';
+import type { Corpus } from '../../lib/corpus.ts';
+
+interface Props {
+  response: CivicResponse;
+  corpus: Corpus;
+}
+const { response, corpus } = Astro.props;
+const { topics, evidence } = validateCivicResponse(
+  response,
+  [...corpus.evidence, ...civicLibrary.evidence],
+  new Date().toISOString().slice(0, 10),
+);
+---
+
+<section class="civic-article" aria-labelledby="article-civic">
+  <h2 id="article-civic">Civic Response</h2>
+  <p><strong>{response.identifier}</strong> · {response.jurisdiction.name}</p>
+  <p>
+    {response.status}
+    <span data-civic-freshness={response.verifiedOn}
+      >{
+        isStale(response.verifiedOn)
+          ? 'This status is dated. Check the official record before relying on it.'
+          : ''
+      }</span
+    >
+    <small>
+      Status verified <time datetime={response.verifiedOn}>{response.verifiedOn}</time>.</small
+    >
+  </p>
+  {
+    response.provisions.length > 0 && (
+      <ul>
+        {response.provisions.map((provision) => (
+          <li>
+            {provision.text}{' '}
+            {provision.evidence.map((id) => (
+              <a href={`#civic-${id}`}>{id}</a>
+            ))}
+          </li>
+        ))}
+      </ul>
+    )
+  }
+  <h3>Policy questions</h3>
+  <ul>
+    {
+      topics.map((topic) => (
+        <li>
+          <a href={`/civic-response/#${topic.id}`}>{topic.title}</a>
+        </li>
+      ))
+    }
+  </ul>
+  {
+    response.channels.length > 0 && (
+      <>
+        <h3>Official participation channels</h3>
+        <ul>
+          {response.channels.map((item) => (
+            <li>
+              <a href={channelHref(item.kind, item.value)} rel="noopener noreferrer external">
+                {item.label}
+              </a>
+              <span> · {item.office}</span>
+              <small>
+                {' '}
+                · Checked <time datetime={item.verifiedOn}>{item.verifiedOn}</time> ·{' '}
+                <a href={`#civic-${item.evidence}`}>source</a>
+              </small>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+  {
+    response.deadlines.length > 0 && (
+      <>
+        <h3>Consultation deadlines</h3>
+        <ul>
+          {response.deadlines.map((deadline) => (
+            <li>
+              {deadline.label} · <time datetime={deadline.date}>{deadline.date}</time> ·
+              <strong data-civic-deadline={deadline.date}>
+                {deadlineStatus(deadline.date) === 'passed'
+                  ? 'Deadline passed'
+                  : 'Confirm the cutoff with the office'}
+              </strong>{' '}
+              ·
+              <a href={deadline.url} rel="noopener noreferrer external">
+                Official notice
+              </a>{' '}
+              · <a href={`#civic-${deadline.evidence}`}>source</a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+  <h3>Civic sources</h3>
+  <ul>
+    {
+      evidence.map((item) => (
+        <li id={`civic-${item.id}`}>
+          <a href={item.sourceUrl} rel="noopener noreferrer external">
+            {item.title}
+          </a>{' '}
+          · <time datetime={item.retrievalDate}>{item.retrievalDate}</time>
+        </li>
+      ))
+    }
+  </ul>
+  <p><a href="/civic-response/#composer">Draft correspondence in Civic Response</a></p>
+</section>
+
+<script>
+  import { deadlineStatus, isStale } from '../../lib/civic-browser.ts';
+  for (const item of document.querySelectorAll<HTMLElement>('[data-civic-deadline]')) {
+    const status = deadlineStatus(item.dataset.civicDeadline ?? '');
+    item.textContent =
+      status === 'passed'
+        ? 'Deadline passed'
+        : status === 'today'
+          ? 'Listed for today. Confirm the cutoff with the office.'
+          : 'Confirm the cutoff with the office';
+  }
+  for (const item of document.querySelectorAll<HTMLElement>('[data-civic-freshness]')) {
+    item.textContent = isStale(item.dataset.civicFreshness ?? '')
+      ? 'This status is dated. Check the official record before relying on it.'
+      : '';
+  }
+</script>
+
+<style>
+  .civic-article {
+    padding: var(--space-m);
+    background: var(--ink-700);
+    border: 1px solid var(--rule-strong);
+    margin-block: var(--space-xl);
+  }
+  .civic-article h3 {
+    font-size: var(--step-1);
+    margin-block-start: var(--space-m);
+  }
+  .civic-article small {
+    color: var(--muted);
+  }
+</style>

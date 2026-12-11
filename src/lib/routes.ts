@@ -21,6 +21,7 @@ export const STATIC_ROUTES: readonly StaticRoute[] = [
   { path: '/influence-map/', changefreq: 'weekly', priority: 0.8 },
   { path: '/research-freedom/', changefreq: 'weekly', priority: 0.7 },
   { path: '/regulatory-analysis/', changefreq: 'weekly', priority: 0.7 },
+  { path: '/civic-response/', changefreq: 'weekly', priority: 0.7 },
   { path: '/regulatory-framework/', changefreq: 'monthly', priority: 0.7 },
   { path: '/briefings/', changefreq: 'weekly', priority: 0.7 },
   { path: '/about/', changefreq: 'monthly', priority: 0.6 },

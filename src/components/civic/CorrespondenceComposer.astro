@@ -1,0 +1,112 @@
+---
+import { CONGRESSIONAL_SWITCHBOARD, HOUSE_DIRECTORY } from '../../lib/civic-browser.ts';
+import { civicLibrary } from '../../lib/civic.ts';
+---
+
+<section id="composer" class="civic-section" aria-labelledby="composer-title">
+  <h2 id="composer-title">Write to an office</h2>
+  <p>
+    Choose your questions and write your position in your own words. Drafts stay in this page
+    until you copy, download or open them in your mail app.
+  </p>
+  <div data-civic-composer hidden>
+    <p class="civic-meta">
+      Recipient · <strong id="civic-recipient">No office selected</strong> · <a
+        href="#directory">Find an office</a
+      >
+    </p>
+    <div class="civic-compose">
+      <div class="civic-form">
+        <label
+          >Subject <input
+            id="civic-subject"
+            type="text"
+            autocomplete="off"
+            maxlength="160"
+          /></label
+        >
+        <label
+          >Your position <textarea id="civic-position" rows="3" maxlength="4000"
+          ></textarea></label
+        >
+        <label
+          >Personal context <textarea id="civic-context" rows="2" maxlength="3000"
+          ></textarea></label
+        >
+        <label
+          >A question in your own words <textarea id="civic-question" rows="2" maxlength="2000"
+          ></textarea></label
+        >
+        <label
+          >Length of suggested questions
+          <select id="civic-length"
+            ><option value="brief">Brief</option><option value="standard" selected
+              >Standard</option
+            ><option value="detailed">Detailed</option></select
+          >
+        </label>
+        <details class="civic-topic">
+          <summary>Choose topics <span id="civic-topic-count">· 0 selected</span></summary>
+          <div class="civic-topic-body" role="group" aria-label="Policy topics">
+            {
+              civicLibrary.records.map((topic) => (
+                <label class="civic-check">
+                  <input
+                    type="checkbox"
+                    value={topic.id}
+                    data-civic-topic
+                    data-questions={JSON.stringify(topic.questions)}
+                  />
+                  {topic.title}
+                </label>
+              ))
+            }
+          </div>
+        </details>
+        <p class="civic-meta">Building a new draft replaces the editable text.</p>
+        <div class="civic-actions">
+          <button type="button" class="civic-button" id="civic-build">Build a message</button>
+          <button type="button" class="civic-button" id="civic-phone"
+            >Build a phone script</button
+          >
+        </div>
+      </div>
+      <div class="civic-form civic-draft">
+        <label
+          >Editable message <textarea
+            id="civic-message"
+            rows="13"
+            maxlength="18000"
+            spellcheck="false"
+            autocomplete="off"></textarea></label
+        >
+        <div class="civic-actions">
+          <button type="button" class="civic-button" id="civic-copy">Copy text</button>
+          <button type="button" class="civic-button" id="civic-download">Download text</button>
+          <button type="button" class="civic-button" id="civic-email" hidden
+            >Open in mail app</button
+          >
+          <a
+            class="civic-button"
+            id="civic-form"
+            href={HOUSE_DIRECTORY}
+            rel="noopener noreferrer external"
+            hidden>Open official contact page</a
+          >
+          <a
+            class="civic-button"
+            id="civic-call"
+            href={`tel:${CONGRESSIONAL_SWITCHBOARD}`}
+            hidden>Call office</a
+          >
+        </div>
+        <p id="civic-draft-status" class="civic-meta" role="status"></p>
+      </div>
+    </div>
+  </div>
+  <noscript
+    ><p>
+      Write in your own editor and use an official contact link from the directory.
+    </p></noscript
+  >
+</section>

@@ -62,6 +62,7 @@ export const Handoff = z
     distributionCopy: z
       .array(z.object({ channel: Text(1, 60), text: Text(10, 1000) }).strict())
       .max(10),
+    civicResponse: article.civicResponse,
     publicDisclosureConfirmed: z.literal(true),
   })
   .strict();

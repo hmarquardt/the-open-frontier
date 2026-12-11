@@ -80,6 +80,11 @@ export const NAV: readonly NavItem[] = [
     primary: true,
   },
   {
+    href: '/civic-response/',
+    label: 'Civic Response',
+    blurb: 'Compare policy questions, find public offices and draft your own correspondence.',
+  },
+  {
     href: '/regulatory-framework/',
     label: 'Regulatory Framework',
     blurb: 'Twelve dimensions for reading a frontier-AI bill, with no scores.',

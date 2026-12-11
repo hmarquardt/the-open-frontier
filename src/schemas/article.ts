@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { CivicResponseSchema } from './civic.ts';
 import { EvidenceIdSchema, IsoDateSchema, Text } from './primitives.ts';
 
 /**
@@ -77,6 +78,7 @@ export const ArticleFrontmatterSchema = z
     /** Corrections still owed before the piece is finished. */
     remainingCorrections: z.array(z.string().min(10).max(500)).default([]),
     rightOfReply: RightOfReplySchema.optional(),
+    civicResponse: CivicResponseSchema.optional(),
   })
   .strict()
   .superRefine((front, ctx) => {

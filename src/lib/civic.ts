@@ -1,0 +1,53 @@
+import libraryJson from '../data/civic/library.json' with { type: 'json' };
+import { CivicLibrarySchema, civicEvidenceIds } from '../schemas/civic.ts';
+import type { CivicResponse } from '../schemas/civic.ts';
+import type { EvidenceRecord } from '../schemas/evidence.ts';
+
+const library = CivicLibrarySchema.parse(libraryJson);
+const topics = new Map(library.records.map((topic) => [topic.id, topic]));
+const evidence = new Map(library.evidence.map((record) => [record.id, record]));
+
+if (topics.size !== library.records.length || evidence.size !== library.evidence.length) {
+  throw new Error('Duplicate civic information library identifier');
+}
+
+for (const topic of library.records) {
+  for (const id of topic.evidence) {
+    if (evidence.get(id)?.verificationStatus !== 'verified_primary') {
+      throw new Error(`Topic ${topic.id} needs verified civic evidence for ${id}`);
+    }
+  }
+  for (const fact of topic.facts) {
+    if (fact.evidence.some((id) => !topic.evidence.includes(id))) {
+      throw new Error(`Civic fact in ${topic.id} needs evidence declared by the topic`);
+    }
+  }
+}
+
+export const civicLibrary = library;
+
+export function validateCivicResponse(
+  response: CivicResponse,
+  records: readonly EvidenceRecord[],
+  latestDate: string,
+) {
+  const index = new Map(records.map((record) => [record.id, record]));
+  for (const id of civicEvidenceIds(response)) {
+    if (index.get(id)?.verificationStatus !== 'verified_primary') {
+      throw new Error(`Civic response needs verified primary evidence for ${id}`);
+    }
+  }
+  if (response.topics.some((topic) => !topics.has(topic))) {
+    throw new Error('Civic response contains an unknown library topic');
+  }
+  if (
+    response.verifiedOn > latestDate ||
+    response.channels.some((c) => c.verifiedOn > latestDate)
+  ) {
+    throw new Error('Civic verification dates exceed the review date');
+  }
+  return {
+    topics: response.topics.map((id) => topics.get(id)!),
+    evidence: civicEvidenceIds(response).map((id) => index.get(id)!),
+  };
+}

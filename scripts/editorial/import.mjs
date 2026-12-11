@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { isDeepStrictEqual } from 'node:util';
 import { stringify } from 'yaml';
 import sharp from 'sharp';
+import { civicEvidenceIds } from '../../src/schemas/civic.ts';
+import { validateCivicResponse } from '../../src/lib/civic.ts';
 import { Handoff } from '../../src/schemas/editorial-handoff.ts';
 import { ArticleFrontmatterSchema } from '../../src/schemas/article.ts';
 import { EvidenceRecordSchema } from '../../src/schemas/evidence.ts';
@@ -44,6 +46,8 @@ export function validate(
   { history = [], candidates = [], articles = [], corpus = [] } = {},
 ) {
   const h = Handoff.parse(input);
+  if (h.civicResponse)
+    validateCivicResponse(h.civicResponse, h.evidence, h.discoveredAt.slice(0, 10));
   const records = new Map(h.evidence.map((e) => [e.id, e]));
   unique(
     h.evidence.map((e) => e.id),
@@ -203,6 +207,7 @@ export async function prepare(h) {
     knownLimitations: h.knownLimitations,
     adverseClaims: h.adverseClaims,
     rightOfReply: h.rightOfReply,
+    civicResponse: h.civicResponse,
   });
   assert.ok(!isPublishable(front));
   const body = h.body.map((c) => {
@@ -256,6 +261,15 @@ export async function prepare(h) {
       (h.rightOfReply.recipients.map(literal).join(', ') || 'none') +
       '.',
     '',
+    ...(h.civicResponse
+      ? [
+          '## Civic response',
+          '',
+          'Review the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.',
+          'Civic evidence: ' + civicEvidenceIds(h.civicResponse).join(', '),
+          '',
+        ]
+      : []),
     '## Proposed record changes',
     '',
     ...(h.recordUpdates.length ? [] : ['No record changes proposed.']),

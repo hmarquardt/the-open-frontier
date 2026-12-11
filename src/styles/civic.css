@@ -1,0 +1,154 @@
+.civic-hub {
+  padding-bottom: var(--space-xl);
+}
+
+.civic-section {
+  border-top: 1px solid var(--rule-strong);
+  padding-block: var(--space-l);
+  scroll-margin-top: var(--space-m);
+}
+
+.civic-section h2 {
+  margin-block: 0 var(--space-s);
+}
+
+.civic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+  margin-block: var(--space-xs) var(--space-s);
+}
+
+.civic-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target-min);
+  padding: var(--space-2xs) var(--space-s);
+  color: var(--paper);
+  background: var(--ink-700);
+  border: 1px solid var(--muted);
+  font: 600 1rem var(--font-sans);
+  text-align: center;
+  text-decoration: none;
+}
+
+.civic-button:hover,
+.civic-button:active {
+  color: var(--ink-900);
+  background: var(--amber);
+  border-color: var(--amber);
+}
+
+.civic-button[hidden] {
+  display: none;
+}
+
+.civic-meta {
+  color: var(--paper-dim);
+  font: var(--step--1) / 1.55 var(--font-sans);
+}
+
+.civic-topics,
+.civic-offices,
+.civic-fields,
+.civic-compose {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  align-items: start;
+  gap: var(--space-s);
+}
+
+.civic-topic,
+.civic-offices > li,
+.civic-draft {
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-topic {
+  scroll-margin-top: var(--space-m);
+}
+
+.civic-topic summary {
+  min-height: var(--target-min);
+  padding: var(--space-xs) var(--space-s);
+  cursor: pointer;
+  font: 650 var(--step-0) / 1.45 var(--font-sans);
+}
+
+.civic-topic summary:hover {
+  color: var(--amber);
+}
+
+.civic-topic-body,
+.civic-offices > li,
+.civic-draft {
+  padding: var(--space-s);
+}
+
+.civic-topic-body h3,
+.civic-offices h3 {
+  font-size: var(--step-1);
+}
+
+.civic-offices {
+  padding: 0;
+  list-style: none;
+}
+
+.civic-source-link {
+  display: block;
+  margin-block: var(--space-2xs);
+  min-height: 24px;
+}
+
+.civic-form {
+  display: grid;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.civic-fields label,
+.civic-form label {
+  display: grid;
+  gap: var(--space-3xs);
+  min-width: 0;
+  font: 600 var(--step-0) / 1.4 var(--font-sans);
+}
+
+.civic-hub input:not([type='checkbox']),
+.civic-hub textarea,
+.civic-hub select {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target-min);
+  border: 1px solid var(--muted);
+  color: var(--paper);
+  background: var(--ink-800);
+  font: 400 1rem / 1.5 var(--font-sans);
+  padding: var(--space-2xs);
+}
+
+.civic-hub textarea {
+  resize: vertical;
+}
+
+.civic-hub select:disabled {
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.civic-hub label.civic-check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-height: var(--target-min);
+}
+
+.civic-check input {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  accent-color: var(--amber);
+}

@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TopicLibrary from '../components/civic/TopicLibrary.astro';
+import RecipientDirectory from '../components/civic/RecipientDirectory.astro';
+import CorrespondenceComposer from '../components/civic/CorrespondenceComposer.astro';
+import '../styles/civic.css';
+
+const description =
+  'Read evidence and competing arguments about AI policy, find official congressional contacts, and write correspondence in your own words.';
+---
+
+<BaseLayout
+  title="Civic Response"
+  description={description}
+  path="/civic-response/"
+  socialImage="/social/og-civic-response.png"
+>
+  <div class="wrap civic-hub">
+    <header class="page-head">
+      <h1>Civic Response</h1>
+      <p class="page-head__lede">{description}</p>
+      <nav aria-label="Civic Response sections" class="civic-actions">
+        <a class="civic-button" href="#library">Policy library</a>
+        <a class="civic-button" href="#directory">Find an office</a>
+        <a class="civic-button" href="#composer">Write a message</a>
+      </nav>
+    </header>
+    <TopicLibrary />
+    <RecipientDirectory />
+    <CorrespondenceComposer />
+  </div>
+</BaseLayout>
+
+<script>
+  import '../scripts/civic-response.ts';
+</script>
