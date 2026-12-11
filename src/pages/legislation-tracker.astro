@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import EmptyState from '../components/EmptyState.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { civicCoverage } from '../lib/civic-context.ts';
+import { channelHref } from '../lib/civic-browser.ts';
+import { civicBillIndex } from '../lib/civic-context.ts';
 import type { CivicArticleRef } from '../lib/civic-context.ts';
 import { getCorpus } from '../lib/corpus.ts';
 import { isPublishable } from '../lib/publication.ts';
@@ -10,10 +11,13 @@ import '../styles/civic.css';
 
 /**
  * Every row is an action, not only a record: read the official bill, read the
- * coverage we published, find the offices that can act on it, and start a draft
- * that already carries this bill's stable identifier. The identifiers are the
- * tracker's own ids, so the article panel and the correspondence page resolve the
- * same record.
+ * coverage we published, reach the offices that can act on it, and start a draft
+ * that already carries this bill's stable identifier.
+ *
+ * The recipient path is jurisdiction-aware. A California bill shows the verified
+ * California lookup we already cite, rather than sending the reader to federal
+ * offices; a congressional record carries its lifecycle, so a historical
+ * proceeding cannot render as live business.
  */
 const corpus = getCorpus();
 const articles = await getCollection('articles', ({ data }) => isPublishable(data));
@@ -22,7 +26,10 @@ const refs: CivicArticleRef[] = articles.map((article) => ({
   title: article.data.title,
   civicResponse: article.data.civicResponse,
 }));
-const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDate ? 1 : -1));
+const views = civicBillIndex(corpus, refs);
+const bills = [...corpus.legislation]
+  .sort((a, b) => (a.statusDate < b.statusDate ? 1 : -1))
+  .map((bill) => ({ bill, view: views.find((view) => view.id === bill.id)! }));
 ---
 
 <BaseLayout
@@ -68,57 +75,93 @@ const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDat
         </EmptyState>
       ) : (
         <ul class="records">
-          {bills.map((bill) => {
-            const coverage = civicCoverage(bill.id, refs);
-            return (
-              <li>
-                <div class="record__head">
-                  <h2 class="record__title">
-                    {bill.billNumber} — {bill.title}
-                  </h2>
-                  <span class="chip chip--plain">{bill.status}</span>
-                </div>
-                <p class="record__meta">
-                  <span>{bill.jurisdiction}</span>
-                  <span>{bill.chamber} chamber</span>
-                  <span>Session {bill.session}</span>
-                  <span>Status as of {bill.statusDate}</span>
+          {bills.map(({ bill, view }) => (
+            <li
+              data-civic-congress={
+                view.congressional ? String(view.congressional.congress) : undefined
+              }
+              data-civic-proceeding={view.congressional?.state}
+              data-civic-ends-at={view.congressional?.endsAt}
+              data-civic-verified={view.congressional ? view.verifiedOn : undefined}
+            >
+              <div class="record__head">
+                <h2 class="record__title">
+                  {bill.billNumber} — {bill.title}
+                </h2>
+                <span class="chip chip--plain">{bill.status}</span>
+              </div>
+              <p class="record__meta">
+                <span>{bill.jurisdiction}</span>
+                <span>{bill.chamber} chamber</span>
+                <span>Session {bill.session}</span>
+                <span>Status as of {bill.statusDate}</span>
+              </p>
+              <p class="record__body">{bill.keyProvisions.join(' ')}</p>
+              <div class="civic-actions civic-actions--record">
+                <a
+                  class="civic-button"
+                  href={view.officialRecord.url}
+                  rel="noopener noreferrer external"
+                >
+                  Read the official bill
+                </a>
+                {view.coverage.map((item) => (
+                  <a class="civic-button" href={item.href}>
+                    Read related coverage: {item.title}
+                  </a>
+                ))}
+              </div>
+              {view.congressional && (
+                <p class="civic-meta" data-civic-proceeding-status>
+                  {view.lifecycleMessage}
                 </p>
-                <p class="record__body">{bill.keyProvisions.join(' ')}</p>
-                <div class="civic-actions civic-actions--record">
+              )}
+              <div
+                class="civic-actions civic-actions--record"
+                data-civic-active-actions
+                hidden={view.activeActionsHidden}
+              >
+                {view.channels.map((channel) => (
                   <a
                     class="civic-button"
-                    href={bill.officialRecord.url}
+                    href={channelHref(channel.kind, channel.value)}
                     rel="noopener noreferrer external"
                   >
-                    Read the official bill
+                    {channel.label}
                   </a>
-                  {coverage.map((item) => (
-                    <a class="civic-button" href={item.href}>
-                      Read related coverage: {item.title}
-                    </a>
-                  ))}
-                  <a class="civic-button" href={`/civic-response/?bill=${bill.id}#directory`}>
-                    Find your legislators
-                  </a>
-                  <a class="civic-button" href={`/civic-response/?bill=${bill.id}#composer`}>
-                    Prepare a message about this bill
-                  </a>
-                </div>
-                {coverage.length === 0 && (
-                  <p class="civic-meta">No published article covers this bill yet.</p>
-                )}
+                ))}
+                <a class="civic-button" href={`/civic-response/?bill=${view.id}#directory`}>
+                  {view.recipientMode === 'state_legislature'
+                    ? 'Find your state legislators'
+                    : 'Find your legislators'}
+                </a>
+                <a class="civic-button" href={`/civic-response/?bill=${view.id}#composer`}>
+                  Prepare a message about this bill
+                </a>
+              </div>
+              {view.channels.map((channel) => (
                 <p class="civic-meta">
-                  Official record:{' '}
-                  <a href={bill.officialRecord.url} rel="noopener noreferrer external">
-                    {bill.officialRecord.label}
-                  </a>{' '}
-                  · cited as {bill.officialRecord.evidence.join(', ')} · record last verified{' '}
-                  {bill.lastVerified}
+                  {channel.office} · checked{' '}
+                  <time datetime={channel.verifiedOn}>{channel.verifiedOn}</time>
+                  {' · '}
+                  <a href={channel.source.url} rel="noopener noreferrer external">
+                    {channel.source.id}
+                  </a>
                 </p>
-              </li>
-            );
-          })}
+              ))}
+              {view.coverage.length === 0 && (
+                <p class="civic-meta">No published article covers this bill yet.</p>
+              )}
+              <p class="civic-meta">
+                Official record:{' '}
+                <a href={view.officialRecord.url} rel="noopener noreferrer external">
+                  {view.officialRecord.label}
+                </a>{' '}
+                · cited as {view.officialRecord.source.id} · record last verified{' '}
+                {view.lastVerified}
+              </p>
+            </li>
+          ))}
         </ul>
       )
     }
@@ -150,3 +193,7 @@ const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDat
     </section>
   </div>
 </BaseLayout>
+
+<script>
+  import '../scripts/civic-lifecycle.ts';
+</script>

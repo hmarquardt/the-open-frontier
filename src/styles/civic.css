@@ -208,6 +208,44 @@
   letter-spacing: 0.01em;
 }
 
+.civic-state-primary {
+  margin-block: var(--space-s);
+  padding: var(--space-m);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+  border-left: 4px solid var(--amber);
+}
+
+.civic-state-primary h3 {
+  margin-top: 0;
+  font-size: var(--step-2);
+}
+
+.civic-federal {
+  margin-block: var(--space-s);
+  background: var(--ink-700);
+  border: 1px solid var(--rule-strong);
+}
+
+.civic-federal > summary {
+  min-height: var(--target-min);
+  padding: var(--space-xs) var(--space-s);
+  cursor: pointer;
+  font: 650 var(--step-1) / 1.35 var(--font-serif);
+}
+
+.civic-federal > summary:hover {
+  color: var(--amber);
+}
+
+.civic-federal > :not(summary) {
+  margin-inline: var(--space-s);
+}
+
+.civic-federal > :last-child {
+  margin-bottom: var(--space-s);
+}
+
 .civic-jurisdiction {
   margin-block: var(--space-s);
   padding: var(--space-s);

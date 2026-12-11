@@ -1,10 +1,16 @@
 import libraryJson from '../data/civic/library.json' with { type: 'json' };
-import { CivicLibrarySchema, civicEvidenceIds } from '../schemas/civic.ts';
-import type { CivicResponse } from '../schemas/civic.ts';
+import jurisdictionsJson from '../data/civic/jurisdictions.json' with { type: 'json' };
+import {
+  CivicJurisdictionsSchema,
+  CivicLibrarySchema,
+  civicEvidenceIds,
+} from '../schemas/civic.ts';
+import type { CivicJurisdictions, CivicResponse } from '../schemas/civic.ts';
 import type { EvidenceRecord } from '../schemas/evidence.ts';
 import { congressStart } from './congress.ts';
 
 const library = CivicLibrarySchema.parse(libraryJson);
+const jurisdictions: CivicJurisdictions = CivicJurisdictionsSchema.parse(jurisdictionsJson);
 const topics = new Map(library.records.map((topic) => [topic.id, topic]));
 const evidence = new Map(library.evidence.map((record) => [record.id, record]));
 
@@ -25,7 +31,25 @@ for (const topic of library.records) {
   }
 }
 
+// A jurisdiction lookup is an official-resource claim in its own right: its
+// evidence must resolve, and it must be primary. An unverified link is never
+// allowed to become the recipient path for a bill.
+for (const record of jurisdictions.records) {
+  for (const channel of record.channels) {
+    if (evidence.get(channel.evidence)?.verificationStatus !== 'verified_primary') {
+      throw new Error(
+        `Jurisdiction ${record.jurisdiction} needs verified civic evidence for ${channel.evidence}`,
+      );
+    }
+  }
+}
+
 export const civicLibrary = library;
+export const civicJurisdictions = jurisdictions;
+
+/** The verified official lookup for a jurisdiction, by tracker jurisdiction name. */
+export const stateLookup = (jurisdiction: string) =>
+  jurisdictions.records.find((record) => record.jurisdiction === jurisdiction);
 
 export function validateCivicResponse(
   response: CivicResponse,

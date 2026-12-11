@@ -6,6 +6,8 @@ import { buildCivicBillView } from '../../src/lib/civic-context.ts';
 import type { CivicBillView } from '../../src/lib/civic-context.ts';
 import { loadCorpus } from '../../src/lib/corpus.ts';
 import type { Corpus } from '../../src/lib/corpus.ts';
+import type { CivicResponse } from '../../src/schemas/civic.ts';
+import type { Legislation } from '../../src/schemas/policy.ts';
 
 /**
  * The federal fixture, used by the civic context tests and the browser journey.
@@ -20,6 +22,8 @@ export const FIXTURE_REVIEW_DATE = '2026-12-11';
 
 export interface FederalFixture {
   corpus: Corpus;
+  bill: Legislation;
+  response: CivicResponse;
   view: CivicBillView;
 }
 
@@ -38,6 +42,8 @@ export function federalFixture(): FederalFixture {
   };
   return {
     corpus: fixtureCorpus,
+    bill,
+    response,
     view: buildCivicBillView(
       fixtureCorpus,
       bill,

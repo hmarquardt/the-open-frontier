@@ -2,7 +2,9 @@ import type { EvidenceRecord } from '../schemas/evidence.ts';
 import type { Legislation } from '../schemas/policy.ts';
 import type { CivicResponse, CivicTopic } from '../schemas/civic.ts';
 import type { Corpus } from './corpus.ts';
-import { civicLibrary, validateCivicResponse } from './civic.ts';
+import { civicLibrary, stateLookup, validateCivicResponse } from './civic.ts';
+import { PROCEEDING_MESSAGES, proceedingIsActive, proceedingStatus } from './congress.ts';
+import type { ProceedingState } from './congress.ts';
 
 /**
  * The bill-specific context carried from a tracker row or an article into the
@@ -75,6 +77,16 @@ export interface CivicBillView {
   /** `editorial` when the article carries Civic Response metadata; `record` when
    *  the view falls back to the tracker record and says so. */
   contextSource: 'editorial' | 'record';
+  /** Where the official recipient path comes from. A state bill resolves the
+   *  jurisdiction lookup even when no article recorded channels. */
+  channelsSource: 'editorial' | 'jurisdiction' | 'none';
+  /** The kind of public office a reader should be routed to for this bill. */
+  recipientMode: 'state_legislature' | 'federal_legislature' | 'other';
+  /** Congressional lifecycle at review time. Absent for non-congressional bills. */
+  lifecycle?: ProceedingState;
+  lifecycleMessage?: string;
+  /** True when a congressional record is not pending: active actions must not render as live. */
+  activeActionsHidden: boolean;
   officialRecord: { label: string; url: string; source: CivicSourceView };
   provisions: CivicProvisionView[];
   topics: CivicTopicView[];
@@ -142,6 +154,11 @@ export function buildCivicBillView(
 ): CivicBillView {
   const index = evidenceIndex(corpus);
 
+  if (response && !response.billId) {
+    throw new Error(
+      `Civic metadata for ${bill.id} has no billId; add the tracker record id before publishing`,
+    );
+  }
   if (response?.billId && response.billId !== bill.id) {
     throw new Error(`Civic metadata for ${response.billId} was given bill ${bill.id}`);
   }
@@ -174,6 +191,48 @@ export function buildCivicBillView(
     throw new Error(`The official record for ${bill.id} has no matching evidence record`);
   }
 
+  const jurisdictionKind = response
+    ? response.jurisdiction.kind
+    : legislatureKind(bill.jurisdiction);
+
+  /**
+   * The recipient path is chosen by jurisdiction. An article may add its own
+   * verified channel, but a California bill resolves the California lookup even
+   * when it carries no editorial metadata at all, so the reader is never routed
+   * to federal offices for state legislation.
+   */
+  const lookup =
+    jurisdictionKind === 'state_legislature' ? stateLookup(bill.jurisdiction) : undefined;
+  const editorialChannels = response?.channels ?? [];
+  const jurisdictionChannels = lookup?.channels ?? [];
+  const mergedChannels = [
+    ...new Map(
+      [...editorialChannels, ...jurisdictionChannels].map((channel) => [
+        `${channel.kind}:${channel.value}`,
+        channel,
+      ]),
+    ).values(),
+  ];
+  if (mergedChannels.some((channel) => channel.verifiedOn > reviewDate)) {
+    throw new Error(`Civic channel for ${bill.id} is verified after the review date`);
+  }
+
+  const lifecycle: ProceedingState | undefined = response?.congressional
+    ? proceedingStatus(response.congressional, Date.parse(`${reviewDate}T12:00:00Z`))
+    : undefined;
+
+  const channelsSource: CivicBillView['channelsSource'] =
+    editorialChannels.length > 0
+      ? 'editorial'
+      : jurisdictionChannels.length > 0
+        ? 'jurisdiction'
+        : 'none';
+
+  const recipientMode: CivicBillView['recipientMode'] =
+    jurisdictionKind === 'state_legislature' || jurisdictionKind === 'federal_legislature'
+      ? jurisdictionKind
+      : 'other';
+
   const base = {
     id: bill.id,
     billNumber: bill.billNumber,
@@ -183,6 +242,20 @@ export function buildCivicBillView(
     status: bill.status,
     statusDate: bill.statusDate,
     lastVerified: bill.lastVerified,
+    jurisdictionKind,
+    recipientMode,
+    lifecycle,
+    lifecycleMessage: lifecycle ? PROCEEDING_MESSAGES[lifecycle] : undefined,
+    activeActionsHidden: lifecycle ? !proceedingIsActive(lifecycle) : false,
+    channelsSource,
+    channels: mergedChannels.map((channel) => ({
+      office: channel.office,
+      label: channel.label,
+      kind: channel.kind,
+      value: channel.value,
+      verifiedOn: channel.verifiedOn,
+      source: resolveSources([channel.evidence], index, `${bill.id}.channels`)[0]!,
+    })),
     officialRecord: {
       label: bill.officialRecord.label,
       url: bill.officialRecord.url,
@@ -200,14 +273,12 @@ export function buildCivicBillView(
     return {
       ...base,
       identifier: `${bill.billNumber} — ${bill.title}`,
-      jurisdictionKind: legislatureKind(bill.jurisdiction),
       jurisdictionName: bill.jurisdiction,
       verifiedOn: bill.lastVerified,
       statusText: `${STATUS_LABELS[bill.status]} — status as of ${bill.statusDate}.`,
       contextSource: 'record',
       provisions: bill.keyProvisions.map((text) => ({ text, sources: recordSources })),
       topics: [],
-      channels: [],
       deadlines: [],
     };
   }
@@ -224,7 +295,6 @@ export function buildCivicBillView(
   return {
     ...base,
     identifier: response.identifier,
-    jurisdictionKind: response.jurisdiction.kind,
     jurisdictionName: response.jurisdiction.name,
     verifiedOn: response.verifiedOn,
     statusText: response.status,
@@ -234,14 +304,6 @@ export function buildCivicBillView(
       sources: resolveSources(provision.evidence, index, `${bill.id}.provisions`),
     })),
     topics: checked.topics.map((topic) => topicView(topic, index)),
-    channels: response.channels.map((channel) => ({
-      office: channel.office,
-      label: channel.label,
-      kind: channel.kind,
-      value: channel.value,
-      verifiedOn: channel.verifiedOn,
-      source: resolveSources([channel.evidence], index, `${bill.id}.channels`)[0]!,
-    })),
     deadlines: response.deadlines
       .map((deadline) => ({
         label: deadline.label,
@@ -253,6 +315,24 @@ export function buildCivicBillView(
     congressional: response.congressional,
   };
 }
+
+/**
+ * Every evidence record the article panel links to.
+ *
+ * Participation channels and deadlines are citations too: their `#civic-EV-…`
+ * anchors must resolve to a listed source, so the panel and this helper share one
+ * definition and a test can assert there is no dangling anchor.
+ */
+export const civicPanelSources = (view: CivicBillView): CivicSourceView[] => [
+  ...new Map(
+    [
+      view.officialRecord.source,
+      ...view.provisions.flatMap((provision) => provision.sources),
+      ...view.channels.map((channel) => channel.source),
+      ...view.deadlines.map((deadline) => deadline.source),
+    ].map((source) => [source.id, source]),
+  ).values(),
+];
 
 export interface CivicArticleRef {
   slug: string;

@@ -65,7 +65,7 @@ async function checkReaderJourney(browser, origin, shots, width) {
     assert.equal(await row.count(), 1, 'the tracker must list AB 1');
     for (const label of [
       'Read the official bill',
-      'Find your legislators',
+      'Find your state legislators',
       'Prepare a message about this bill',
     ]) {
       assert.ok(
@@ -81,6 +81,20 @@ async function checkReaderJourney(browser, origin, shots, width) {
       await row.getByRole('link', { name: 'Read the official bill' }).getAttribute('href'),
       /^https:\/\/[^/]+\.gov\//,
       'the official bill link must be a government record',
+    );
+    assert.match(
+      await row
+        .getByRole('link', { name: /Find your California Assembly and Senate representatives/ })
+        .getAttribute('href'),
+      /^https:\/\/findyourrep\.legislature\.ca\.gov\//,
+      'a state tracker row must carry the verified state lookup itself',
+    );
+    assert.match(await row.innerText(), /checked 2026-12-11/);
+    assert.match(await row.innerText(), /EV-10008/);
+    assert.equal(
+      await row.evaluate((item) => item.hasAttribute('data-civic-congress')),
+      false,
+      'a state bill must not be labelled with a congressional lifecycle',
     );
     await page.screenshot({
       path: join(shots, `journey-tracker-${width}.png`),
@@ -103,17 +117,52 @@ async function checkReaderJourney(browser, origin, shots, width) {
     await page.waitForFunction(() => window.scrollY > 0);
     await page.screenshot({ path: join(shots, `journey-tracker-row-${width}.png`) });
 
-    // 2. "Find your legislators" carries the bill and lands on the lookup.
-    await row.getByRole('link', { name: 'Find your legislators' }).click();
+    // 2. "Find your legislators" carries the bill and lands on the lookup, where
+    // the state legislature — not Congress — is the recipient path.
+    await row.getByRole('link', { name: 'Find your state legislators' }).click();
     await page.waitForLoadState('networkidle');
     assert.equal(new URL(page.url()).searchParams.get('bill'), BILL_ID);
     await checkShortcutContrast(page);
-    assert.match(await page.locator('#civic-state-context-note').innerText(), /AB 1/);
+    assert.equal(await page.locator('#civic-state-context').isVisible(), true);
+    assert.match(await page.locator('#civic-state-context-title').innerText(), /California/);
+    assert.match(
+      await page.locator('#civic-state-context-note').innerText(),
+      /every .+ bill we track/i,
+    );
     assert.match(
       await page.locator('#civic-state-channels a').first().getAttribute('href'),
       /^https:\/\/findyourrep\.legislature\.ca\.gov\//,
       'a state bill must offer its verified state lookup channel',
     );
+    assert.match(await page.locator('#civic-state-channels').innerText(), /checked 2026-12-11/);
+    assert.match(
+      await page.locator('#civic-state-channels').innerText(),
+      /EV-10008/,
+      'channel evidence is shown',
+    );
+    assert.ok(
+      await page.locator('#civic-state-compose').isVisible(),
+      'a state bill must offer a way to prepare a message without a federal office',
+    );
+
+    // The congressional directory is preserved as a separate, closed resource.
+    assert.equal(
+      await page.locator('#civic-federal').evaluate((details) => details.open),
+      false,
+    );
+    assert.match(
+      await page.locator('#civic-federal-summary').innerText(),
+      /separate resource/i,
+    );
+    // The note is inside the collapsed federal directory, so read its text content
+    // rather than its rendered text.
+    assert.match(
+      (await page.locator('#civic-federal-note').textContent()) ?? '',
+      /not the recipients/i,
+    );
+    await page.locator('#civic-federal').evaluate((details) => {
+      details.open = true;
+    });
     await page.locator('#civic-state').selectOption(houseOffice.state);
     await page.locator('#civic-district').selectOption(String(houseOffice.district));
     assert.match(
@@ -132,21 +181,26 @@ async function checkReaderJourney(browser, origin, shots, width) {
       (await page.locator('#civic-results').innerText()).includes(houseOffice.name),
       `the confirmed district must produce its representative (${houseOffice.name}): ${(await page.locator('#civic-results').innerText()).slice(0, 200)}`,
     );
+    assert.equal(
+      await page
+        .locator('#civic-results')
+        .getByRole('button', { name: 'Use in composer' })
+        .count(),
+      0,
+      'federal offices must not be offered as recipients for state legislation',
+    );
+    assert.match(await page.locator('#civic-results').innerText(), /not its recipient/);
     await page
       .locator('#directory')
       .screenshot({ path: join(shots, `journey-find-${width}.png`) });
 
-    // "Use in composer" moves focus to the subject, not just the page top.
-    await page
-      .locator('#civic-results')
-      .getByRole('button', { name: 'Use in composer' })
-      .nth(2)
-      .click();
-    assert.equal(
-      await page.locator('#civic-subject').evaluate((el) => el === document.activeElement),
-      true,
+    // The state CTA reaches the composer without any federal selection.
+    await page.locator('#civic-state-compose').click();
+    assert.equal(await page.locator('#civic-recipient').innerText(), 'Your state legislators');
+    assert.match(
+      await page.locator('#civic-recipient-note').innerText(),
+      /no federal office is needed/i,
     );
-    assert.equal(await page.locator('#civic-recipient').innerText(), houseOffice.name);
 
     // 3. Committees and the complete directory stay available as advanced options.
     await page.locator('#civic-advanced').evaluate((details) => {
@@ -195,10 +249,12 @@ async function checkReaderJourney(browser, origin, shots, width) {
       'topics are visible, not collapsed behind a generic selector',
     );
 
-    // Nothing is preselected: no stance, no question, no draft.
+    // Nothing is preselected: no stance, no question, no draft, no federal office.
     assert.equal(await page.locator('input[name="civic-stance"]:checked').count(), 0);
     assert.equal(await page.locator('[data-civic-question]:checked').count(), 0);
     assert.equal(await page.locator('#civic-message').inputValue(), '');
+    assert.equal(await page.locator('#civic-recipient').innerText(), 'Your state legislators');
+    assert.equal(await page.locator('input[name="civic-stance"]:checked').count(), 0);
     assert.ok(
       await page.locator('[data-civic-question-text]').first().isEditable(),
       'suggested questions must be editable',
@@ -215,8 +271,10 @@ async function checkReaderJourney(browser, origin, shots, width) {
     await page.getByRole('radio', { name: /I have concerns about this bill/ }).check();
     await page.locator('#civic-build').click();
     const draft = await page.locator('#civic-message').inputValue();
+    assert.match(draft, /^Dear state legislator,$/m, 'a state draft names a state legislator');
     assert.match(draft, /I have concerns about AB 1/);
     assert.match(draft, /Audit: how would this provision be reviewed\?/);
+    assert.doesNotMatch(draft, /office staff/);
     assert.doesNotMatch(
       draft,
       new RegExp(untouched.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')),
@@ -328,6 +386,24 @@ async function checkArticlePanels(browser, origin, shots) {
       (await page.locator('.civic-article--intro a[href^="https://"]').count()) >= 1,
       'the article panel must link the official bill',
     );
+    // Every in-panel evidence citation must resolve, including the participation
+    // channel source, which used to point at an anchor that was never listed.
+    const dangling = await page.evaluate(() => {
+      const panel = document.querySelector('.civic-article--intro');
+      if (!panel) return ['missing panel'];
+      return [...panel.querySelectorAll('a[href^="#civic-EV-"]')]
+        .map((link) => link.getAttribute('href')?.slice(1) ?? '')
+        .filter((id) => !document.getElementById(id));
+    });
+    assert.deepEqual(
+      dangling,
+      [],
+      'every panel evidence link must resolve to a listed citation',
+    );
+    assert.ok(
+      (await page.locator('.civic-article--intro a[href="#civic-EV-10008"]').count()) >= 1,
+      'the participation channel cites its evidence in the panel',
+    );
     await page
       .locator('.civic-article--intro')
       .screenshot({ path: join(shots, 'journey-article.png') });
@@ -377,12 +453,15 @@ async function checkFederalFixture(browser, origin, shots) {
     });
     assert.match(await page.locator('#civic-bill-identifier').innerText(), /H\.R\. 11301/);
     assert.match(await page.locator('#civic-bill-status').innerText(), /referred/);
-    assert.match(await page.locator('#civic-state-context-note').innerText(), /federal/i);
+    // A federal bill opens the congressional directory as the primary path and
+    // never shows the state lookup block.
+    assert.equal(await page.locator('#civic-state-context').isVisible(), false);
     assert.equal(
-      await page.locator('#civic-state-channels li').count(),
-      0,
-      'a federal bill must not borrow a state lookup channel',
+      await page.locator('#civic-federal').evaluate((details) => details.open),
+      true,
     );
+    assert.match(await page.locator('#civic-federal-summary').innerText(), /^Federal offices/);
+    assert.equal(await page.locator('#civic-federal-note').isVisible(), false);
     assert.ok(
       (await page.locator('#civic-bill-topics .civic-facts a[href^="https://"]').count()) >= 1,
       'the federal fixture still carries evidence-linked discussion points',
@@ -397,6 +476,13 @@ async function checkFederalFixture(browser, origin, shots) {
       await page.locator('#civic-results ul[aria-label="Your U.S. representative"] li').count(),
       1,
     );
+    assert.ok(
+      (await page
+        .locator('#civic-results')
+        .getByRole('button', { name: 'Use in composer' })
+        .count()) > 0,
+      'federal bills keep the federal recipient selector',
+    );
     await page.locator('[data-civic-question]').first().check();
     await page.getByRole('radio', { name: /I support this bill/ }).check();
     await page.locator('#civic-build').click();
@@ -406,6 +492,18 @@ async function checkFederalFixture(browser, origin, shots) {
     await page
       .locator('#civic-bill-context')
       .screenshot({ path: join(shots, 'journey-federal-context.png') });
+
+    // After the January rollover the same record must stop reading as live business.
+    const after = await context.newPage();
+    await after.clock.setFixedTime(new Date('2027-01-04T18:00:00Z'));
+    await after.goto(`${origin}/civic-response/?bill=${view.id}#composer`, {
+      waitUntil: 'networkidle',
+    });
+    assert.match(
+      await after.locator('#civic-bill-lifecycle').innerText(),
+      /historical legislative record/,
+    );
+    await after.close();
   } finally {
     await context.close();
   }
@@ -630,14 +728,25 @@ async function checkRollover(browser, origin, shots) {
       const actions = document.createElement('div');
       actions.dataset.civicProceedingActions = '';
       actions.textContent = 'Test congressional action';
-      section.append(status, actions);
+      // The tracker and article reuse this attribute for their own actions.
+      const active = document.createElement('div');
+      active.dataset.civicActiveActions = '';
+      active.textContent = 'Test active legislative action';
+      section.append(status, actions, active);
       document.body.append(section);
       window.dispatchEvent(new window.Event('pageshow'));
     });
     const actions = page.getByText('Test congressional action');
+    const activeActions = page.getByText('Test active legislative action');
     assert.equal(await actions.isVisible(), true);
+    assert.equal(await activeActions.isVisible(), true);
     await page.clock.runFor(120_000);
     assert.equal(await actions.isVisible(), false);
+    assert.equal(
+      await activeActions.isVisible(),
+      false,
+      'actions that read as current business must close at the rollover',
+    );
     assert.match(
       await page.locator('[data-civic-proceeding-status]').first().textContent(),
       /historical legislative record/,

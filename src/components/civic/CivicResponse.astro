@@ -1,5 +1,6 @@
 ---
 import { channelHref, deadlineStatus, isStale } from '../../lib/civic-browser.ts';
+import { civicPanelSources } from '../../lib/civic-context.ts';
 import type { CivicBillView } from '../../lib/civic-context.ts';
 import { congressionalIdentifier } from '../../lib/congress.ts';
 
@@ -11,6 +12,10 @@ import { congressionalIdentifier } from '../../lib/congress.ts';
  * a second, compact entry point after the body; both carry the same stable bill
  * identifier into the correspondence page, and neither is the only route to the
  * reader's own offices.
+ *
+ * A federal record that is no longer pending renders with its actions closed and
+ * a statement of what it is: a historical record, not live business. The browser
+ * re-checks the same rule at the congressional rollover.
  */
 interface Props {
   view: CivicBillView;
@@ -25,13 +30,15 @@ const links = {
 };
 const stale = isStale(view.verifiedOn);
 const headingId = variant === 'intro' ? 'article-civic' : 'article-civic-end';
-const panelSources = [
-  ...new Map(
-    [view.officialRecord.source, ...view.provisions.flatMap((item) => item.sources)].map(
-      (source) => [source.id, source],
-    ),
-  ).values(),
-];
+const panelSources = civicPanelSources(view);
+const lifecycleProps = federal
+  ? {
+      'data-civic-congress': view.congressional?.congress ?? '',
+      'data-civic-proceeding': view.congressional?.state,
+      'data-civic-ends-at': view.congressional?.endsAt,
+      'data-civic-verified': view.verifiedOn,
+    }
+  : {};
 ---
 
 {
@@ -39,10 +46,7 @@ const panelSources = [
     <section
       class="civic-article civic-article--intro"
       aria-labelledby={headingId}
-      data-civic-congress={federal ? (view.congressional?.congress ?? '') : undefined}
-      data-civic-proceeding={view.congressional?.state}
-      data-civic-ends-at={view.congressional?.endsAt}
-      data-civic-verified={view.verifiedOn}
+      {...lifecycleProps}
     >
       <p class="civic-article__eyebrow">Civic action</p>
       <h2 id={headingId}>Contact your legislators about {view.billNumber}</h2>
@@ -61,7 +65,8 @@ const panelSources = [
       </p>
       {federal && (
         <p data-civic-proceeding-status aria-live="polite">
-          This is a dated legislative record. Check the official sources for current activity.
+          {view.lifecycleMessage ??
+            'This is a dated legislative record. Check the official sources for current activity.'}
         </p>
       )}
 
@@ -69,6 +74,13 @@ const panelSources = [
         <a class="civic-button" href={links.record} rel="noopener noreferrer external">
           {view.officialRecord.label}
         </a>
+      </div>
+
+      <div
+        class="civic-actions civic-actions--primary"
+        data-civic-active-actions
+        hidden={view.activeActionsHidden}
+      >
         <a class="civic-button" href={links.find}>
           Find my legislators
         </a>
@@ -185,20 +197,32 @@ const panelSources = [
       </ul>
     </section>
   ) : (
-    <aside class="civic-article civic-article--end" aria-labelledby={headingId}>
+    <aside
+      class="civic-article civic-article--end"
+      aria-labelledby={headingId}
+      {...lifecycleProps}
+    >
       <h2 id={headingId}>Contact your legislators about {view.billNumber}</h2>
       <p class="civic-meta">
         <strong>{view.identifier}</strong> · {view.jurisdictionName} · {view.statusText}
       </p>
+      {federal && (
+        <p class="civic-meta" data-civic-proceeding-status aria-live="polite">
+          {view.lifecycleMessage ??
+            'This is a dated legislative record. Check the official sources for current activity.'}
+        </p>
+      )}
       <div class="civic-actions">
+        <a class="civic-button" href={links.record} rel="noopener noreferrer external">
+          {view.officialRecord.label}
+        </a>
+      </div>
+      <div class="civic-actions" data-civic-active-actions hidden={view.activeActionsHidden}>
         <a class="civic-button" href={links.find}>
           Find my legislators
         </a>
         <a class="civic-button" href={links.compose}>
           Prepare a message about this bill
-        </a>
-        <a class="civic-button" href={links.record} rel="noopener noreferrer external">
-          {view.officialRecord.label}
         </a>
       </div>
     </aside>
