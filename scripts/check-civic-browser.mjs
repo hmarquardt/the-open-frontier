@@ -262,7 +262,7 @@ async function checkRollover(browser, origin, shots) {
       actions.textContent = 'Test congressional action';
       section.append(status, actions);
       document.body.append(section);
-      window.dispatchEvent(new Event('pageshow'));
+      window.dispatchEvent(new window.Event('pageshow'));
     });
     const actions = page.getByText('Test congressional action');
     assert.equal(await actions.isVisible(), true);
