@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-119635",
+      "title": "Ben Brooks written testimony, House Judiciary AI policy hearing, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "Ben Brooks, Black Forest Labs; U.S. House Committee on the Judiciary repository",
+      "sourceUrl": "https://docs.house.gov/meetings/JU/JU03/20261210/119635/HHRG-119-JU03-Wstate-BrooksB-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-10",
+      "summary": "The dated congressional PDF records Brooks’s policy recommendations, including risk assessment, feasible obligations for open-model distribution and allocation of responsibilities across the supply chain. See pages 3–4.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee repository PDF and visually checked the recommendations on pages 3–4. The dated congressional document permalink is used as the source artifact; no independent archive capture was created.",
+      "archiveUrl": "https://docs.house.gov/meetings/JU/JU03/20261210/119635/HHRG-119-JU03-Wstate-BrooksB-20261210.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the written testimony from the official House repository and checked its recommendations."
+        }
+      ]
+    }
+  ]
+}

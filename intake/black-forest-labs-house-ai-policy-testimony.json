@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "storyId": "black-forest-labs-house-ai-policy-testimony",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the written testimony posted to the House committee repository.",
+  "eventAt": "2026-12-10",
+  "discoveredAt": "2026-12-10T19:46:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
+  "slug": "black-forest-labs-house-ai-policy-testimony",
+  "summary": "Written testimony submitted to the House Judiciary subcommittee on December 10 calls for pre-release risk evaluation and rules that account for the limits of developer control over distributed models.",
+  "epistemicNote": "The official House repository establishes the written testimony. Its recommendations are the witness’s policy positions, not congressional findings, enacted requirements or independently measured regulatory effects.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Black Forest Labs policy chief Ben Brooks submitted written testimony for the House Judiciary subcommittee’s December 10 hearing on AI policy. The official committee repository published the document that day.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-119635"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Brooks recommended evaluating risks before release and developing ways to disclose them. He argued that future requirements should account for developers’ inability to control independently hosted copies of distributed models.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-119635"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "His recommendations also include predictable compliance duties, limited safe harbors, and allocating responsibilities among developers, modifiers and deployers according to their respective roles.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-119635"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The testimony is a policy submission rather than a bill or a legislative decision. It does not establish that Congress adopted any recommendation.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-119635"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-119635",
+      "title": "Ben Brooks written testimony, House Judiciary AI policy hearing, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "Ben Brooks, Black Forest Labs; U.S. House Committee on the Judiciary repository",
+      "sourceUrl": "https://docs.house.gov/meetings/JU/JU03/20261210/119635/HHRG-119-JU03-Wstate-BrooksB-20261210.pdf",
+      "archiveUrl": "https://docs.house.gov/meetings/JU/JU03/20261210/119635/HHRG-119-JU03-Wstate-BrooksB-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-10",
+      "summary": "The dated congressional PDF records Brooks’s policy recommendations, including risk assessment, feasible obligations for open-model distribution and allocation of responsibilities across the supply chain. See pages 3–4.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee repository PDF and visually checked the recommendations on pages 3–4. The dated congressional document permalink is used as the source artifact; no independent archive capture was created.",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the written testimony from the official House repository and checked its recommendations."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-119635",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "This dispatch concerns written testimony, not a verified transcript of oral remarks.",
+    "Other witnesses’ positions and any subsequent congressional action are outside this dispatch."
+  ],
+  "unresolvedQuestions": [
+    "How do other witnesses address pre-release evaluation, downstream liability and open-model distribution?",
+    "Will these recommendations appear in any introduced legislative text?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The dispatch attributes policy recommendations to the witness and makes no materially adverse claim about any party."
+  },
+  "socialCard": {
+    "title": "Open-model regulation in House testimony"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "New written testimony from Black Forest Labs addresses pre-release risk assessment, downstream control and the allocation of AI compliance duties. The recommendations are not law."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
