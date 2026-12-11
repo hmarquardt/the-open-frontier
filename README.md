@@ -10,6 +10,8 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process.
 
+The design uses a hybrid editorial appearance by default — warm ivory reading surfaces inside a charcoal masthead and footer — with the original charcoal appearance available as a reading preference in the footer. [DESIGN_SYSTEM](DESIGN_SYSTEM.md) records the semantic tokens, the measured contrast in both appearances and the social-card family.
+
 The [Civic Response guide](docs/civic-response.md) covers the reader journey from the Legislation Tracker to a bill-specific draft, the policy library, directory sources, client-side correspondence and optional editorial metadata. The hub is published at `/civic-response/` and labelled **Contact Your Legislators** in the primary navigation. The [January transition runbook](docs/congressional-transition.md) covers directory rollover and draft maintenance.
 
 ## What is in this repository
@@ -22,7 +24,7 @@ The [Civic Response guide](docs/civic-response.md) covers the reader journey fro
 | `src/pages/`         | 20 routes: home, The Ledger, dossier, evidence library, trackers, methodology, 404, RSS, robots, sitemap    |
 | `src/styles/`        | The design system (tokens + rules), hand-authored, no framework                                             |
 | `scripts/`           | Social card generator, static build validator, browser verifier                                             |
-| `tests/`             | Tests for schema rules, corpus integrity, content and vocabulary                                            |
+| `tests/`             | Tests for schema rules, corpus integrity, content, vocabulary and the design tokens                         |
 | `.github/workflows/` | Validation, editorial intake and gated production deployment                                                |
 
 Policy documents: [PROJECT_CHARTER](PROJECT_CHARTER.md) · [EDITORIAL_POLICY](EDITORIAL_POLICY.md) ·

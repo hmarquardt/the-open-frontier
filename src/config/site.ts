@@ -21,9 +21,20 @@ export const FOUNDING_CONVICTION =
 export const DEFAULT_SOCIAL_IMAGE = '/social/og-default.png';
 export const SOCIAL_IMAGE_WIDTH = 1200;
 export const SOCIAL_IMAGE_HEIGHT = 630;
+/**
+ * Bumped whenever the committed card artwork changes.
+ *
+ * Card paths stay stable and reviewable; the query is what tells social
+ * platforms and any intermediate cache that the bytes behind a familiar URL are
+ * new. Without it a crawler that already holds /social/og-default.png can keep
+ * serving the previous artwork for days after a release.
+ */
+export const SOCIAL_IMAGE_VERSION = '2';
 
 export const LOCALE = 'en';
+/** Brand palette. The masthead stays charcoal in both appearances. */
 export const THEME_COLOR = '#12110F';
+export const THEME_COLOR_IVORY = '#F6F1E4';
 
 /**
  * Brand mark geometry, shared by the header component and the inline favicon so

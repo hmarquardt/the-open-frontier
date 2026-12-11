@@ -6,8 +6,10 @@ import {
   SITE_NAME,
   SITE_TAGLINE,
   SOCIAL_IMAGE_HEIGHT,
+  SOCIAL_IMAGE_VERSION,
   SOCIAL_IMAGE_WIDTH,
   THEME_COLOR,
+  THEME_COLOR_IVORY,
   analyticsEnabled,
   analyticsSiteId,
   assetUrl,
@@ -44,7 +46,7 @@ const {
 const fullTitle =
   title === SITE_NAME ? `${SITE_NAME} — ${SITE_TAGLINE}` : `${title} — ${SITE_NAME}`;
 const canonical = canonicalUrl(path);
-const ogImage = assetUrl(socialImage);
+const ogImage = `${assetUrl(socialImage)}?v=${SOCIAL_IMAGE_VERSION}`;
 const withAnalytics = analyticsEnabled && !noindex;
 ---
 
@@ -57,10 +59,19 @@ const withAnalytics = analyticsEnabled && !noindex;
 {noindex && <meta name="robots" content="noindex, follow" />}
 
 <!-- Identity -->
-<meta name="theme-color" content={THEME_COLOR} />
-<meta name="color-scheme" content="dark light" />
+<!-- Two theme colours: the ivory reading surface and the charcoal masthead. -->
+<meta name="theme-color" content={THEME_COLOR_IVORY} media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content={THEME_COLOR} media="(prefers-color-scheme: dark)" />
+<meta name="color-scheme" content="light dark" />
 <meta name="application-name" content={SITE_NAME} />
 <meta name="author" content={SITE_NAME} />
+
+<!--
+  Reading appearance, resolved before first paint. A classic script so it runs
+  ahead of rendering: no flash of the wrong theme. CSP allows it because it is
+  served from this origin; it reads one localStorage key and sets two attributes.
+-->
+<script is:inline src="/theme.js"></script>
 
 <!-- Inline SVG favicon: percent-encoded data URI, no raster, no external request. -->
 <link rel="icon" href={faviconDataUri(FAVICON_SVG)} type="image/svg+xml" />

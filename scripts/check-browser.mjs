@@ -120,9 +120,12 @@ const CONTRAST_PROBE = `(() => {
   };
   const selectors = [
     '.hero h1', '.hero__lede', '.hero__meta', 'main p', '.page-head__lede',
-    '.page-head__count', '.record__body', '.record__meta', '.index-list__blurb',
-    '.site-nav a', '.site-footer a', '.site-footer__statement', '.chip', 'th', 'td',
+    '.page-head__count', '.record__body', '.record__meta', '.record__title', '.index-list__blurb',
+    '.site-nav a', '.site-footer a', '.site-footer__statement', '.chip', 'th', 'td', 'caption',
     '.empty p', '.epistemic-note', '.prose li', '.brand__tagline', '.article-head__meta',
+    '.meta-list dt', '.civic-meta', '.civic-article__bill', '.civic-button',
+    '.civic-question__check', '.civic-topic summary', '.civic-federal > summary',
+    '.theme-choice__label', '.theme-choice__hint',
   ];
   const out = [];
   for (const selector of selectors) {
@@ -168,62 +171,104 @@ const consoleErrors = [];
 const overflowFailures = [];
 const contrastFailures = [];
 const errorPageStatus = [];
+const themeFailures = [];
 
-for (const viewport of VIEWPORTS) {
-  const context = await browser.newContext({
-    viewport: { width: viewport.width, height: viewport.height },
-    deviceScaleFactor: 1,
-    reducedMotion: 'reduce',
-  });
-  const page = await context.newPage();
-  let currentRoute = '/';
-  page.on('console', (message) => {
-    if (message.type() !== 'error') return;
-    // The error page is served with HTTP 404 by design; that response is
-    // asserted explicitly below, not treated as a console failure.
-    if (currentRoute === '/404/' && /status of 404/.test(message.text())) return;
-    consoleErrors.push(`${viewport.name} ${currentRoute}: ${message.text()}`);
-  });
-  page.on('pageerror', (error) =>
-    consoleErrors.push(`${viewport.name} ${currentRoute}: ${error.message}`),
-  );
+/** Runs the page matrix for one appearance. */
+const verifyThemes = async ({ theme, viewports, probeContrast }) => {
+  for (const viewport of viewports) {
+    const context = await browser.newContext({
+      viewport: { width: viewport.width, height: viewport.height },
+      deviceScaleFactor: 1,
+      reducedMotion: 'reduce',
+    });
+    const page = await context.newPage();
+    // A stored reading preference, exactly as a returning reader would have it.
+    await page.addInitScript((value) => {
+      try {
+        window.localStorage.setItem('tof.theme', value);
+      } catch {
+        /* storage unavailable: the default applies */
+      }
+    }, theme);
+    let currentRoute = '/';
+    page.on('console', (message) => {
+      if (message.type() !== 'error') return;
+      // The error page is served with HTTP 404 by design; that response is
+      // asserted explicitly below, not treated as a console failure.
+      if (currentRoute === '/404/' && /status of 404/.test(message.text())) return;
+      consoleErrors.push(`${viewport.name}[${theme}] ${currentRoute}: ${message.text()}`);
+    });
+    page.on('pageerror', (error) =>
+      consoleErrors.push(`${viewport.name}[${theme}] ${currentRoute}: ${error.message}`),
+    );
 
-  for (const route of ROUTES) {
-    currentRoute = route;
-    const response = await page.goto(`${ORIGIN}${route}`, { waitUntil: 'load' });
-    if (route === '/404/' && response?.status() !== 404) {
-      errorPageStatus.push(`${viewport.name}: /404/ returned ${response?.status()}`);
-    }
-    const overflow = await page.evaluate(OVERFLOW_PROBE);
-    if (overflow.scrollWidth > overflow.clientWidth + 1) {
-      overflowFailures.push(
-        `${viewport.name} ${route}: ${overflow.scrollWidth} > ${overflow.clientWidth} ${JSON.stringify(overflow.offenders)}`,
-      );
-    }
-    if (!screenshotsOnly) {
-      for (const item of await page.evaluate(CONTRAST_PROBE)) {
-        contrastFailures.push(
-          `${viewport.name} ${route} ${item.selector}: ${item.value} < ${item.threshold}`,
+    for (const route of ROUTES) {
+      currentRoute = route;
+      const response = await page.goto(`${ORIGIN}${route}`, { waitUntil: 'load' });
+      if (route === '/404/' && response?.status() !== 404) {
+        errorPageStatus.push(
+          `${viewport.name}[${theme}]: /404/ returned ${response?.status()}`,
         );
       }
+      const overflow = await page.evaluate(OVERFLOW_PROBE);
+      if (overflow.scrollWidth > overflow.clientWidth + 1) {
+        overflowFailures.push(
+          `${viewport.name}[${theme}] ${route}: ${overflow.scrollWidth} > ${overflow.clientWidth} ${JSON.stringify(overflow.offenders)}`,
+        );
+      }
+      const applied = await page.evaluate(() => ({
+        theme: document.documentElement.dataset.theme,
+        preference: document.documentElement.dataset.themePreference,
+        scheme: getComputedStyle(document.documentElement).colorScheme,
+      }));
+      if (applied.theme !== theme || applied.preference !== theme)
+        themeFailures.push(`${viewport.name} ${route}: applied ${JSON.stringify(applied)}`);
+      if (!applied.scheme.includes(theme === 'dark' ? 'dark' : 'light'))
+        themeFailures.push(`${viewport.name} ${route}: color-scheme ${applied.scheme}`);
+      if (probeContrast && !screenshotsOnly) {
+        for (const item of await page.evaluate(CONTRAST_PROBE)) {
+          contrastFailures.push(
+            `${viewport.name}[${theme}] ${route} ${item.selector}: ${item.value} < ${item.threshold}`,
+          );
+        }
+      }
     }
-  }
 
-  await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
-  await page.screenshot({ path: join(SHOT_DIR, `home-${viewport.name}.png`), fullPage: true });
-  await context.close();
-}
+    await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+    await page.screenshot({
+      path: join(SHOT_DIR, `home-${viewport.name}-${theme}.png`),
+      fullPage: true,
+    });
+    await context.close();
+  }
+};
+
+// The default appearance everywhere; the dark appearance at the two widths this
+// project treats as its principal reading sizes.
+await verifyThemes({ theme: 'light', viewports: VIEWPORTS, probeContrast: true });
+await verifyThemes({
+  theme: 'dark',
+  viewports: VIEWPORTS.filter((viewport) =>
+    ['mobile-390', 'desktop-1440'].includes(viewport.name),
+  ),
+  probeContrast: true,
+});
 
 record(
   'layout: zero horizontal overflow',
   overflowFailures.length === 0,
   overflowFailures.slice(0, 4).join(' | ') ||
-    `${VIEWPORTS.length} widths x ${ROUTES.length} routes`,
+    `${VIEWPORTS.length} widths x ${ROUTES.length} routes, both appearances`,
 );
 record(
   'contrast: WCAG AA from rendered colours',
   contrastFailures.length === 0,
-  contrastFailures.slice(0, 6).join(' | ') || 'all probed pairs pass',
+  contrastFailures.slice(0, 6).join(' | ') || 'all probed pairs pass in both appearances',
+);
+record(
+  'theme: stored appearance applied with no mismatch',
+  themeFailures.length === 0,
+  themeFailures.slice(0, 4).join(' | ') || 'ivory and charcoal, incl. color-scheme',
 );
 record(
   'console: no errors',
@@ -271,7 +316,15 @@ record(
 );
 
 const targets = await page.evaluate(() => {
-  const selectors = ['.site-nav a', '.brand', '.site-footer a', '.index-list a', '.skip-link'];
+  const selectors = [
+    '.site-nav a',
+    '.brand',
+    '.site-footer a',
+    '.index-list a',
+    '.skip-link',
+    '.theme-choice__option',
+    '.civic-actions .civic-button',
+  ];
   const small = [];
   for (const selector of selectors) {
     for (const element of document.querySelectorAll(selector)) {
@@ -295,6 +348,58 @@ record(
     .slice(0, 5)
     .map((item) => `${item.selector} "${item.text}" ${item.height}px`)
     .join(' | ') || 'all primary targets >= 44px',
+);
+
+// Reading-appearance control: default, persistence and system-follow behaviour.
+const themeOutcomes = [];
+{
+  const toggleContext = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const togglePage = await toggleContext.newPage();
+  await togglePage.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+  const initial = await togglePage.evaluate(() => ({
+    theme: document.documentElement.dataset.theme,
+    preference: document.documentElement.dataset.themePreference,
+    checked: document.querySelector('input[name="theme"]:checked')?.value,
+  }));
+  if (
+    initial.theme !== 'light' ||
+    initial.preference !== 'light' ||
+    initial.checked !== 'light'
+  )
+    themeOutcomes.push(`default ${JSON.stringify(initial)}`);
+
+  await togglePage.getByRole('radio', { name: /Charcoal/ }).check();
+  const chosen = await togglePage.evaluate(() => ({
+    theme: document.documentElement.dataset.theme,
+    stored: window.localStorage.getItem('tof.theme'),
+  }));
+  if (chosen.theme !== 'dark' || chosen.stored !== 'dark')
+    themeOutcomes.push(`choice ${JSON.stringify(chosen)}`);
+
+  await togglePage.reload({ waitUntil: 'load' });
+  const persisted = await togglePage.evaluate(() => document.documentElement.dataset.theme);
+  if (persisted !== 'dark') themeOutcomes.push(`reload ${persisted}`);
+
+  await togglePage.emulateMedia({ colorScheme: 'light' });
+  await togglePage.getByRole('radio', { name: /Match system/ }).check();
+  const systemLight = await togglePage.evaluate(() => document.documentElement.dataset.theme);
+  await togglePage.emulateMedia({ colorScheme: 'dark' });
+  await togglePage
+    .waitForFunction(() => document.documentElement.dataset.theme === 'dark', undefined, {
+      timeout: 2000,
+    })
+    .catch(() => {});
+  const systemDark = await togglePage.evaluate(() => document.documentElement.dataset.theme);
+  if (systemLight !== 'light' || systemDark !== 'dark')
+    themeOutcomes.push(`system ${systemLight}/${systemDark}`);
+
+  await togglePage.evaluate(() => window.localStorage.removeItem('tof.theme'));
+  await toggleContext.close();
+}
+record(
+  'theme control: default, persistence and system follow',
+  themeOutcomes.length === 0,
+  themeOutcomes.join(' | ') || 'ivory default, charcoal persisted, system honoured',
 );
 
 await page.screenshot({ path: join(SHOT_DIR, 'home-keyboard-focus.png'), fullPage: false });
