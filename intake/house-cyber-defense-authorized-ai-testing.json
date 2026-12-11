@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "storyId": "house-cyber-defense-authorized-ai-testing",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on two written statements filed for the December 10 Homeland Security subcommittee hearing.",
+  "eventAt": "2026-12-10",
+  "discoveredAt": "2026-12-11T16:51:07Z",
+  "category": "institutional",
+  "disposition": "news_dispatch",
+  "headline": "House hearing submissions debate AI defense and legal protections for security testing",
+  "slug": "house-cyber-defense-authorized-ai-testing",
+  "summary": "Armadin's policy chief urged Congress to protect authorized security testing while regulating harmful behavior. AI Now's written testimony stressed basic cybersecurity investment and questioned reliance on defensive AI tools.",
+  "epistemicNote": "The dated written statements establish the witnesses' positions, not the validity of their technical or economic assertions. This dispatch compares selected recommendations, not all testimony or the oral proceedings. It does not establish new law or infer corporate motives.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing on frontier AI, encryption risks and preparedness. Two submissions came from Stacy O'Mara, Armadin's chief policy officer, and Aya Ibrahim, a senior fellow at the AI Now Institute.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-119613",
+        "EV-119614"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "O'Mara's recommendations distinguish harmful uses of AI from legitimate defensive applications. She asks Congress to clarify the law around authorized security testing, working with NIST and CISA on definitions. Her argument is that broad restrictions could deprive defenders of useful capabilities.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-119613"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "The submission also supports controls for agents on federal systems, provenance requirements and excluding models developed in China from the most sensitive critical infrastructure functions. The position is therefore not an argument against all restrictions on AI.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-119613"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Ibrahim emphasizes established security practices and assistance for organizations with limited resources. She questions the value of relying on AI-powered defense rather than fixing longstanding security weaknesses. Both submissions identify the vulnerability of smaller institutions, although they differ in their emphasis on AI as a defensive tool.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-119613",
+        "EV-119614"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "For independent security researchers, the policy distinction matters: a protection available only to large contracted providers could leave legitimate smaller-scale research exposed. Conversely, any definition of authorized testing needs a clear boundary against unauthorized interference. These are editorial considerations, not outcomes established by the testimony.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-119613",
+        "EV-119614"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-119613",
+      "title": "Written testimony of Stacy O'Mara, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. House Committee on Homeland Security",
+      "sourceUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11",
+      "archiveUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf",
+      "summary": "Section IX recommends legal clarity for permission-based security testing, agent oversight, provenance measures and sustained support for cybersecurity programs. The author represents a cybersecurity vendor.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official House committee document permalink, checked against the published PDF; no independent archive capture or oral transcript verification.",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the published written statement; identified recommendations and attributed claims."
+        }
+      ]
+    },
+    {
+      "id": "EV-119614",
+      "title": "Written testimony of Aya Ibrahim, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. House Committee on Homeland Security",
+      "sourceUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11",
+      "archiveUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf",
+      "summary": "Pages 2–3 emphasize traditional cyber hygiene and under-resourced institutions; the author challenges the prioritization of AI tools as a security remedy.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official House committee document permalink, checked against the published PDF; no independent archive capture or oral transcript verification.",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the published written statement; identified recommendations and attributed claims."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-119613",
+  "recordUpdates": [
+    {
+      "recordType": "regulatory_event",
+      "recordKey": "house-homeland-ai-cyber-hearing-dec-2026",
+      "proposedChange": "Record the published December 10 hearing submissions and the contrasting policy recommendations; do not treat these recommendations as enacted law.",
+      "evidence": [
+        "EV-119613",
+        "EV-119614"
+      ]
+    }
+  ],
+  "relatedStories": [],
+  "knownLimitations": [
+    "This is a comparison of two written statements, not a comprehensive account of the hearing or a transcript.",
+    "The witnesses' product-performance and empirical claims have not been independently assessed. The source URLs are dated official document permalinks, not independent archive captures.",
+    "The text and current status of specific bills mentioned by the witnesses were not independently checked; the article does not assert their status or legal effect."
+  ],
+  "unresolvedQuestions": [
+    "How would a proposed protection for authorized AI-assisted testing define permission, scope and eligible researchers?",
+    "What evidence compares the cost and efficacy of AI-assisted defense with established security measures for smaller organizations?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The draft reports attributed public policy recommendations and contrasts their emphasis without repeating accusations about particular companies or asserting misconduct. The owner retains clearance authority."
+  },
+  "socialCard": {
+    "title": "AI defense and security research at the House"
+  },
+  "distributionCopy": [],
+  "publicDisclosureConfirmed": true
+}
