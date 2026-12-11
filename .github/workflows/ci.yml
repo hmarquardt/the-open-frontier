@@ -49,6 +49,11 @@ jobs:
       - name: Unit tests (schemas, corpus integrity, content, vocabulary)
         run: npm test
 
+      - name: Simulate congressional directory feeds and rollover
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 -m unittest discover -s tests -p 'test_civic_*.py'
+
       - name: Build static site (fails on invalid corpus)
         run: npm run build
 

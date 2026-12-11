@@ -4,6 +4,7 @@ import type { CollectionEntry } from 'astro:content';
 import { getCollection, render } from 'astro:content';
 import { isPublishable } from '../../lib/publication.ts';
 
+import CivicResponse from '../../components/civic/CivicResponse.astro';
 import ClaimChip from '../../components/ClaimChip.astro';
 import FundingDisclosure from '../../components/FundingDisclosure.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -74,6 +75,12 @@ const sectionLabel: Record<string, string> = {
         <span class="epistemic-note__label">Epistemic status</span>
         {article.data.epistemicNote}
       </aside>
+
+      {
+        article.data.civicResponse && (
+          <CivicResponse response={article.data.civicResponse} corpus={corpus} />
+        )
+      }
 
       <footer class="article-foot">
         <h2>Evidence</h2>

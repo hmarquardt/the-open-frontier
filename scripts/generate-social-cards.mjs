@@ -121,6 +121,12 @@ async function generateAll() {
       eyebrow: 'Independent publication & research observatory',
       footnote: 'Phase 0 — foundation build.',
     },
+    {
+      file: 'og-civic-response.png',
+      title: 'Civic Response',
+      eyebrow: 'Policy library & congressional directory',
+      footnote: 'theopenfrontier.org/civic-response/',
+    },
   ];
 
   for (const name of readdirSync(ARTICLE_DIR)

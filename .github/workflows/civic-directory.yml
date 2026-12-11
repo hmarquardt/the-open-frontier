@@ -1,0 +1,114 @@
+name: Congressional directory maintenance
+
+on:
+  schedule:
+    - cron: '23 13 28-31 12 *'
+      timezone: America/New_York
+    - cron: '23 13 1-15 1 *'
+      timezone: America/New_York
+    - cron: '43 13 * * 1'
+      timezone: America/New_York
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: congressional-directory
+  cancel-in-progress: false
+
+env:
+  DIRECTORY_BRANCH: maintenance/congressional-directory
+  DIRECTORY_FILE: src/data/civic/directory.json
+
+jobs:
+  refresh:
+    if: github.repository == 'hmarquardt/the-open-frontier' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      PUBLIC_CFLAB_SITE_ID: ${{ vars.PUBLIC_CFLAB_SITE_ID }}
+    outputs:
+      changed: ${{ steps.candidate.outputs.changed }}
+      previous: ${{ steps.candidate.outputs.previous }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Select the maintenance date
+        id: date
+        env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [[ "$EVENT_SCHEDULE" == '43 13 * * 1' && "$(python3 scripts/refresh-civic-directory.py --weekly-due)" == 'false' ]]; then
+            echo "The daily transition schedule covers this date." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Refresh from official feeds
+        id: candidate
+        if: steps.date.outputs.run == 'true'
+        run: |
+          previous=$(git ls-remote origin "refs/heads/$DIRECTORY_BRANCH" | cut -f 1)
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+          input="$DIRECTORY_FILE"
+          if [[ -n "$previous" ]]; then
+            git fetch --depth=2 origin "$previous"
+            parent=$(git rev-parse "$previous^")
+            if [[ "$(git show -s --format=%ae "$previous")" != '41898282+github-actions[bot]@users.noreply.github.com' ||
+                  "$(git diff --name-only "$parent" "$previous")" != "$DIRECTORY_FILE" ]]; then
+              echo '::error::Maintenance branch contains human or unexpected changes. Reconcile the branch before rerunning.'
+              exit 1
+            fi
+            if git diff --quiet "$parent" HEAD -- "$DIRECTORY_FILE"; then
+              input="$RUNNER_TEMP/pending-directory.json"
+              git show "$previous:$DIRECTORY_FILE" > "$input"
+              cp "$input" "$DIRECTORY_FILE"
+            fi
+          fi
+          set -o pipefail
+          python3 scripts/refresh-civic-directory.py --input "$input" | tee -a "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- "$DIRECTORY_FILE"; then
+            echo "No directory change needs review." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-node@v5
+        if: steps.candidate.outputs.changed == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Check the proposed directory
+        if: steps.candidate.outputs.changed == 'true'
+        run: |
+          npm ci
+          npx prettier --write "$DIRECTORY_FILE"
+          npm run verify:all
+      - uses: actions/upload-artifact@v5
+        if: steps.candidate.outputs.changed == 'true'
+        with:
+          name: validated-directory
+          path: src/data/civic/directory.json
+          retention-days: 7
+
+  review:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v5
+        with:
+          name: validated-directory
+          path: src/data/civic/
+      - name: Open or update the directory draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIOUS_HEAD: ${{ needs.refresh.outputs.previous }}
+        run: bash scripts/review-civic-directory.sh

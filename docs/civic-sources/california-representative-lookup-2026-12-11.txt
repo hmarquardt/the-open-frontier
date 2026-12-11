@@ -1,0 +1,5 @@
+Source https://findyourrep.legislature.ca.gov/
+Retrieved December 11, 2026 with HTTP 200.
+
+Page title: Find Your California Representatives
+Page instruction: Enter your California address to find your State Senate and Assembly representatives.

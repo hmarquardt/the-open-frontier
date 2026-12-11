@@ -42,6 +42,28 @@ rightOfReply:
     'status': 'not_required',
     'note': 'Records dated public events without adverse characterisation, so the policy test is not met.',
   }
+civicResponse:
+  version: 1
+  identifier: 'AB 1 (2027–2028), ASSURE Act'
+  jurisdiction:
+    kind: state_legislature
+    code: US-CA
+    name: California State Assembly
+  status: 'Introduced and pending committee referral in the last verified legislative record.'
+  verifiedOn: '2026-12-09'
+  evidence: [EV-0019, EV-0020]
+  provisions:
+    - text: 'The introduced text calls for advance notice before specified frontier model training and provides for state-assigned evaluators.'
+      evidence: [EV-0019]
+  topics: [regulatory-capture, proportionate-safety, due-process]
+  channels:
+    - office: California Legislature
+      label: Find your California Assembly and Senate representatives
+      kind: website
+      value: https://findyourrep.legislature.ca.gov/
+      verifiedOn: '2026-12-11'
+      evidence: EV-10008
+  deadlines: []
 ---
 
 This is the sequence we can document. It matters because the proposals now in front of California legislators did not appear from nowhere; they arrived on a specific calendar, next to specific technical disclosures.

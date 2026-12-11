@@ -8,9 +8,9 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 **Public site:** https://theopenfrontier.org/
 
-On December 10, 2026 the apex, RSS and sitemap responded over HTTPS. The live version manifest returned HTTP 404. The most recent production workflow on main failed at the Worker deployment step, so the commit serving readers is unverified.
+The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process.
 
-ChatGPT exercised the [GitHub intake contract](docs/editorial-intake.md) in draft PR #4. Each static build now emits a full-commit version manifest. The live bootstrap still requires an authorized deployment to serve it.
+The [Civic Response guide](docs/civic-response.md) covers the policy library, directory sources, client-side correspondence and optional editorial metadata. The [January transition runbook](docs/congressional-transition.md) covers directory rollover and draft maintenance.
 
 ## What is in this repository
 

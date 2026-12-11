@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "evidence": [
+    {
+      "id": "EV-10001",
+      "title": "FTC staff study of cloud and AI partnerships",
+      "publisher": "Federal Trade Commission",
+      "sourceUrl": "https://www.ftc.gov/system/files/ftc_gov/pdf/p246201_aipartnerships6breport_redacted.pdf",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "The staff study reports contractual terms from selected cloud and AI partnerships and identifies possible implications for competition.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10002",
+      "title": "Report on models with widely available weights",
+      "publisher": "National Telecommunications and Information Administration",
+      "sourceUrl": "https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "The report discusses opportunities for independent research and reuse alongside the risks of broad weight availability.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10003",
+      "title": "National AI Research Resource pilot progress report",
+      "publisher": "National Science Foundation",
+      "sourceUrl": "https://nsf-gov-resources.nsf.gov/files/NAIRR-2-Year-Progress-Update.pdf",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "The progress report describes a coordinated research resource that includes access to computing, models, data and other tools.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10004",
+      "title": "AI Risk Management Framework 1.0",
+      "publisher": "National Institute of Standards and Technology",
+      "sourceUrl": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "The voluntary framework organizes risk management into Govern, Map, Measure and Manage and describes roles across the AI lifecycle.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10005",
+      "title": "5 U.S.C. § 553, rule making",
+      "publisher": "Office of the Law Revision Counsel",
+      "sourceUrl": "https://uscode.house.gov/us/usc/119-136/t5/s553/",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "The statute sets out notice and public participation procedures for covered federal rulemaking, subject to specified exceptions.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10006",
+      "title": "5 U.S.C. § 552a, records maintained on individuals",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title5/html/USCODE-2024-title5-partI-chap5-subchapII-sec552a.htm",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "This edition of the U.S. Code describes requirements, exceptions and individual rights relating to covered federal agency records.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10007",
+      "title": "Program Evaluation: Key Terms and Concepts",
+      "publisher": "U.S. Government Accountability Office",
+      "sourceUrl": "https://www.gao.gov/assets/gao-21-404sp.pdf",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "GAO distinguishes ongoing performance measurement from studies of whether a program works and why.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    },
+    {
+      "id": "EV-10008",
+      "title": "Find Your California Representatives",
+      "publisher": "California Legislature",
+      "sourceUrl": "https://findyourrep.legislature.ca.gov/",
+      "kind": "public_record",
+      "retrievalDate": "2026-12-11",
+      "summary": "The official Legislature tool uses an address to find the corresponding California Assembly and Senate districts and representatives.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ],
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/b053fea7485fb0685c45cdeeb7ba593dda78e680/docs/civic-sources/california-representative-lookup-2026-12-11.txt"
+    }
+  ],
+  "records": [
+    {
+      "id": "regulatory-capture",
+      "title": "Regulatory capture and barriers to entry",
+      "explanation": "A rule can change who can enter a market. Audit fees, approval delays or requirements to use a limited pool of evaluators can affect smaller and larger organizations differently.",
+      "facts": [
+        {
+          "text": "The federal rulemaking statute provides for public participation when its notice requirements apply.",
+          "evidence": ["EV-10005"]
+        }
+      ],
+      "arguments": [
+        "Independent approval can reduce conflicts of interest and help enforce a common standard.",
+        "A costly approval system or a narrow pool of approved evaluators may make entry harder for new organizations."
+      ],
+      "limitations": "The rulemaking statute does not measure compliance costs or establish capture in any specific case.",
+      "questions": [
+        "What would compliance cost an independent team and an incumbent?",
+        "How would the regulator prevent conflicts in choosing evaluators?"
+      ],
+      "evidence": ["EV-10005"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "open-weight-models",
+      "title": "Open-weight model availability",
+      "explanation": "Model weights are the numerical parameters of a trained model. Access to them can permit local evaluation or adaptation, depending on the license, resources and accompanying materials.",
+      "facts": [
+        {
+          "text": "NTIA’s report discusses benefits and risks of making foundation-model weights widely available.",
+          "evidence": ["EV-10002"]
+        }
+      ],
+      "arguments": [
+        "Availability can enable independent evaluation and uses that a hosted service does not support.",
+        "Once downloadable weights circulate, developers may have less ability to restrict harmful downstream use."
+      ],
+      "limitations": "Weight availability alone does not establish license permissions, reproducibility, or the effectiveness of safeguards.",
+      "questions": [
+        "Which types of release would the proposal cover, and how would it assess each type?",
+        "What evidence would trigger a change to the policy?"
+      ],
+      "evidence": ["EV-10002"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "research-freedom",
+      "title": "Scientific and mathematical research freedom",
+      "explanation": "Researchers need room to test results, compare tools and publish findings. Access rules can affect whether others can reproduce a result or examine a limitation.",
+      "facts": [
+        {
+          "text": "NTIA’s open-weights report discusses independent research and evaluation as potential benefits of access.",
+          "evidence": ["EV-10002"]
+        }
+      ],
+      "arguments": [
+        "Independent testing can detect errors and make published results easier to scrutinize.",
+        "Restricted access or staged disclosure may be justified when a particular finding creates demonstrable risk."
+      ],
+      "limitations": "The report concerns widely available model weights. It does not establish the effects of a restriction on a particular research field.",
+      "questions": [
+        "How would researchers seek access for reproducibility or independent evaluation?",
+        "Who would review a denied request, and on what criteria?"
+      ],
+      "evidence": ["EV-10002"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "compute-access",
+      "title": "Compute access and affordability",
+      "explanation": "Compute means the processing capacity used to train, adapt or run models. Access depends on price, availability and whether a team can meet eligibility or contract requirements.",
+      "facts": [
+        {
+          "text": "The National AI Research Resource pilot reports providing access to computing and related research resources.",
+          "evidence": ["EV-10003"]
+        }
+      ],
+      "arguments": [
+        "Shared facilities can let teams test ideas that would otherwise be too expensive to run.",
+        "Public allocations have opportunity costs and can favor some research priorities over others."
+      ],
+      "limitations": "A pilot’s access figures cannot establish current commercial prices or the cost of every research workload.",
+      "questions": [
+        "Who qualifies for shared compute, and how are allocations and waiting times reported?",
+        "How would a proposed rule affect the cost of smaller evaluations as well as training runs?"
+      ],
+      "evidence": ["EV-10003"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "competition",
+      "title": "Competition and market concentration",
+      "explanation": "Competition can depend on access to chips, cloud services, skilled workers and routes to customers. Market concentration alone leaves questions about conduct and barriers unanswered.",
+      "facts": [
+        {
+          "text": "FTC staff studied selected cloud and AI partnerships and described terms that could affect access to compute and the cost of switching providers.",
+          "evidence": ["EV-10001"]
+        }
+      ],
+      "arguments": [
+        "Partnerships can finance expensive development and give teams access to infrastructure.",
+        "Exclusive terms or switching costs can make it harder for rivals to compete or for customers to move."
+      ],
+      "limitations": "The FTC study covers selected agreements. It does not prove that every partnership restricts competition or violates a law.",
+      "questions": [
+        "Which market and access bottleneck does the evidence identify?",
+        "How would the proposal affect switching costs for customers and developers?"
+      ],
+      "evidence": ["EV-10001"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "developer-user-duties",
+      "title": "Developer and downstream-user responsibilities",
+      "explanation": "The team that develops a model, the organization that deploys it and the person using it may see different risks and control different safeguards.",
+      "facts": [
+        {
+          "text": "NIST’s voluntary framework describes distinct actors and tasks across the AI lifecycle.",
+          "evidence": ["EV-10004"]
+        }
+      ],
+      "arguments": [
+        "Developers can document model-level limitations and run evaluations before release.",
+        "Deployers often know more about the setting, affected people and practical opportunities for oversight."
+      ],
+      "limitations": "The framework is voluntary guidance. Any legal obligation depends on the applicable law and covered activity.",
+      "questions": [
+        "Which actor can observe and reduce each risk, and how would they pass information to others?",
+        "How would duties apply if an organization both adapts and deploys a model?"
+      ],
+      "evidence": ["EV-10004"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "privacy-civil-liberties",
+      "title": "Privacy and civil liberties",
+      "explanation": "AI rules can affect what data is collected, how long it is kept and what people can learn or challenge about decisions made about them.",
+      "facts": [
+        {
+          "text": "The federal Privacy Act describes rules and individual access rights for covered agency records, subject to exceptions.",
+          "evidence": ["EV-10006"]
+        }
+      ],
+      "arguments": [
+        "Audit records can help investigators reconstruct decisions and give affected people a way to contest them.",
+        "Collection and retention can expose people to surveillance or misuse, especially if data is shared beyond its original purpose."
+      ],
+      "limitations": "The cited statute concerns covered federal records. State and private-sector obligations may follow different laws.",
+      "questions": [
+        "Which data would be collected, for what purpose, and for how long?",
+        "What access, correction and appeal options would affected people have?"
+      ],
+      "evidence": ["EV-10006"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "proportionate-safety",
+      "title": "Proportionate safety requirements",
+      "explanation": "A proportionate requirement aims to match the burden of an evaluation or safeguard to the likelihood and severity of harm in the relevant setting.",
+      "facts": [
+        {
+          "text": "NIST’s framework calls for mapping the use context and measuring and managing risks.",
+          "evidence": ["EV-10004"]
+        }
+      ],
+      "arguments": [
+        "Earlier testing can reveal failures before an organization commits to a high-stakes deployment.",
+        "A one-size requirement could divert effort from higher-risk uses or miss hazards that only appear in a specific setting."
+      ],
+      "limitations": "Risk estimates are uncertain. A voluntary framework provides no universal legal threshold or proof that any specific test is sufficient.",
+      "questions": [
+        "What harm is the requirement intended to reduce, and how will a test measure that harm?",
+        "How would the duty change across low- and high-stakes settings?"
+      ],
+      "evidence": ["EV-10004"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "due-process",
+      "title": "Due process and regulatory accountability",
+      "explanation": "When a public agency makes or enforces a rule, people may need clear notice, reasons and an understandable way to be heard or seek review.",
+      "facts": [
+        {
+          "text": "Covered federal notice-and-comment rules generally provide an opportunity to submit views and require a statement of basis and purpose after consideration of relevant submissions, subject to exceptions.",
+          "evidence": ["EV-10005"]
+        }
+      ],
+      "arguments": [
+        "Notice and an explanation can expose factual errors and improve the record for review.",
+        "An agency may need to act quickly in a genuine emergency, when a full pre-action process could delay protection."
+      ],
+      "limitations": "Procedures depend on the jurisdiction, type of action and legal authority. A comment opportunity differs from a right to appeal an enforcement decision.",
+      "questions": [
+        "What notice, explanation and review would be available to an affected person?",
+        "If the agency acts urgently, when would an independent review occur?"
+      ],
+      "evidence": ["EV-10005"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    },
+    {
+      "id": "effectiveness-review",
+      "title": "Regulatory effectiveness, review and sunset",
+      "explanation": "A review provision schedules a reassessment of a rule. A sunset provision specifies when a rule expires unless it is extended or replaced.",
+      "facts": [
+        {
+          "text": "GAO distinguishes monitoring performance measures from evaluations that study whether a program is working and why.",
+          "evidence": ["EV-10007"]
+        }
+      ],
+      "arguments": [
+        "A scheduled review can test assumptions against new data and identify unintended effects.",
+        "Automatic expiration can create uncertainty and may let effective protections lapse if a replacement is delayed."
+      ],
+      "limitations": "A before-and-after comparison alone may not establish the effect of a rule. Evaluation quality depends on the data and design.",
+      "questions": [
+        "Which outcomes, costs and comparison groups will an evaluation use?",
+        "Who will publish the findings, and what would justify extending, changing or ending the rule?"
+      ],
+      "evidence": ["EV-10007"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Added the plain-language explanation, primary evidence, competing arguments and neutral questions."
+        }
+      ]
+    }
+  ]
+}

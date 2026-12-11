@@ -1,0 +1,62 @@
+---
+import { civicLibrary } from '../../lib/civic.ts';
+import ClaimChip from '../ClaimChip.astro';
+const { records, evidence } = civicLibrary;
+---
+
+<section id="library" class="civic-section" aria-labelledby="library-title">
+  <h2 id="library-title">Policy library</h2>
+  <div class="civic-topics">
+    {
+      records.map((topic) => (
+        <details class="civic-topic" id={topic.id}>
+          <summary>{topic.title}</summary>
+          <div class="civic-topic-body">
+            <p>{topic.explanation}</p>
+            <h3>What the evidence shows</h3>
+            <ul>
+              {topic.facts.map((fact) => (
+                <li>
+                  <ClaimChip claimType="verified_fact" /> {fact.text}
+                  {fact.evidence.map((id) => {
+                    const source = evidence.find((item) => item.id === id)!;
+                    return (
+                      <a
+                        class="civic-source-link"
+                        href={source.sourceUrl}
+                        rel="noopener noreferrer external"
+                      >
+                        {source.title} · {source.retrievalDate}
+                      </a>
+                    );
+                  })}
+                </li>
+              ))}
+            </ul>
+            <h3>Competing arguments</h3>
+            <p>
+              <ClaimChip claimType="editorial_interpretation" />
+            </p>
+            <ul>
+              {topic.arguments.map((argument) => (
+                <li>{argument}</li>
+              ))}
+            </ul>
+            <p>
+              <strong>Limitations.</strong> {topic.limitations}
+            </p>
+            <h3>Questions you could ask</h3>
+            <ul>
+              {topic.questions.map((question) => (
+                <li>{question}</li>
+              ))}
+            </ul>
+            <a href="#composer" class="civic-button" data-add-topic={topic.id}>
+              Select topic in the composer
+            </a>
+          </div>
+        </details>
+      ))
+    }
+  </div>
+</section>

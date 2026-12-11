@@ -14,9 +14,11 @@
 import { createServer } from 'node:http';
 import { readFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
+import { checkCivicBrowser } from './check-civic-browser.mjs';
 import { chromium } from '@playwright/test';
 
 const DIST = 'dist';
+const csp = readFileSync('public/_headers', 'utf8').match(/Content-Security-Policy: (.+)/)?.[1];
 const PORT = 4399;
 const ORIGIN = `http://127.0.0.1:${PORT}`;
 const SHOT_DIR = 'artifacts/screenshots';
@@ -32,6 +34,8 @@ const VIEWPORTS = [
 const ROUTES = [
   '/',
   '/ledger/',
+  '/civic-response/',
+  '/ledger/december-2026-ai-governance-timeline/',
   '/ledger/intelligence-belongs-to-everyone/',
   '/dossier/',
   '/dossier/frontier-pacing-proposal/',
@@ -64,6 +68,7 @@ const record = (check, ok, detail) => {
 const serve = () =>
   new Promise((resolve) => {
     const server = createServer((request, response) => {
+      if (csp) response.setHeader('Content-Security-Policy', csp);
       const rawPath = decodeURIComponent((request.url ?? '/').split('?')[0]);
       let filePath = join(DIST, normalize(rawPath));
       if (existsSync(filePath) && statSync(filePath).isDirectory()) {
@@ -303,6 +308,18 @@ await page.goto(`${ORIGIN}/funding/`, { waitUntil: 'load' });
 await page.screenshot({ path: join(SHOT_DIR, 'funding.png'), fullPage: true });
 
 await context.close();
+if (!screenshotsOnly) {
+  try {
+    await checkCivicBrowser(browser, ORIGIN, SHOT_DIR);
+    record('civic interaction, privacy and draft exclusion', true, 'desktop and mobile');
+  } catch (error) {
+    record(
+      'civic interaction, privacy and draft exclusion',
+      false,
+      String(error.stack ?? error),
+    );
+  }
+}
 await browser.close();
 server.close();
 

@@ -248,6 +248,11 @@ if (shouldRun('links')) {
       const href = match[1];
       if (href.startsWith('data:') || href.startsWith('#') || href.startsWith('mailto:'))
         continue;
+      if (href.startsWith('tel:')) {
+        if (!/^tel:\+[1-9]\d{7,14}$/.test(href))
+          broken.push(`${url} -> invalid telephone link ${href}`);
+        continue;
+      }
       if (href.startsWith('http://') || href.startsWith('https://')) {
         external.add(href);
         continue;
