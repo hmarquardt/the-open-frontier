@@ -1,15 +1,33 @@
 ---
+import { getCollection } from 'astro:content';
 import EmptyState from '../components/EmptyState.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { civicCoverage } from '../lib/civic-context.ts';
+import type { CivicArticleRef } from '../lib/civic-context.ts';
 import { getCorpus } from '../lib/corpus.ts';
+import { isPublishable } from '../lib/publication.ts';
+import '../styles/civic.css';
 
+/**
+ * Every row is an action, not only a record: read the official bill, read the
+ * coverage we published, find the offices that can act on it, and start a draft
+ * that already carries this bill's stable identifier. The identifiers are the
+ * tracker's own ids, so the article panel and the correspondence page resolve the
+ * same record.
+ */
 const corpus = getCorpus();
+const articles = await getCollection('articles', ({ data }) => isPublishable(data));
+const refs: CivicArticleRef[] = articles.map((article) => ({
+  slug: article.id,
+  title: article.data.title,
+  civicResponse: article.data.civicResponse,
+}));
 const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDate ? 1 : -1));
 ---
 
 <BaseLayout
   title="Legislation Tracker"
-  description="Bills affecting frontier AI that The Open Frontier is tracking, with chamber, session, status date, sponsored provisions and the official record for each."
+  description="Bills affecting frontier AI that The Open Frontier is tracking, with chamber, session, status date, sponsored provisions, the official record and a route to your legislators."
   path="/legislation-tracker/"
 >
   <div class="wrap">
@@ -18,7 +36,9 @@ const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDat
       <p class="page-head__lede">
         Every bill we track carries its jurisdiction, chamber, session, status date, the
         provisions we paraphrase, its sponsors, and a link to the official record. Status dates
-        are always given because "passed" without a date is not a fact a reader can check.
+        are always given because "passed" without a date is not a fact a reader can check. Each
+        row also takes you to the offices that can act on the bill and to a message draft that
+        already knows which bill you are writing about.
       </p>
       <p class="page-head__count">{bills.length} bills tracked</p>
     </header>
@@ -48,23 +68,57 @@ const bills = [...corpus.legislation].sort((a, b) => (a.statusDate < b.statusDat
         </EmptyState>
       ) : (
         <ul class="records">
-          {bills.map((bill) => (
-            <li>
-              <div class="record__head">
-                <h2 class="record__title">
-                  {bill.billNumber} — {bill.title}
-                </h2>
-                <span class="chip chip--plain">{bill.status}</span>
-              </div>
-              <p class="record__meta">
-                <span>{bill.jurisdiction}</span>
-                <span>{bill.chamber} chamber</span>
-                <span>Session {bill.session}</span>
-                <span>Status as of {bill.statusDate}</span>
-              </p>
-              <p class="record__body">{bill.keyProvisions.join(' ')}</p>
-            </li>
-          ))}
+          {bills.map((bill) => {
+            const coverage = civicCoverage(bill.id, refs);
+            return (
+              <li>
+                <div class="record__head">
+                  <h2 class="record__title">
+                    {bill.billNumber} — {bill.title}
+                  </h2>
+                  <span class="chip chip--plain">{bill.status}</span>
+                </div>
+                <p class="record__meta">
+                  <span>{bill.jurisdiction}</span>
+                  <span>{bill.chamber} chamber</span>
+                  <span>Session {bill.session}</span>
+                  <span>Status as of {bill.statusDate}</span>
+                </p>
+                <p class="record__body">{bill.keyProvisions.join(' ')}</p>
+                <div class="civic-actions civic-actions--record">
+                  <a
+                    class="civic-button"
+                    href={bill.officialRecord.url}
+                    rel="noopener noreferrer external"
+                  >
+                    Read the official bill
+                  </a>
+                  {coverage.map((item) => (
+                    <a class="civic-button" href={item.href}>
+                      Read related coverage: {item.title}
+                    </a>
+                  ))}
+                  <a class="civic-button" href={`/civic-response/?bill=${bill.id}#directory`}>
+                    Find your legislators
+                  </a>
+                  <a class="civic-button" href={`/civic-response/?bill=${bill.id}#composer`}>
+                    Prepare a message about this bill
+                  </a>
+                </div>
+                {coverage.length === 0 && (
+                  <p class="civic-meta">No published article covers this bill yet.</p>
+                )}
+                <p class="civic-meta">
+                  Official record:{' '}
+                  <a href={bill.officialRecord.url} rel="noopener noreferrer external">
+                    {bill.officialRecord.label}
+                  </a>{' '}
+                  · cited as {bill.officialRecord.evidence.join(', ')} · record last verified{' '}
+                  {bill.lastVerified}
+                </p>
+              </li>
+            );
+          })}
         </ul>
       )
     }

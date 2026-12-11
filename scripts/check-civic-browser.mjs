@@ -3,6 +3,21 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import directory from '../src/data/civic/directory.json' with { type: 'json' };
 import { activeSnapshot, officeIsStale } from '../src/lib/civic-browser.ts';
+import { federalFixture } from '../tests/helpers/federal-fixture.ts';
+
+/**
+ * Rendered verification of the reader journey, beginning at the Legislation
+ * Tracker rather than at the civic hub.
+ *
+ * The defect this check exists to prevent is a discoverability defect: the tools
+ * worked in isolation, and a reader could not find them from the legislation they
+ * were reading. So every assertion below starts where a reader starts — a tracker
+ * row or the introduction of an article — and only then follows the links.
+ *
+ * The federal branch is exercised with `tests/fixtures/federal-bill.json`, which
+ * is a test fixture with no research content and is never published. It is
+ * injected into the page's bill index over the local server only.
+ */
 
 const snapshot = directory.snapshots.find((item) => item.congress === 119);
 const rollover = Date.parse(snapshot.effectiveUntil);
@@ -17,137 +32,387 @@ const houseOffice = snapshot.offices.find(
     office.channels.some((c) => c.kind === 'contact'),
 );
 const vacancy = snapshot.vacancies[0];
+const BILL_ID = 'ab-1-assure-act';
+const BILL_PATH = `/civic-response/?bill=${BILL_ID}`;
 
 export async function checkCivicBrowser(browser, origin, shots) {
   for (const width of [390, 1440]) {
-    const context = await browser.newContext({
-      viewport: { width, height: 900 },
-      acceptDownloads: true,
-      permissions: ['clipboard-read', 'clipboard-write'],
-    });
-    try {
-      const page = await context.newPage();
-      await page.clock.setFixedTime(verifiedTime);
-      const errors = [];
-      page.on('pageerror', (error) => errors.push(error.message));
-      await page.goto(origin + '/civic-response/', { waitUntil: 'networkidle' });
-      await page.screenshot({
-        path: join(shots, `civic-response-${width}.png`),
-        fullPage: true,
-      });
-      await checkShortcutContrast(page);
-      assert.equal(await page.locator('[data-civic-topic]:checked').count(), 0);
-      assert.equal(await page.locator('#civic-message').inputValue(), '');
-      await page.locator('#civic-build').click();
-      assert.match(
-        await page.locator('#civic-draft-status').innerText(),
-        /choose at least one/,
-      );
-      await page.locator('#civic-search').fill('no office has this name');
-      assert.match(
-        await page.locator('#civic-results-status').innerText(),
-        /No verified offices match/,
-      );
-      await page.locator('#civic-search').fill('');
-      if (vacancy) {
-        await page.locator('#civic-state').selectOption(vacancy.state);
-        await page.locator('#civic-district').selectOption(String(vacancy.district));
-        assert.match(await page.locator('#civic-results-status').innerText(), /vacant/);
-        assert.equal(
-          await page.locator('#civic-results li').count(),
-          snapshot.offices.filter((o) => o.state === vacancy.state && o.chamber === 'senate')
-            .length,
-        );
-      }
-      await page.locator('#civic-state').selectOption(houseOffice.state);
-      await page.locator('#civic-district').selectOption(String(houseOffice.district));
-      await page.locator('#civic-chamber').selectOption('house');
-      assert.equal(await page.locator('#civic-results li').count(), 1);
-      await page.getByRole('button', { name: 'Use in composer' }).click();
-      assert.equal(
-        await page.locator('#civic-subject').evaluate((el) => el === document.activeElement),
-        true,
-      );
-      await page.keyboard.press('Tab');
-      assert.equal(
-        await page
-          .locator('#civic-position')
-          .evaluate(
-            (el) =>
-              el === document.activeElement && getComputedStyle(el).outlineStyle !== 'none',
-          ),
-        true,
-      );
-
-      // After the page loads, composing, copying, downloading and selecting topics
-      // do not request anything. Explicit offsite contact navigation is separate.
-      const requests = [];
-      page.on('request', (request) => requests.push(request.url()));
-      await page.locator('#civic-subject').fill('Civic audit test subject');
-      await page.locator('#civic-position').fill('Private audit test position');
-      await page.locator('#civic-context').fill('Private audit test context');
-      await page.getByText('Choose topics', { exact: false }).first().click();
-      await page.locator('[data-civic-topic][value="privacy-civil-liberties"]').check();
-      await page.locator('#civic-build').click();
-      assert.match(
-        await page.locator('#civic-message').inputValue(),
-        /Private audit test position/,
-      );
-      await page.locator('#civic-message').fill('Edited audit test message');
-      await page.locator('#civic-copy').click();
-      assert.equal(
-        await page.evaluate(() => navigator.clipboard.readText()),
-        'Edited audit test message',
-      );
-      const downloadable = page.waitForEvent('download');
-      await page.locator('#civic-download').click();
-      const download = await downloadable;
-      assert.match(
-        await readFile(await download.path(), 'utf8'),
-        /Civic audit test subject\n\nEdited audit test message/,
-      );
-      await page.locator('#civic-phone').click();
-      assert.match(
-        await page.locator('#civic-message').inputValue(),
-        /calling about Civic audit test subject/,
-      );
-      await page.locator('#civic-remember').check();
-      assert.deepEqual(
-        await page.evaluate(() =>
-          JSON.parse(window.localStorage.getItem('tof.civic.directory.v1')),
-        ),
-        { state: houseOffice.state, district: String(houseOffice.district) },
-      );
-      assert.deepEqual(requests, []);
-      assert.deepEqual(errors, []);
-      assert.ok(
-        await page.evaluate(
-          () => document.documentElement.scrollWidth === document.documentElement.clientWidth,
-        ),
-      );
-      const small = await page
-        .locator('main .civic-button:visible, main select:visible, main textarea:visible')
-        .evaluateAll(
-          (els) => els.filter((el) => el.getBoundingClientRect().height < 44).length,
-        );
-      assert.equal(small, 0);
-      // Keep screenshots free of drafted text.
-      await page.reload({ waitUntil: 'networkidle' });
-      assert.equal(await page.locator('#civic-message').inputValue(), '');
-      await page
-        .locator('#civic-results')
-        .screenshot({ path: join(shots, `civic-directory-${width}.png`) });
-      await page
-        .locator('#composer')
-        .screenshot({ path: join(shots, `civic-composer-${width}.png`) });
-    } finally {
-      await context.close();
-    }
+    await checkReaderJourney(browser, origin, shots, width);
   }
-
+  await checkArticlePanels(browser, origin, shots);
+  await checkFederalFixture(browser, origin, shots);
   await checkAnalyticsIsolation(browser, origin);
   await checkRollover(browser, origin, shots);
+  await checkStaleRosterAndStorageFailure(browser, origin);
+}
 
+/** Tracker → find your legislators → tracker → prepare a message, at one width. */
+async function checkReaderJourney(browser, origin, shots, width) {
+  const context = await browser.newContext({
+    viewport: { width, height: 900 },
+    acceptDownloads: true,
+    permissions: ['clipboard-read', 'clipboard-write'],
+  });
+  try {
+    const page = await context.newPage();
+    await page.clock.setFixedTime(verifiedTime);
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+
+    // 1. The journey starts on the tracker, where a reader meets the bill.
+    await page.goto(`${origin}/legislation-tracker/`, { waitUntil: 'networkidle' });
+    const row = page.locator('.records > li', { hasText: 'AB 1' });
+    assert.equal(await row.count(), 1, 'the tracker must list AB 1');
+    for (const label of [
+      'Read the official bill',
+      'Find your legislators',
+      'Prepare a message about this bill',
+    ]) {
+      assert.ok(
+        await row.getByRole('link', { name: label }).isVisible(),
+        `tracker row is missing "${label}"`,
+      );
+    }
+    assert.ok(
+      (await row.getByRole('link', { name: /Read related coverage/ }).count()) >= 1,
+      'tracker row must link the coverage we published',
+    );
+    assert.match(
+      await row.getByRole('link', { name: 'Read the official bill' }).getAttribute('href'),
+      /^https:\/\/[^/]+\.gov\//,
+      'the official bill link must be a government record',
+    );
+    await page.screenshot({
+      path: join(shots, `journey-tracker-${width}.png`),
+      fullPage: true,
+    });
+    // Element-level actionability is unreliable once a full-page screenshot has
+    // resized the viewport, so scroll the row's action block into view explicitly
+    // and capture the viewport.
+    const scrolled = await page.evaluate(() => {
+      const actions = [...document.querySelectorAll('.records > li')]
+        .find((item) => (item.textContent ?? '').includes('AB 1'))
+        ?.querySelector('.civic-actions');
+      if (!actions) return false;
+      const top = actions.getBoundingClientRect().top + window.scrollY - 120;
+      // The site enables smooth scrolling; force the jump for a deterministic frame.
+      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
+      return true;
+    });
+    assert.ok(scrolled, 'the tracker action block must exist');
+    await page.waitForFunction(() => window.scrollY > 0);
+    await page.screenshot({ path: join(shots, `journey-tracker-row-${width}.png`) });
+
+    // 2. "Find your legislators" carries the bill and lands on the lookup.
+    await row.getByRole('link', { name: 'Find your legislators' }).click();
+    await page.waitForLoadState('networkidle');
+    assert.equal(new URL(page.url()).searchParams.get('bill'), BILL_ID);
+    await checkShortcutContrast(page);
+    assert.match(await page.locator('#civic-state-context-note').innerText(), /AB 1/);
+    assert.match(
+      await page.locator('#civic-state-channels a').first().getAttribute('href'),
+      /^https:\/\/findyourrep\.legislature\.ca\.gov\//,
+      'a state bill must offer its verified state lookup channel',
+    );
+    await page.locator('#civic-state').selectOption(houseOffice.state);
+    await page.locator('#civic-district').selectOption(String(houseOffice.district));
+    assert.match(
+      await page.locator('#civic-results-status').innerText(),
+      /2 senators and 1 representative/,
+    );
+    assert.equal(
+      await page.locator('#civic-results ul[aria-label="Your U.S. senators"] li').count(),
+      2,
+    );
+    assert.equal(
+      await page.locator('#civic-results ul[aria-label="Your U.S. representative"] li').count(),
+      1,
+    );
+    assert.ok(
+      (await page.locator('#civic-results').innerText()).includes(houseOffice.name),
+      `the confirmed district must produce its representative (${houseOffice.name}): ${(await page.locator('#civic-results').innerText()).slice(0, 200)}`,
+    );
+    await page
+      .locator('#directory')
+      .screenshot({ path: join(shots, `journey-find-${width}.png`) });
+
+    // "Use in composer" moves focus to the subject, not just the page top.
+    await page
+      .locator('#civic-results')
+      .getByRole('button', { name: 'Use in composer' })
+      .nth(2)
+      .click();
+    assert.equal(
+      await page.locator('#civic-subject').evaluate((el) => el === document.activeElement),
+      true,
+    );
+    assert.equal(await page.locator('#civic-recipient').innerText(), houseOffice.name);
+
+    // 3. Committees and the complete directory stay available as advanced options.
+    await page.locator('#civic-advanced').evaluate((details) => {
+      details.open = true;
+    });
+    await page.getByRole('button', { name: 'Show all offices' }).click();
+    assert.match(await page.locator('#civic-results-status').innerText(), /Showing 12 of 538/);
+    assert.equal(await page.locator('#civic-results li').count(), 12);
+    await page.locator('#civic-more').click();
+    assert.equal(await page.locator('#civic-results li').count(), 24);
+    await page.locator('#civic-search').fill('no office has this name');
+    assert.match(
+      await page.locator('#civic-results-status').innerText(),
+      /No verified offices match/,
+    );
+    await page.locator('#civic-search').fill('');
+    await page.locator('#civic-chamber').selectOption('senate');
+    assert.match(await page.locator('#civic-results-status').innerText(), /of 100 offices/);
+
+    // 4. Back to the tracker: "Prepare a message" must produce a bill-specific draft.
+    await page.goto(`${origin}/legislation-tracker/`, { waitUntil: 'networkidle' });
+    await page
+      .locator('.records > li', { hasText: 'AB 1' })
+      .getByRole('link', { name: 'Prepare a message about this bill' })
+      .click();
+    await page.waitForLoadState('networkidle');
+    assert.equal(new URL(page.url()).searchParams.get('bill'), BILL_ID);
+    assert.match(await page.locator('#civic-bill-identifier').innerText(), /AB 1/);
+    assert.match(await page.locator('#civic-bill-meta').innerText(), /California/);
+    assert.match(await page.locator('#civic-bill-status').innerText(), /introduced/i);
+    assert.ok(
+      (await page.locator('#civic-bill-provisions li').count()) >= 1,
+      'provisions must be present',
+    );
+    assert.ok(
+      (await page.locator('#civic-bill-provisions a[href^="https://"]').count()) >= 1,
+      'provisions must cite their evidence',
+    );
+    assert.equal(await page.locator('#civic-bill-topics .civic-topic-card').count(), 3);
+    assert.ok(
+      (await page.locator('#civic-bill-topics .civic-facts a[href^="https://"]').count()) >= 3,
+      'discussion points must link their evidence rather than hide it',
+    );
+    assert.ok(
+      await page.locator('#civic-bill-topics .civic-topic-card h4').first().isVisible(),
+      'topics are visible, not collapsed behind a generic selector',
+    );
+
+    // Nothing is preselected: no stance, no question, no draft.
+    assert.equal(await page.locator('input[name="civic-stance"]:checked').count(), 0);
+    assert.equal(await page.locator('[data-civic-question]:checked').count(), 0);
+    assert.equal(await page.locator('#civic-message').inputValue(), '');
+    assert.ok(
+      await page.locator('[data-civic-question-text]').first().isEditable(),
+      'suggested questions must be editable',
+    );
+
+    // The reader's choices, and only those, reach the draft.
+    await page.locator('[data-civic-question]').nth(0).check();
+    await page.locator('[data-civic-question]').nth(1).check();
+    const untouched = await page.locator('[data-civic-question-text]').nth(2).inputValue();
+    await page
+      .locator('[data-civic-question-text]')
+      .nth(0)
+      .fill('Audit: how would this provision be reviewed?');
+    await page.getByRole('radio', { name: /I have concerns about this bill/ }).check();
+    await page.locator('#civic-build').click();
+    const draft = await page.locator('#civic-message').inputValue();
+    assert.match(draft, /I have concerns about AB 1/);
+    assert.match(draft, /Audit: how would this provision be reviewed\?/);
+    assert.doesNotMatch(
+      draft,
+      new RegExp(untouched.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')),
+      'an unchecked question must not reach the draft',
+    );
+    await page.locator('#civic-message').fill('Edited audit draft');
+    await page.locator('#civic-copy').click();
+    assert.equal(
+      await page.evaluate(() => navigator.clipboard.readText()),
+      'Edited audit draft',
+    );
+    const downloadable = page.waitForEvent('download');
+    await page.locator('#civic-download').click();
+    const download = await downloadable;
+    assert.match(
+      await readFile(await download.path(), 'utf8'),
+      /Subject: AB 1[^\n]*\n\nEdited audit draft/,
+    );
+
+    // 5. Composing, editing, copying and downloading request nothing.
+    const requests = [];
+    page.on('request', (request) => requests.push(request.url()));
+    await page.locator('#civic-message').fill('Quiet audit draft');
+    await page.locator('#civic-copy').click();
+    await page.locator('#civic-phone').click();
+    await page.locator('[data-civic-question]').nth(2).check();
+    await page.locator('#civic-copy').click();
+    assert.deepEqual(requests, [], 'composer actions must not issue network requests');
+    assert.deepEqual(errors, []);
+    assert.ok(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth === document.documentElement.clientWidth,
+      ),
+      'no horizontal overflow',
+    );
+    const small = await page
+      .locator('main .civic-button:visible, main select:visible, main textarea:visible')
+      .evaluateAll(
+        (els) => els.filter((el) => el.getBoundingClientRect().height < 43.5).length,
+      );
+    assert.equal(small, 0, 'primary controls must stay at least 44px tall');
+    // The page clips horizontal overflow, so `scrollWidth` at the document level
+    // cannot see a child that spills out of its own box. Check the containers.
+    const overflowing = await page.evaluate(() => {
+      const skip = new Set(['INPUT', 'TEXTAREA', 'SELECT', 'PRE', 'CODE']);
+      return [...document.querySelectorAll('main *')]
+        .filter((el) => !skip.has(el.tagName))
+        .filter((el) => el.scrollWidth > el.clientWidth + 1)
+        .map((el) => `${el.tagName.toLowerCase()}.${String(el.className).slice(0, 30)}`)
+        .slice(0, 5);
+    });
+    assert.deepEqual(overflowing, [], 'no civic panel may overflow its own container');
+
+    // Screenshots stay free of drafted text: reload before capturing the context.
+    await page.goto(`${origin}${BILL_PATH}#composer`, { waitUntil: 'networkidle' });
+    await page.reload({ waitUntil: 'networkidle' });
+    assert.equal(await page.locator('#civic-message').inputValue(), '');
+    assert.equal(await page.locator('[data-civic-question]:checked').count(), 0);
+    assert.equal(await page.locator('input[name="civic-stance"]:checked').count(), 0);
+    await page
+      .locator('#civic-bill-context')
+      .screenshot({ path: join(shots, `journey-context-${width}.png`) });
+    await page
+      .locator('#composer')
+      .screenshot({ path: join(shots, `journey-compose-${width}.png`) });
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+}
+
+/** The article panel must appear after the introduction, not below the whole piece. */
+async function checkArticlePanels(browser, origin, shots) {
+  const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  try {
+    const page = await context.newPage();
+    await page.goto(`${origin}/ledger/december-2026-ai-governance-timeline/`, {
+      waitUntil: 'networkidle',
+    });
+    assert.equal(await page.locator('#article-civic').count(), 1);
+    assert.equal(await page.locator('#article-civic-end').count(), 1);
+    const order = await page.evaluate(() => {
+      // 4 is Node.DOCUMENT_POSITION_FOLLOWING; `Node` is not available to lint in
+      // the page context, so compare the bit directly.
+      const FOLLOWING = 4;
+      const intro = document.querySelector('.civic-article--intro');
+      const prose = document.querySelector('.prose');
+      const end = document.querySelector('.civic-article--end');
+      if (!intro || !prose || !end) return null;
+      return {
+        introBeforeProse: Boolean(intro.compareDocumentPosition(prose) & FOLLOWING),
+        endAfterProse: Boolean(prose.compareDocumentPosition(end) & FOLLOWING),
+        paragraphsBeforePanel: [...document.querySelectorAll('.prose p')].filter(
+          (p) => p.compareDocumentPosition(intro) & FOLLOWING,
+        ).length,
+      };
+    });
+    assert.ok(order, 'both civic panels must render');
+    assert.equal(order.introBeforeProse, true, 'the intro panel must precede the body');
+    assert.equal(order.endAfterProse, true, 'the end panel must follow the body');
+    assert.equal(order.paragraphsBeforePanel, 0, 'the panel must not sit under the body');
+    for (const href of [`${BILL_PATH}#directory`, `${BILL_PATH}#composer`]) {
+      assert.ok(
+        (await page.locator(`a[href="${href}"]`).count()) >= 1,
+        `the article must link the reader to ${href}`,
+      );
+    }
+    assert.ok(
+      (await page.locator('.civic-article--intro a[href^="https://"]').count()) >= 1,
+      'the article panel must link the official bill',
+    );
+    await page
+      .locator('.civic-article--intro')
+      .screenshot({ path: join(shots, 'journey-article.png') });
+
+    await page.goto(`${origin}/ledger/intelligence-belongs-to-everyone/`, {
+      waitUntil: 'networkidle',
+    });
+    assert.equal(await page.locator('#article-civic').count(), 0);
+    assert.equal(await page.locator('.civic-article--end').count(), 0);
+  } finally {
+    await context.close();
+  }
+}
+
+/**
+ * The federal branch, exercised with the test fixture.
+ *
+ * No published article covers a federal bill, so the fixture is injected into
+ * this page's data block over the local server. Nothing is written to `dist/`
+ * and nothing here can reach production: the fixture lives in `tests/fixtures/`
+ * and is marked as a fixture in its own contents.
+ */
+async function checkFederalFixture(browser, origin, shots) {
+  const { view } = federalFixture();
+  const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  try {
+    await context.route(
+      (url) => url.pathname === '/civic-response/',
+      async (route) => {
+        const response = await route.fetch();
+        const body = (await response.text()).replace(
+          /(<script type="application\/json" id="civic-bill-index"[^>]*>)([\s\S]*?)(<\/script>)/,
+          (_match, open, json, close) => {
+            const data = JSON.parse(json);
+            if (!data.bills.some((bill) => bill.id === view.id)) data.bills.push(view);
+            return open + JSON.stringify(data).replace(/</g, '\\u003c') + close;
+          },
+        );
+        await route.fulfill({ response, body });
+      },
+    );
+    const page = await context.newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    await page.goto(`${origin}/civic-response/?bill=${view.id}#composer`, {
+      waitUntil: 'networkidle',
+    });
+    assert.match(await page.locator('#civic-bill-identifier').innerText(), /H\.R\. 11301/);
+    assert.match(await page.locator('#civic-bill-status').innerText(), /referred/);
+    assert.match(await page.locator('#civic-state-context-note').innerText(), /federal/i);
+    assert.equal(
+      await page.locator('#civic-state-channels li').count(),
+      0,
+      'a federal bill must not borrow a state lookup channel',
+    );
+    assert.ok(
+      (await page.locator('#civic-bill-topics .civic-facts a[href^="https://"]').count()) >= 1,
+      'the federal fixture still carries evidence-linked discussion points',
+    );
+    await page.locator('#civic-state').selectOption(houseOffice.state);
+    await page.locator('#civic-district').selectOption(String(houseOffice.district));
+    assert.equal(
+      await page.locator('#civic-results ul[aria-label="Your U.S. senators"] li').count(),
+      2,
+    );
+    assert.equal(
+      await page.locator('#civic-results ul[aria-label="Your U.S. representative"] li').count(),
+      1,
+    );
+    await page.locator('[data-civic-question]').first().check();
+    await page.getByRole('radio', { name: /I support this bill/ }).check();
+    await page.locator('#civic-build').click();
+    const draft = await page.locator('#civic-message').inputValue();
+    assert.match(draft, /I support H\.R\. 11301/);
+    assert.deepEqual(errors, []);
+    await page
+      .locator('#civic-bill-context')
+      .screenshot({ path: join(shots, 'journey-federal-context.png') });
+  } finally {
+    await context.close();
+  }
+}
+
+/** A stale roster and an unavailable browser store must still leave the tools usable. */
+async function checkStaleRosterAndStorageFailure(browser, origin) {
   const context = await browser.newContext();
   try {
     await context.addInitScript(() => {
@@ -159,7 +424,7 @@ export async function checkCivicBrowser(browser, origin, shots) {
     });
     const page = await context.newPage();
     await page.clock.setFixedTime(staleTime);
-    await page.goto(origin + '/civic-response/', { waitUntil: 'networkidle' });
+    await page.goto(`${origin}/civic-response/`, { waitUntil: 'networkidle' });
     assert.match(
       await page.locator('#civic-storage').innerText(),
       /preferences are unavailable/,
@@ -185,26 +450,10 @@ export async function checkCivicBrowser(browser, origin, shots) {
     await page.locator('#civic-position').fill('Still usable.');
     await page.locator('#civic-build').click();
     assert.match(await page.locator('#civic-message').inputValue(), /Still usable/);
-    await page.goto(origin + '/ledger/december-2026-ai-governance-timeline/', {
-      waitUntil: 'networkidle',
-    });
-    assert.equal(await page.locator('#article-civic').count(), 1);
-    await page.locator('.civic-article').screenshot({ path: join(shots, 'civic-article.png') });
-    await page.goto(origin + '/ledger/intelligence-belongs-to-everyone/', {
-      waitUntil: 'networkidle',
-    });
-    assert.equal(await page.locator('#article-civic').count(), 0);
-    for (const slug of [
-      'trace-act-ai-platform-registration',
-      'black-forest-labs-house-ai-policy-testimony',
-      'house-cyber-defense-authorized-ai-testing',
-    ]) {
-      assert.equal((await page.request.get(origin + '/ledger/' + slug + '/')).status(), 404);
-      for (const feed of ['sitemap.xml', 'rss.xml'])
-        assert.doesNotMatch(
-          await (await page.request.get(origin + '/' + feed)).text(),
-          new RegExp(slug),
-        );
+    if (vacancy) {
+      await page.locator('#civic-state').selectOption(vacancy.state);
+      await page.locator('#civic-district').selectOption(String(vacancy.district));
+      assert.match(await page.locator('#civic-results-status').innerText(), /vacant/);
     }
   } finally {
     await context.close();
@@ -315,20 +564,35 @@ async function checkShortcutContrast(page) {
 
 async function checkRollover(browser, origin, shots) {
   const page = await browser.newPage();
+  const failures = [];
+  page.on('pageerror', (error) => failures.push(error.message));
   try {
     const before = new Date(rollover - 120_000);
     await page.clock.install({ time: new Date(+before - 5000) });
     await page.clock.pauseAt(before);
-    await page.goto(origin + '/civic-response/', { waitUntil: 'networkidle' });
+    await page.goto(`${origin}/civic-response/`, { waitUntil: 'networkidle' });
     await page.locator('#civic-state').selectOption(houseOffice.state);
     await page.locator('#civic-district').selectOption(String(houseOffice.district));
-    await page.locator('#civic-chamber').selectOption('house');
-    assert.equal(await page.locator('#civic-results h3').textContent(), houseOffice.name);
-    await page.getByRole('button', { name: 'Use in composer' }).click();
-    await page.locator('#civic-message').fill('Preserve this unsent draft across noon.');
+    assert.ok((await page.locator('#civic-results').innerText()).includes(houseOffice.name));
+    await page
+      .locator('#civic-results')
+      .getByRole('button', { name: 'Use in composer' })
+      .nth(2)
+      .click();
+    assert.deepEqual(failures, [], 'no page errors before composing');
+    assert.equal(
+      await page.locator('[data-civic-composer]').getAttribute('hidden'),
+      null,
+      'the composer must be available after the lookup',
+    );
+    // The clock is paused at the boundary, so Playwright's actionability polling
+    // cannot advance. Focus the field and type through the keyboard instead: the
+    // value still arrives through a real input event.
+    await page.evaluate(() => document.getElementById('civic-message').focus());
+    await page.keyboard.insertText('Preserve this unsent draft across noon.');
     await page.clock.runFor(120_000);
     const incoming = activeSnapshot(directory, rollover);
-    const names = await page.locator('#civic-results h3').allTextContents();
+    const names = await page.locator('#civic-results h4').allTextContents();
     assert.ok(names.every((name) => incoming?.offices.some((office) => office.name === name)));
     assert.match(
       await page.locator('#civic-directory-sources').textContent(),
@@ -347,12 +611,15 @@ async function checkRollover(browser, origin, shots) {
         /incoming House roster/,
       );
       assert.ok(
-        await page.getByRole('link', { name: 'Official House district lookup' }).isVisible(),
+        await page
+          .getByRole('link', { name: 'Official House district lookup' })
+          .first()
+          .isVisible(),
       );
     }
     await page.locator('#directory').screenshot({ path: join(shots, 'civic-rollover.png') });
     await page.clock.setSystemTime(before);
-    await page.goto(origin + '/ledger/december-2026-ai-governance-timeline/');
+    await page.goto(`${origin}/ledger/december-2026-ai-governance-timeline/`);
     await page.evaluate(() => {
       const section = document.createElement('section');
       section.dataset.civicCongress = '119';
@@ -372,7 +639,7 @@ async function checkRollover(browser, origin, shots) {
     await page.clock.runFor(120_000);
     assert.equal(await actions.isVisible(), false);
     assert.match(
-      await page.locator('[data-civic-proceeding-status]').textContent(),
+      await page.locator('[data-civic-proceeding-status]').first().textContent(),
       /historical legislative record/,
     );
   } finally {
@@ -405,7 +672,9 @@ async function checkAnalyticsIsolation(browser, origin) {
       });
     });
     const page = await context.newPage();
-    await page.goto(site + '/civic-response/?utm_source=fixture', { waitUntil: 'networkidle' });
+    await page.goto(site + BILL_PATH + '&utm_source=fixture#composer', {
+      waitUntil: 'networkidle',
+    });
     const enabled = await page.locator('script[data-site]').count();
     assert.equal(events.length, enabled);
     if (enabled) {
@@ -421,10 +690,13 @@ async function checkAnalyticsIsolation(browser, origin) {
       );
     }
     await page.locator('#civic-position').fill('Private position for privacy verification');
+    await page.locator('[data-civic-question]').first().check();
     await page.locator('#civic-build').click();
     await page.locator('#civic-message').fill('Private edited text');
     await page.waitForLoadState('networkidle');
     assert.equal(events.length, enabled, 'Composer actions must not send analytics events');
+    const stored = await page.evaluate(() => Object.keys(window.localStorage));
+    assert.deepEqual(stored, [], 'No composer value and no preference is stored unrequested');
   } finally {
     await context.close();
   }

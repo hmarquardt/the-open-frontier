@@ -1,33 +1,92 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import TopicLibrary from '../components/civic/TopicLibrary.astro';
-import RecipientDirectory from '../components/civic/RecipientDirectory.astro';
 import CorrespondenceComposer from '../components/civic/CorrespondenceComposer.astro';
+import LegislatorLookup from '../components/civic/LegislatorLookup.astro';
+import TopicLibrary from '../components/civic/TopicLibrary.astro';
+import { civicLibrary } from '../lib/civic.ts';
+import { civicBillIndex } from '../lib/civic-context.ts';
+import type { CivicArticleRef } from '../lib/civic-context.ts';
+import { getCorpus } from '../lib/corpus.ts';
+import { isPublishable } from '../lib/publication.ts';
 import '../styles/civic.css';
 
+/**
+ * The correspondence hub.
+ *
+ * Order is the reader's journey, not our information architecture: find your own
+ * offices, then the bill you came for, then the wider policy library. The bill
+ * index is generated from the tracker records and the article metadata that cites
+ * them, so `?bill=<stable id>` carries the same context a tracker row or article
+ * panel does.
+ */
+const corpus = getCorpus();
+const articles = await getCollection('articles', ({ data }) => isPublishable(data));
+const refs: CivicArticleRef[] = articles.map((article) => ({
+  slug: article.id,
+  title: article.data.title,
+  civicResponse: article.data.civicResponse,
+}));
+const bills = civicBillIndex(corpus, refs);
+const topics = civicLibrary.records.map((topic) => ({
+  id: topic.id,
+  title: topic.title,
+  questions: topic.questions,
+}));
+
+// A JSON data block, never executed. `<` is escaped so no value can close it.
+const json = (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c');
+
 const description =
-  'Read evidence and competing arguments about AI policy, find official congressional contacts, and write correspondence in your own words.';
+  'Find your senators, representative and state legislators, read the evidence behind a bill, and draft your own message. No draft is stored, submitted or sent automatically.';
 ---
 
 <BaseLayout
-  title="Civic Response"
+  title="Contact Your Legislators"
   description={description}
   path="/civic-response/"
   socialImage="/social/og-civic-response.png"
 >
   <div class="wrap civic-hub">
     <header class="page-head">
-      <h1>Civic Response</h1>
+      <p class="hero__eyebrow">Civic Response</p>
+      <h1>Contact Your Legislators</h1>
       <p class="page-head__lede">{description}</p>
       <nav aria-label="Civic Response sections" class="civic-actions">
+        <a class="civic-button" href="#directory">Find my legislators</a>
+        <a class="civic-button" href="#composer">Prepare a message</a>
         <a class="civic-button" href="#library">Policy library</a>
-        <a class="civic-button" href="#directory">Find an office</a>
-        <a class="civic-button" href="#composer">Write a message</a>
       </nav>
+      {
+        bills.length > 0 && (
+          <nav aria-label="Bills you can act on" class="civic-actions civic-actions--bills">
+            <span class="civic-meta">Act on a bill we track:</span>
+            {bills.map((bill) => (
+              <a class="civic-button" href={`/civic-response/?bill=${bill.id}#composer`}>
+                {bill.billNumber} · {bill.jurisdictionName}
+              </a>
+            ))}
+          </nav>
+        )
+      }
     </header>
-    <TopicLibrary />
-    <RecipientDirectory />
+
+    <LegislatorLookup />
     <CorrespondenceComposer />
+    <TopicLibrary />
+
+    <script
+      type="application/json"
+      id="civic-bill-index"
+      is:inline
+      set:html={json({ bills })}
+    />
+    <script
+      type="application/json"
+      id="civic-topic-index"
+      is:inline
+      set:html={json({ topics })}
+    />
   </div>
 </BaseLayout>
 

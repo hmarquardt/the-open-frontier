@@ -10,6 +10,7 @@ import {
   isStale,
   mailDraft,
   officeIsStale,
+  stanceSentence,
 } from '../src/lib/civic-browser.ts';
 import { civicDirectory as directory } from '../src/lib/civic-directory.ts';
 import { civicLibrary, validateCivicResponse } from '../src/lib/civic.ts';
@@ -250,24 +251,49 @@ describe('correspondence', () => {
     position: '',
     context: '',
     question: '',
-    questions: [],
+    questions: [] as string[],
     length: 'standard' as const,
     subject: '',
   };
-  it('does not insert a stance by default and uses only selected questions and reader text', () => {
+  it('does not insert a stance or a question the reader did not choose', () => {
     assert.equal(buildDraft(basic), '');
     const text = buildDraft({
       ...basic,
       position: 'My own position.',
-      questions: [['What is measured?', 'What about costs?']],
+      questions: ['What is measured?', 'What about costs?'],
     });
     assert.match(text, /My own position/);
-    assert.match(text, /What is measured/);
-    assert.doesNotMatch(text, /What about costs/);
+    assert.match(text, /What is measured\?/);
+    assert.doesNotMatch(text, /I support/);
+    assert.doesNotMatch(text, /concerns about/);
     assert.match(
       buildDraft({ ...basic, subject: 'Public comments', context: 'I live locally.' }, true),
       /calling about Public comments/,
     );
+  });
+
+  it('includes only the selected questions, up to the chosen length', () => {
+    const questions = ['One?', 'Two?', 'Three?', 'Four?', 'Five?'];
+    const brief = buildDraft({ ...basic, questions, length: 'brief' });
+    assert.match(brief, /Two\?/);
+    assert.doesNotMatch(brief, /Three\?/);
+    const detailed = buildDraft({ ...basic, questions, length: 'detailed' });
+    assert.match(detailed, /Five\?/);
+    assert.equal(
+      buildDraft({ ...basic, questions: ['  ', ''] }),
+      '',
+      'Blank questions must not create a draft',
+    );
+  });
+
+  it('adds a stance sentence only when the reader selects one', () => {
+    assert.equal(stanceSentence('', 'H.R. 1'), '');
+    assert.equal(stanceSentence('own', 'H.R. 1'), '');
+    assert.equal(stanceSentence('support', ''), '');
+    assert.equal(stanceSentence('support', 'H.R. 1'), 'I support H.R. 1.');
+    const concern = buildDraft({ ...basic, stance: 'concern', identifier: 'H.R. 1' });
+    assert.match(concern, /I have concerns about H\.R\. 1\./);
+    assert.doesNotMatch(concern, /support/i);
   });
 
   it('encodes a single mail draft with no header injection', () => {

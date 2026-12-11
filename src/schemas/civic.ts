@@ -202,6 +202,12 @@ const CongressionalProceeding = z
 export const CivicResponseSchema = z
   .object({
     version: z.literal(1),
+    /**
+     * Stable legislative identifier of the tracker record this metadata belongs
+     * to (`src/data/legislation.json`). Articles, tracker rows and the
+     * correspondence context are joined on this value, never on a title string.
+     */
+    billId: EntityIdSchema.optional(),
     identifier: Text(2, 120),
     jurisdiction: z
       .object({

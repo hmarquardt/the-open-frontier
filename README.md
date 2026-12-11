@@ -10,7 +10,7 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process.
 
-The [Civic Response guide](docs/civic-response.md) covers the policy library, directory sources, client-side correspondence and optional editorial metadata. The [January transition runbook](docs/congressional-transition.md) covers directory rollover and draft maintenance.
+The [Civic Response guide](docs/civic-response.md) covers the reader journey from the Legislation Tracker to a bill-specific draft, the policy library, directory sources, client-side correspondence and optional editorial metadata. The hub is published at `/civic-response/` and labelled **Contact Your Legislators** in the primary navigation. The [January transition runbook](docs/congressional-transition.md) covers directory rollover and draft maintenance.
 
 ## What is in this repository
 

@@ -86,23 +86,45 @@ export interface DraftInput {
   position: string;
   context: string;
   question: string;
-  questions: string[][];
+  /** Selected, reader-edited questions. Nothing is included that was not chosen. */
+  questions: string[];
   length: 'brief' | 'standard' | 'detailed';
   subject: string;
+  /** The reader's own framing choice. Empty means no framing is added. */
+  stance?: 'support' | 'concern' | 'clarification' | 'own' | '';
+  /** Bill identifier used only to name what the stance is about. */
+  identifier?: string;
+}
+
+/**
+ * A stance sentence is generated only when the reader selects one. It states the
+ * reader's declared position and nothing else: the tool never supplies an
+ * argument, a conclusion or a supporting reason.
+ */
+export function stanceSentence(stance: DraftInput['stance'], identifier: string) {
+  if (!stance || stance === 'own' || !identifier.trim()) return '';
+  const subject = identifier.trim();
+  if (stance === 'support') return `I support ${subject}.`;
+  if (stance === 'concern') return `I have concerns about ${subject}.`;
+  return `I am asking for clarification about ${subject}.`;
 }
 
 export function buildDraft(input: DraftInput, phone = false) {
   const subject = input.subject.trim();
   const paragraphs = [phone ? 'Hello.' : `Dear ${input.office || 'office staff'},`];
   if (phone && subject) paragraphs.push(`I’m calling about ${subject}.`);
+  const stance = stanceSentence(input.stance, input.identifier ?? '');
+  if (stance) paragraphs.push(stance);
   for (const text of [input.context, input.position, input.question]) {
     if (text.trim()) paragraphs.push(text.trim());
   }
-  const questions =
-    input.length === 'detailed'
-      ? input.questions.flat()
-      : input.questions.map((topic) => topic[0] ?? '').filter(Boolean);
-  paragraphs.push(...(input.length === 'brief' ? questions.slice(0, 2) : questions));
+  const limit = input.length === 'brief' ? 2 : input.length === 'standard' ? 4 : Infinity;
+  paragraphs.push(
+    ...input.questions
+      .map((question) => question.trim())
+      .filter(Boolean)
+      .slice(0, limit),
+  );
   if (paragraphs.length === 1) return '';
   paragraphs.push(phone ? 'Thank you for your time.' : 'Thank you for considering my message.');
   return paragraphs.join('\n\n');
