@@ -102,60 +102,59 @@ describe('civic bill context', () => {
     assert.equal(legislatureKind('California'), 'state_legislature');
     assert.equal(legislatureKind('United States'), 'federal_legislature');
     assert.equal(legislatureKind('Federal Trade Commission'), 'federal_legislature');
+  });
 
-    it('refuses a bill id the tracker does not record and a mismatched identifier', () => {
-      assert.throws(
-        () => buildCivicBillView(corpus, bill, { ...response, billId: 'not-a-bill' }),
-        /was given bill/,
-      );
-      assert.throws(
-        () =>
-          buildCivicBillView(corpus, bill, { ...response, identifier: 'SB 27 (2027–2028)' }),
-        /does not name AB 1/,
-      );
-      assert.throws(
-        () =>
-          buildCivicBillView(corpus, bill, {
-            ...response,
-            jurisdiction: { kind: 'federal_legislature', code: 'US', name: 'U.S. Congress' },
-          }),
-        /tracker records California/,
-      );
-    });
+  it('refuses a bill id the tracker does not record and a mismatched identifier', () => {
+    assert.throws(
+      () => buildCivicBillView(corpus, bill, { ...response, billId: 'not-a-bill' }),
+      /was given bill/,
+    );
+    assert.throws(
+      () => buildCivicBillView(corpus, bill, { ...response, identifier: 'SB 27 (2027–2028)' }),
+      /does not name AB 1/,
+    );
+    assert.throws(
+      () =>
+        buildCivicBillView(corpus, bill, {
+          ...response,
+          jurisdiction: { kind: 'federal_legislature', code: 'US', name: 'U.S. Congress' },
+        }),
+      /tracker records California/,
+    );
+  });
 
-    it('falls back to the tracker record and says so instead of inventing topics', () => {
-      const other = corpus.legislation.find(
-        (record) => record.id === 'sb-27-keeping-human-control',
-      )!;
-      const view = buildCivicBillView(corpus, other, undefined, [], FIXTURE_REVIEW_DATE);
-      assert.equal(view.contextSource, 'record');
-      assert.equal(view.topics.length, 0);
-      assert.equal(view.channels.length, 0);
-      assert.ok(view.provisions.length > 0);
-      assert.ok(
-        view.provisions.every((provision) =>
-          provision.sources.some((source) => source.url === other.officialRecord.url),
-        ),
-        'paraphrased provisions cite the official record',
-      );
-    });
+  it('falls back to the tracker record and says so instead of inventing topics', () => {
+    const other = corpus.legislation.find(
+      (record) => record.id === 'sb-27-keeping-human-control',
+    )!;
+    const view = buildCivicBillView(corpus, other, undefined, [], FIXTURE_REVIEW_DATE);
+    assert.equal(view.contextSource, 'record');
+    assert.equal(view.topics.length, 0);
+    assert.equal(view.channels.length, 0);
+    assert.ok(view.provisions.length > 0);
+    assert.ok(
+      view.provisions.every((provision) =>
+        provision.sources.some((source) => source.url === other.officialRecord.url),
+      ),
+      'paraphrased provisions cite the official record',
+    );
+  });
 
-    it('links every published article that cites the same bill, without self-reference', () => {
-      const index = civicBillIndex(corpus, articles, FIXTURE_REVIEW_DATE);
-      assert.deepEqual(
-        index.map((view) => view.id).sort(),
-        corpus.legislation.map((record) => record.id).sort(),
-      );
-      const ab1 = index.find((view) => view.id === 'ab-1-assure-act')!;
-      assert.deepEqual(
-        ab1.coverage.map((item) => item.href),
-        ['/ledger/december-2026-ai-governance-timeline/'],
-      );
-      assert.deepEqual(
-        civicCoverage('ab-1-assure-act', articles, 'december-2026-ai-governance-timeline'),
-        [],
-      );
-      assert.deepEqual(civicCoverage('sb-27-keeping-human-control', articles), []);
-    });
+  it('links every published article that cites the same bill, without self-reference', () => {
+    const index = civicBillIndex(corpus, articles, FIXTURE_REVIEW_DATE);
+    assert.deepEqual(
+      index.map((view) => view.id).sort(),
+      corpus.legislation.map((record) => record.id).sort(),
+    );
+    const ab1 = index.find((view) => view.id === 'ab-1-assure-act')!;
+    assert.deepEqual(
+      ab1.coverage.map((item) => item.href),
+      ['/ledger/december-2026-ai-governance-timeline/'],
+    );
+    assert.deepEqual(
+      civicCoverage('ab-1-assure-act', articles, 'december-2026-ai-governance-timeline'),
+      [],
+    );
+    assert.deepEqual(civicCoverage('sb-27-keeping-human-control', articles), []);
   });
 });
