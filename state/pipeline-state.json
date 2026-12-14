@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14T16:43:18.115Z",
+  "lastDiscoveryAt": null,
+  "lastBriefingDate": null,
+  "discoveryIntervalMinutes": 240,
+  "candidates": {
+    "black-forest-labs-house-ai-policy-testimony": {
+      "storyId": "black-forest-labs-house-ai-policy-testimony",
+      "slug": "black-forest-labs-house-ai-policy-testimony",
+      "title": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "prNumber": 4,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "house-cyber-defense-authorized-ai-testing": {
+      "storyId": "house-cyber-defense-authorized-ai-testing",
+      "slug": "house-cyber-defense-authorized-ai-testing",
+      "title": "House hearing submissions debate AI defense and legal protections for security testing",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "prNumber": 6,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/6",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "open-source-ai-leadership-act-senate-companion": {
+      "storyId": "open-source-ai-leadership-act-senate-companion",
+      "slug": "open-source-ai-leadership-act-senate-companion",
+      "title": "Senate companion S. 5896 joins House open-source AI bill H.R. 10152",
+      "state": "preparing_handoff",
+      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "prNumber": null,
+      "prUrl": null,
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "trace-act-ai-platform-registration": {
+      "storyId": "trace-act-ai-platform-registration",
+      "slug": "trace-act-ai-platform-registration",
+      "title": "House bill proposes registration for transfers of certain AI models",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "prNumber": 3,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
+      "revision": 2,
+      "actionableNoteCount": 0
+    }
+  },
+  "lastRunSummary": null
+}
