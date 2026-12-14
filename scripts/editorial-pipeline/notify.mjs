@@ -45,6 +45,40 @@ export function buildCandidatePacketSummary(cand) {
     };
   }
 
+  if (cand.state === 'blocked_source') {
+    const blocked = cand.sources
+      .filter((s) => s.accessStatus !== 'ok')
+      .map((s) => `${s.url} (${s.accessStatus}, HTTP ${s.httpStatus})`);
+    return {
+      title: `Blocked source: ${cand.title}`,
+      decision:
+        'Check whether an official mirror/browser session or manual primary document retrieval is needed, or archive the lead.',
+      markdown: [
+        `### Blocked Primary Source · ${cand.title}`,
+        `- **Story ID:** \`${cand.storyId}\``,
+        `- **State:** \`${cand.state}\``,
+        `- **Sources Checked:** ${blocked.join('; ') || 'see candidate record'}`,
+        `- **Exact Decision Required:** Retrieve primary artifact manually if appropriate and seed, retry, or \`archive ${cand.storyId}\`.`,
+      ].join('\n'),
+    };
+  }
+
+  if (cand.state !== 'ready_for_owner_review' && !cand.submission.prUrl) {
+    const verifiedSources = cand.sources.filter((s) => s.accessStatus === 'ok');
+    return {
+      title: `Lead awaiting drafting: ${cand.title}`,
+      decision:
+        'Author and seed an EditorialHandoffV1 packet via `run.mjs seed` if worth covering, or archive the lead.',
+      markdown: [
+        `### Editorial Lead Awaiting Drafting · ${cand.title}`,
+        `- **Story ID:** \`${cand.storyId}\``,
+        `- **State:** \`${cand.state}\` (origin: \`${cand.leadOrigin}\`)`,
+        `- **Verified Sources:** ${verifiedSources.map((s) => s.url).join(', ') || 'none'}`,
+        `- **Exact Decision Required:** Seed a primary-sourced handoff via \`node scripts/editorial-pipeline/run.mjs seed <file.json>\` or dismiss with \`archive ${cand.storyId}\`.`,
+      ].join('\n'),
+    };
+  }
+
   return {
     title: `Ready for editorial review: ${h?.headline || cand.title}`,
     decision:
