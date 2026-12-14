@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-162600",
+      "title": "California Executive Order N-16-26 (Signed Final Order)",
+      "kind": "public_record",
+      "publisher": "Office of Governor Gavin Newsom (State of California)",
+      "sourceUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-14",
+      "quote": "Within 72 hours of this order, the California Department of Technology shall, in order to protect state systems and data in the face of evolving threats, direct state entities to retire known and suspected weak encryption protocols and algorithms...",
+      "summary": "Signed 3-page Executive Order N-16-26 dated December 11, 2026. Orders 72-hour CDT direction to retire weak state encryption, Cal OES/Cal-CSIC critical-infrastructure cryptographic coordination, GovOps draft RSI disclosure metrics and Cal OES emergency shutdown protocol guidance contingent on authorizing legislation, plus CalHR hiring updates and trade-secret security duties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK signed 3-page PDF retrieved directly from gov.ca.gov on 2026-12-14; official gov.ca.gov PDF permalink used as archiveUrl.",
+      "archiveUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and verified full signed 3-page Executive Order N-16-26."
+        }
+      ]
+    },
+    {
+      "id": "EV-162601",
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "kind": "public_record",
+      "publisher": "Office of Governor Gavin Newsom",
+      "sourceUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-14",
+      "quote": "With the legislative process underway, California is jump-starting work to advance new safeguards, including the ability to enforce a cap on the development and use of RSI, clear guidance for risk-containment protocols to facilitate model shutdowns in an emergency, and stronger state encryption standards.",
+      "summary": "Official December 11, 2026 Governor press release contextualizing Executive Order N-16-26 alongside California’s enacted SB 53, SB 813 and AB 1405 statutes, November expert report and newly introduced legislative proposals.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK official state press release on 2026-12-14; gov.ca.gov permalink used as archiveUrl.",
+      "archiveUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official announcement and Governor quotes."
+        }
+      ]
+    },
+    {
+      "id": "EV-10008",
+      "title": "Find Your California Representatives",
+      "kind": "public_record",
+      "publisher": "California Legislature",
+      "sourceUrl": "https://findyourrep.legislature.ca.gov/",
+      "retrievalDate": "2026-12-11",
+      "summary": "The official Legislature tool uses an address to find the corresponding California Assembly and Senate districts and representatives.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/b053fea7485fb0685c45cdeeb7ba593dda78e680/docs/civic-sources/california-representative-lookup-2026-12-11.txt",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
+    }
+  ]
+}
