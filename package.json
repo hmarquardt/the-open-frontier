@@ -22,7 +22,11 @@
     "check:links": "node scripts/check-build.mjs --only=links",
     "check:browser": "node scripts/check-browser.mjs",
     "social:cards": "node scripts/generate-social-cards.mjs",
-    "verify:all": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run build && npm run check:build"
+    "verify:all": "npm run format:check && npm run lint && npm run typecheck && npm run test && npm run build && npm run check:build",
+    "editorial:tick": "node scripts/editorial-pipeline/run.mjs tick",
+    "editorial:reconcile": "node scripts/editorial-pipeline/run.mjs reconcile",
+    "editorial:briefing": "node scripts/editorial-pipeline/run.mjs briefing",
+    "editorial:status": "node scripts/editorial-pipeline/run.mjs status"
   },
   "dependencies": {
     "astro": "^5.18.2",

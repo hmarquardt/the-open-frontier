@@ -8,7 +8,7 @@ evidence behind every claim, including evidence that contradicts its own hypothe
 
 **Public site:** https://theopenfrontier.org/
 
-The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process.
+The December 10 infrastructure release serves a full-commit version manifest and keeps draft candidates off the public site. The [GitHub intake contract](docs/editorial-intake.md) documents the draft review process, and the [autonomous editorial pipeline guide](docs/editorial-pipeline.md) covers durable state, scheduling, notifications, and recovery.
 
 The design uses a hybrid editorial appearance by default — warm ivory reading surfaces inside a charcoal masthead and footer — with the original charcoal appearance available as a reading preference in the footer. [DESIGN_SYSTEM](DESIGN_SYSTEM.md) records the semantic tokens, the measured contrast in both appearances and the social-card family.
 
