@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T23:52:46.482Z",
+  "updatedAt": "2026-12-14T23:56:41.082Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -101,6 +101,26 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-14)",
       "summary": "5 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [ready_for_owner_review]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "california-executive-order-n-16-26-ai-readiness:ready_for_owner_review:1:98bd2549ced27c330ec23907f2c0f9d16be4baca",
+      "kind": "ready_for_owner_review",
+      "storyId": "california-executive-order-n-16-26-ai-readiness",
+      "sentAt": "2026-12-14T23:56:23.676Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
+      "summary": "### Editorial Candidate Ready · California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/18\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/california-executive-order-n-16-26-ai-readiness/editorial/candidates/california-executive-order-n-16-26-ai-readiness/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49423676281\n- **Factual Summary:** Signed December 11, 2026, California Executive Order N-16-26 mandates weak-encryption retirement across state agencies within 72 hours while directing preparatory work on recursive self-improvement metrics and emergency shutdowns that still need legis"
+    },
+    {
+      "dedupeKey": "frontier-model-visibility-act-banks-kim:ready_for_owner_review:1:766fce88e41aa5cadcdab15b2d97197136f57c6b",
+      "kind": "ready_for_owner_review",
+      "storyId": "frontier-model-visibility-act-banks-kim",
+      "sentAt": "2026-12-14T23:56:23.676Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
+      "summary": "### Editorial Candidate Ready · Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/19\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/frontier-model-visibility-act-banks-kim/editorial/candidates/frontier-model-visibility-act-banks-kim/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49423694967\n- **Factual Summary:** Proposed Frontier Model Visibility Act targets major closed frontier labs with 72-hour risk notices, embedded Commerce examiners and 120-day cease-and-desist orders while carving out open-weight models without defining them.\n- **Evidence Status:** 4 evidence record"
     }
   ]
 }
