@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:48:34.051Z",
+  "updatedAt": "2026-12-14T16:49:08.032Z",
   "lastDiscoveryAt": "2026-12-14T16:47:14.870Z",
-  "lastBriefingDate": null,
+  "lastBriefingDate": "2026-12-14",
   "discoveryIntervalMinutes": 240,
   "candidates": {
     "black-forest-labs-house-ai-policy-testimony": {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:48:34.051Z",
+  "updatedAt": "2026-12-14T16:49:08.032Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -41,6 +41,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: House bill proposes registration for transfers of certain AI models",
       "summary": "### Editorial Candidate Ready · House bill proposes registration for transfers of certain AI models\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/48576093415\n- **Factual Summary:** The House referred H.R. 11301 to Energy and Commerce. Its sponsors call it the TRACE Act. The official text endpoint listed no bill text at the time of review.\n- **Evidence Status:** 5 evidence record(s) (5 `verified_primary`), anchor `EV-113010`, revision 2.\n- **Right of Reply:** `not_required` (not required).\n- *"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-14:black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:0|house-cyber-defense-authorized-ai-testing:ready_for_owner_review:1:0|",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-14T16:49:07.873Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-14)",
+      "summary": "5 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [preparing_handoff]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
     }
   ]
 }
