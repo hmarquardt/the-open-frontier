@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+  "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+  "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
+  "category": "legislation",
+  "state": "preparing_handoff",
+  "discoveredAt": "2026-12-14T16:47:14.870Z",
+  "updatedAt": "2026-12-14T16:47:14.870Z",
+  "leadOrigin": "watchlist:govinfo-bills-feed",
+  "fingerprints": {
+    "billKeys": [
+      "119-s-5886"
+    ],
+    "anchorUrls": [
+      "https://www.govinfo.gov/app/details/BILLS-119s5886is"
+    ],
+    "normalizedHeadline": "s 5886 is clear liability for artificial intelligence misconduct act"
+  },
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
+      "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "sha256": "090082c8c048aacdbf379722fd8c5055bdb3e46992d56bb41224e1e119cc3c4c",
+      "accessStatus": "ok",
+      "summary": "GovInfo Congressional Bills RSS item: S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act"
+    },
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
+      "title": "CLAIM Act (BILLSTATUS-119s5886.xml)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "sha256": "0080cfc67905260944d9ce837e079ed9096ba0b16a1d17c85bb8c0759cdcce7e",
+      "accessStatus": "ok",
+      "summary": "Official GovInfo BILLSTATUS XML: sponsor Sen. Blumenthal, Richard [D-CT], introduced 2026-12-09, latest action 2026-12-09 (Read twice and referred to the Committee on the Judiciary.).",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
+      "excerpt": "{\"title\":\"CLAIM Act\",\"shortTitle\":\"CLAIM Act\",\"introducedDate\":\"2026-12-09\",\"sponsor\":\"Sen. Blumenthal, Richard [D-CT]\",\"cosponsors\":[\"Sen. Schiff, Adam B. [D-CA]\"],\"latestActionDate\":\"2026-12-09\",\"latestActionText\":\"Read twice and referred to the Committee on the Judiciary.\",\"cboItems\":[]}",
+      "metadata": {
+        "title": "CLAIM Act",
+        "shortTitle": "CLAIM Act",
+        "introducedDate": "2026-12-09",
+        "updateDate": "2026-12-12T05:53:26Z",
+        "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
+        "latestActionDate": "2026-12-09",
+        "latestActionText": "Read twice and referred to the Committee on the Judiciary.",
+        "sponsorFullName": "Sen. Blumenthal, Richard [D-CT]",
+        "cosponsors": [
+          "Sen. Schiff, Adam B. [D-CA]"
+        ],
+        "textVersionUrls": [
+          "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/xml/BILLS-119s5886is.xml"
+        ],
+        "cboItems": [],
+        "actions": [
+          {
+            "actionDate": "2026-12-09",
+            "text": "",
+            "type": ""
+          },
+          {
+            "actionDate": "2026-12-09",
+            "text": "Introduced in Senate",
+            "type": "IntroReferral"
+          }
+        ]
+      }
+    }
+  ],
+  "handoff": null,
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 0,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [
+    {
+      "id": "needs-editorial-draft-lead-119-s-5886-s-5886-is-clear-liability-for-artificial-i",
+      "createdAt": "2026-12-14T16:47:14.870Z",
+      "message": "Verified primary lead \"S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act\" is awaiting authored editorial handoff prose (seed via `run.mjs seed` or enable `EDITORIAL_DRAFTER_CMD`).",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
+      "resolved": false
+    }
+  ],
+  "history": [
+    {
+      "from": null,
+      "to": "discovered",
+      "at": "2026-12-14T16:47:14.870Z",
+      "actor": "editorial-discover",
+      "reason": "Discovered GovInfo RSS item 119-s-5886"
+    },
+    {
+      "from": "discovered",
+      "to": "verifying_primary",
+      "at": "2026-12-14T16:47:31.741Z",
+      "actor": "editorial-verify",
+      "reason": "Starting primary-source verification"
+    },
+    {
+      "from": "verifying_primary",
+      "to": "preparing_handoff",
+      "at": "2026-12-14T16:47:31.820Z",
+      "actor": "editorial-verify",
+      "reason": "Verified 2 primary source(s)"
+    }
+  ]
+}

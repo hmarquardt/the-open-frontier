@@ -6,7 +6,7 @@
   "category": "legislation",
   "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-10T14:47:09Z",
-  "updatedAt": "2026-12-14T16:43:15.580Z",
+  "updatedAt": "2026-12-14T16:47:14.870Z",
   "leadOrigin": "existing-pr-3",
   "fingerprints": {
     "billKeys": [
@@ -287,7 +287,15 @@
     "lastFailureKind": null,
     "nextRetryAfter": null
   },
-  "actionableNotes": [],
+  "actionableNotes": [
+    {
+      "id": "text-available-119-hr-11301-v1",
+      "createdAt": "2026-12-14T16:47:14.870Z",
+      "message": "GovInfo BILLSTATUS for H.R. 11301 now lists 1 bill text version(s) (updated 2026-12-12). Review whether to file revision 3 on PR #3 after checking the text.",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "resolved": false
+    }
+  ],
   "history": [
     {
       "from": null,

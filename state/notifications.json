@@ -1,5 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:43:18.115Z",
-  "entries": []
+  "updatedAt": "2026-12-14T16:47:37.711Z",
+  "entries": [
+    {
+      "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
+      "kind": "ready_for_owner_review",
+      "storyId": "black-forest-labs-house-ai-policy-testimony",
+      "sentAt": "2026-12-14T16:47:14.870Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Black Forest Labs outlines open-model regulatory proposals in House testimony",
+      "summary": "### Editorial Candidate Ready · Black Forest Labs outlines open-model regulatory proposals in House testimony\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/4\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/black-forest-labs-house-ai-policy-testimony/editorial/candidates/black-forest-labs-house-ai-policy-testimony/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/48632460739\n- **Factual Summary:** Written testimony submitted to the House Judiciary subcommittee on December 10 calls for pre-release risk evaluation and rules that account for the limits of developer control over distributed models.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-119635`,"
+    },
+    {
+      "dedupeKey": "house-cyber-defense-authorized-ai-testing:ready_for_owner_review:1:75fd46ab141f137f115ed9a27fb5a35dfa3472f5",
+      "kind": "ready_for_owner_review",
+      "storyId": "house-cyber-defense-authorized-ai-testing",
+      "sentAt": "2026-12-14T16:47:14.870Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: House hearing submissions debate AI defense and legal protections for security testing",
+      "summary": "### Editorial Candidate Ready · House hearing submissions debate AI defense and legal protections for security testing\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/6\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/house-cyber-defense-authorized-ai-testing/editorial/candidates/house-cyber-defense-authorized-ai-testing/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/48829782745\n- **Factual Summary:** Armadin's policy chief urged Congress to protect authorized security testing while regulating harmful behavior. AI Now's written testimony stressed basic cybersecurity investment and questioned reliance on defensive AI tools.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_"
+    },
+    {
+      "dedupeKey": "open-source-ai-leadership-act-senate-companion:ready_for_owner_review:1:9a474f9fd946050c3a897c2645b7c4ebe2844297",
+      "kind": "ready_for_owner_review",
+      "storyId": "open-source-ai-leadership-act-senate-companion",
+      "sentAt": "2026-12-14T16:47:14.870Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Senate companion S. 5896 joins House open-source AI bill H.R. 10152",
+      "summary": "### Editorial Candidate Ready · Senate companion S. 5896 joins House open-source AI bill H.R. 10152\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/15\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/open-source-ai-leadership-act-senate-companion/editorial/candidates/open-source-ai-leadership-act-senate-companion/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49338585269\n- **Factual Summary:** Senator Tom Cotton introduced S. 5896 on December 10 as the Senate companion to H.R. 10152, which House Energy and Commerce ordered reported 26-21 in September. Both texts direct Commerce to support U.S. open models and bar bans.\n- **Evidence Status:** 6 evidence record(s) (6 `verified_prim"
+    },
+    {
+      "dedupeKey": "trace-act-ai-platform-registration:ready_for_owner_review:2:efaceab9655711a73c2aa949e81630ebdd215a7b",
+      "kind": "ready_for_owner_review",
+      "storyId": "trace-act-ai-platform-registration",
+      "sentAt": "2026-12-14T16:47:14.870Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: House bill proposes registration for transfers of certain AI models",
+      "summary": "### Editorial Candidate Ready · House bill proposes registration for transfers of certain AI models\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/48576093415\n- **Factual Summary:** The House referred H.R. 11301 to Energy and Commerce. Its sponsors call it the TRACE Act. The official text endpoint listed no bill text at the time of review.\n- **Evidence Status:** 5 evidence record(s) (5 `verified_primary`), anchor `EV-113010`, revision 2.\n- **Right of Reply:** `not_required` (not required).\n- *"
+    }
+  ]
 }

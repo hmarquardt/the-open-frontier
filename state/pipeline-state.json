@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:43:18.115Z",
-  "lastDiscoveryAt": null,
+  "updatedAt": "2026-12-14T16:47:37.711Z",
+  "lastDiscoveryAt": "2026-12-14T16:47:14.870Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
   "candidates": {
@@ -27,14 +27,25 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi": {
+      "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+      "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+      "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "state": "preparing_handoff",
+      "updatedAt": "2026-12-14T16:47:14.870Z",
+      "prNumber": null,
+      "prUrl": null,
+      "revision": 0,
+      "actionableNoteCount": 1
+    },
     "open-source-ai-leadership-act-senate-companion": {
       "storyId": "open-source-ai-leadership-act-senate-companion",
       "slug": "open-source-ai-leadership-act-senate-companion",
       "title": "Senate companion S. 5896 joins House open-source AI bill H.R. 10152",
-      "state": "preparing_handoff",
-      "updatedAt": "2026-12-14T16:43:15.580Z",
-      "prNumber": null,
-      "prUrl": null,
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-14T16:47:14.870Z",
+      "prNumber": 15,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -43,12 +54,26 @@
       "slug": "trace-act-ai-platform-registration",
       "title": "House bill proposes registration for transfers of certain AI models",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "updatedAt": "2026-12-14T16:47:14.870Z",
       "prNumber": 3,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
       "revision": 2,
-      "actionableNoteCount": 0
+      "actionableNoteCount": 1
     }
   },
-  "lastRunSummary": null
+  "lastRunSummary": {
+    "runId": "run-20261214164714",
+    "startedAt": "2026-12-14T16:47:14.870Z",
+    "finishedAt": "2026-12-14T16:47:37.711Z",
+    "mode": "tick",
+    "actor": "local-editorial-pipeline",
+    "resumedCount": 1,
+    "discoveredCount": 1,
+    "submittedCount": 0,
+    "validatedCount": 0,
+    "escalatedCount": 0,
+    "notificationsSent": 4,
+    "notificationsSuppressed": 0,
+    "errors": []
+  }
 }
