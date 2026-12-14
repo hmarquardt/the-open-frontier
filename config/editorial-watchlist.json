@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "targets": [
+    {
+      "id": "us-119-s-5896",
+      "kind": "congress_bill",
+      "congress": 119,
+      "chamber": "s",
+      "number": 5896,
+      "billKey": "119-s-5896",
+      "label": "Open-Source AI Leadership Act (Senate, S. 5896)",
+      "category": "legislation",
+      "storyId": "open-source-ai-leadership-act-senate-companion",
+      "companionBillKey": "119-hr-10152",
+      "supplementalUrls": [
+        "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-accelerate-american-open-ai-model-development-and-adoption/",
+        "https://www.cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf"
+      ]
+    },
+    {
+      "id": "us-119-hr-10152",
+      "kind": "congress_bill",
+      "congress": 119,
+      "chamber": "hr",
+      "number": 10152,
+      "billKey": "119-hr-10152",
+      "label": "Open-Source AI Leadership Act (House, H.R. 10152)",
+      "category": "legislation",
+      "storyId": "open-source-ai-leadership-act-senate-companion",
+      "companionBillKey": "119-s-5896",
+      "supplementalUrls": [
+        "https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce",
+        "https://www.cbo.gov/publication/62943"
+      ]
+    },
+    {
+      "id": "us-119-hr-11301",
+      "kind": "congress_bill",
+      "congress": 119,
+      "chamber": "hr",
+      "number": 11301,
+      "billKey": "119-hr-11301",
+      "label": "TRACE Act (House, H.R. 11301)",
+      "category": "legislation",
+      "storyId": "trace-act-ai-platform-registration",
+      "supplementalUrls": []
+    },
+    {
+      "id": "federal-register-ai-governance",
+      "kind": "federal_register_query",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=10&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22+%22open%22",
+      "label": "Federal Register AI open-model governance documents",
+      "category": "regulation",
+      "keywords": [
+        "artificial intelligence",
+        "frontier model",
+        "open-weight",
+        "open source",
+        "foundation model"
+      ]
+    },
+    {
+      "id": "govinfo-bills-feed",
+      "kind": "govinfo_bills_rss",
+      "url": "https://www.govinfo.gov/rss/bills.xml",
+      "label": "GovInfo Congressional Bills RSS feed",
+      "category": "legislation",
+      "keywords": [
+        "open-source ai",
+        "open artificial intelligence",
+        "frontier model",
+        "frontier ai",
+        "open-weight",
+        "ai model",
+        "artificial intelligence misconduct"
+      ]
+    }
+  ]
+}

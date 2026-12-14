@@ -1,0 +1,71 @@
+name: Editorial pipeline watch
+
+# Cloud backup for discovery, primary-source verification, validation reconciliation,
+# and morning briefings on the durable `editorial-state` orphan branch.
+#
+# Safety boundaries:
+# - Never modifies `main`, never triggers `deploy.yml`, and never clears `draft: true`.
+# - Runs with `--submit-mode defer` because `.github/workflows/editorial.yml` requires
+#   `github.actor == github.repository_owner` (`hmarquardt`), which the local macOS
+#   LaunchAgent satisfies without weakening repository workflow gates.
+
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+    - cron: '0 8 * * *'
+      timezone: America/Chicago
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Pipeline operation mode
+        type: choice
+        default: tick
+        options:
+          - tick
+          - briefing
+          - reconcile
+
+permissions: {}
+concurrency:
+  group: editorial-pipeline
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    if: github.repository == 'hmarquardt/the-open-frontier' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Execute scheduled editorial watch or morning briefing
+        env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          DISPATCH_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [[ "${DISPATCH_MODE:-}" == "briefing" || "$EVENT_SCHEDULE" == "0 8 * * *" ]]; then
+            node scripts/editorial-pipeline/run.mjs briefing
+          elif [[ "${DISPATCH_MODE:-}" == "reconcile" ]]; then
+            node scripts/editorial-pipeline/run.mjs reconcile
+          else
+            node scripts/editorial-pipeline/run.mjs tick --submit-mode defer
+          fi

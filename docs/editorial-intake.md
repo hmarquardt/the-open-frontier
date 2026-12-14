@@ -2,6 +2,8 @@
 
 Use GitHub repository **hmarquardt/the-open-frontier**. Every issue, commit, draft and attachment is public on submission. Submit only material cleared for public disclosure. Keep correspondence, credentials, private conversations and licensed copies out of submissions. An external agent must read the primary artifacts and check existing coverage before preparing a handoff.
 
+For unattended orchestration, durable candidate state (`editorial-state`), local scheduling, validation reconciliation, and owner briefings, see the [editorial pipeline operations guide](editorial-pipeline.md).
+
 ## Working connector contract
 
 1. Authenticate to **hmarquardt/the-open-frontier** as the repository owner. The working transport needs **Contents write** and **Pull requests write**. Before submitting, check the existing corpus, article slugs and open editorial branches as described below.
