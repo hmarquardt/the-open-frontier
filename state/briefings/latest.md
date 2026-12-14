@@ -1,6 +1,6 @@
 # Open Frontier — Morning Editorial Briefing (2026-12-14, America/Chicago)
 
-Generated at 2026-12-14T16:49:07.873Z. Actionable items: 5.
+Generated at 2026-12-14T16:52:17.014Z. Actionable items: 5.
 
 ### Editorial Candidate Ready · Black Forest Labs outlines open-model regulatory proposals in House testimony
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/4
@@ -31,15 +31,11 @@ Generated at 2026-12-14T16:49:07.873Z. Actionable items: 5.
   - The text and current status of specific bills mentioned by the witnesses were not independently checked; the article does not assert their status or legal effect.
 - **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
 
-### Editorial Candidate Ready · S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act
-- **Draft PR:** (PR pending)
-- **Review Packet:** (REVIEW.md pending)
-- **Validation Run:** verified on head
-- **Factual Summary:** S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act
-- **Evidence Status:** 0 evidence record(s) (0 `verified_primary`), anchor `none`, revision 0.
-- **Right of Reply:** `unknown` (not required).
-- **Unresolved Questions & Limitations:** None listed.
-- **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
+### Editorial Lead Awaiting Drafting · S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act
+- **Story ID:** `lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi`
+- **State:** `preparing_handoff` (origin: `watchlist:govinfo-bills-feed`)
+- **Verified Sources:** https://www.govinfo.gov/app/details/BILLS-119s5886is, https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml
+- **Exact Decision Required:** Seed a primary-sourced handoff via `node scripts/editorial-pipeline/run.mjs seed <file.json>` or dismiss with `archive lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi`.
 - **Tracked Primary Updates:**
   - Verified primary lead "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act" is awaiting authored editorial handoff prose (seed via `run.mjs seed` or enable `EDITORIAL_DRAFTER_CMD`). (https://www.govinfo.gov/app/details/BILLS-119s5886is)
 

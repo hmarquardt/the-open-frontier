@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:50:36.435Z",
+  "updatedAt": "2026-12-14T16:52:17.169Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -47,6 +47,16 @@
       "kind": "morning_briefing",
       "storyId": null,
       "sentAt": "2026-12-14T16:49:07.873Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-14)",
+      "summary": "5 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [preparing_handoff]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-14:black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:0|house-cyber-defense-authorized-ai-testing:ready_for_owner_review:1:0|",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-14T16:52:17.014Z",
       "suppressed": false,
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-14)",
