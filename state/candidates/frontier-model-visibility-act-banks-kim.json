@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "storyId": "frontier-model-visibility-act-banks-kim",
+  "slug": "frontier-model-visibility-act-banks-kim",
+  "title": "Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
+  "category": "legislation",
+  "state": "preparing_handoff",
+  "discoveredAt": "2026-12-14T23:51:21Z",
+  "updatedAt": "2026-12-14T23:51:36.675Z",
+  "leadOrigin": "seeded-handoff",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0"
+    ],
+    "normalizedHeadline": "bipartisan senate bill proposes commerce oversight emergency orders and an undefined open weight carve out"
+  },
+  "sources": [
+    {
+      "url": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "title": "Frontier Model Visibility Act — Senate Legislative Counsel Draft WAL26765 1PY",
+      "kind": "public_record",
+      "publisher": "Office of Senator Jim Banks (Senate Legislative Counsel Draft WAL26765 1PY)",
+      "retrievalDate": "2026-12-14",
+      "publicationDate": "2026-12-09",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "11-page Senate Legislative Counsel draft dated December 9, 2026 (WAL26765 1PY, marked S. __) introduced by Sens. Jim Banks and Andy Kim. Sets $500M revenue / $1B R&D thresholds and Sec. 7(b) designation power, quarterly and 72-hour national security reporting, 180-day embedded examinations, whistleblower protections, 30/120-day temporary cease-and-desist orders, daily civil penalties and Sec. 10(3) open-weight exclusion.",
+      "archiveUrl": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0"
+    },
+    {
+      "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "title": "Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models",
+      "kind": "public_record",
+      "publisher": "Office of Senator Jim Banks",
+      "retrievalDate": "2026-12-14",
+      "publicationDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Senate press release dated December 14, 2026 announcing bipartisan introduction of the Frontier Model Visibility Act by Sens. Jim Banks (R-IN) and Andy Kim (D-NJ), summarizing reporting, acute-risk notification, examination, cease-and-desist and open-weight exclusion provisions, plus third-party endorsements.",
+      "archiveUrl": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/"
+    },
+    {
+      "url": "https://www.house.gov/representatives/find-your-representative",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative"
+    },
+    {
+      "url": "https://www.senate.gov/senators/senators-contact.htm",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "frontier-model-visibility-act-banks-kim",
+    "revision": 1,
+    "revisionNote": "Initial draft prepared from the December 14, 2026 Senate press release and Senate Legislative Counsel draft WAL26765 1PY.",
+    "eventAt": "2026-12-14",
+    "discoveredAt": "2026-12-14T23:51:21Z",
+    "category": "legislation",
+    "disposition": "news_dispatch",
+    "headline": "Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
+    "slug": "frontier-model-visibility-act-banks-kim",
+    "summary": "Proposed Frontier Model Visibility Act targets major closed frontier labs with 72-hour risk notices, embedded Commerce examiners and 120-day cease-and-desist orders while carving out open-weight models without defining them.",
+    "epistemicNote": "Bill mechanics and thresholds are verified directly against Senate Legislative Counsel draft WAL26765 1PY and Senator Jim Banks’s December 14 press release; bill status, sponsor rationales and open-ecosystem implications are separated from operative text as attributed statements, editorial analysis and unresolved questions.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "Senators Jim Banks (R-IN) and Andy Kim (D-NJ) announced the Frontier Model Visibility Act on December 14, 2026, releasing a draft bill to grant the Commerce Department reporting, examination and temporary enforcement powers over major U.S. frontier AI developers.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267650",
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The measure is proposed legislation, not enacted law: the released text is an unnumbered Senate Legislative Counsel draft (WAL26765 1PY, marked S. __) with its committee referral blank, and no official Government Publishing Office print or Senate bill number appeared on GovInfo as of December 14.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Under Section 2(2), covered developers are U.S.-jurisdiction entities training frontier models determined by Commerce under Section 3(b)(3) that meet either $500 million in prior-year gross revenue or $1 billion in prior-year model R&D spending across affiliates, or are individually designated by the Secretary of Commerce under Section 7(b).",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "Section 7(b) allows Commerce to designate smaller labs or research groups whose models have comparable capabilities or national security risks, subject to written notice and review in federal district court in Washington, D.C. under a substantial-evidence standard.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The draft narrows oversight to covered national security risks — including cyber threats, model-weight theft, autonomous capabilities, AI-accelerated R&D and internal deployments — while Section 2(3)(C) explicitly excludes generalized economic, labor, social, political or speech viewpoint concerns.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "Covered developers would submit quarterly security and evaluation reports under Section 3 and notify Commerce within 72 hours of acute risks such as weight exfiltration, unauthorized foreign access, safeguard evasion or models modifying training code or weights with limited human oversight; Commerce must alert 13 congressional committee leadership offices within 48 hours.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "When the Secretary makes a written finding of substantial or imminent national security risk, Section 4 authorizes security-cleared Commerce staff or retained experts to conduct embedded inspections for renewable 180-day periods, backed by FOIA confidentiality exemptions and Section 5 anti-retaliation rules for whistleblowers.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "Section 6 empowers Commerce to issue temporary cease-and-desist orders capped at 30 days per order and 120 days total unless Commerce seeks a D.D.C. injunction, alongside Section 7(c) civil penalties up to $5 million per violation — or 1% of prior-year model R&D spending for willful violations — assessed daily, while Section 6(f) bars pre-training or pre-deployment licensing permits.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "Section 10(3) states that nothing in the Act authorizes Commerce to regulate the development, release, distribution, modification or use of open-weight models, while Section 10(4) specifies that the bill does not limit or alter federal authority under any other statute.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "Senators Banks and Kim said the bill prevents frontier models from becoming a national-security black box and pairs targeted oversight with strict guardrails, while supporters cited in Banks’s release pointed to internal lab risks, cyber threats and weight theft as reasons for early federal visibility.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-267650"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Section 10(3) uses the phrase open-weight models without defining it in Section 2, leaving open how it treats fully open-source AI (which pairs weights with training data, code and permissive licenses) versus weight-only releases with use restrictions, and how it interacts with Section 2(1)(C) coverage of risky access to non-public model weights.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "For independent labs and academic teams below the $500 million and $1 billion thresholds, Section 7(b) creates compliance uncertainty if their models approach Commerce capability metrics, while FOIA-exempt embedded monitoring under Section 4 concentrates oversight details inside executive agencies and Congress rather than public records.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-267651"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "The official Senate bill number, Senate committee referral and any companion House introduction remain unrecorded in Government Publishing Office bill status files.",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Publish a follow-up update once GovInfo posts the numbered S. bill status XML and official GPO bill print."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-267651",
+        "title": "Frontier Model Visibility Act — Senate Legislative Counsel Draft WAL26765 1PY",
+        "kind": "public_record",
+        "publisher": "Office of Senator Jim Banks (Senate Legislative Counsel Draft WAL26765 1PY)",
+        "sourceUrl": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+        "publicationDate": "2026-12-09",
+        "retrievalDate": "2026-12-14",
+        "quote": "Nothing in this Act shall be construed to— (3) authorize the Secretary to regulate the development, release, distribution, modification, or use of open-weight models; or (4) limit, alter, or supersede any authority under any other provision of law.",
+        "summary": "11-page Senate Legislative Counsel draft dated December 9, 2026 (WAL26765 1PY, marked S. __) introduced by Sens. Jim Banks and Andy Kim. Sets $500M revenue / $1B R&D thresholds and Sec. 7(b) designation power, quarterly and 72-hour national security reporting, 180-day embedded examinations, whistleblower protections, 30/120-day temporary cease-and-desist orders, daily civil penalties and Sec. 10(3) open-weight exclusion.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved directly on 2026-12-14 via link on banks.senate.gov (HTTP 200 PDF, 11 pages). Official GPO bill print not yet published on GovInfo; source permalink used as archiveUrl because no separate third-party web archive was captured.",
+        "archiveUrl": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-14",
+            "summary": "Retrieved and verified full 11-page draft bill text linked by Sen. Banks."
+          }
+        ]
+      },
+      {
+        "id": "EV-267650",
+        "title": "Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models",
+        "kind": "public_record",
+        "publisher": "Office of Senator Jim Banks",
+        "sourceUrl": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+        "publicationDate": "2026-12-14",
+        "retrievalDate": "2026-12-14",
+        "quote": "The legislation only applies to closed models and explicitly excludes open-weight models.",
+        "summary": "Official Senate press release dated December 14, 2026 announcing bipartisan introduction of the Frontier Model Visibility Act by Sens. Jim Banks (R-IN) and Andy Kim (D-NJ), summarizing reporting, acute-risk notification, examination, cease-and-desist and open-weight exclusion provisions, plus third-party endorsements.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Verified HTTP 200 OK official Senate press release on 2026-12-14; source permalink used as archiveUrl.",
+        "archiveUrl": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-14",
+            "summary": "Verified official announcement and endorsement statements."
+          }
+        ]
+      },
+      {
+        "id": "EV-101526",
+        "title": "U.S. House of Representatives — Find Your Representative official lookup",
+        "kind": "public_record",
+        "publisher": "U.S. House of Representatives",
+        "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+        "retrievalDate": "2026-12-14",
+        "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+        "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-14",
+            "summary": "Verified official House constituent lookup URL."
+          }
+        ]
+      },
+      {
+        "id": "EV-101527",
+        "title": "U.S. Senate — Official Senators Contact Directory",
+        "kind": "public_record",
+        "publisher": "U.S. Senate",
+        "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+        "retrievalDate": "2026-12-14",
+        "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+        "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-14",
+            "summary": "Verified official Senate contact directory URL."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-267651",
+    "recordUpdates": [
+      {
+        "recordType": "legislation",
+        "recordKey": "frontier-model-visibility-act",
+        "proposedChange": "Create a new federal legislation tracking entry for the Banks-Kim Frontier Model Visibility Act once GovInfo assigns an official 119th Congress Senate bill number.",
+        "evidence": [
+          "EV-267650",
+          "EV-267651"
+        ]
+      }
+    ],
+    "relatedStories": [
+      "understanding-californias-frontier-ai-bills",
+      "december-2026-ai-governance-timeline"
+    ],
+    "knownLimitations": [
+      "The released text is Senate Legislative Counsel draft WAL26765 1PY (marked S. __) hosted by Senator Banks’s office; an official Government Publishing Office bill print and Senate bill number were not yet available on GovInfo as of December 14, 2026.",
+      "Congress.gov returned HTTP 403 anti-bot challenges during verification and was not bypassed.",
+      "The draft bill leaves the term open-weight model undefined in Section 2, so the boundary for partial weight releases or pre-release weight transitions depends on future Commerce guidance under Section 3."
+    ],
+    "unresolvedQuestions": [
+      "Which Senate committee will receive formal referral, and will an official Senate bill number or House companion match WAL26765 1PY without amendment?",
+      "How will the Commerce Secretary reconcile Section 10(3) with Section 2(1)(C) when a covered developer intends to publish previously non-public model weights as an open-weight release?",
+      "What capability or compute thresholds will Commerce adopt under Section 3(b)(3) and Section 7(b) for designating developers below $500M revenue or $1B R&D spend?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports official legislative text and sponsor statements; makes no adverse factual allegations against private parties."
+    },
+    "socialCard": {
+      "title": "Senate Frontier Model Visibility Act: Oversight and Open-Weight Carve-Out"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "Sens. Jim Banks and Andy Kim released the bipartisan Frontier Model Visibility Act today: quarterly & 72-hour Commerce risk reporting, embedded examiners, 120-day temporary halt orders, and a Sec. 10(3) open-weight exclusion that leaves \"open-weight model\" undefined. Draft review:"
+      },
+      {
+        "channel": "newsletter",
+        "text": "New federal AI legislation: The Frontier Model Visibility Act pairs $500M/$1B thresholds and Commerce designation powers with a carve-out for open-weight models—leaving key definitions and other statutory authorities open."
+      }
+    ],
+    "civicResponse": {
+      "version": 1,
+      "identifier": "Frontier Model Visibility Act (Banks-Kim Senate Draft WAL26765 1PY)",
+      "jurisdiction": {
+        "kind": "federal_legislature",
+        "code": "US",
+        "name": "United States Congress"
+      },
+      "status": "Proposed legislation (not enacted law): announced Dec 14, 2026 as draft S. __ by Sens. Jim Banks (R-IN) and Andy Kim (D-NJ); official Senate bill number pending on GovInfo.",
+      "verifiedOn": "2026-12-14",
+      "evidence": [
+        "EV-267650",
+        "EV-267651",
+        "EV-101526",
+        "EV-101527"
+      ],
+      "provisions": [
+        {
+          "text": "Section 2(2) and Section 7(b) cover frontier developers with $500M revenue, $1B R&D spend, or Commerce designation for comparable capability or risk.",
+          "evidence": [
+            "EV-267651"
+          ]
+        },
+        {
+          "text": "Sections 3, 4 and 6 create quarterly and 72-hour risk reporting, 180-day embedded examinations and up to 120-day cease-and-desist orders without pre-deployment licensing.",
+          "evidence": [
+            "EV-267651"
+          ]
+        },
+        {
+          "text": "Section 10(3) excludes open-weight models from Commerce regulation under this Act without defining the term in Section 2 or limiting other federal laws.",
+          "evidence": [
+            "EV-267651"
+          ]
+        }
+      ],
+      "topics": [
+        "open-weight-models",
+        "due-process",
+        "regulatory-capture"
+      ],
+      "channels": [
+        {
+          "kind": "website",
+          "value": "https://www.house.gov/representatives/find-your-representative",
+          "verifiedOn": "2026-12-14",
+          "office": "U.S. House of Representatives",
+          "label": "Find your U.S. House representative",
+          "evidence": "EV-101526"
+        },
+        {
+          "kind": "website",
+          "value": "https://www.senate.gov/senators/senators-contact.htm",
+          "verifiedOn": "2026-12-14",
+          "office": "U.S. Senate",
+          "label": "Contact your U.S. senators",
+          "evidence": "EV-101527"
+        }
+      ],
+      "deadlines": []
+    },
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "preparing_handoff",
+      "at": "2026-12-14T23:51:36.675Z",
+      "actor": "local-editorial-pipeline",
+      "reason": "Seeded verified handoff for frontier-model-visibility-act-banks-kim revision 1"
+    }
+  ]
+}
