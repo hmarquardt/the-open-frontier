@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:09:15.464Z",
+  "updatedAt": "2026-12-14T17:16:56.662Z",
   "lastDiscoveryAt": "2026-12-14T16:47:14.870Z",
   "lastBriefingDate": "2026-12-14",
   "discoveryIntervalMinutes": 240,
@@ -31,11 +31,11 @@
       "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
-      "state": "preparing_handoff",
-      "updatedAt": "2026-12-14T16:47:14.870Z",
-      "prNumber": null,
-      "prUrl": null,
-      "revision": 0,
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-14T17:16:53.738Z",
+      "prNumber": 17,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
+      "revision": 1,
       "actionableNoteCount": 1
     },
     "open-source-ai-leadership-act-senate-companion": {
@@ -43,7 +43,7 @@
       "slug": "open-source-ai-leadership-act-senate-companion",
       "title": "Senate companion S. 5896 joins House open-source AI bill H.R. 10152",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T16:47:14.870Z",
+      "updatedAt": "2026-12-14T17:15:47.083Z",
       "prNumber": 15,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
       "revision": 1,
@@ -54,7 +54,7 @@
       "slug": "trace-act-ai-platform-registration",
       "title": "House bill proposes registration for transfers of certain AI models",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T16:47:14.870Z",
+      "updatedAt": "2026-12-14T17:15:47.083Z",
       "prNumber": 3,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
       "revision": 2,
@@ -62,18 +62,18 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261214170545",
-    "startedAt": "2026-12-14T17:05:45.588Z",
-    "finishedAt": "2026-12-14T17:05:56.241Z",
+    "runId": "run-20261214171547",
+    "startedAt": "2026-12-14T17:15:47.083Z",
+    "finishedAt": "2026-12-14T17:16:56.662Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
-    "resumedCount": 1,
+    "resumedCount": 3,
     "discoveredCount": 0,
-    "submittedCount": 0,
+    "submittedCount": 1,
     "validatedCount": 0,
     "escalatedCount": 0,
-    "notificationsSent": 0,
-    "notificationsSuppressed": 4,
+    "notificationsSent": 2,
+    "notificationsSuppressed": 2,
     "errors": []
   }
 }
