@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-588600",
+      "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
+      "retrievalDate": "2026-12-14",
+      "summary": "GovInfo’s Congressional Bills listing identifies S. 5886 and its title in the version introduced in the Senate.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded the GovInfo listing for the introduced bill."
+        }
+      ]
+    },
+    {
+      "id": "EV-588601",
+      "title": "Official GPO text (BILLS-119s5886is)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "The introduced text sets out the proposed definitions, including the treatment of modified open-weight models, and the provisions governing developer liability, the mental-state presumption, private suits, preservation of state law, applicability, and sunset.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded the introduced text and the provisions covered in the dispatch."
+        }
+      ]
+    },
+    {
+      "id": "EV-588602",
+      "title": "CLAIM Act (BILLSTATUS-119s5886.xml)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
+      "retrievalDate": "2026-12-14",
+      "summary": "The bill status record identifies Richard Blumenthal as sponsor and Adam Schiff as cosponsor. It lists the December 9, 2026, second reading and referral to the Senate Judiciary Committee as the latest action.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded sponsorship and the latest action listed in the supplied status record."
+        }
+      ]
+    }
+  ]
+}
