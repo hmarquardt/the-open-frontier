@@ -1,8 +1,8 @@
 # Owner review
 
-Senate companion S. 5896 joins House open-source AI bill H.R. 10152
+Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy
 
-Revision 1 · Initial dispatch verifying Senate introduction of S. 5896, Senate Legislative Counsel draft text, and House companion H.R. 10152 committee and CBO records.
+Revision 2 · Editorial quality pass: explain open-weight vs. open-source definitions, ecosystem implications, Sec. 4 scope limit, and add verified federal contact channels.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -10,14 +10,14 @@ Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release au
 
 ## Evidence and open questions
 
-GovInfo XML and GPO bill text establish Senate introduction of S. 5896, House Energy and Commerce actions on H.R. 10152, and the existence of a December 1 CBO cost estimate. S. 5896 wording comes from Sen. Cotton&#39;s released Senate Legislative Counsel draft PDF because GPO has not yet posted S. 5896 text, and cbo.gov returned HTTP 403 to automated retrieval.
+GovInfo XML and GPO bill text establish S. 5896 introduction and H.R. 10152 House committee action. Senate text rests on Sen. Cotton&#39;s released Senate Legislative Counsel draft PDF because GPO has not posted S. 5896, and cbo.gov returned HTTP 403.
 
-- GPO GovInfo has not yet posted the official introduced print for S. 5896 &#40;BILLS-119s5896is returned HTTP 302 to &#47;error on 2026-12-14&#41;&#59; Senate wording rests on Sen. Cotton&#39;s released Senate Legislative Counsel draft PDF.
-- GPO GovInfo has not yet posted a reported-in-House print &#40;RH&#41; for H.R. 10152 after the September 16 committee markup, so any committee amendments explaining the 26-21 vote split remain unverified in official GPO bill text.
-- Direct automated requests to cbo.gov&#47;publication&#47;62943 returned HTTP 403 &#40;DataDome challenge&#41; and congress.gov returned HTTP 403 &#40;Cloudflare challenge&#41;&#59; the CBO cost estimate dollar figure is not stated from primary inspection.
-- Did House Energy and Commerce adopt any amendments during the September 16 markup that produced the 26-21 party-line or split vote&#63;
-- Does the CBO cost estimate at cbo.gov&#47;publication&#47;62943 identify any intergovernmental or private-sector mandates or specific funding assumptions&#63;
-- Does the official GPO-printed S. 5896 introduced text match the December 10 Senate Legislative Counsel draft PDF verbatim&#63;
+- GPO GovInfo has not yet posted the official introduced print for S. 5896 &#40;BILLS-119s5896is returned HTTP 302 to &#47;error on 2026-12-14&#41;&#59; Senate wording rests on Sen. Cotton&#39;s released Senate Legislative Counsel draft PDF and has not been verified against an official GPO print.
+- GPO GovInfo has not yet posted a reported-in-House print &#40;RH&#41; or committee report for H.R. 10152 after the September 16 markup, so any committee amendments explaining the 26-21 vote split remain unverified.
+- Direct automated requests to cbo.gov&#47;publication&#47;62943 returned HTTP 403 &#40;DataDome challenge&#41; and congress.gov returned HTTP 403 &#40;Cloudflare challenge&#41;&#59; the CBO cost estimate dollar figure is omitted.
+- Did House Energy and Commerce adopt amendments during the September 16 markup that explain the 26-21 committee vote&#63;
+- Will the official GPO-printed S. 5896 text differ from the December 10 Senate Legislative Counsel draft PDF&#63;
+- What budgetary cost and mandate findings appear in CBO publication 62943 once inspected directly&#63;
 
 ## Right of reply
 
@@ -28,7 +28,7 @@ Status: not_required. Recipients: none.
 ## Civic response
 
 Review the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.
-Civic evidence: EV-101520, EV-101522, EV-101523, EV-101524
+Civic evidence: EV-101520, EV-101522, EV-101523, EV-101524, EV-101526, EV-101527
 
 ## Proposed record changes
 
@@ -37,7 +37,7 @@ Civic evidence: EV-101520, EV-101522, EV-101523, EV-101524
 
 ## Draft distribution copy
 
-manual — S. 5896 joins House-advanced H.R. 10152 as the Open-Source AI Leadership Act. Our dispatch checks the primary statutory text, the September 26-21 committee vote, and where official GPO and CBO records remain pending or access-blocked. https://theopenfrontier.org/ledger/open-source-ai-leadership-act-senate-companion/
+manual — S. 5896 joins House-advanced H.R. 10152 as the Open-Source AI Leadership Act. Neither is enacted law. Our dispatch examines the statutory open-weight vs. open-source definition, Commerce risk benchmarks, Sec. 4 scope limits, and pending GPO&#47;CBO gaps. https://theopenfrontier.org/ledger/open-source-ai-leadership-act-senate-companion/
 
 ## Decision
 
