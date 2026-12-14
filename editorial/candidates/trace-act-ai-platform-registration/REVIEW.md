@@ -1,8 +1,8 @@
 # Owner review
 
-House bill proposes registration for transfers of certain AI models
+TRACE Act text details user ID rules, derived models and safe harbor
 
-Revision 2 · Add the separate House actions record as a direct citation for introduction and committee referral.
+Revision 3 · Incorporate newly published official GPO Introduced in House text &#40;BILLS-119hr11301ih&#41; and updated GovInfo BILLSTATUS record.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -10,11 +10,12 @@ Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release au
 
 ## Evidence and open questions
 
-House records establish introduction, sponsorship and referral. The sponsors describe the intended coverage. The statutory details await review of the bill text.
+GovInfo BILLSTATUS XML and official GPO Introduced in House text establish introduction, sponsorship, and operative statutory text. H.R. 11301 is a referred bill, not enacted law, and numeric parameter thresholds await Commerce rulemaking.
 
-- The official bill text endpoint returned no versions at retrieval.
-- Which platforms, transfers and model capabilities fall within the proposed definitions&#63;
-- What exceptions, retention periods and enforcement mechanisms does the text specify&#63;
+- Numeric parameter thresholds for covered foundation models are delegated to a Commerce rulemaking within one year of enactment and are not specified in the statutory text.
+- No committee hearing, markup, or CBO cost estimate is recorded for H.R. 11301 as of 2026-12-14.
+- What total parameter floor will the Office of Information and Communications Technology and Services adopt if enacted&#63;
+- How would covered platforms verify non-U.S. individual government IDs and foreign beneficial ownership across command-line or API downloads&#63;
 
 ## Right of reply
 
@@ -24,11 +25,11 @@ Status: not_required. Recipients: none.
 
 ## Proposed record changes
 
-- legislation / us-119-hr-11301 — Add introduction and committee referral dated December 9. Reserve analysis of exemptions and enforcement until text is available. (EV-113011, EV-113014)
+- legislation / us-119-hr-11301 — Add H.R. 11301 &#40;TRACE Act&#41; introduction dated December 9, Energy and Commerce referral, and statutory summary from published Introduced in House text &#40;EV-113016&#41;. (EV-113011, EV-113014, EV-113015, EV-113016)
 
 ## Draft distribution copy
 
-manual — H.R. 11301 reached the House Energy and Commerce Committee. Our dispatch separates the record of introduction from the sponsors’ description of platform registration. https://theopenfrontier.org/ledger/trace-act-ai-platform-registration/
+manual — The official GPO text for H.R. 11301 &#40;TRACE Act&#41; is now published. Our updated dispatch covers downloader&#47;uploader ID mandates, derived-model scope, two-year deletion limits, and the 10-day platform safe harbor. https://theopenfrontier.org/ledger/trace-act-ai-platform-registration/
 
 ## Decision
 

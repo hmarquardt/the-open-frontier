@@ -105,6 +105,52 @@
           "summary": "Retrieved the primary record and preserved the cited material."
         }
       ]
+    },
+    {
+      "id": "EV-113015",
+      "title": "H.R. 11301, 119th Congress, GovInfo BILLSTATUS XML (updated 2026-12-12)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Updated official XML record confirming introduction by Rep. Josh Gottheimer and cosponsor Rep. John Moolenaar on December 9, referral to House Energy and Commerce, and publication of the Introduced in House text version.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved updated GovInfo BILLSTATUS XML showing published text version."
+        }
+      ]
+    },
+    {
+      "id": "EV-113016",
+      "title": "H.R. 11301 as Introduced in House (BILLS-119hr11301ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official GPO Introduced in House bill text for the TRACE Act setting out platform registration duties for downloaders and uploaders, covered-model definitions (including derived models), ICTS parameter thresholds, 2-year retention, safe harbor, and $50,000/$10,000 penalties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full official GPO bill text with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and reviewed full Introduced in House text of H.R. 11301."
+        }
+      ]
     }
   ]
 }
