@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "storyId": "california-executive-order-n-16-26-ai-readiness",
+  "slug": "california-executive-order-n-16-26-ai-readiness",
+  "title": "California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
+  "category": "regulation",
+  "state": "preparing_handoff",
+  "discoveredAt": "2026-12-14T23:51:21Z",
+  "updatedAt": "2026-12-14T23:51:53.591Z",
+  "leadOrigin": "seeded-handoff",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+    ],
+    "normalizedHeadline": "california eo n 16 26 orders 72 hour state encryption upgrades and prepares ai shutoff and rsi frameworks"
+  },
+  "sources": [
+    {
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "title": "California Executive Order N-16-26 (Signed Final Order)",
+      "kind": "public_record",
+      "publisher": "Office of Governor Gavin Newsom (State of California)",
+      "retrievalDate": "2026-12-14",
+      "publicationDate": "2026-12-11",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Signed 3-page Executive Order N-16-26 dated December 11, 2026. Orders 72-hour CDT direction to retire weak state encryption, Cal OES/Cal-CSIC critical-infrastructure cryptographic coordination, GovOps draft RSI disclosure metrics and Cal OES emergency shutdown protocol guidance contingent on authorizing legislation, plus CalHR hiring updates and trade-secret security duties.",
+      "archiveUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
+    },
+    {
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "kind": "public_record",
+      "publisher": "Office of Governor Gavin Newsom",
+      "retrievalDate": "2026-12-14",
+      "publicationDate": "2026-12-11",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official December 11, 2026 Governor press release contextualizing Executive Order N-16-26 alongside California’s enacted SB 53, SB 813 and AB 1405 statutes, November expert report and newly introduced legislative proposals.",
+      "archiveUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+    },
+    {
+      "url": "https://findyourrep.legislature.ca.gov/",
+      "title": "Find Your California Representatives",
+      "kind": "public_record",
+      "publisher": "California Legislature",
+      "retrievalDate": "2026-12-11",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "The official Legislature tool uses an address to find the corresponding California Assembly and Senate districts and representatives.",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/b053fea7485fb0685c45cdeeb7ba593dda78e680/docs/civic-sources/california-representative-lookup-2026-12-11.txt"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "california-executive-order-n-16-26-ai-readiness",
+    "revision": 1,
+    "revisionNote": "Initial draft prepared from the signed Executive Order N-16-26 PDF and December 11, 2026 Governor press release.",
+    "eventAt": "2026-12-11",
+    "discoveredAt": "2026-12-14T23:51:21Z",
+    "category": "regulation",
+    "disposition": "news_dispatch",
+    "headline": "California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
+    "slug": "california-executive-order-n-16-26-ai-readiness",
+    "summary": "Signed December 11, 2026, California Executive Order N-16-26 mandates weak-encryption retirement across state agencies within 72 hours while directing preparatory work on recursive self-improvement metrics and emergency shutdowns that still need legislation.",
+    "epistemicNote": "Directives and legal scope are verified against the signed text of Executive Order N-16-26 and the Governor’s December 11 announcement; administration rationale is attributed to Governor Newsom, and ecosystem implications for open-weight models and pending state bills are separated as editorial analysis.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "On December 11, 2026, California Governor Gavin Newsom signed Executive Order N-16-26, attested by Secretary of State Shirley N. Weber, directing state agencies to harden encryption immediately and build technical readiness ahead of pending state AI safety bills.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600",
+          "EV-162601"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The order’s recitals cite a recent state expert report, bills introduced that week in the California Legislature on independent verification, emergency shutdown authority and recursive self-improvement (RSI), recent AI cybersecurity threats and joint industry warnings on encryption.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Directive 3 takes immediate operational effect inside state government: within 72 hours, the California Department of Technology must instruct state entities to retire weak encryption protocols identified by the State Chief Information Security Officer and move to AI- and quantum-robust cryptography.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "Directive 3 also orders the California Office of Emergency Services (Cal OES) and the California Cybersecurity Integration Center to update critical-infrastructure risk assessments and coordinate expedited cryptographic transitions with infrastructure operators.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "On AI model governance, Directives 1 and 2 are preparatory and explicitly contingent on future statutes: GovOps, Cal OES and BCSA must ready implementation assistance and survey researchers, while GovOps drafts automated R&D metrics intended for disclosure rules to inform legislative caps on RSI.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "Directive 2(b) instructs Cal OES — requesting assistance from the California Department of Justice and consulting GovOps — to draft guidance on risk-containment protocols for large frontier developers designed to enable orderly emergency shutdowns once authorizing legislation is enacted.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "Directive 4 orders GovOps and CalHR to update state civil-service classifications and pay scales for AI risk-assessment hires and requires agencies receiving data under the order to safeguard sensitive information and trade secrets; the order expressly creates no enforceable private rights.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "Governor Newsom framed the order as closing the gap between fast-moving AI risks and legislative timelines, calling on Congress and the federal administration to adopt California’s approach as a national floor while agencies jump-start enforcement readiness.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-162601"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "Crucially, Executive Order N-16-26 binds state agencies only: neither emergency model shutoffs nor RSI disclosure mandates or caps are enacted state law today, and pending proposals in Sacramento such as AB 1 and SB 27 must still clear the Legislature.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "Even without new statutory authority yet, agency-drafted RSI metrics and risk-containment templates will shape legislative standards and could become a de facto national baseline; orderly shutoff rules built around hosted services cannot be applied identically to widely distributed open-weight or open-source AI.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-162600"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Building state enforcement staff and technical guidance before floor votes can reduce implementation delays if safety bills pass, but critics of aggressive pre-legislation rulemaking may question whether early drafts tilt toward large incumbents or constrain independent research unless exempted clearly.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-162600",
+          "EV-162601"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "The California Department of Technology’s 72-hour cryptographic directive text and GovOps’s draft automated-R&D metrics have not yet been publicly released, leaving technical thresholds and open-weight boundaries to be verified upon publication.",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Verify once CDT issues its public guidance to state agencies and GovOps or Cal OES publishes draft RSI metrics and risk-containment guidelines."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-162600",
+        "title": "California Executive Order N-16-26 (Signed Final Order)",
+        "kind": "public_record",
+        "publisher": "Office of Governor Gavin Newsom (State of California)",
+        "sourceUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+        "publicationDate": "2026-12-11",
+        "retrievalDate": "2026-12-14",
+        "quote": "Within 72 hours of this order, the California Department of Technology shall, in order to protect state systems and data in the face of evolving threats, direct state entities to retire known and suspected weak encryption protocols and algorithms...",
+        "summary": "Signed 3-page Executive Order N-16-26 dated December 11, 2026. Orders 72-hour CDT direction to retire weak state encryption, Cal OES/Cal-CSIC critical-infrastructure cryptographic coordination, GovOps draft RSI disclosure metrics and Cal OES emergency shutdown protocol guidance contingent on authorizing legislation, plus CalHR hiring updates and trade-secret security duties.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Verified HTTP 200 OK signed 3-page PDF retrieved directly from gov.ca.gov on 2026-12-14; official gov.ca.gov PDF permalink used as archiveUrl.",
+        "archiveUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-14",
+            "summary": "Retrieved and verified full signed 3-page Executive Order N-16-26."
+          }
+        ]
+      },
+      {
+        "id": "EV-162601",
+        "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+        "kind": "public_record",
+        "publisher": "Office of Governor Gavin Newsom",
+        "sourceUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "publicationDate": "2026-12-11",
+        "retrievalDate": "2026-12-14",
+        "quote": "With the legislative process underway, California is jump-starting work to advance new safeguards, including the ability to enforce a cap on the development and use of RSI, clear guidance for risk-containment protocols to facilitate model shutdowns in an emergency, and stronger state encryption standards.",
+        "summary": "Official December 11, 2026 Governor press release contextualizing Executive Order N-16-26 alongside California’s enacted SB 53, SB 813 and AB 1405 statutes, November expert report and newly introduced legislative proposals.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Verified HTTP 200 OK official state press release on 2026-12-14; gov.ca.gov permalink used as archiveUrl.",
+        "archiveUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-14",
+            "summary": "Verified official announcement and Governor quotes."
+          }
+        ]
+      },
+      {
+        "id": "EV-10008",
+        "title": "Find Your California Representatives",
+        "kind": "public_record",
+        "publisher": "California Legislature",
+        "sourceUrl": "https://findyourrep.legislature.ca.gov/",
+        "retrievalDate": "2026-12-11",
+        "summary": "The official Legislature tool uses an address to find the corresponding California Assembly and Senate districts and representatives.",
+        "verificationStatus": "verified_primary",
+        "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/b053fea7485fb0685c45cdeeb7ba593dda78e680/docs/civic-sources/california-representative-lookup-2026-12-11.txt",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-11",
+            "summary": "Reviewed the official publication for the civic information library."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-162600",
+    "recordUpdates": [
+      {
+        "recordType": "regulatory_event",
+        "recordKey": "california-eo-n-16-26-ai-readiness",
+        "proposedChange": "Add regulatory_event record for signed Executive Order N-16-26 linking state cryptographic readiness and preparatory RSI/shutdown guidance to ab-1-assure-act and sb-27-keeping-human-control.",
+        "evidence": [
+          "EV-162600",
+          "EV-162601"
+        ]
+      }
+    ],
+    "relatedStories": [
+      "understanding-californias-frontier-ai-bills",
+      "december-2026-ai-governance-timeline"
+    ],
+    "knownLimitations": [
+      "Executive Order N-16-26 binds California executive agencies only and creates no enforceable private rights or private-sector mandates without authorizing legislation.",
+      "The California Department of Technology’s 72-hour encryption directive and GovOps’s draft automated-R&D metrics are not yet published.",
+      "The signed order does not include a separate link or statutory bill numbers inside its operative text, though recitals track recently introduced measures such as AB 1 and SB 27."
+    ],
+    "unresolvedQuestions": [
+      "What specific weak encryption protocols will California’s CISO direct agencies to retire first, and on what migration deadline?",
+      "How will GovOps define automated AI R&D and recursive self-improvement metrics in its draft framework, and will Cal OES distinguish centralized hosted APIs from open-weight releases in shutdown guidance?",
+      "Will the California Legislature adopt or narrow the preparatory shutdown and RSI proposals during 2027 committee hearings?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a signed state executive order and official state announcement without making adverse factual allegations against private entities."
+    },
+    "socialCard": {
+      "title": "California EO N-16-26: AI Shutoff Prep, RSI Metrics and Encryption"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "California EO N-16-26 (signed Dec 11): 72-hour order to retire weak encryption across state systems, plus agency prep on RSI metrics & emergency AI shutoff protocols — which still require legislative authorization before binding private labs."
+      },
+      {
+        "channel": "newsletter",
+        "text": "Gov. Newsom’s Executive Order N-16-26 separates immediate state-agency encryption upgrades from preparatory governance work on recursive self-improvement caps and model shutoffs awaiting legislative action."
+      }
+    ],
+    "civicResponse": {
+      "version": 1,
+      "identifier": "California Executive Order N-16-26 (and linked state AI bills)",
+      "jurisdiction": {
+        "kind": "state_legislature",
+        "code": "US-CA",
+        "name": "California Legislature"
+      },
+      "status": "Signed executive order binding state agencies only (Dec 11, 2026); private-sector RSI disclosure/caps and emergency shutoff mandates remain pending legislative authorization.",
+      "verifiedOn": "2026-12-14",
+      "evidence": [
+        "EV-162600",
+        "EV-162601",
+        "EV-10008"
+      ],
+      "provisions": [
+        {
+          "text": "Directive 3(b) directs CDT within 72 hours to have state entities replace weak encryption with AI- and quantum-robust cryptography.",
+          "evidence": [
+            "EV-162600"
+          ]
+        },
+        {
+          "text": "Directives 2(a) and 2(b) prepare automated-R&D disclosure metrics and frontier emergency-shutdown guidance contingent on authorizing state legislation.",
+          "evidence": [
+            "EV-162600"
+          ]
+        }
+      ],
+      "topics": [
+        "proportionate-safety",
+        "open-weight-models",
+        "due-process"
+      ],
+      "channels": [
+        {
+          "kind": "website",
+          "value": "https://findyourrep.legislature.ca.gov/",
+          "verifiedOn": "2026-12-11",
+          "office": "California Legislature",
+          "label": "Find your California Assembly and Senate representatives",
+          "evidence": "EV-10008"
+        }
+      ],
+      "deadlines": []
+    },
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "preparing_handoff",
+      "at": "2026-12-14T23:51:53.591Z",
+      "actor": "local-editorial-pipeline",
+      "reason": "Seeded verified handoff for california-executive-order-n-16-26-ai-readiness revision 1"
+    }
+  ]
+}

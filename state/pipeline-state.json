@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T23:51:44.372Z",
+  "updatedAt": "2026-12-14T23:52:02.086Z",
   "lastDiscoveryAt": "2026-12-14T20:54:38.651Z",
   "lastBriefingDate": "2026-12-14",
   "discoveryIntervalMinutes": 240,
@@ -13,6 +13,17 @@
       "updatedAt": "2026-12-14T16:43:15.580Z",
       "prNumber": 4,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "california-executive-order-n-16-26-ai-readiness": {
+      "storyId": "california-executive-order-n-16-26-ai-readiness",
+      "slug": "california-executive-order-n-16-26-ai-readiness",
+      "title": "California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
+      "state": "preparing_handoff",
+      "updatedAt": "2026-12-14T23:51:53.591Z",
+      "prNumber": null,
+      "prUrl": null,
       "revision": 1,
       "actionableNoteCount": 0
     },
