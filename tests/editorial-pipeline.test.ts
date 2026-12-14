@@ -19,6 +19,8 @@ import {
   notifyImmediateTransitions,
   runMorningBriefing,
 } from '../scripts/editorial-pipeline/notify.mjs';
+import { decodeFeedText, slugify } from '../scripts/editorial-pipeline/discover.mjs';
+import { prepareCandidateHandoff } from '../scripts/editorial-pipeline/prepare.mjs';
 import { classifyValidationFailure } from '../scripts/editorial-pipeline/reconcile.mjs';
 import { executeTick, seedCandidateFromHandoff } from '../scripts/editorial-pipeline/run.mjs';
 import {
@@ -466,5 +468,41 @@ describe('validation failure retries, escalation, and notifications', () => {
     });
     assert.equal(b2.sent, false);
     assert.equal(b2.reason, 'already_sent_today');
+  });
+
+  it('decodes RSS HTML entities, caps numeric-prefixed slugs at 72 chars, and holds broad RSS leads for drafting', async () => {
+    const decoded = decodeFeedText(
+      'H. Res.&amp;nbsp;1694&amp;nbsp;(IH) -\n\tAI Bailout Resolution',
+    );
+    assert.equal(decoded, 'H. Res. 1694 (IH) - AI Bailout Resolution');
+
+    const longSlug = slugify(
+      `119-hres-1694-${'express-sense-of-the-house-regarding-ai-companies-'.repeat(3)}`,
+    );
+    assert.ok(longSlug.startsWith('lead-'));
+    assert.ok(longSlug.length <= 72);
+    assert.match(longSlug, /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/);
+
+    const dir = makeTempDir();
+    const store = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = store.load();
+    const inventory = scanRepositoryInventory({ includeRemote: false });
+
+    bundle.candidates.set(
+      'broad-rss-lead',
+      makeCandidate({
+        storyId: 'broad-rss-lead',
+        slug: 'broad-rss-lead',
+        state: 'preparing_handoff',
+        leadOrigin: 'watchlist:govinfo-bills-feed',
+      }),
+    );
+
+    const prepared = await prepareCandidateHandoff(bundle, inventory, 'broad-rss-lead', {
+      now: '2026-12-14T16:50:00Z',
+    });
+    assert.equal(prepared.state, 'preparing_handoff');
+    assert.equal(prepared.actionableNotes.length, 1);
+    assert.match(prepared.actionableNotes[0]!.id, /^needs-editorial-draft-/);
   });
 });

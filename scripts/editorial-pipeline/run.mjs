@@ -172,13 +172,18 @@ export async function executeTick(
   }
 
   // 3. Run throttled news discovery (every 4 hours by default, or --force).
-  const discoveryRes = await runDiscovery(bundle, inventory, {
-    watchlistPath,
-    fetchImpl,
-    now,
-    force: forceDiscover,
-  });
-  errors.push(...discoveryRes.errors);
+  let discoveryRes = { ran: false, discovered: [], notesAdded: 0, errors: [] };
+  try {
+    discoveryRes = await runDiscovery(bundle, inventory, {
+      watchlistPath,
+      fetchImpl,
+      now,
+      force: forceDiscover,
+    });
+    errors.push(...discoveryRes.errors);
+  } catch (err) {
+    errors.push(`discovery: ${String(err?.message ?? err).slice(0, 200)}`);
+  }
 
   // Immediately advance any newly discovered lead through verification + prep + submission.
   for (const storyId of discoveryRes.discovered) {

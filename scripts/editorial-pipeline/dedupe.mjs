@@ -188,7 +188,18 @@ export function reconcileExistingInventory(
 
     let validatedHeadSha = existing?.submission.validatedHeadSha ?? null;
     let validationRunUrl = existing?.submission.validationRunUrl ?? null;
-    let observedState = existing?.state ?? 'awaiting_validation';
+    const preSubmissionStates = new Set([
+      'discovered',
+      'reconciling',
+      'verifying_primary',
+      'preparing_handoff',
+      'ready_for_submission',
+      'submitting_draft',
+    ]);
+    let observedState =
+      existing && !preSubmissionStates.has(existing.state)
+        ? existing.state
+        : 'awaiting_validation';
 
     if (repo && rc.prState === 'open') {
       const statuses = getCommitStatuses(repo, rc.headSha);

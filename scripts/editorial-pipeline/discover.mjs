@@ -174,14 +174,30 @@ export function isDiscoveryDue(pipeline, now = new Date().toISOString(), force =
   return elapsedMs >= pipeline.discoveryIntervalMinutes * 60 * 1000;
 }
 
-function slugify(value, maxLen = 68) {
-  const slug = String(value ?? '')
+export function decodeFeedText(value) {
+  return String(value ?? '')
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;nbsp;|&nbsp;|&#160;/gi, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export function slugify(value, maxLen = 72) {
+  let slug = String(value ?? '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, maxLen)
-    .replace(/-+$/, '');
-  return /^[a-z]/.test(slug) ? slug : `lead-${slug}`;
+    .replace(/^-+|-+$/g, '');
+  if (!/^[a-z]/.test(slug)) {
+    slug = `lead-${slug}`;
+  }
+  slug = slug.slice(0, maxLen).replace(/-+$/, '');
+  return /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/.test(slug) ? slug : 'lead-item';
 }
 
 function appendActionableNote(bundle, storyId, note, now) {
@@ -410,72 +426,78 @@ export async function runDiscovery(
         );
         if (dup.duplicate) continue;
 
-        const candidate = CandidateRecordSchema.parse({
-          schemaVersion: 1,
-          storyId: leadStoryId,
-          slug: leadStoryId,
-          title: docTitle.slice(0, 195),
-          category: target.category,
-          state: 'discovered',
-          discoveredAt: now,
-          updatedAt: now,
-          leadOrigin: `watchlist:${target.id}`,
-          fingerprints: {
-            billKeys: [],
-            anchorUrls: [docUrl],
-            normalizedHeadline: normalizeTextKey(docTitle),
-          },
-          sources: [
-            {
-              url: docUrl,
-              title: docTitle.slice(0, 295),
-              kind: 'regulatory_filing',
-              publisher: 'Federal Register',
-              retrievalDate,
-              publicationDate: /^\d{4}-\d{2}-\d{2}$/.test(pubDate) ? pubDate : undefined,
-              httpStatus: res.status,
-              sha256: res.sha256,
-              accessStatus: 'ok',
-              summary: String(doc.abstract || docTitle).slice(0, 1180),
-              metadata: {
-                documentNumber: docNum,
-                agencies: (doc.agencies ?? []).map((a) => a.name).filter(Boolean),
-                type: doc.type,
+        try {
+          const candidate = CandidateRecordSchema.parse({
+            schemaVersion: 1,
+            storyId: leadStoryId,
+            slug: leadStoryId,
+            title: docTitle.slice(0, 195),
+            category: target.category,
+            state: 'discovered',
+            discoveredAt: now,
+            updatedAt: now,
+            leadOrigin: `watchlist:${target.id}`,
+            fingerprints: {
+              billKeys: [],
+              anchorUrls: [docUrl],
+              normalizedHeadline: normalizeTextKey(docTitle),
+            },
+            sources: [
+              {
+                url: docUrl,
+                title: docTitle.slice(0, 295),
+                kind: 'regulatory_filing',
+                publisher: 'Federal Register',
+                retrievalDate,
+                publicationDate: /^\d{4}-\d{2}-\d{2}$/.test(pubDate) ? pubDate : undefined,
+                httpStatus: res.status,
+                sha256: res.sha256,
+                accessStatus: 'ok',
+                summary: String(doc.abstract || docTitle).slice(0, 1180),
+                metadata: {
+                  documentNumber: docNum,
+                  agencies: (doc.agencies ?? []).map((a) => a.name).filter(Boolean),
+                  type: doc.type,
+                },
               },
+            ],
+            handoff: null,
+            submission: {
+              branch: null,
+              base: 'main',
+              prNumber: null,
+              prUrl: null,
+              submittedInputSha: null,
+              validatedHeadSha: null,
+              validationRunUrl: null,
+              revision: 0,
+              reviewSummary: null,
             },
-          ],
-          handoff: null,
-          submission: {
-            branch: null,
-            base: 'main',
-            prNumber: null,
-            prUrl: null,
-            submittedInputSha: null,
-            validatedHeadSha: null,
-            validationRunUrl: null,
-            revision: 0,
-            reviewSummary: null,
-          },
-          retries: {
-            count: 0,
-            maxAttempts: 3,
-            lastError: null,
-            lastFailureKind: null,
-            nextRetryAfter: null,
-          },
-          actionableNotes: [],
-          history: [
-            {
-              from: null,
-              to: 'discovered',
-              at: now,
-              actor: 'editorial-discover',
-              reason: `Discovered Federal Register document ${docNum}`,
+            retries: {
+              count: 0,
+              maxAttempts: 3,
+              lastError: null,
+              lastFailureKind: null,
+              nextRetryAfter: null,
             },
-          ],
-        });
-        setCandidate(bundle, candidate);
-        discovered.push(candidate.storyId);
+            actionableNotes: [],
+            history: [
+              {
+                from: null,
+                to: 'discovered',
+                at: now,
+                actor: 'editorial-discover',
+                reason: `Discovered Federal Register document ${docNum}`,
+              },
+            ],
+          });
+          setCandidate(bundle, candidate);
+          discovered.push(candidate.storyId);
+        } catch (err) {
+          errors.push(
+            `${target.id} item skipped (${leadStoryId}): ${String(err?.message ?? err).slice(0, 160)}`,
+          );
+        }
       }
     } else if (target.kind === 'govinfo_bills_rss') {
       const res = await politeFetch(target.url, { fetchImpl });
@@ -486,9 +508,7 @@ export async function runDiscovery(
       const rss = res.buffer.toString('utf8');
       for (const itemMatch of rss.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
         const item = itemMatch[1];
-        const title = (item.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '')
-          .replace(/<[^>]+>/g, '')
-          .trim();
+        const title = decodeFeedText(item.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '');
         const link = (item.match(/<link>([\s\S]*?)<\/link>/)?.[1] ?? '').trim();
         if (!title || !link.startsWith('https://')) continue;
         const lower = title.toLowerCase();
@@ -512,66 +532,72 @@ export async function runDiscovery(
         );
         if (dup.duplicate) continue;
 
-        const candidate = CandidateRecordSchema.parse({
-          schemaVersion: 1,
-          storyId: leadStoryId,
-          slug: leadStoryId,
-          title: title.slice(0, 195),
-          category: 'legislation',
-          state: 'discovered',
-          discoveredAt: now,
-          updatedAt: now,
-          leadOrigin: `watchlist:${target.id}`,
-          fingerprints: {
-            billKeys,
-            anchorUrls: [link],
-            normalizedHeadline: normalizeTextKey(title),
-          },
-          sources: [
-            {
-              url: link,
-              title: title.slice(0, 295),
-              kind: 'public_record',
-              publisher: 'U.S. Government Publishing Office',
-              retrievalDate,
-              httpStatus: res.status,
-              sha256: res.sha256,
-              accessStatus: 'ok',
-              summary: `GovInfo Congressional Bills RSS item: ${title}`.slice(0, 1180),
+        try {
+          const candidate = CandidateRecordSchema.parse({
+            schemaVersion: 1,
+            storyId: leadStoryId,
+            slug: leadStoryId,
+            title: title.slice(0, 195),
+            category: 'legislation',
+            state: 'discovered',
+            discoveredAt: now,
+            updatedAt: now,
+            leadOrigin: `watchlist:${target.id}`,
+            fingerprints: {
+              billKeys,
+              anchorUrls: [link],
+              normalizedHeadline: normalizeTextKey(title),
             },
-          ],
-          handoff: null,
-          submission: {
-            branch: null,
-            base: 'main',
-            prNumber: null,
-            prUrl: null,
-            submittedInputSha: null,
-            validatedHeadSha: null,
-            validationRunUrl: null,
-            revision: 0,
-            reviewSummary: null,
-          },
-          retries: {
-            count: 0,
-            maxAttempts: 3,
-            lastError: null,
-            lastFailureKind: null,
-            nextRetryAfter: null,
-          },
-          actionableNotes: [],
-          history: [
-            {
-              from: null,
-              to: 'discovered',
-              at: now,
-              actor: 'editorial-discover',
-              reason: `Discovered GovInfo RSS item ${billKeys[0] || leadStoryId}`,
+            sources: [
+              {
+                url: link,
+                title: title.slice(0, 295),
+                kind: 'public_record',
+                publisher: 'U.S. Government Publishing Office',
+                retrievalDate,
+                httpStatus: res.status,
+                sha256: res.sha256,
+                accessStatus: 'ok',
+                summary: `GovInfo Congressional Bills RSS item: ${title}`.slice(0, 1180),
+              },
+            ],
+            handoff: null,
+            submission: {
+              branch: null,
+              base: 'main',
+              prNumber: null,
+              prUrl: null,
+              submittedInputSha: null,
+              validatedHeadSha: null,
+              validationRunUrl: null,
+              revision: 0,
+              reviewSummary: null,
             },
-          ],
-        });
-        setCandidate(bundle, candidate);
-        discovered.push(candidate.storyId);
+            retries: {
+              count: 0,
+              maxAttempts: 3,
+              lastError: null,
+              lastFailureKind: null,
+              nextRetryAfter: null,
+            },
+            actionableNotes: [],
+            history: [
+              {
+                from: null,
+                to: 'discovered',
+                at: now,
+                actor: 'editorial-discover',
+                reason: `Discovered GovInfo RSS item ${billKeys[0] || leadStoryId}`,
+              },
+            ],
+          });
+          setCandidate(bundle, candidate);
+          discovered.push(candidate.storyId);
+        } catch (err) {
+          errors.push(
+            `${target.id} item skipped (${leadStoryId}): ${String(err?.message ?? err).slice(0, 160)}`,
+          );
+        }
       }
     }
   }

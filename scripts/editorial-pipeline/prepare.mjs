@@ -228,17 +228,34 @@ export async function prepareCandidateHandoff(
       });
     }
   }
-  if (!handoff) {
+  if (!handoff && cand.leadOrigin.startsWith('watchlist:us-')) {
     handoff = buildDeterministicBillHandoff(cand, inventory, bundle, now);
   }
   if (!handoff) {
-    return recordFailureOrEscalate(bundle, storyId, {
-      kind: 'schema_or_content',
-      error: 'Candidate requires authored editorial handoff prose before submission.',
-      escalateImmediately: true,
-      actor: 'editorial-prepare',
-      now,
-    });
+    // Broad RSS/Federal Register leads await editorial drafting unless EDITORIAL_DRAFTER_CMD is enabled.
+    const noteId = `needs-editorial-draft-${storyId}`.slice(0, 80);
+    if (!cand.actionableNotes.some((n) => n.id === noteId)) {
+      const anchorUrl = cand.sources[0]?.url;
+      setCandidate(bundle, {
+        ...cand,
+        updatedAt: now,
+        actionableNotes: [
+          ...cand.actionableNotes,
+          {
+            id: noteId,
+            createdAt: now,
+            message:
+              `Verified primary lead "${cand.title}" is awaiting authored editorial handoff prose (seed via \`run.mjs seed\` or enable \`EDITORIAL_DRAFTER_CMD\`).`.slice(
+                0,
+                600,
+              ),
+            sourceUrl: anchorUrl,
+            resolved: false,
+          },
+        ],
+      });
+    }
+    return bundle.candidates.get(storyId);
   }
 
   const byteLen = Buffer.byteLength(JSON.stringify(handoff), 'utf8');
