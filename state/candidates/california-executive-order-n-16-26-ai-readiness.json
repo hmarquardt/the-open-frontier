@@ -4,9 +4,9 @@
   "slug": "california-executive-order-n-16-26-ai-readiness",
   "title": "California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
   "category": "regulation",
-  "state": "preparing_handoff",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-14T23:51:21Z",
-  "updatedAt": "2026-12-14T23:51:53.591Z",
+  "updatedAt": "2026-12-14T23:52:38.479Z",
   "leadOrigin": "seeded-handoff",
   "fingerprints": {
     "billKeys": [],
@@ -330,11 +330,11 @@
     "publicDisclosureConfirmed": true
   },
   "submission": {
-    "branch": null,
+    "branch": "editorial/california-executive-order-n-16-26-ai-readiness",
     "base": "main",
-    "prNumber": null,
-    "prUrl": null,
-    "submittedInputSha": null,
+    "prNumber": 18,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/18",
+    "submittedInputSha": "ad6e74e6766b85434f69f001f2df120767ef3219",
     "validatedHeadSha": null,
     "validationRunUrl": null,
     "revision": 1,
@@ -355,6 +355,27 @@
       "at": "2026-12-14T23:51:53.591Z",
       "actor": "local-editorial-pipeline",
       "reason": "Seeded verified handoff for california-executive-order-n-16-26-ai-readiness revision 1"
+    },
+    {
+      "from": "preparing_handoff",
+      "to": "ready_for_submission",
+      "at": "2026-12-14T23:52:31.912Z",
+      "actor": "editorial-prepare",
+      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
+    },
+    {
+      "from": "ready_for_submission",
+      "to": "submitting_draft",
+      "at": "2026-12-14T23:52:31.913Z",
+      "actor": "editorial-submit",
+      "reason": "Submitting intake revision 1 to editorial/california-executive-order-n-16-26-ai-readiness"
+    },
+    {
+      "from": "submitting_draft",
+      "to": "awaiting_validation",
+      "at": "2026-12-14T23:52:38.479Z",
+      "actor": "editorial-submit",
+      "reason": "Draft PR #18 awaiting Editorial intake validation"
     }
   ]
 }

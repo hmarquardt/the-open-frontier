@@ -4,9 +4,9 @@
   "slug": "frontier-model-visibility-act-banks-kim",
   "title": "Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
   "category": "legislation",
-  "state": "preparing_handoff",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-14T23:51:21Z",
-  "updatedAt": "2026-12-14T23:51:36.675Z",
+  "updatedAt": "2026-12-14T23:52:45.570Z",
   "leadOrigin": "seeded-handoff",
   "fingerprints": {
     "billKeys": [],
@@ -386,11 +386,11 @@
     "publicDisclosureConfirmed": true
   },
   "submission": {
-    "branch": null,
+    "branch": "editorial/frontier-model-visibility-act-banks-kim",
     "base": "main",
-    "prNumber": null,
-    "prUrl": null,
-    "submittedInputSha": null,
+    "prNumber": 19,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/19",
+    "submittedInputSha": "55a65a3716e5edb6f64a9169ae56e1411e239733",
     "validatedHeadSha": null,
     "validationRunUrl": null,
     "revision": 1,
@@ -411,6 +411,27 @@
       "at": "2026-12-14T23:51:36.675Z",
       "actor": "local-editorial-pipeline",
       "reason": "Seeded verified handoff for frontier-model-visibility-act-banks-kim revision 1"
+    },
+    {
+      "from": "preparing_handoff",
+      "to": "ready_for_submission",
+      "at": "2026-12-14T23:52:38.637Z",
+      "actor": "editorial-prepare",
+      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
+    },
+    {
+      "from": "ready_for_submission",
+      "to": "submitting_draft",
+      "at": "2026-12-14T23:52:38.638Z",
+      "actor": "editorial-submit",
+      "reason": "Submitting intake revision 1 to editorial/frontier-model-visibility-act-banks-kim"
+    },
+    {
+      "from": "submitting_draft",
+      "to": "awaiting_validation",
+      "at": "2026-12-14T23:52:45.570Z",
+      "actor": "editorial-submit",
+      "reason": "Draft PR #19 awaiting Editorial intake validation"
     }
   ]
 }
