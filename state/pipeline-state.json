@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:16:56.662Z",
+  "updatedAt": "2026-12-14T17:19:26.154Z",
   "lastDiscoveryAt": "2026-12-14T16:47:14.870Z",
   "lastBriefingDate": "2026-12-14",
   "discoveryIntervalMinutes": 240,
@@ -31,8 +31,8 @@
       "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-14T17:16:53.738Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-14T17:19:14.207Z",
       "prNumber": 17,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
       "revision": 1,
@@ -62,18 +62,18 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261214171547",
-    "startedAt": "2026-12-14T17:15:47.083Z",
-    "finishedAt": "2026-12-14T17:16:56.662Z",
+    "runId": "run-20261214171914",
+    "startedAt": "2026-12-14T17:19:14.207Z",
+    "finishedAt": "2026-12-14T17:19:26.154Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
-    "resumedCount": 3,
+    "resumedCount": 1,
     "discoveredCount": 0,
-    "submittedCount": 1,
+    "submittedCount": 0,
     "validatedCount": 0,
     "escalatedCount": 0,
-    "notificationsSent": 2,
-    "notificationsSuppressed": 2,
+    "notificationsSent": 1,
+    "notificationsSuppressed": 4,
     "errors": []
   }
 }

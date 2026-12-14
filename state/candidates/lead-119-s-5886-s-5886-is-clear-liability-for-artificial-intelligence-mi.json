@@ -4,9 +4,9 @@
   "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
   "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
   "category": "legislation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-14T16:47:14.870Z",
-  "updatedAt": "2026-12-14T17:16:53.738Z",
+  "updatedAt": "2026-12-14T17:19:14.207Z",
   "leadOrigin": "watchlist:govinfo-bills-feed",
   "fingerprints": {
     "billKeys": [
@@ -256,10 +256,10 @@
     "prNumber": 17,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
     "submittedInputSha": "ac4df9c0c5ba6b99fd54d4eb849452eda8c76261",
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "2ab246836e70fa3cf782719b1a8699c12ec0140b",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49345671168",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nSenate bill would make AI model developers liable for certain injuries to nonusers\n\nRevision 1 · Initial dispatch on the CLAIM Act’s Senate introduction and proposed liability for AI-related injuries to nonusers.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe supplied bill status record lists introduction and referral as the latest action. S. 5886 is an introduced bill, and the provisions described here are proposals. The assessment of what the bill could mean for open-weight developers is labeled editorial&#95;interpretation.\n\n- The dispatch reflects the introduced version and the latest action shown in the supplied bill status record.\n- The introduced text does not specify how to measure whether a change to model weights substantially changes a capability or behavior.\n- Will the Senate Judiciary Committee consider or amend the bill&#63;\n- If enacted as introduced, what evidence would courts use to determine whether a weight modification substantially changed a capability or behavior that gave rise to an injury&#63;\n\n## Right of reply\n\nThe dispatch describes a public legislative proposal and its potential effects without alleging misconduct by any private person or organization.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- legislation / us-119-s-5886 — Add S. 5886, the CLAIM Act, as introduced on December 9, 2026, by Sen. Richard Blumenthal with Sen. Adam Schiff as cosponsor. Record the two readings and referral to the Senate Judiciary Committee as the latest documented action and link the introduced text. (EV-588600, EV-588601, EV-588602)\n\n## Draft distribution copy\n\nmanual — The Senate referred the CLAIM Act &#40;S. 5886&#41; to the Judiciary Committee on December 9. The bill would let people injured by AI systems they did not use sue model developers in specified circumstances. It also sets out when someone who modifies an open-weight model would be treated as its developer for an injury linked to the change. https://theopenfrontier.org/ledger/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -319,6 +319,13 @@
       "at": "2026-12-14T17:16:53.738Z",
       "actor": "editorial-submit",
       "reason": "Draft PR #17 awaiting Editorial intake validation"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-14T17:19:14.207Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #17 (ready_for_owner_review)"
     }
   ]
 }
