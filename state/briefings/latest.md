@@ -1,6 +1,6 @@
 # Open Frontier — Morning Editorial Briefing (2026-12-14, America/Chicago)
 
-Generated at 2026-12-14T16:52:17.014Z. Actionable items: 5.
+Generated at 2026-12-14T17:20:21.727Z. Actionable items: 5.
 
 ### Editorial Candidate Ready · Black Forest Labs outlines open-model regulatory proposals in House testimony
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/4
@@ -31,18 +31,26 @@ Generated at 2026-12-14T16:52:17.014Z. Actionable items: 5.
   - The text and current status of specific bills mentioned by the witnesses were not independently checked; the article does not assert their status or legal effect.
 - **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
 
-### Editorial Lead Awaiting Drafting · S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act
-- **Story ID:** `lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi`
-- **State:** `preparing_handoff` (origin: `watchlist:govinfo-bills-feed`)
-- **Verified Sources:** https://www.govinfo.gov/app/details/BILLS-119s5886is, https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml
-- **Exact Decision Required:** Seed a primary-sourced handoff via `node scripts/editorial-pipeline/run.mjs seed <file.json>` or dismiss with `archive lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi`.
+### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers
+- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17
+- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/editorial/candidates/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/REVIEW.md
+- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49345671168
+- **Factual Summary:** The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.
+- **Evidence Status:** 3 evidence record(s) (3 `verified_primary`), anchor `EV-588600`, revision 1.
+- **Right of Reply:** `not_required` (not required).
+- **Unresolved Questions & Limitations:**
+  - Will the Senate Judiciary Committee consider or amend the bill?
+  - If enacted as introduced, what evidence would courts use to determine whether a weight modification substantially changed a capability or behavior that gave rise to an injury?
+  - The dispatch reflects the introduced version and the latest action shown in the supplied bill status record.
+  - The introduced text does not specify how to measure whether a change to model weights substantially changes a capability or behavior.
+- **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
 - **Tracked Primary Updates:**
   - Verified primary lead "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act" is awaiting authored editorial handoff prose (seed via `run.mjs seed` or enable `EDITORIAL_DRAFTER_CMD`). (https://www.govinfo.gov/app/details/BILLS-119s5886is)
 
 ### Editorial Candidate Ready · Senate companion S. 5896 joins House open-source AI bill H.R. 10152
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/15
 - **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/open-source-ai-leadership-act-senate-companion/editorial/candidates/open-source-ai-leadership-act-senate-companion/REVIEW.md
-- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49338585269
+- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49344286771
 - **Factual Summary:** Senator Tom Cotton introduced S. 5896 on December 10 as the Senate companion to H.R. 10152, which House Energy and Commerce ordered reported 26-21 in September. Both texts direct Commerce to support U.S. open models and bar bans.
 - **Evidence Status:** 6 evidence record(s) (6 `verified_primary`), anchor `EV-101520`, revision 1.
 - **Right of Reply:** `not_required` (not required).
@@ -58,7 +66,7 @@ Generated at 2026-12-14T16:52:17.014Z. Actionable items: 5.
 ### Editorial Candidate Ready · House bill proposes registration for transfers of certain AI models
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3
 - **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md
-- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/48576093415
+- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49344394687
 - **Factual Summary:** The House referred H.R. 11301 to Energy and Commerce. Its sponsors call it the TRACE Act. The official text endpoint listed no bill text at the time of review.
 - **Evidence Status:** 5 evidence record(s) (5 `verified_primary`), anchor `EV-113010`, revision 2.
 - **Right of Reply:** `not_required` (not required).

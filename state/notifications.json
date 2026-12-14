@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:19:56.158Z",
+  "updatedAt": "2026-12-14T17:20:21.898Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -91,6 +91,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Senate bill would make AI model developers liable for certain injuries to nonusers",
       "summary": "### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/editorial/candidates/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49345671168\n- **Factual Summary:** The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.\n- **Evidence Stat"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-14:black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:0|house-cyber-defense-authorized-ai-testing:ready_for_owner_review:1:0|",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-14T17:20:21.727Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-14)",
+      "summary": "5 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [ready_for_owner_review]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
     }
   ]
 }
