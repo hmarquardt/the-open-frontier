@@ -1,40 +1,84 @@
 {
   "schemaVersion": 1,
   "storyId": "trace-act-ai-platform-registration",
-  "revision": 2,
-  "revisionNote": "Add the separate House actions record as a direct citation for introduction and committee referral.",
+  "revision": 3,
+  "revisionNote": "Incorporate newly published official GPO Introduced in House text (BILLS-119hr11301ih) and updated GovInfo BILLSTATUS record.",
   "eventAt": "2026-12-09",
-  "discoveredAt": "2026-12-10T14:47:09Z",
+  "discoveredAt": "2026-12-14T17:12:00Z",
   "category": "legislation",
   "disposition": "news_dispatch",
-  "headline": "House bill proposes registration for transfers of certain AI models",
+  "headline": "TRACE Act text details user ID rules, derived models and safe harbor",
   "slug": "trace-act-ai-platform-registration",
-  "summary": "The House referred H.R. 11301 to Energy and Commerce. Its sponsors call it the TRACE Act. The official text endpoint listed no bill text at the time of review.",
-  "epistemicNote": "House records establish introduction, sponsorship and referral. The sponsors describe the intended coverage. The statutory details await review of the bill text.",
+  "summary": "Official GPO text for H.R. 11301 (TRACE Act) shows covered platforms must verify downloader contact details and uploader government IDs or beneficial owners for covered foreign-entity models and derivatives, subject to Commerce parameter thresholds.",
+  "epistemicNote": "GovInfo BILLSTATUS XML and official GPO Introduced in House text establish introduction, sponsorship, and operative statutory text. H.R. 11301 is a referred bill, not enacted law, and numeric parameter thresholds await Commerce rulemaking.",
   "body": [
     {
       "id": "C-001",
-      "text": "Representatives Josh Gottheimer and John Moolenaar announced the TRACE Act on December 9. Congress records Gottheimer as the sponsor of H.R. 11301 and Moolenaar as an original cosponsor.",
+      "text": "Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act (H.R. 11301) on December 9, 2026, and the House referred it to the Committee on Energy and Commerce; the bill has not passed either chamber or become law.",
       "claimType": "verified_fact",
-      "evidence": ["EV-113010", "EV-113011", "EV-113012"]
+      "evidence": [
+        "EV-113010",
+        "EV-113011",
+        "EV-113012",
+        "EV-113014",
+        "EV-113015"
+      ]
     },
     {
       "id": "C-002",
-      "text": "The House referred the bill to the Committee on Energy and Commerce on the day of introduction. Its recorded title describes collecting and keeping registration information from people who upload or download certain AI models, agents and tools.",
+      "text": "Official GPO Introduced in House text published after initial introduction directs the Secretary of Commerce, acting through the Office of Information and Communications Technology and Services within one year, to require covered platforms to collect registration data before users upload or download covered models.",
       "claimType": "verified_fact",
-      "evidence": ["EV-113011", "EV-113014"]
+      "evidence": [
+        "EV-113016"
+      ]
     },
     {
       "id": "C-003",
-      "text": "Gottheimer’s office says the proposal would cover platforms hosting certain tools developed by foreign adversaries and names GitHub and Hugging Face as examples. That description comes from the sponsors.",
-      "claimType": "attributed_statement",
-      "evidence": ["EV-113010"]
+      "text": "Under Section 2(a), downloaders must provide name, country, affiliation, verified email and phone number, and payment details if applicable, while individual uploaders must provide a government ID and organizational uploaders must submit formation records, EIN if applicable, and beneficial-owner verification.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-113016"
+      ]
     },
     {
       "id": "C-004",
-      "text": "On December 10, the Congress.gov text endpoint listed zero versions of H.R. 11301. The statutory definitions, exceptions and enforcement provisions remain open questions for this dispatch.",
+      "text": "Section 2(f) defines covered models to include foundation models, AI agents, and tools developed or provided by a foreign entity of concern or derived from such a model via fine-tuning, distilling, merging, quantizing, or otherwise modifying weights.",
       "claimType": "verified_fact",
-      "evidence": ["EV-113013"]
+      "evidence": [
+        "EV-113016"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Foundation models are covered only if they meet parameter thresholds set annually by Commerce, are specifically designated by Commerce, or are declared trained, tuned, or marketed for offensive cyber operations or CBRN weapons.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-113016"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "Section 2(b) limits platform use of registration data to compliance, bars data sales, ad targeting, and AI training, mandates deletion within two years of last account access, and restricts disclosure to law enforcement or Commerce to warrants, court orders, or subpoenas.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-113016"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "The text authorizes civil fines up to $50,000 per violation for platforms and $10,000 for false user information, pairs them with a good-faith platform safe harbor requiring action within 10 business days of notice, and bars pre-upload review mandates.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-113016"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "For open-weight repositories and independent fine-tuners, extending coverage to any model derived via quantization or fine-tuning from foreign-origin weights makes provenance verification and model-card declarations decisive once Commerce sets parameter floors.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-113016"
+      ]
     }
   ],
   "evidence": [
@@ -45,9 +89,12 @@
       "publisher": "Office of Representative Josh Gottheimer",
       "sourceUrl": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
       "retrievalDate": "2026-12-10",
-      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/announcement.txt",
       "summary": "The office describes a proposal to register people who transfer certain foreign-developed AI models, agents and tools through open platforms.",
       "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/announcement.txt",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
       "revisions": [
         {
           "revision": 1,
@@ -63,9 +110,12 @@
       "publisher": "Library of Congress",
       "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
       "retrievalDate": "2026-12-10",
-      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/bill.json",
       "summary": "The bill record identifies Gottheimer as sponsor, gives a December 9 introduction date and records referral to the House Committee on Energy and Commerce.",
       "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/bill.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
       "revisions": [
         {
           "revision": 1,
@@ -81,9 +131,12 @@
       "publisher": "Library of Congress",
       "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors",
       "retrievalDate": "2026-12-10",
-      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/cosponsors.json",
       "summary": "The official cosponsor list records John Moolenaar as an original cosponsor on December 9, 2026.",
       "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/cosponsors.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
       "revisions": [
         {
           "revision": 1,
@@ -99,9 +152,12 @@
       "publisher": "Library of Congress",
       "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/text",
       "retrievalDate": "2026-12-10",
-      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/text.json",
       "summary": "The Congress.gov API returned an empty list of text versions when checked on December 10, 2026.",
       "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/text.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
       "revisions": [
         {
           "revision": 1,
@@ -117,14 +173,63 @@
       "publisher": "Library of Congress",
       "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/all-actions",
       "retrievalDate": "2026-12-10",
-      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/actions.json",
       "summary": "The House floor actions system records referral to Energy and Commerce, and the Library of Congress lists introduction on December 9, 2026.",
       "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/actions.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
       "revisions": [
         {
           "revision": 1,
           "date": "2026-12-10",
           "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113015",
+      "title": "H.R. 11301, 119th Congress, GovInfo BILLSTATUS XML (updated 2026-12-12)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Updated official XML record confirming introduction by Rep. Josh Gottheimer and cosponsor Rep. John Moolenaar on December 9, referral to House Energy and Commerce, and publication of the Introduced in House text version.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved updated GovInfo BILLSTATUS XML showing published text version."
+        }
+      ]
+    },
+    {
+      "id": "EV-113016",
+      "title": "H.R. 11301 as Introduced in House (BILLS-119hr11301ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official GPO Introduced in House bill text for the TRACE Act setting out platform registration duties for downloaders and uploaders, covered-model definitions (including derived models), ICTS parameter thresholds, 2-year retention, safe harbor, and $50,000/$10,000 penalties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full official GPO bill text with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and reviewed full Introduced in House text of H.R. 11301."
         }
       ]
     }
@@ -134,15 +239,23 @@
     {
       "recordType": "legislation",
       "recordKey": "us-119-hr-11301",
-      "proposedChange": "Add introduction and committee referral dated December 9. Reserve analysis of exemptions and enforcement until text is available.",
-      "evidence": ["EV-113011", "EV-113014"]
+      "proposedChange": "Add H.R. 11301 (TRACE Act) introduction dated December 9, Energy and Commerce referral, and statutory summary from published Introduced in House text (EV-113016).",
+      "evidence": [
+        "EV-113011",
+        "EV-113014",
+        "EV-113015",
+        "EV-113016"
+      ]
     }
   ],
   "relatedStories": [],
-  "knownLimitations": ["The official bill text endpoint returned no versions at retrieval."],
+  "knownLimitations": [
+    "Numeric parameter thresholds for covered foundation models are delegated to a Commerce rulemaking within one year of enactment and are not specified in the statutory text.",
+    "No committee hearing, markup, or CBO cost estimate is recorded for H.R. 11301 as of 2026-12-14."
+  ],
   "unresolvedQuestions": [
-    "Which platforms, transfers and model capabilities fall within the proposed definitions?",
-    "What exceptions, retention periods and enforcement mechanisms does the text specify?"
+    "What total parameter floor will the Office of Information and Communications Technology and Services adopt if enacted?",
+    "How would covered platforms verify non-U.S. individual government IDs and foreign beneficial ownership across command-line or API downloads?"
   ],
   "adverseClaims": [],
   "rightOfReply": {
@@ -152,14 +265,13 @@
     "note": "The article reports public legislative actions and attributes the proposed scope. It makes no materially adverse claim about a platform."
   },
   "socialCard": {
-    "title": "House introduces AI registration bill"
+    "title": "TRACE Act text: ID rules and safe harbor"
   },
   "distributionCopy": [
     {
       "channel": "manual",
-      "text": "H.R. 11301 reached the House Energy and Commerce Committee. Our dispatch separates the record of introduction from the sponsors’ description of platform registration."
+      "text": "The official GPO text for H.R. 11301 (TRACE Act) is now published. Our updated dispatch covers downloader/uploader ID mandates, derived-model scope, two-year deletion limits, and the 10-day platform safe harbor."
     }
   ],
   "publicDisclosureConfirmed": true
 }
-
