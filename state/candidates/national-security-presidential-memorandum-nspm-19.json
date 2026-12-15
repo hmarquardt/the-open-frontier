@@ -4,9 +4,9 @@
   "slug": "national-security-presidential-memorandum-nspm-19",
   "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
   "category": "regulation",
-  "state": "ready_for_submission",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-15T16:17:57.516Z",
-  "updatedAt": "2026-12-15T16:34:27.380Z",
+  "updatedAt": "2026-12-15T16:34:47.209Z",
   "leadOrigin": "watchlist:whitehouse-presidential-actions",
   "fingerprints": {
     "billKeys": [],
@@ -210,11 +210,11 @@
     "publicDisclosureConfirmed": true
   },
   "submission": {
-    "branch": null,
+    "branch": "editorial/national-security-presidential-memorandum-nspm-19",
     "base": "main",
-    "prNumber": null,
-    "prUrl": null,
-    "submittedInputSha": null,
+    "prNumber": 24,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/24",
+    "submittedInputSha": "0abdc1ec8260471192a2ebb8198aa5d979bdcb06",
     "validatedHeadSha": null,
     "validationRunUrl": null,
     "revision": 1,
@@ -257,6 +257,20 @@
       "at": "2026-12-15T16:34:27.380Z",
       "actor": "editorial-prepare",
       "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
+    },
+    {
+      "from": "ready_for_submission",
+      "to": "submitting_draft",
+      "at": "2026-12-15T16:34:39.335Z",
+      "actor": "editorial-submit",
+      "reason": "Submitting intake revision 1 to editorial/national-security-presidential-memorandum-nspm-19"
+    },
+    {
+      "from": "submitting_draft",
+      "to": "awaiting_validation",
+      "at": "2026-12-15T16:34:47.209Z",
+      "actor": "editorial-submit",
+      "reason": "Draft PR #24 awaiting Editorial intake validation"
     }
   ]
 }
