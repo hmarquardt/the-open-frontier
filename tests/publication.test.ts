@@ -87,8 +87,8 @@ describe('article review state', () => {
       const { status, draft } = declared(f);
       return isPublishable({ draft: draft === 'true', publicationStatus: status ?? '' });
     });
-    assert.equal(files.length, 11);
-    assert.equal(publishable.length, 7, 'seven articles are cleared for owner review');
+    assert.equal(files.length, 12);
+    assert.equal(publishable.length, 8, 'eight articles are cleared for owner review');
     assert.equal(files.length - publishable.length, 4);
   });
 });

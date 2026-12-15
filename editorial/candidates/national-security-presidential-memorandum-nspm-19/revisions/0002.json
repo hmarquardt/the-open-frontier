@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "storyId": "national-security-presidential-memorandum-nspm-19",
+  "revision": 2,
+  "revisionNote": "Full-text verification of NSPM-19 Sections 1-8 against whitehouse.gov and UC Santa Barbara archival corroboration, plus EO 14409 Federal Register cross-reference, security-researcher discretion analysis, funding conditions, and generalized civic-response metadata.",
+  "eventAt": "2026-12-11",
+  "discoveredAt": "2026-12-15T16:17:57.516Z",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
+  "slug": "national-security-presidential-memorandum-nspm-19",
+  "summary": "Issued December 11, 2026, NSPM-19 sets 15-day to 12-month federal civilian cyber deadlines using Super Intelligence tools, reviews critical-infrastructure funding conditions, and directs conditional enforcement discretion and civil-penalty relief without granting blanket legal immunity.",
+  "epistemicNote": "Operative directives, deadlines, and statutory definitions are verified directly from the full text of NSPM-19 (Sections 1-8) on whitehouse.gov and corroborated verbatim by UC Santa Barbara; EO 14409 context is verified via the Federal Register. Administration policy rationales are attributed to the White House, while open-weight developer impacts and legal-scope limits are separated as editorial interpretation.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 11, 2026, President Donald J. Trump issued National Security Presidential Memorandum/NSPM-19, titled Strengthening American Cybersecurity in the Era of Super Intelligence, directing executive action across federal civilian agencies, critical-infrastructure coordination, and enforcement discretion.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-002",
+      "text": "Section 1 frames Super Intelligence (SI) as a transformative U.S.-invented technology that can accelerate cyber defense while aging government and critical-infrastructure digital systems face heightened risks if adversaries steal or exploit SI capabilities, citing Executive Order 14409 of June 2, 2026 and its CISA defensive services and SI cybersecurity clearinghouse.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-200000", "EV-200002"]
+    },
+    {
+      "id": "C-003",
+      "text": "Under Section 2, covered federal civilian agencies—defined under 44 U.S.C. 3502(1) excluding military departments—must use SI models and tools where authorized, appropriate, and effective: building a dynamic internet-facing IT/OT inventory within 30 days, flagging FIPS 200 high-impact systems and deep-scan parameters within 60 days, assessing high-impact risks within 60 days of inventory, assessing all internet-facing systems within 90 days, extending scans to non-high-impact systems within 180 days, and setting a 12-month end-of-life replacement roadmap subject to appropriations.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-004",
+      "text": "Section 2(b) requires inventories and assessments to be protected as controlled unclassified information or classified information where appropriate, while Sections 4 and 6 direct agencies to designate Action Officers within 15 days and launch a 30-day interagency process led by APNSA, APHSA, and the National Cyber Director (NCD) to review Presidential Policy Directive 41, update federal incident playbooks for SI-enabled threats, and develop proposals on federal cyber incident reporting.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-005",
+      "text": "For critical infrastructure, Section 3(a)-(b) directs a 60-day NCD/OSTP/SRMA report building on EO 14409’s clearinghouse on voluntary collaboration with leading American SI and cybersecurity companies, alongside a 60-day CISA, NCD, and Energy Department outreach campaign promoting public and private secure SI test environments to validate patches and remediations before operational deployment.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001", "EV-200002"]
+    },
+    {
+      "id": "C-006",
+      "text": "On federal funding and procurement, Section 3(c) directs APHSA, NCD, DHS, OMB, and SRMAs within 60 days to review federal preparedness, resilience, cybersecurity, and critical-infrastructure funding programs and condition funding on minimum risk-based cybersecurity practices where lawful; Section 3(d) requires a 90-day Zero Trust replacement plan estimating costs, fund-reprogramming options, and legislative proposals.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-007",
+      "text": "Section 5(a) instructs the Attorney General and relevant agency heads to immediately review cybersecurity reporting and vulnerability policies and—where lawful, practicable, and consistent with public health, safety, and U.S. interests—exercise enforcement discretion to limit regulatory consequences for good-faith voluntary reporting and to facilitate lawful security research, good-faith vulnerability disclosure, and defensive activities.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-008",
+      "text": "Section 5(b) directs agencies within 60 days, where authorized, to establish short, defined remediation periods and conditional relief from civil penalties for prompt disclosure and correction—preserving inspection authorities, explicitly preserving mandatory reporting obligations, and excluding fraud, willful misconduct, and violations threatening national security, public safety, or essential services.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-009",
+      "text": "Crucially, NSPM-19 does not grant blanket legal immunity: Section 8(a)-(c) preserves existing statutory authorities, subjects implementation to appropriations and applicable law (including NSPM-12 for national security systems), and states that the memorandum creates no right or benefit enforceable at law or in equity against the United States or any other person.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-010",
+      "text": "Proponents can point to genuine defensive needs—accelerating patching across aging IT/OT infrastructure, creating pre-deployment SI testbeds, and lowering regulatory fear around good-faith vulnerability disclosure—while skeptics and independent researchers note that revocable agency enforcement discretion is not a statutory safe harbor under laws such as the Computer Fraud and Abuse Act and does not shield researchers from private civil disputes.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-200000", "EV-200001"]
+    },
+    {
+      "id": "C-011",
+      "text": "For independent and open-weight AI developers, Section 3(b) test environments and Section 5 disclosure reforms could expand defensive tooling opportunities, yet Section 3(a)’s emphasis on leading American SI companies, CUI/classified handling in Section 2(b), and minimum funding conditions in Section 3(c) risk favoring large cleared incumbents unless implementing rules establish transparent, open qualification criteria.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-200000", "EV-200002"]
+    },
+    {
+      "id": "C-012",
+      "text": "What operational threshold defines Super Intelligence under NSPM-19, which specific agencies and grant programs will impose minimum cybersecurity conditions under Section 3(c), and how agencies will draft Section 5(b) eligibility criteria and fixed remediation windows remain unpublished pending the 30- to 90-day deliverables.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Inspect the 60-day agency Section 5(b) policies, CISA/NCD Section 3(a)-(b) reports, and Section 3(c) grant-conditioning notices once published."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-200000",
+      "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-15",
+      "summary": "Signed December 11, 2026 presidential memorandum (Sections 1-8) directing federal civilian agencies to inventory and assess internet-facing IT/OT systems using Super Intelligence tools, advancing CISA/SRMA critical-infrastructure test environments and funding conditions, reviewing PPD-41 and cyber incident playbooks, and directing agencies to exercise enforcement discretion and establish conditional civil-penalty relief policies for good-faith disclosure and security research.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 directly from whitehouse.gov on December 15, 2026 (SHA-256 32a5f964605a03b7da814970175b611a796eb2739eceb82d974ada71c7703493) and cross-checked word-for-word across Sections 1-8 against UC Santa Barbara archival record EV-200001.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/documents/national-security-presidential-memorandum-strengthening-american-cybersecurity-the-era",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded the supplied primary-source excerpt and identified the boundary of verified operative text."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-15",
+          "summary": "Verified complete Sections 1-8 text on whitehouse.gov and cross-checked against UC Santa Barbara archival record."
+        }
+      ]
+    },
+    {
+      "id": "EV-200001",
+      "title": "The American Presidency Project: National Security Presidential Memorandum on Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "public_record",
+      "publisher": "UC Santa Barbara (The American Presidency Project)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/national-security-presidential-memorandum-strengthening-american-cybersecurity-the-era",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-15",
+      "summary": "Independent academic archive copy of NSPM-19 dated December 11, 2026, matching the operative text of Sections 1 through 8 published by the White House.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 directly from presidency.ucsb.edu on December 15, 2026; permanent node shortlink https://www.presidency.ucsb.edu/node/397365.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/node/397365",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Retrieved archival copy of NSPM-19 and confirmed operative text parity with whitehouse.gov."
+        }
+      ]
+    },
+    {
+      "id": "EV-200002",
+      "title": "Executive Order 14409: Promoting Advanced Artificial Intelligence Innovation and Security",
+      "kind": "regulatory_filing",
+      "publisher": "Office of the Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security",
+      "publicationDate": "2026-06-05",
+      "retrievalDate": "2026-12-15",
+      "summary": "Signed June 2, 2026 (published June 5, 2026, Document 2026-11415). Section 2(c)-(d) directs CISA defensive AI services and a Treasury/NSA/CISA/NCD AI cybersecurity clearinghouse referenced in NSPM-19 Sections 1 and 3(a).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 via Federal Register API and full-text HTML on December 15, 2026.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Retrieved official Federal Register publication of EO 14409 referenced in NSPM-19."
+        }
+      ]
+    },
+    {
+      "id": "EV-200003",
+      "title": "The White House official contact portal",
+      "kind": "public_record",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/contact/",
+      "retrievalDate": "2026-12-15",
+      "summary": "Official White House public contact endpoint verified HTTP 200 on December 15, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 directly on December 15, 2026.",
+      "archiveUrl": "https://www.whitehouse.gov/contact/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Verified official executive branch contact URL for civic-response reference."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-200000",
+  "recordUpdates": [
+    {
+      "recordType": "regulatory_event",
+      "recordKey": "us-nspm-19-cybersecurity-super-intelligence",
+      "proposedChange": "Add federal regulatory_event record for signed NSPM-19 (December 11, 2026), tracking agency SI assessment deadlines, critical-infrastructure test environments, conditional funding reviews, and 60-day Section 5(b) conditional penalty-relief policies.",
+      "evidence": ["EV-200000", "EV-200001"]
+    }
+  ],
+  "relatedStories": [
+    "california-executive-order-n-16-26-ai-readiness",
+    "house-cyber-defense-authorized-ai-testing"
+  ],
+  "knownLimitations": [
+    "NSPM-19 has not yet appeared in the Federal Register API as of December 15, 2026; text is verified against whitehouse.gov and UC Santa Barbara’s American Presidency Project.",
+    "The memorandum does not define Super Intelligence (SI) technically, leaving model capability and vendor eligibility thresholds to agency implementation.",
+    "National Security Presidential Memorandum 12 (June 12, 2026), cited in Section 8(b), and the internal agencies’ 15- to 90-day implementation plans are not yet retrieved or published.",
+    "Section 5(a)-(b) establishes executive enforcement discretion and conditional penalty relief without amending statutory liability, creating private-party defenses, or conferring enforceable rights under Section 8(c)."
+  ],
+  "unresolvedQuestions": [
+    "Which agencies and DOJ components will publish concrete Section 5(b) eligibility criteria, verification procedures, and fixed remediation windows within 60 days, and how will they treat independent security researchers outside formal vendor programs?",
+    "Will Section 3(a)-(b) clearinghouse partnerships and secure SI test environments include open-weight and independent AI security tool developers alongside large frontier vendors?",
+    "Which federal preparedness, resilience, and critical-infrastructure grant programs will attach mandatory minimum cybersecurity conditions under Section 3(c)?",
+    "What legislative proposals and reprogramming requests will emerge from the 90-day Zero Trust replacement plan under Section 3(d)?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a signed presidential memorandum and related public federal records without making materially adverse factual allegations against private individuals or organizations."
+  },
+  "socialCard": {
+    "title": "NSPM-19: Federal AI Cyber Mandates and Conditional Research Discretion"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "NSPM-19 (Dec 11) sets 15-day to 12-month federal cyber deadlines using Super Intelligence tools, pushes critical-infrastructure SI testbeds & grant conditions, and directs conditional enforcement discretion for good-faith disclosure—without creating blanket immunity."
+    },
+    {
+      "channel": "newsletter",
+      "text": "President Trump’s December 11 NSPM-19 pairs aggressive federal civilian IT/OT inventory and Zero Trust planning with conditional enforcement discretion and civil-penalty relief policies—leaving open how open-weight developers and independent security researchers will qualify."
+    }
+  ],
+  "civicResponse": {
+    "version": 1,
+    "policyId": "us-nspm-19-cybersecurity-super-intelligence",
+    "actionKind": "other_policy_action",
+    "policyRef": {
+      "recordType": "regulatory_event",
+      "recordId": "us-nspm-19-cybersecurity-super-intelligence"
+    },
+    "identifier": "NSPM-19 (Strengthening American Cybersecurity in the Era of Super Intelligence)",
+    "jurisdiction": {
+      "kind": "federal_executive",
+      "code": "US",
+      "name": "Executive Office of the President"
+    },
+    "status": "Signed presidential memorandum binding executive agencies only (Dec 11, 2026); 15-day to 12-month agency implementation, funding reviews, and 60-day Section 5(b) policies pending; no public comment docket open.",
+    "verifiedOn": "2026-12-15",
+    "evidence": ["EV-200000", "EV-200001", "EV-200003"],
+    "provisions": [
+      {
+        "text": "Section 2 sets 30-, 60-, 90-, and 180-day deadlines plus a 12-month roadmap for federal civilian agencies to inventory and assess IT/OT systems using authorized SI tools.",
+        "evidence": ["EV-200000", "EV-200001"]
+      },
+      {
+        "text": "Section 3 directs a 60-day clearinghouse collaboration report, CISA SI test-environment outreach, grant cybersecurity conditions review, and a 90-day Zero Trust plan.",
+        "evidence": ["EV-200000", "EV-200001"]
+      },
+      {
+        "text": "Section 5 directs enforcement discretion for good-faith reporting and lawful security research plus 60-day conditional civil-penalty relief policies, excluding fraud and willful misconduct.",
+        "evidence": ["EV-200000", "EV-200001"]
+      }
+    ],
+    "topics": ["research-freedom", "proportionate-safety", "due-process", "competition"],
+    "channels": [
+      {
+        "kind": "contact",
+        "value": "https://www.whitehouse.gov/contact/",
+        "verifiedOn": "2026-12-15",
+        "office": "The White House",
+        "label": "White House official contact portal (no open NSPM-19 docket)",
+        "evidence": "EV-200003"
+      }
+    ],
+    "deadlines": []
+  },
+  "publicDisclosureConfirmed": true
+}
