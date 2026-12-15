@@ -22,12 +22,21 @@ export function resolveRepoSlug() {
 }
 
 export function ghJson(args, input = undefined) {
-  const stdout = execFileSync('gh', args, {
-    encoding: 'utf8',
-    input: input === undefined ? undefined : JSON.stringify(input),
-    maxBuffer: 16 * 1024 * 1024,
-  });
-  return stdout.trim() ? JSON.parse(stdout) : null;
+  try {
+    const stdout = execFileSync('gh', args, {
+      encoding: 'utf8',
+      input: input === undefined ? undefined : JSON.stringify(input),
+      maxBuffer: 16 * 1024 * 1024,
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    return stdout.trim() ? JSON.parse(stdout) : null;
+  } catch (err) {
+    const stderr = String(err?.stderr ?? '').trim();
+    if (stderr && err instanceof Error && !err.message.includes(stderr)) {
+      err.message = `${err.message}: ${stderr.slice(0, 300)}`;
+    }
+    throw err;
+  }
 }
 
 export function ghApi(endpoint, { method = 'GET', body = undefined } = {}) {

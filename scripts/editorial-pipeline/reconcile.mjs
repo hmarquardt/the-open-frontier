@@ -1,3 +1,6 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { parse } from 'yaml';
+import { isPublishable } from '../../src/lib/publication.ts';
 import { CandidateRecordSchema } from '../../src/schemas/editorial-pipeline.ts';
 import {
   getCommit,
@@ -48,7 +51,11 @@ function hasValidatedCandidateFiles(repo, headSha, storyId) {
  * Reconciles pending validation runs, completed validations, remediations, and
  * observed owner merge/live verification states.
  */
-export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toISOString() }) {
+export function reconcileCandidate(
+  bundle,
+  storyId,
+  { repo, repoRoot = process.cwd(), now = new Date().toISOString() },
+) {
   let cand = bundle.candidates.get(storyId);
   if (!cand) throw new Error(`Unknown candidate ${storyId}`);
   const prNumber = cand.submission.prNumber;
@@ -91,6 +98,41 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
       }
     }
     return { cand, changed };
+  }
+
+  // 1b. If draft PR was closed without direct merge, check if already published on main via release PR.
+  if (pr.state === 'closed' && cand.state !== 'verified_live' && cand.state !== 'archived') {
+    const articlePath = `${repoRoot}/src/content/articles/${cand.slug}.md`;
+    if (existsSync(articlePath)) {
+      const fmMatch = readFileSync(articlePath, 'utf8').match(/^---\r?\n([\s\S]+?)\r?\n---/);
+      if (fmMatch?.[1] && isPublishable(parse(fmMatch[1]))) {
+        let changed = false;
+        if (cand.state !== 'released') {
+          cand = applyTransition(
+            bundle,
+            storyId,
+            'released',
+            `Observed published article on main after PR #${prNumber} closure`,
+            'editorial-reconcile',
+            { observedOwnerAction: true },
+          );
+          changed = true;
+        }
+        const liveRuns = listWorkflowRunsForBranch(repo, 'editorial-live.yml', 'main', 15);
+        const passedLive = liveRuns.find((r) => r.conclusion === 'success');
+        if (passedLive) {
+          cand = applyTransition(
+            bundle,
+            storyId,
+            'verified_live',
+            `Live verification succeeded (${passedLive.html_url})`,
+            'editorial-reconcile',
+          );
+          changed = true;
+        }
+        return { cand, changed };
+      }
+    }
   }
 
   // 2. Read-only observation if owner cleared the draft flag on GitHub.
@@ -142,6 +184,7 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
           ...cand.retries,
           lastError: null,
           lastFailureKind: null,
+          lastFailedStage: null,
           nextRetryAfter: null,
         },
       });
@@ -158,19 +201,30 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
   }
 
   // 4. Inspect Editorial intake workflow runs on branch / submittedInputSha.
-  // Ignore bot-triggered `action_required` runs (`actor: github-actions[bot]`).
+  // Ignore bot-triggered `action_required` runs (`actor: github-actions[bot]`), and guard against stale runs.
   const branchRuns = listWorkflowRunsForBranch(repo, 'editorial.yml', pr.head.ref, 15);
   const shaRuns = cand.submission.submittedInputSha
     ? listWorkflowRunsForSha(repo, cand.submission.submittedInputSha).filter((r) =>
         String(r.path ?? '').endsWith('/editorial.yml'),
       )
     : [];
-  const ownerRuns = [...shaRuns, ...branchRuns].filter(
-    (r) =>
-      r.actor?.login !== 'github-actions[bot]' &&
-      r.conclusion !== 'action_required' &&
-      r.conclusion !== 'skipped',
-  );
+  const latestAwaitingAt = [...cand.history]
+    .reverse()
+    .find((h) => h.to === 'awaiting_validation')?.at;
+  const awaitingMs = latestAwaitingAt ? Date.parse(latestAwaitingAt) : 0;
+  const ownerRuns = [...shaRuns, ...branchRuns].filter((r) => {
+    if (
+      r.actor?.login === 'github-actions[bot]' ||
+      r.conclusion === 'action_required' ||
+      r.conclusion === 'skipped'
+    ) {
+      return false;
+    }
+    if (cand.submission.submittedInputSha) {
+      return r.head_sha === cand.submission.submittedInputSha || r.head_sha === headSha;
+    }
+    return !awaitingMs || Date.parse(r.created_at) >= awaitingMs - 60_000;
+  });
   // Deduplicate by run id, newest first.
   const uniqueRuns = [...new Map(ownerRuns.map((r) => [r.id, r])).values()].sort(
     (a, b) => Date.parse(b.created_at) - Date.parse(a.created_at),
@@ -199,6 +253,13 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
           validatedHeadSha: headSha,
           validationRunUrl: latestRun.html_url,
           reviewSummary: reviewFile?.text ?? cand.submission.reviewSummary,
+        },
+        retries: {
+          ...cand.retries,
+          lastError: null,
+          lastFailureKind: null,
+          lastFailedStage: null,
+          nextRetryAfter: null,
         },
       });
       setCandidate(bundle, cand);
@@ -232,6 +293,7 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
   if (kind === 'human_edit_conflict' || kind === 'duplicate_conflict') {
     cand = recordFailureOrEscalate(bundle, storyId, {
       kind,
+      stage: 'awaiting_validation',
       error: errSummary,
       escalateImmediately: true,
       actor: 'editorial-reconcile',
@@ -244,6 +306,7 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
     if (cand.retries.count + 1 < cand.retries.maxAttempts) {
       cand = recordFailureOrEscalate(bundle, storyId, {
         kind,
+        stage: 'awaiting_validation',
         error: errSummary,
         actor: 'editorial-reconcile',
         now,
@@ -261,6 +324,7 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
     }
     cand = recordFailureOrEscalate(bundle, storyId, {
       kind,
+      stage: 'awaiting_validation',
       error: errSummary,
       escalateImmediately: true,
       actor: 'editorial-reconcile',
@@ -282,6 +346,7 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
       }
       cand = recordFailureOrEscalate(bundle, storyId, {
         kind: 'transient_ci',
+        stage: 'awaiting_validation',
         error: errSummary,
         actor: 'editorial-reconcile',
         now,
@@ -293,6 +358,7 @@ export function reconcileCandidate(bundle, storyId, { repo, now = new Date().toI
 
   cand = recordFailureOrEscalate(bundle, storyId, {
     kind: 'transient_ci',
+    stage: 'awaiting_validation',
     error: errSummary,
     escalateImmediately: true,
     actor: 'editorial-reconcile',

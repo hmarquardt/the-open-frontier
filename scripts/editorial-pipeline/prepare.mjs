@@ -167,24 +167,50 @@ function buildDeterministicBillHandoff(cand, inventory, bundle, now) {
   });
 }
 
-function buildHandoffWithOptionalCli(cand, inventory, now) {
+function buildHandoffWithOptionalCli(cand, inventory, bundle, now, remediation = null) {
   const cmd = process.env.EDITORIAL_DRAFTER_CMD;
   if (!cmd) return null;
+  const usedEvidenceIds = new Set(inventory.evidenceIds);
+  for (const c of bundle.candidates.values()) {
+    for (const ev of c.handoff?.evidence ?? []) {
+      usedEvidenceIds.add(ev.id);
+    }
+  }
+  const allocatedEvidenceIds = allocateEvidenceIds(
+    inventory,
+    bundle,
+    Math.max((cand.sources?.length ?? 1) + 2, 4),
+  );
   const payload = JSON.stringify({
     storyId: cand.storyId,
     slug: cand.slug,
+    title: cand.title,
     category: cand.category,
+    leadOrigin: cand.leadOrigin,
     discoveredAt: cand.discoveredAt,
     sources: cand.sources,
-    existingEvidenceIds: [...inventory.evidenceIds],
+    existingEvidenceIds: [...usedEvidenceIds],
+    allocatedEvidenceIds,
+    remediation,
   });
-  const out = execFileSync(cmd, {
-    shell: true,
-    input: payload,
-    encoding: 'utf8',
-    timeout: 120_000,
-    maxBuffer: 4 * 1024 * 1024,
-  });
+  let out;
+  try {
+    out = execFileSync(cmd, {
+      shell: true,
+      input: payload,
+      encoding: 'utf8',
+      timeout: 120_000,
+      maxBuffer: 4 * 1024 * 1024,
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+  } catch (err) {
+    const stderr = String(err?.stderr ?? '').trim();
+    throw new Error(
+      stderr
+        ? `${err.message || 'drafter command failed'}: ${stderr.slice(0, 400)}`
+        : String(err?.message ?? err),
+    );
+  }
   const parsed = Handoff.parse(JSON.parse(out));
   if (parsed.storyId !== cand.storyId) {
     throw new Error(`Drafter returned storyId ${parsed.storyId}, expected ${cand.storyId}`);
@@ -205,7 +231,17 @@ export async function prepareCandidateHandoff(
   let cand = bundle.candidates.get(storyId);
   if (!cand) throw new Error(`Unknown candidate ${storyId}`);
 
-  if (cand.state === 'remediating_validation') {
+  const isRemediation = cand.state === 'remediating_validation';
+  const failedStage = isRemediation ? 'remediating_validation' : 'preparing_handoff';
+  const remediationContext = isRemediation
+    ? {
+        previousHandoff: cand.handoff,
+        lastError: cand.retries.lastError,
+        lastFailureKind: cand.retries.lastFailureKind,
+      }
+    : null;
+
+  if (isRemediation) {
     cand = applyTransition(
       bundle,
       storyId,
@@ -215,13 +251,14 @@ export async function prepareCandidateHandoff(
     );
   }
 
-  let handoff = cand.handoff;
+  let handoff = isRemediation && process.env.EDITORIAL_DRAFTER_CMD ? null : cand.handoff;
   if (!handoff) {
     try {
-      handoff = buildHandoffWithOptionalCli(cand, inventory, now);
+      handoff = buildHandoffWithOptionalCli(cand, inventory, bundle, now, remediationContext);
     } catch (err) {
       return recordFailureOrEscalate(bundle, storyId, {
         kind: 'schema_or_content',
+        stage: failedStage,
         error: `External drafter failed: ${String(err?.message ?? err)}`,
         actor: 'editorial-prepare',
         now,
@@ -230,6 +267,9 @@ export async function prepareCandidateHandoff(
   }
   if (!handoff && cand.leadOrigin.startsWith('watchlist:us-')) {
     handoff = buildDeterministicBillHandoff(cand, inventory, bundle, now);
+  }
+  if (!handoff && isRemediation && cand.handoff) {
+    handoff = cand.handoff;
   }
   if (!handoff) {
     // Broad RSS/Federal Register leads await editorial drafting unless EDITORIAL_DRAFTER_CMD is enabled.
@@ -262,6 +302,7 @@ export async function prepareCandidateHandoff(
   if (byteLen > 60_000) {
     return recordFailureOrEscalate(bundle, storyId, {
       kind: 'schema_or_content',
+      stage: failedStage,
       error: `Handoff exceeds 60,000 byte limit (${byteLen} bytes)`,
       escalateImmediately: true,
       actor: 'editorial-prepare',
@@ -311,6 +352,7 @@ export async function prepareCandidateHandoff(
         ...cand.retries,
         lastError: null,
         lastFailureKind: null,
+        lastFailedStage: null,
         nextRetryAfter: null,
       },
     });
@@ -335,6 +377,7 @@ export async function prepareCandidateHandoff(
     }
     return recordFailureOrEscalate(bundle, storyId, {
       kind: 'schema_or_content',
+      stage: failedStage,
       error: `Pre-flight validation failed: ${msg}`,
       actor: 'editorial-prepare',
       now,

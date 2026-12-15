@@ -260,6 +260,9 @@ export function applyTransition(bundle, storyId, nextState, reason, actor, optio
 /**
  * Classifies and records a bounded retry or escalates when retries are exhausted
  * or the failure requires human intervention (e.g. human edit conflict).
+ * @param {any} bundle
+ * @param {string} storyId
+ * @param {{ kind: string, error: string, stage?: string | null, escalateImmediately?: boolean, actor?: string, now?: string }} options
  */
 export function recordFailureOrEscalate(
   bundle,
@@ -267,6 +270,7 @@ export function recordFailureOrEscalate(
   {
     kind,
     error,
+    stage = null,
     escalateImmediately = false,
     actor = 'editorial-pipeline',
     now = new Date().toISOString(),
@@ -274,6 +278,7 @@ export function recordFailureOrEscalate(
 ) {
   const current = bundle.candidates.get(storyId);
   if (!current) throw new Error(`Unknown candidate ${storyId}`);
+  const failedStage = stage || actor;
   const nextCount = current.retries.count + 1;
   const exhausted = escalateImmediately || nextCount >= current.retries.maxAttempts;
   const targetState = exhausted ? 'needs_human_escalation' : current.state;
@@ -290,6 +295,7 @@ export function recordFailureOrEscalate(
       count: nextCount,
       lastError: String(error).slice(0, 1200),
       lastFailureKind: kind,
+      lastFailedStage: failedStage,
       nextRetryAfter,
     },
   });
@@ -299,7 +305,7 @@ export function recordFailureOrEscalate(
       bundle,
       storyId,
       targetState,
-      `Escalated (${kind}): ${String(error).slice(0, 300)}`,
+      `Escalated (${kind}) [stage: ${failedStage}]: ${String(error).slice(0, 260)}`,
       actor,
     );
   }

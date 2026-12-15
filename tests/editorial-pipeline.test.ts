@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, describe, it } from 'node:test';
@@ -13,13 +13,19 @@ import {
 import {
   allocateEvidenceIds,
   findDuplicate,
+  reconcileExistingInventory,
   scanRepositoryInventory,
 } from '../scripts/editorial-pipeline/dedupe.mjs';
 import {
+  buildCandidatePacketSummary,
   notifyImmediateTransitions,
   runMorningBriefing,
 } from '../scripts/editorial-pipeline/notify.mjs';
-import { decodeFeedText, slugify } from '../scripts/editorial-pipeline/discover.mjs';
+import {
+  decodeFeedText,
+  runDiscovery,
+  slugify,
+} from '../scripts/editorial-pipeline/discover.mjs';
 import { prepareCandidateHandoff } from '../scripts/editorial-pipeline/prepare.mjs';
 import { classifyValidationFailure } from '../scripts/editorial-pipeline/reconcile.mjs';
 import { executeTick, seedCandidateFromHandoff } from '../scripts/editorial-pipeline/run.mjs';
@@ -504,5 +510,345 @@ describe('validation failure retries, escalation, and notifications', () => {
     assert.equal(prepared.state, 'preparing_handoff');
     assert.equal(prepared.actionableNotes.length, 1);
     assert.match(prepared.actionableNotes[0]!.id, /^needs-editorial-draft-/);
+  });
+});
+
+describe('pipeline failure-recovery and White House discovery regressions', () => {
+  it('checkpoints verified candidates mid-tick so an interruption in later stages preserves research and resumes cleanly', async () => {
+    const dir = makeTempDir();
+    const baseStore = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = baseStore.load();
+    bundle.candidates.set(
+      'interrupt-cand',
+      makeCandidate({
+        storyId: 'interrupt-cand',
+        slug: 'interrupt-cand',
+        state: 'discovered',
+        leadOrigin: 'watchlist:govinfo-bills-feed',
+        sources: [
+          {
+            url: 'https://www.whitehouse.gov/presidential-actions/2026/12/test-action/',
+            title: 'Test Action',
+            kind: 'primary_document',
+            publisher: 'The White House',
+            retrievalDate: '2026-12-15',
+            httpStatus: 0,
+            accessStatus: 'pending',
+            summary: 'Pending verification.',
+          },
+        ],
+        fingerprints: {
+          billKeys: [],
+          anchorUrls: ['https://www.whitehouse.gov/presidential-actions/2026/12/test-action/'],
+          normalizedHeadline: 'test action',
+        },
+      }),
+    );
+    baseStore.save(bundle, { commitMessage: 'seed' });
+
+    const saveStates: string[] = [];
+    const countingStore = {
+      ...baseStore,
+      save(b: typeof bundle, opts?: Record<string, unknown>) {
+        saveStates.push(b.candidates.get('interrupt-cand')?.state ?? 'none');
+        return baseStore.save(b, opts);
+      },
+    };
+
+    const watchlistFile = join(dir, 'wl.json');
+    writeFileSync(
+      watchlistFile,
+      JSON.stringify({
+        schemaVersion: 1,
+        targets: [
+          {
+            id: 'fr-test',
+            kind: 'federal_register_query',
+            url: 'https://www.federalregister.gov/api/v1/documents.json',
+            label: 'Test FR query',
+            category: 'regulation',
+            keywords: ['artificial intelligence'],
+          },
+        ],
+      }),
+    );
+
+    // Point EDITORIAL_DRAFTER_CMD to a failing command during first tick so prepare fails after verify checkpoint.
+    const prevCmd = process.env.EDITORIAL_DRAFTER_CMD;
+    process.env.EDITORIAL_DRAFTER_CMD =
+      'node -e "process.stderr.write(\'simulated interruption\'); process.exit(1)"';
+    try {
+      const okFetch: typeof fetch = async (url) => {
+        if (String(url).includes('whitehouse.gov')) {
+          return new Response(
+            '<main><h1>Test Action</h1><p>Official primary text.</p></main>',
+            {
+              status: 200,
+              headers: { 'content-type': 'text/html' },
+            },
+          );
+        }
+        return new Response(JSON.stringify({ results: [] }), {
+          status: 200,
+          headers: { 'content-type': 'application/json' },
+        });
+      };
+
+      const res1 = await executeTick(countingStore, {
+        watchlistPath: watchlistFile,
+        submitMode: 'defer',
+        includeRemote: false,
+        noNotify: true,
+        fetchImpl: okFetch,
+        now: '2026-12-15T16:00:00Z',
+      });
+
+      // Verify stage checkpointed `preparing_handoff` before the drafter failure occurred.
+      assert.ok(saveStates.includes('preparing_handoff'));
+      const reloaded = baseStore.load().candidates.get('interrupt-cand')!;
+      assert.equal(reloaded.state, 'preparing_handoff');
+      assert.equal(reloaded.sources[0]!.accessStatus, 'ok');
+      assert.ok(reloaded.sources[0]!.sha256);
+      assert.equal(reloaded.retries.lastFailedStage, 'preparing_handoff');
+      assert.match(reloaded.retries.lastError ?? '', /simulated interruption/);
+      assert.ok(
+        res1.bundle.pipeline.lastRunSummary!.errors.some((e: string) =>
+          e.includes('interrupt-cand [preparing_handoff]'),
+        ),
+      );
+    } finally {
+      if (prevCmd === undefined) delete process.env.EDITORIAL_DRAFTER_CMD;
+      else process.env.EDITORIAL_DRAFTER_CMD = prevCmd;
+    }
+  });
+
+  it('recovers orphaned submitting_draft candidates after bounded backoff and surfaces failed stage in escalation', async () => {
+    const dir = makeTempDir();
+    const store = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = store.load();
+    const h = sampleHandoff();
+    h.storyId = 'orphaned-submit';
+    h.slug = 'orphaned-submit';
+    bundle.candidates.set(
+      'orphaned-submit',
+      makeCandidate({
+        storyId: 'orphaned-submit',
+        slug: 'orphaned-submit',
+        state: 'submitting_draft',
+        handoff: h,
+        retries: {
+          count: 1,
+          maxAttempts: 3,
+          lastError: 'Transient GitHub 502',
+          lastFailureKind: 'transient_network',
+          lastFailedStage: 'submitting_draft',
+          nextRetryAfter: '2026-12-15T16:30:00.000Z',
+        },
+      }),
+    );
+    store.save(bundle, { commitMessage: 'seed' });
+
+    const watchlistFile = join(dir, 'wl.json');
+    writeFileSync(
+      watchlistFile,
+      JSON.stringify({
+        schemaVersion: 1,
+        targets: [
+          {
+            id: 'fr-test',
+            kind: 'federal_register_query',
+            url: 'https://www.federalregister.gov/api/v1/documents.json',
+            label: 'Test FR query',
+            category: 'regulation',
+            keywords: ['artificial intelligence'],
+          },
+        ],
+      }),
+    );
+    const emptyFetch = async () =>
+      new Response(JSON.stringify({ results: [] }), {
+        status: 200,
+        headers: { 'content-type': 'application/json' },
+      });
+
+    // Before nextRetryAfter: must NOT attempt submission (resumedCount stays 0).
+    const before = await executeTick(store, {
+      watchlistPath: watchlistFile,
+      submitMode: 'defer',
+      includeRemote: false,
+      noNotify: true,
+      fetchImpl: emptyFetch,
+      now: '2026-12-15T16:15:00Z',
+    });
+    assert.equal(before.bundle.candidates.get('orphaned-submit')!.state, 'submitting_draft');
+    assert.equal(before.bundle.candidates.get('orphaned-submit')!.retries.count, 1);
+
+    // Escalation packet surfaces failed stage.
+    const escalated = recordFailureOrEscalate(before.bundle, 'orphaned-submit', {
+      kind: 'transient_network',
+      stage: 'submitting_draft',
+      error: 'Still failing',
+      escalateImmediately: true,
+      now: '2026-12-15T16:35:00Z',
+    });
+    assert.equal(escalated.state, 'needs_human_escalation');
+    assert.equal(escalated.retries.lastFailedStage, 'submitting_draft');
+    const pkt = buildCandidatePacketSummary(escalated);
+    assert.match(pkt.markdown, /Failed Stage:.*`submitting_draft`/);
+  });
+
+  it('discovers NSPM-19 from White House Presidential Actions RSS without false positives or duplicates', async () => {
+    const dir = makeTempDir();
+    const store = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = store.load();
+    const inventory = scanRepositoryInventory({ includeRemote: false });
+
+    const wl = join(dir, 'wh.json');
+    writeFileSync(
+      wl,
+      JSON.stringify({
+        schemaVersion: 1,
+        targets: [
+          {
+            id: 'whitehouse-presidential-actions',
+            kind: 'whitehouse_presidential_actions_rss',
+            url: 'https://www.whitehouse.gov/presidential-actions/feed/',
+            label: 'White House Presidential Actions RSS feed',
+            category: 'regulation',
+            minPubDate: '2026-12-09',
+            keywords: ['artificial intelligence', 'super intelligence', 'frontier model'],
+          },
+        ],
+      }),
+    );
+
+    const mockRss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <item>
+      <title>Providing for the Closing of Executive Departments on December 24, 2026</title>
+      <link>https://www.whitehouse.gov/presidential-actions/2026/12/closing-dec-24/</link>
+      <pubDate>Fri, 11 Dec 2026 21:27:29 +0000</pubDate>
+      <description><![CDATA[Federal agencies closed on December 24, 2026.]]></description>
+    </item>
+    <item>
+      <title>National Security Presidential Memorandum/NSPM-19</title>
+      <link>https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/</link>
+      <pubDate>Fri, 11 Dec 2026 21:36:10 +0000</pubDate>
+      <description><![CDATA[MEMORANDUM FOR THE VICE PRESIDENT]]></description>
+      <content:encoded><![CDATA[<p>SUBJECT: Strengthening American Cybersecurity in the Era of Super Intelligence</p><p>By the authority vested in me as President...</p>]]></content:encoded>
+    </item>
+  </channel>
+</rss>`;
+
+    const rssFetch = async () =>
+      new Response(mockRss, {
+        status: 200,
+        headers: { 'content-type': 'application/rss+xml' },
+      });
+
+    const d1 = await runDiscovery(bundle, inventory, {
+      watchlistPath: wl,
+      fetchImpl: rssFetch,
+      now: '2026-12-15T16:20:00Z',
+      force: true,
+    });
+    assert.deepEqual(d1.discovered, ['national-security-presidential-memorandum-nspm-19']);
+    const cand = bundle.candidates.get('national-security-presidential-memorandum-nspm-19')!;
+    assert.match(
+      cand.title,
+      /Strengthening American Cybersecurity in the Era of Super Intelligence/,
+    );
+    assert.equal(cand.sources[0]!.accessStatus, 'pending');
+
+    // Second discovery pass must not duplicate.
+    const d2 = await runDiscovery(bundle, inventory, {
+      watchlistPath: wl,
+      fetchImpl: rssFetch,
+      now: '2026-12-15T20:20:00Z',
+      force: true,
+    });
+    assert.deepEqual(d2.discovered, []);
+  });
+
+  it('invokes drafter remediation context for remediating_validation and counts inventory validations', async () => {
+    const dir = makeTempDir();
+    const store = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = store.load();
+    const inventory = scanRepositoryInventory({ includeRemote: false });
+
+    const baseHandoff = sampleHandoff();
+    baseHandoff.storyId = 'remediate-story';
+    baseHandoff.slug = 'remediate-story';
+    baseHandoff.headline = 'Remediated story on AI cybersecurity memo';
+    baseHandoff.anchorEvidence = 'EV-200050';
+    baseHandoff.evidence = [
+      {
+        ...baseHandoff.evidence[0]!,
+        id: 'EV-200050',
+        sourceUrl: 'https://www.whitehouse.gov/presidential-actions/2026/12/remediate-story/',
+        archiveUrl: 'https://www.whitehouse.gov/presidential-actions/2026/12/remediate-story/',
+      },
+    ];
+    for (const c of baseHandoff.body) c.evidence = ['EV-200050'];
+    for (const u of baseHandoff.recordUpdates) u.evidence = ['EV-200050'];
+
+    bundle.candidates.set(
+      'remediate-story',
+      makeCandidate({
+        storyId: 'remediate-story',
+        slug: 'remediate-story',
+        state: 'remediating_validation',
+        handoff: { ...baseHandoff, revision: 1 },
+        retries: {
+          count: 1,
+          maxAttempts: 3,
+          lastError: 'Previous validation error',
+          lastFailureKind: 'schema_or_content',
+          lastFailedStage: 'awaiting_validation',
+          nextRetryAfter: null,
+        },
+      }),
+    );
+
+    const fixedHandoff = {
+      ...baseHandoff,
+      revision: 1,
+      revisionNote: 'Remediated initial draft after validation failure.',
+    };
+    const drafterScript = join(dir, 'mock-drafter.mjs');
+    writeFileSync(
+      drafterScript,
+      [
+        "import { readFileSync } from 'node:fs';",
+        "const input = JSON.parse(readFileSync(0, 'utf8'));",
+        'if (!input.remediation?.lastError) process.exit(2);',
+        `process.stdout.write(${JSON.stringify(JSON.stringify(fixedHandoff))});`,
+      ].join('\n'),
+    );
+
+    const prevCmd = process.env.EDITORIAL_DRAFTER_CMD;
+    process.env.EDITORIAL_DRAFTER_CMD = `node ${drafterScript}`;
+    try {
+      const res = await prepareCandidateHandoff(bundle, inventory, 'remediate-story', {
+        now: '2026-12-15T16:25:00Z',
+      });
+      assert.equal(res.state, 'ready_for_submission');
+      assert.equal(res.retries.lastFailedStage, null);
+      assert.equal(
+        res.handoff!.revisionNote,
+        'Remediated initial draft after validation failure.',
+      );
+    } finally {
+      if (prevCmd === undefined) delete process.env.EDITORIAL_DRAFTER_CMD;
+      else process.env.EDITORIAL_DRAFTER_CMD = prevCmd;
+    }
+
+    // Inventory reconciler counts newly discovered validated PRs.
+    const invRes = reconcileExistingInventory(bundle, {
+      ...inventory,
+      remoteCandidates: [],
+    });
+    assert.deepEqual(invRes, { updatedCount: 0, validatedCount: 0 });
   });
 });

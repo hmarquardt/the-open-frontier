@@ -18,6 +18,8 @@
     <string>__PATH_ENV__</string>
     <key>HOME</key>
     <string>__HOME_DIR__</string>
+    <key>EDITORIAL_DRAFTER_CMD</key>
+    <string>__DRAFTER_CMD__</string>
   </dict>
   <key>RunAtLoad</key>
   <true/>

@@ -74,6 +74,7 @@ export function submitCandidateDraft(
   if (!cand.handoff) {
     return recordFailureOrEscalate(bundle, storyId, {
       kind: 'schema_or_content',
+      stage: 'submitting_draft',
       error: 'Cannot submit candidate without a validated handoff payload',
       escalateImmediately: true,
       actor: 'editorial-submit',
@@ -93,13 +94,15 @@ export function submitCandidateDraft(
 
   if (dryRun) return cand;
 
-  cand = applyTransition(
-    bundle,
-    storyId,
-    'submitting_draft',
-    `Submitting intake revision ${cand.handoff.revision} to ${branch}`,
-    'editorial-submit',
-  );
+  if (cand.state !== 'submitting_draft') {
+    cand = applyTransition(
+      bundle,
+      storyId,
+      'submitting_draft',
+      `Submitting intake revision ${cand.handoff.revision} to ${branch}`,
+      'editorial-submit',
+    );
+  }
 
   try {
     const existingRef = getBranchRef(repo, branch);
@@ -108,6 +111,7 @@ export function submitCandidateDraft(
       if (!safety.safe) {
         return recordFailureOrEscalate(bundle, storyId, {
           kind: 'human_edit_conflict',
+          stage: 'submitting_draft',
           error: safety.reason,
           escalateImmediately: true,
           actor: 'editorial-submit',
@@ -142,6 +146,7 @@ export function submitCandidateDraft(
       if (closedPrs.length > 0) {
         return recordFailureOrEscalate(bundle, storyId, {
           kind: 'human_edit_conflict',
+          stage: 'submitting_draft',
           error: `Existing PR #${closedPrs[0].number} for ${branch} was closed; owner reconciliation required`,
           escalateImmediately: true,
           actor: 'editorial-submit',
@@ -170,6 +175,7 @@ export function submitCandidateDraft(
     } else if (!pr.draft) {
       return recordFailureOrEscalate(bundle, storyId, {
         kind: 'human_edit_conflict',
+        stage: 'submitting_draft',
         error: `PR #${pr.number} is no longer a draft; refusing to overwrite`,
         escalateImmediately: true,
         actor: 'editorial-submit',
@@ -189,6 +195,13 @@ export function submitCandidateDraft(
         submittedInputSha: submittedSha,
         revision: cand.handoff.revision,
       },
+      retries: {
+        ...cand.retries,
+        lastError: null,
+        lastFailureKind: null,
+        lastFailedStage: null,
+        nextRetryAfter: null,
+      },
     });
     setCandidate(bundle, cand);
 
@@ -202,6 +215,7 @@ export function submitCandidateDraft(
   } catch (err) {
     return recordFailureOrEscalate(bundle, storyId, {
       kind: 'transient_network',
+      stage: 'submitting_draft',
       error: `Draft submission failed: ${String(err?.message ?? err)}`,
       actor: 'editorial-submit',
       now,
