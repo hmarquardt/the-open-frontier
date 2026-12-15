@@ -74,6 +74,23 @@
         "ai model",
         "artificial intelligence misconduct"
       ]
+    },
+    {
+      "id": "whitehouse-presidential-actions",
+      "kind": "whitehouse_presidential_actions_rss",
+      "url": "https://www.whitehouse.gov/presidential-actions/feed/",
+      "label": "White House Presidential Actions RSS feed",
+      "category": "regulation",
+      "minPubDate": "2026-12-09",
+      "keywords": [
+        "artificial intelligence",
+        "super intelligence",
+        "frontier model",
+        "frontier ai",
+        "open-weight",
+        "open-source ai",
+        "foundation model"
+      ]
     }
   ]
 }

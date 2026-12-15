@@ -14,7 +14,12 @@ REF="${1:-main}"
 NODE_BIN="$(command -v node)"
 PYTHON_BIN_DIR="$(dirname "$(command -v python3)")"
 GH_BIN_DIR="$(dirname "$(command -v gh)")"
-PATH_ENV="${GH_BIN_DIR}:$(dirname "${NODE_BIN}"):${PYTHON_BIN_DIR}:/usr/local/bin:/usr/bin:/bin"
+CODEX_BIN_DIR=""
+if command -v codex >/dev/null 2>&1; then
+  CODEX_BIN_DIR="$(dirname "$(command -v codex)"):"
+fi
+PATH_ENV="${GH_BIN_DIR}:${CODEX_BIN_DIR}$(dirname "${NODE_BIN}"):${PYTHON_BIN_DIR}:/usr/local/bin:/usr/bin:/bin"
+DRAFTER_CMD="${NODE_BIN} ${RUNTIME_DIR}/scripts/editorial-pipeline/drafter.mjs"
 
 mkdir -p "${STATE_DIR}/logs" "${STATE_DIR}/briefings" "${LAUNCH_DIR}"
 
@@ -38,6 +43,7 @@ render_plist() {
     -e "s|__STATE_DIR__|${STATE_DIR}|g" \
     -e "s|__HOME_DIR__|${HOME}|g" \
     -e "s|__PATH_ENV__|${PATH_ENV}|g" \
+    -e "s|__DRAFTER_CMD__|${DRAFTER_CMD}|g" \
     "${template}" > "${dest}"
 }
 

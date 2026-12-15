@@ -599,6 +599,138 @@ export async function runDiscovery(
           );
         }
       }
+    } else if (target.kind === 'whitehouse_presidential_actions_rss') {
+      const res = await politeFetch(target.url, { fetchImpl });
+      if (!res.ok) {
+        errors.push(`${target.id}: ${res.reason}`);
+        continue;
+      }
+      const rss = res.buffer.toString('utf8');
+      for (const itemMatch of rss.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
+        const item = itemMatch[1];
+        const title = decodeFeedText(item.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '');
+        const link = (item.match(/<link>([\s\S]*?)<\/link>/)?.[1] ?? '').trim();
+        const pubDateRaw = decodeFeedText(
+          item.match(/<pubDate>([\s\S]*?)<\/pubDate>/)?.[1] ?? '',
+        );
+        const parsedPubMs = pubDateRaw ? Date.parse(pubDateRaw) : NaN;
+        const pubDateIso = Number.isFinite(parsedPubMs)
+          ? new Date(parsedPubMs).toISOString().slice(0, 10)
+          : undefined;
+        if (!title || !link.startsWith('https://')) continue;
+        if (target.minPubDate && pubDateIso && pubDateIso < target.minPubDate) continue;
+
+        const descText = decodeFeedText(
+          item.match(/<description>([\s\S]*?)<\/description>/)?.[1] ?? '',
+        );
+        const contentText = decodeFeedText(
+          item.match(/<content:encoded>([\s\S]*?)<\/content:encoded>/)?.[1] ?? '',
+        );
+        const bodyText = contentText || descText;
+        const hay = `${title} ${bodyText}`.toLowerCase();
+        const matchesKeyword = target.keywords.some((kw) => {
+          const needle = kw.toLowerCase();
+          if (needle === 'super intelligence') {
+            return /\bsuper\s+intelligence\b/i.test(hay);
+          }
+          return hay.includes(needle);
+        });
+        if (!matchesKeyword) continue;
+
+        const subjectMatch = bodyText.match(
+          /SUBJECT:\s*(.+?)(?=\s+(?:By the authority|Section\s+1\.|MEMORANDUM\s+FOR)\b|$)/i,
+        );
+        const subject = subjectMatch?.[1]?.trim();
+        const displayTitle = subject
+          ? `${title}: ${subject}`.slice(0, 195)
+          : title.slice(0, 195);
+        const pathSeg = new URL(link).pathname.split('/').filter(Boolean).pop() || '';
+        const leadStoryId = slugify(pathSeg || title);
+        const dup = findDuplicate(
+          {
+            storyId: leadStoryId,
+            slug: leadStoryId,
+            title: displayTitle,
+            billKeys: [],
+            anchorUrls: [link],
+          },
+          inventory,
+          bundle,
+        );
+        if (dup.duplicate) continue;
+
+        try {
+          const candidate = CandidateRecordSchema.parse({
+            schemaVersion: 1,
+            storyId: leadStoryId,
+            slug: leadStoryId,
+            title: displayTitle,
+            category: target.category,
+            state: 'discovered',
+            discoveredAt: now,
+            updatedAt: now,
+            leadOrigin: `watchlist:${target.id}`,
+            fingerprints: {
+              billKeys: [],
+              anchorUrls: [link],
+              normalizedHeadline: normalizeTextKey(displayTitle),
+            },
+            sources: [
+              {
+                url: link,
+                title: displayTitle,
+                kind: 'primary_document',
+                publisher: 'The White House',
+                retrievalDate,
+                publicationDate: pubDateIso,
+                httpStatus: 0,
+                accessStatus: 'pending',
+                summary: `White House Presidential Actions RSS item: ${displayTitle}`.slice(
+                  0,
+                  1180,
+                ),
+              },
+            ],
+            handoff: null,
+            submission: {
+              branch: null,
+              base: 'main',
+              prNumber: null,
+              prUrl: null,
+              submittedInputSha: null,
+              validatedHeadSha: null,
+              validationRunUrl: null,
+              revision: 0,
+              reviewSummary: null,
+            },
+            retries: {
+              count: 0,
+              maxAttempts: 3,
+              lastError: null,
+              lastFailureKind: null,
+              lastFailedStage: null,
+              nextRetryAfter: null,
+            },
+            actionableNotes: [],
+            history: [
+              {
+                from: null,
+                to: 'discovered',
+                at: now,
+                actor: 'editorial-discover',
+                reason: `Discovered White House presidential action ${leadStoryId}`,
+              },
+            ],
+          });
+          assertPublicSafeJson(candidate);
+          setCandidate(bundle, candidate);
+          discovered.push(candidate.storyId);
+        } catch (err) {
+          errors.push(
+            `${target.id} item skipped (${leadStoryId}): ${String(err?.message ?? err).slice(0, 160)}`,
+          );
+        }
+      }
     }
   }
 

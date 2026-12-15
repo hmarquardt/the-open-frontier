@@ -38,6 +38,7 @@ export function buildCandidatePacketSummary(cand) {
         `### Escalation · ${cand.title}`,
         `- **PR / Branch:** ${prUrl} (\`${cand.submission.branch || cand.storyId}\`)`,
         `- **Validation Run:** ${cand.submission.validationRunUrl || 'n/a'}`,
+        `- **Failed Stage:** \`${cand.retries.lastFailedStage || 'unknown'}\``,
         `- **Failure Kind:** \`${cand.retries.lastFailureKind || 'unknown'}\` (${cand.retries.count}/${cand.retries.maxAttempts} attempts)`,
         `- **Diagnostics:** ${cand.retries.lastError || 'See workflow log.'}`,
         `- **Exact decision required:** Resolve the blocker above and run \`node scripts/editorial-pipeline/run.mjs retry ${cand.storyId}\` (or close/reconcile).`,

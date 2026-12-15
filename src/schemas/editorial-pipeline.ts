@@ -231,6 +231,7 @@ export const RetryStateSchema = z
     maxAttempts: z.number().int().min(1).max(10).default(3),
     lastError: z.string().max(1200).nullable().default(null),
     lastFailureKind: FailureKindSchema.nullable().default(null),
+    lastFailedStage: z.string().min(2).max(60).nullable().default(null),
     nextRetryAfter: IsoDateTimeSchema.nullable().default(null),
   })
   .strict();
@@ -373,6 +374,17 @@ export const WatchTargetSchema = z.discriminatedUnion('kind', [
       label: Text(4, 160),
       category: z.literal('legislation'),
       keywords: z.array(Text(2, 80)).min(1).max(20),
+    })
+    .strict(),
+  z
+    .object({
+      id: StoryKey,
+      kind: z.literal('whitehouse_presidential_actions_rss'),
+      url: HttpsUrlSchema,
+      label: Text(4, 160),
+      category: z.enum(['regulation', 'legislation', 'institutional']),
+      keywords: z.array(Text(2, 80)).min(1).max(30),
+      minPubDate: IsoDateSchema.optional(),
     })
     .strict(),
 ]);

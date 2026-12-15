@@ -17,9 +17,20 @@ import { acquireLocalLock, resolveRepoSlug } from './github.mjs';
 import { notifyImmediateTransitions, runMorningBriefing } from './notify.mjs';
 import { prepareCandidateHandoff } from './prepare.mjs';
 import { reconcileCandidate } from './reconcile.mjs';
-import { applyTransition, createStateStore, setCandidate } from './state.mjs';
+import {
+  applyTransition,
+  createStateStore,
+  recordFailureOrEscalate,
+  setCandidate,
+} from './state.mjs';
 import { submitCandidateDraft } from './submit.mjs';
 import { verifyCandidateSources } from './verify-sources.mjs';
+
+function isRetryReady(cand, now) {
+  return (
+    !cand.retries?.nextRetryAfter || Date.parse(now) >= Date.parse(cand.retries.nextRetryAfter)
+  );
+}
 
 function parseArgs(argv) {
   const args = argv.slice(2);
@@ -73,15 +84,39 @@ export async function executeTick(
   const bundle = store.load();
   const inventory = scanRepositoryInventory({ repoRoot, repo, includeRemote });
 
+  const checkpoint = (commitMessage) => {
+    if (!dryRun) {
+      store.save(bundle, { commitMessage, dryRun: false });
+    }
+  };
+
   // 1. Reconcile existing GitHub editorial PRs (#3, #4, #6, etc.) into durable state.
-  let resumedCount = reconcileExistingInventory(bundle, inventory, {
+  const invRecon = reconcileExistingInventory(bundle, inventory, {
     repo: includeRemote ? repo : null,
     now,
   });
+  let resumedCount = invRecon.updatedCount;
   const errors = [];
-  let validatedCount = 0;
+  let validatedCount = invRecon.validatedCount;
   let submittedCount = 0;
   let escalatedCount = 0;
+
+  if (invRecon.updatedCount > 0) {
+    checkpoint(
+      `chore(editorial-state): checkpoint reconciled inventory (${invRecon.updatedCount})`,
+    );
+  }
+
+  const recordStageError = (storyId, stage, cand, err = null) => {
+    const msg = err
+      ? `${storyId} [${stage}]: ${String(err?.message ?? err).slice(0, 350)}`
+      : cand?.retries?.lastError
+        ? `${storyId} [${cand.retries.lastFailedStage || stage}]: ${cand.retries.lastError.slice(0, 350)}`
+        : null;
+    if (msg && !errors.includes(msg)) {
+      errors.push(msg);
+    }
+  };
 
   // 2. Resume unfinished work BEFORE initiating new discovery:
   // 2a. Reconcile pending validation runs and observed owner actions.
@@ -96,78 +131,190 @@ export async function executeTick(
         ].includes(cand.state)
       ) {
         const prevState = cand.state;
-        const res = reconcileCandidate(bundle, storyId, { repo, now });
-        if (res.changed) {
-          resumedCount++;
-          if (
-            res.cand.state === 'ready_for_owner_review' &&
-            prevState !== 'ready_for_owner_review'
-          ) {
-            validatedCount++;
+        const prevRetryCount = cand.retries.count;
+        try {
+          const res = reconcileCandidate(bundle, storyId, { repo, repoRoot, now });
+          if (res.changed) {
+            resumedCount++;
+            if (
+              res.cand.state === 'ready_for_owner_review' &&
+              prevState !== 'ready_for_owner_review'
+            ) {
+              validatedCount++;
+            }
+            if (res.cand.state === 'needs_human_escalation') {
+              escalatedCount++;
+            }
+            if (res.cand.retries.count > prevRetryCount) {
+              recordStageError(storyId, 'awaiting_validation', res.cand);
+            }
+            checkpoint(`chore(editorial-state): reconcile ${storyId} -> ${res.cand.state}`);
           }
-          if (res.cand.state === 'needs_human_escalation') {
-            escalatedCount++;
-          }
+        } catch (err) {
+          recordStageError(storyId, 'awaiting_validation', cand, err);
         }
       }
     }
   }
 
-  // 2b. Submit candidates ready for draft PR creation.
+  // 2b. Submit candidates ready for draft PR creation (or resuming interrupted submitting_draft).
   for (const [storyId, cand] of bundle.candidates) {
-    if (cand.state === 'ready_for_submission') {
-      const updated = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
-      if (updated.state === 'awaiting_validation') {
-        submittedCount++;
-        resumedCount++;
-      } else if (updated.state === 'needs_human_escalation') {
-        escalatedCount++;
+    if (
+      (cand.state === 'ready_for_submission' || cand.state === 'submitting_draft') &&
+      isRetryReady(cand, now)
+    ) {
+      const prevRetryCount = cand.retries.count;
+      try {
+        const updated = submitCandidateDraft(bundle, storyId, {
+          repo,
+          submitMode,
+          dryRun,
+          now,
+        });
+        if (updated.state === 'awaiting_validation') {
+          submittedCount++;
+          resumedCount++;
+          checkpoint(`chore(editorial-state): checkpoint submitted ${storyId}`);
+        } else if (
+          updated.state === 'needs_human_escalation' ||
+          updated.retries.count > prevRetryCount
+        ) {
+          if (updated.state === 'needs_human_escalation') escalatedCount++;
+          recordStageError(storyId, 'submitting_draft', updated);
+          checkpoint(`chore(editorial-state): checkpoint submit failure ${storyId}`);
+        }
+      } catch (err) {
+        const failed = recordFailureOrEscalate(bundle, storyId, {
+          kind: 'transient_network',
+          stage: 'submitting_draft',
+          error: String(err?.message ?? err),
+          actor: 'editorial-submit',
+          now,
+        });
+        if (failed.state === 'needs_human_escalation') escalatedCount++;
+        recordStageError(storyId, 'submitting_draft', failed, err);
+        checkpoint(`chore(editorial-state): checkpoint submit exception ${storyId}`);
       }
     }
   }
 
   // 2c. Prepare/validate handoffs for verified or remediating candidates.
   for (const [storyId, cand] of bundle.candidates) {
-    if (cand.state === 'preparing_handoff' || cand.state === 'remediating_validation') {
-      const updated = await prepareCandidateHandoff(bundle, inventory, storyId, { now });
-      resumedCount++;
-      if (
-        updated.state === 'ready_for_submission' &&
-        submitMode === 'auto' &&
-        !dryRun &&
-        repo
-      ) {
-        const sub = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
-        if (sub.state === 'awaiting_validation') submittedCount++;
-        if (sub.state === 'needs_human_escalation') escalatedCount++;
-      } else if (updated.state === 'needs_human_escalation') {
-        escalatedCount++;
+    if (
+      (cand.state === 'preparing_handoff' || cand.state === 'remediating_validation') &&
+      isRetryReady(cand, now)
+    ) {
+      const stage = cand.state;
+      const prevRetryCount = cand.retries.count;
+      const prevNotesCount = cand.actionableNotes.length;
+      try {
+        const updated = await prepareCandidateHandoff(bundle, inventory, storyId, { now });
+        resumedCount++;
+        if (updated.retries.count > prevRetryCount) {
+          recordStageError(storyId, stage, updated);
+        }
+        if (
+          updated.state === 'ready_for_submission' ||
+          updated.state === 'needs_human_escalation' ||
+          updated.state === 'duplicate_or_covered' ||
+          updated.retries.count > prevRetryCount ||
+          updated.actionableNotes.length > prevNotesCount
+        ) {
+          checkpoint(
+            `chore(editorial-state): checkpoint ${stage} ${storyId} -> ${updated.state}`,
+          );
+        }
+        if (
+          updated.state === 'ready_for_submission' &&
+          submitMode === 'auto' &&
+          !dryRun &&
+          repo
+        ) {
+          const sub = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
+          if (sub.state === 'awaiting_validation') {
+            submittedCount++;
+            checkpoint(`chore(editorial-state): checkpoint submitted ${storyId}`);
+          } else if (sub.state === 'needs_human_escalation' || sub.retries.count > 0) {
+            if (sub.state === 'needs_human_escalation') escalatedCount++;
+            recordStageError(storyId, 'submitting_draft', sub);
+            checkpoint(`chore(editorial-state): checkpoint submit failure ${storyId}`);
+          }
+        } else if (updated.state === 'needs_human_escalation') {
+          escalatedCount++;
+        }
+      } catch (err) {
+        const failed = recordFailureOrEscalate(bundle, storyId, {
+          kind: 'schema_or_content',
+          stage,
+          error: String(err?.message ?? err),
+          actor: 'editorial-prepare',
+          now,
+        });
+        if (failed.state === 'needs_human_escalation') escalatedCount++;
+        recordStageError(storyId, stage, failed, err);
+        checkpoint(`chore(editorial-state): checkpoint prepare exception ${storyId}`);
       }
     }
   }
 
   // 2d. Verify primary sources for newly discovered or retryable blocked leads.
   for (const [storyId, cand] of bundle.candidates) {
-    const retryReady =
-      cand.state === 'blocked_source' &&
-      (!cand.retries.nextRetryAfter ||
-        Date.parse(now) >= Date.parse(cand.retries.nextRetryAfter));
-    if (cand.state === 'discovered' || cand.state === 'verifying_primary' || retryReady) {
-      let updated = await verifyCandidateSources(bundle, storyId, { fetchImpl, now });
-      resumedCount++;
-      if (updated.state === 'preparing_handoff') {
-        updated = await prepareCandidateHandoff(bundle, inventory, storyId, { now });
+    const retryReady = cand.state === 'blocked_source' && isRetryReady(cand, now);
+    if (
+      ((cand.state === 'discovered' || cand.state === 'verifying_primary') &&
+        isRetryReady(cand, now)) ||
+      retryReady
+    ) {
+      try {
+        const prevRetryCount = cand.retries.count;
+        let updated = await verifyCandidateSources(bundle, storyId, { fetchImpl, now });
+        resumedCount++;
+        if (updated.retries.count > prevRetryCount || updated.state === 'blocked_source') {
+          recordStageError(storyId, 'verifying_primary', updated);
+        }
+        checkpoint(
+          `chore(editorial-state): checkpoint verified ${storyId} -> ${updated.state}`,
+        );
+
+        if (updated.state === 'preparing_handoff') {
+          const prepRetryBefore = updated.retries.count;
+          updated = await prepareCandidateHandoff(bundle, inventory, storyId, { now });
+          if (updated.retries.count > prepRetryBefore) {
+            recordStageError(storyId, 'preparing_handoff', updated);
+          }
+          checkpoint(
+            `chore(editorial-state): checkpoint prepared ${storyId} -> ${updated.state}`,
+          );
+        }
+        if (
+          updated.state === 'ready_for_submission' &&
+          submitMode === 'auto' &&
+          !dryRun &&
+          repo
+        ) {
+          const sub = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
+          if (sub.state === 'awaiting_validation') {
+            submittedCount++;
+            checkpoint(`chore(editorial-state): checkpoint submitted ${storyId}`);
+          } else if (sub.state === 'needs_human_escalation' || sub.retries.count > 0) {
+            if (sub.state === 'needs_human_escalation') escalatedCount++;
+            recordStageError(storyId, 'submitting_draft', sub);
+            checkpoint(`chore(editorial-state): checkpoint submit failure ${storyId}`);
+          }
+        }
+        if (updated.state === 'needs_human_escalation') escalatedCount++;
+      } catch (err) {
+        const failed = recordFailureOrEscalate(bundle, storyId, {
+          kind: 'transient_network',
+          stage: 'verifying_primary',
+          error: String(err?.message ?? err),
+          actor: 'editorial-verify',
+          now,
+        });
+        if (failed.state === 'needs_human_escalation') escalatedCount++;
+        recordStageError(storyId, 'verifying_primary', failed, err);
+        checkpoint(`chore(editorial-state): checkpoint verify exception ${storyId}`);
       }
-      if (
-        updated.state === 'ready_for_submission' &&
-        submitMode === 'auto' &&
-        !dryRun &&
-        repo
-      ) {
-        const sub = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
-        if (sub.state === 'awaiting_validation') submittedCount++;
-      }
-      if (updated.state === 'needs_human_escalation') escalatedCount++;
     }
   }
 
@@ -181,21 +328,65 @@ export async function executeTick(
       force: forceDiscover,
     });
     errors.push(...discoveryRes.errors);
+    if (discoveryRes.discovered.length > 0 || discoveryRes.notesAdded > 0) {
+      checkpoint(
+        `chore(editorial-state): checkpoint discovery (${discoveryRes.discovered.length} new)`,
+      );
+    }
   } catch (err) {
     errors.push(`discovery: ${String(err?.message ?? err).slice(0, 200)}`);
   }
 
-  // Immediately advance any newly discovered lead through verification + prep + submission.
+  // Immediately advance any newly discovered lead through verification + prep + submission, checkpointing each stage.
   for (const storyId of discoveryRes.discovered) {
-    let updated = await verifyCandidateSources(bundle, storyId, { fetchImpl, now });
-    if (updated.state === 'preparing_handoff') {
-      updated = await prepareCandidateHandoff(bundle, inventory, storyId, { now });
+    try {
+      let updated = await verifyCandidateSources(bundle, storyId, { fetchImpl, now });
+      if (updated.state === 'blocked_source' || updated.retries.count > 0) {
+        recordStageError(storyId, 'verifying_primary', updated);
+      }
+      checkpoint(`chore(editorial-state): checkpoint verified ${storyId} -> ${updated.state}`);
+
+      if (updated.state === 'preparing_handoff') {
+        updated = await prepareCandidateHandoff(bundle, inventory, storyId, { now });
+        if (updated.retries.count > 0) {
+          recordStageError(storyId, 'preparing_handoff', updated);
+        }
+        checkpoint(
+          `chore(editorial-state): checkpoint prepared ${storyId} -> ${updated.state}`,
+        );
+      }
+      if (
+        updated.state === 'ready_for_submission' &&
+        submitMode === 'auto' &&
+        !dryRun &&
+        repo
+      ) {
+        const sub = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
+        if (sub.state === 'awaiting_validation') {
+          submittedCount++;
+          checkpoint(`chore(editorial-state): checkpoint submitted ${storyId}`);
+        } else if (sub.state === 'needs_human_escalation' || sub.retries.count > 0) {
+          if (sub.state === 'needs_human_escalation') escalatedCount++;
+          recordStageError(storyId, 'submitting_draft', sub);
+          checkpoint(`chore(editorial-state): checkpoint submit failure ${storyId}`);
+        }
+        updated = sub;
+      }
+      if (updated.state === 'needs_human_escalation') escalatedCount++;
+    } catch (err) {
+      const current = bundle.candidates.get(storyId);
+      const stage = current?.state || 'verifying_primary';
+      const failed = recordFailureOrEscalate(bundle, storyId, {
+        kind: 'transient_network',
+        stage,
+        error: String(err?.message ?? err),
+        actor: 'editorial-pipeline',
+        now,
+      });
+      if (failed.state === 'needs_human_escalation') escalatedCount++;
+      recordStageError(storyId, stage, failed, err);
+      checkpoint(`chore(editorial-state): checkpoint discovery-advance failure ${storyId}`);
     }
-    if (updated.state === 'ready_for_submission' && submitMode === 'auto' && !dryRun && repo) {
-      const sub = submitCandidateDraft(bundle, storyId, { repo, submitMode, dryRun, now });
-      if (sub.state === 'awaiting_validation') submittedCount++;
-    }
-    if (updated.state === 'needs_human_escalation') escalatedCount++;
   }
 
   // 4. Send immediate owner notifications for newly validated / escalated candidates.

@@ -18,12 +18,12 @@ All state writes pass `assertPublicSafeJson` (`src/schemas/editorial-pipeline.ts
 Every `tick` resumes unfinished work **before** running throttled discovery:
 
 1. Reconcile existing GitHub editorial PRs (`editorial/*`) into `editorial-state` without overwriting or duplicating them.
-2. Reconcile `awaiting_validation` candidates against `Editorial intake / validated draft` commit status on the PR head SHA (ignoring bot-triggered `action_required` runs when the owner-triggered run succeeded or is running), and observe any owner-cleared draft flags or merges (`owner_approved_pending_release` → `released` → `verified_live`).
-3. Submit `ready_for_submission` candidates via `intake/<storyId>.json` on `editorial/<storyId>` + a draft PR targeting `main`.
-4. Pre-validate `preparing_handoff` / `remediating_validation` candidates locally against `scripts/editorial/import.mjs` (`validate` + `prepare`).
+2. Reconcile `awaiting_validation` candidates against `Editorial intake / validated draft` commit status on the PR head SHA (ignoring bot-triggered `action_required` runs when the owner-triggered run succeeded or is running, and guarding against stale runs from earlier revisions), and observe any owner-cleared draft flags or merges (`owner_approved_pending_release` → `released` → `verified_live`).
+3. Submit `ready_for_submission` (and resume interrupted `submitting_draft`) candidates via `intake/<storyId>.json` on `editorial/<storyId>` + a draft PR targeting `main`, respecting bounded retry backoff (`nextRetryAfter`).
+4. Pre-validate `preparing_handoff` / `remediating_validation` candidates locally against `scripts/editorial/import.mjs` (`validate` + `prepare`), invoking `scripts/editorial-pipeline/drafter.mjs` when `EDITORIAL_DRAFTER_CMD` is configured.
 5. Verify primary sources for `discovered` / `verifying_primary` / retryable `blocked_source` candidates.
-6. Run `config/editorial-watchlist.json` discovery if `>= 4 hours` since `lastDiscoveryAt` (or `--force`).
-7. Send immediate owner notifications when candidates enter `ready_for_owner_review` or `needs_human_escalation`.
+6. Run `config/editorial-watchlist.json` discovery (GovInfo BILLSTATUS, GovInfo Bills RSS, Federal Register API, and White House Presidential Actions RSS) if `>= 4 hours` since `lastDiscoveryAt` (or `--force`).
+7. Persist durable checkpoints on `editorial-state` after each state-mutating stage (and record `lastFailedStage` + actionable diagnostics on errors) before sending immediate owner notifications when candidates enter `ready_for_owner_review` or `needs_human_escalation`.
 
 Valid candidate states:
 `discovered` → `verifying_primary` (or `blocked_source`) → `preparing_handoff` → `ready_for_submission` → `awaiting_validation` → `ready_for_owner_review` (or `remediating_validation` / `needs_human_escalation`) → owner-observed `owner_approved_pending_release` → `released` → `verified_live` (plus `duplicate_or_covered`, `paused`, `archived`).

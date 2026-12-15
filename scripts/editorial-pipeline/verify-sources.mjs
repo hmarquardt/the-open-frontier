@@ -49,6 +49,30 @@ function stripHtmlToText(html) {
 
 function inferKindAndPublisher(url) {
   const host = new URL(url).hostname.toLowerCase();
+  if (host.endsWith('whitehouse.gov')) {
+    return { kind: 'primary_document', publisher: 'The White House' };
+  }
+  if (host.endsWith('presidency.ucsb.edu')) {
+    return {
+      kind: 'public_record',
+      publisher: 'The American Presidency Project (UC Santa Barbara)',
+    };
+  }
+  if (host.endsWith('cisa.gov')) {
+    return {
+      kind: 'primary_document',
+      publisher: 'Cybersecurity and Infrastructure Security Agency (CISA)',
+    };
+  }
+  if (host.endsWith('nist.gov')) {
+    return {
+      kind: 'primary_document',
+      publisher: 'National Institute of Standards and Technology (NIST)',
+    };
+  }
+  if (host.endsWith('gov.ca.gov')) {
+    return { kind: 'primary_document', publisher: 'Office of Governor Gavin Newsom' };
+  }
   if (host.endsWith('govinfo.gov') || host.endsWith('congress.gov')) {
     return {
       kind: 'public_record',
@@ -185,8 +209,10 @@ export async function verifyCandidateSources(
         ? `Extracted ${pdfText.length} characters from official PDF (${res.buffer.length} bytes).`
         : `Retrieved official PDF (${res.buffer.length} bytes).`;
     } else {
-      const text = stripHtmlToText(res.buffer.toString('utf8'));
-      excerpt = text.slice(0, 3800);
+      const rawHtml = res.buffer.toString('utf8');
+      const mainHtml = rawHtml.match(/<main[\s\S]*?<\/main>/i)?.[0] || rawHtml;
+      const text = stripHtmlToText(mainHtml);
+      excerpt = text.slice(0, 4000);
       if (url.includes('BILLS-') && url.endsWith('.htm')) {
         title = existing?.title || `GPO bill text (${url.split('/').at(-1)})`;
         summary = `Retrieved official GPO bill text (${res.buffer.length} bytes, ${text.length} text chars).`;
@@ -221,6 +247,20 @@ export async function verifyCandidateSources(
   setCandidate(bundle, cand);
 
   if (okCount === 0 && blockedCount > 0) {
+    const blockedDesc = verifiedSources
+      .filter((s) => s.accessStatus === 'access_blocked')
+      .map((s) => `${s.url} (HTTP ${s.httpStatus})`)
+      .join('; ');
+    cand = CandidateRecordSchema.parse({
+      ...cand,
+      retries: {
+        ...cand.retries,
+        lastError: `Access blocked on primary source(s): ${blockedDesc}`.slice(0, 1200),
+        lastFailureKind: 'access_blocked',
+        lastFailedStage: 'verifying_primary',
+      },
+    });
+    setCandidate(bundle, cand);
     return applyTransition(
       bundle,
       storyId,
@@ -232,11 +272,24 @@ export async function verifyCandidateSources(
   if (okCount === 0 && transientErrorCount > 0) {
     return recordFailureOrEscalate(bundle, storyId, {
       kind: 'transient_network',
+      stage: 'verifying_primary',
       error: 'Unable to retrieve any primary source due to network/HTTP error',
       actor: 'editorial-verify',
       now,
     });
   }
+
+  cand = CandidateRecordSchema.parse({
+    ...cand,
+    retries: {
+      ...cand.retries,
+      lastError: null,
+      lastFailureKind: null,
+      lastFailedStage: null,
+      nextRetryAfter: null,
+    },
+  });
+  setCandidate(bundle, cand);
 
   return applyTransition(
     bundle,

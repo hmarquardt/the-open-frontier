@@ -182,6 +182,7 @@ export function reconcileExistingInventory(
   { repo = null, now = new Date().toISOString() } = {},
 ) {
   let updatedCount = 0;
+  let validatedCount = 0;
   for (const rc of inventory.remoteCandidates) {
     const existing = bundle.candidates.get(rc.storyId);
     const handoff = rc.handoff ?? existing?.handoff ?? null;
@@ -276,6 +277,12 @@ export function reconcileExistingInventory(
           },
           history: nextHistory,
         });
+        if (
+          observedState === 'ready_for_owner_review' &&
+          existing.state === 'awaiting_validation'
+        ) {
+          validatedCount++;
+        }
         updatedCount++;
       }
       continue;
@@ -348,9 +355,10 @@ export function reconcileExistingInventory(
       ],
     });
     setCandidate(bundle, record);
+    if (observedState === 'ready_for_owner_review') validatedCount++;
     updatedCount++;
   }
-  return updatedCount;
+  return { updatedCount, validatedCount };
 }
 
 /**
@@ -390,6 +398,25 @@ export function findDuplicate(lead, inventory, bundle) {
     }
     if (cand.fingerprints.billKeys.some((b) => billKeys.has(b))) {
       return { duplicate: true, matchedBy: 'candidate-bill', target: existingId };
+    }
+  }
+
+  for (const rc of inventory.remoteCandidates ?? []) {
+    if (storyId && rc.storyId === storyId) {
+      return { duplicate: true, matchedBy: 'remote-candidate-id', target: rc.storyId };
+    }
+    const rh = rc.handoff;
+    if (!rh) continue;
+    if (rh.slug === slug || (normHeadline && normalizeTextKey(rh.headline) === normHeadline)) {
+      return {
+        duplicate: true,
+        matchedBy: 'remote-candidate-slug-or-title',
+        target: rc.storyId,
+      };
+    }
+    const rAnchor = rh.evidence.find((e) => e.id === rh.anchorEvidence)?.sourceUrl;
+    if (rAnchor && anchorUrls.has(rAnchor)) {
+      return { duplicate: true, matchedBy: 'remote-candidate-anchor', target: rc.storyId };
     }
   }
 
