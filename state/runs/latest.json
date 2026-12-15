@@ -1,15 +1,17 @@
 {
-  "runId": "run-20261215161654",
-  "startedAt": "2026-12-15T16:16:54.123Z",
-  "finishedAt": "2026-12-15T16:17:05.937Z",
+  "runId": "run-20261215161757",
+  "startedAt": "2026-12-15T16:17:57.516Z",
+  "finishedAt": "2026-12-15T16:19:59.558Z",
   "mode": "tick",
   "actor": "local-editorial-pipeline",
   "resumedCount": 0,
-  "discoveredCount": 0,
+  "discoveredCount": 1,
   "submittedCount": 0,
   "validatedCount": 0,
   "escalatedCount": 0,
   "notificationsSent": 0,
   "notificationsSuppressed": 5,
-  "errors": []
+  "errors": [
+    "national-security-presidential-memorandum-nspm-19 [preparing_handoff]: External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^"
+  ]
 }
