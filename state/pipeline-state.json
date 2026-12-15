@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:18:58.803Z",
+  "updatedAt": "2026-12-15T20:19:58.989Z",
   "lastDiscoveryAt": "2026-12-15T20:18:33.944Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -31,11 +31,11 @@
       "storyId": "doral-declaration",
       "slug": "doral-declaration",
       "title": "Doral Declaration",
-      "state": "preparing_handoff",
-      "updatedAt": "2026-12-15T20:18:58.803Z",
+      "state": "ready_for_submission",
+      "updatedAt": "2026-12-15T20:19:58.989Z",
       "prNumber": null,
       "prUrl": null,
-      "revision": 0,
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "frontier-model-visibility-act-banks-kim": {
