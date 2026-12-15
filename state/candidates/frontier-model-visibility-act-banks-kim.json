@@ -4,9 +4,9 @@
   "slug": "frontier-model-visibility-act-banks-kim",
   "title": "Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-14T23:51:21Z",
-  "updatedAt": "2026-12-14T23:56:23.676Z",
+  "updatedAt": "2026-12-15T00:25:29.456Z",
   "leadOrigin": "seeded-handoff",
   "fingerprints": {
     "billKeys": [],
@@ -439,6 +439,27 @@
       "at": "2026-12-14T23:56:23.676Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #19 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2026-12-15T00:25:29.449Z",
+      "actor": "owner-approval",
+      "reason": "Owner approved PR #19 rev 1 (766fce88e41aa5cadcdab15b2d97197136f57c6b, intake run 49423694967); right-of-reply: not_required; separate production release authorized."
+    },
+    {
+      "from": "owner_approved_pending_release",
+      "to": "released",
+      "at": "2026-12-15T00:25:29.453Z",
+      "actor": "owner-release",
+      "reason": "Promoted via coordinated Release PR #20 (https://github.com/hmarquardt/the-open-frontier/pull/20) merged to main at fa69d03788e7aa2b031dfcdffac588af7a5bf5fb."
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-15T00:25:29.456Z",
+      "actor": "live-verification",
+      "reason": "Deploy production succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49428348631); independent Playwright/HTTP verification confirmed https://theopenfrontier.org/ledger/frontier-model-visibility-act-banks-kim/, commit fa69d03788e7aa2b031dfcdffac588af7a5bf5fb, 1200x630 ?v=2 card, RSS, sitemap, analytics, and zero draft leakage at 2026-12-15T00:25:23.387Z (note: editorial-live run 49428450364 hit pre-existing verify-live.mjs:47 ?v=2 mismatch)."
     }
   ]
 }

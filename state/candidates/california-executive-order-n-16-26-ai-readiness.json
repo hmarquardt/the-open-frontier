@@ -4,9 +4,9 @@
   "slug": "california-executive-order-n-16-26-ai-readiness",
   "title": "California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-14T23:51:21Z",
-  "updatedAt": "2026-12-14T23:56:23.676Z",
+  "updatedAt": "2026-12-15T00:25:29.462Z",
   "leadOrigin": "seeded-handoff",
   "fingerprints": {
     "billKeys": [],
@@ -383,6 +383,27 @@
       "at": "2026-12-14T23:56:23.676Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #18 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2026-12-15T00:25:29.459Z",
+      "actor": "owner-approval",
+      "reason": "Owner approved PR #18 rev 1 (98bd2549ced27c330ec23907f2c0f9d16be4baca, intake run 49423676281); right-of-reply: not_required; separate production release authorized."
+    },
+    {
+      "from": "owner_approved_pending_release",
+      "to": "released",
+      "at": "2026-12-15T00:25:29.460Z",
+      "actor": "owner-release",
+      "reason": "Promoted via coordinated Release PR #20 (https://github.com/hmarquardt/the-open-frontier/pull/20) merged to main at fa69d03788e7aa2b031dfcdffac588af7a5bf5fb."
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-15T00:25:29.462Z",
+      "actor": "live-verification",
+      "reason": "Deploy production succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49428348631); independent Playwright/HTTP verification confirmed https://theopenfrontier.org/ledger/california-executive-order-n-16-26-ai-readiness/, commit fa69d03788e7aa2b031dfcdffac588af7a5bf5fb, 1200x630 ?v=2 card, RSS, sitemap, analytics, and zero draft leakage at 2026-12-15T00:25:23.387Z (note: editorial-live run 49428450364 hit pre-existing verify-live.mjs:47 ?v=2 mismatch)."
     }
   ]
 }
