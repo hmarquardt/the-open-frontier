@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:40:54.017Z",
+  "updatedAt": "2026-12-15T16:49:28.801Z",
   "lastDiscoveryAt": "2026-12-15T16:17:57.516Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -65,32 +65,32 @@
       "slug": "national-security-presidential-memorandum-nspm-19",
       "title": "NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-15T16:40:28.833Z",
+      "updatedAt": "2026-12-15T16:49:19.226Z",
       "prNumber": 24,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/24",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "open-source-ai-leadership-act-senate-companion": {
       "storyId": "open-source-ai-leadership-act-senate-companion",
       "slug": "open-source-ai-leadership-act-senate-companion",
-      "title": "Senate companion S. 5896 joins House open-source AI bill H.R. 10152",
+      "title": "Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T17:15:47.083Z",
+      "updatedAt": "2026-12-15T16:49:19.226Z",
       "prNumber": 15,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "trace-act-ai-platform-registration": {
       "storyId": "trace-act-ai-platform-registration",
       "slug": "trace-act-ai-platform-registration",
-      "title": "House bill proposes registration for transfers of certain AI models",
+      "title": "TRACE Act text details user ID rules, derived models and safe harbor",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T17:15:47.083Z",
+      "updatedAt": "2026-12-15T16:49:19.226Z",
       "prNumber": 3,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
-      "revision": 2,
+      "revision": 3,
       "actionableNoteCount": 1
     }
   },
