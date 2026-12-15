@@ -1092,6 +1092,102 @@
           "summary": "Reviewed the official publication for the civic information library."
         }
       ]
+    },
+    {
+      "id": "EV-200000",
+      "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-15",
+      "summary": "Signed December 11, 2026 presidential memorandum (Sections 1-8) directing federal civilian agencies to inventory and assess internet-facing IT/OT systems using Super Intelligence tools, advancing CISA/SRMA critical-infrastructure test environments and funding conditions, reviewing PPD-41 and cyber incident playbooks, and directing agencies to exercise enforcement discretion and establish conditional civil-penalty relief policies for good-faith disclosure and security research.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 directly from whitehouse.gov on December 15, 2026 (SHA-256 32a5f964605a03b7da814970175b611a796eb2739eceb82d974ada71c7703493) and cross-checked word-for-word across Sections 1-8 against UC Santa Barbara archival record EV-200001.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/documents/national-security-presidential-memorandum-strengthening-american-cybersecurity-the-era",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded the supplied primary-source excerpt and identified the boundary of verified operative text."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-15",
+          "summary": "Verified complete Sections 1-8 text on whitehouse.gov and cross-checked against UC Santa Barbara archival record."
+        }
+      ]
+    },
+    {
+      "id": "EV-200001",
+      "title": "The American Presidency Project: National Security Presidential Memorandum on Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "public_record",
+      "publisher": "UC Santa Barbara (The American Presidency Project)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/national-security-presidential-memorandum-strengthening-american-cybersecurity-the-era",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-15",
+      "summary": "Independent academic archive copy of NSPM-19 dated December 11, 2026, matching the operative text of Sections 1 through 8 published by the White House.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 directly from presidency.ucsb.edu on December 15, 2026; permanent node shortlink https://www.presidency.ucsb.edu/node/397365.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/node/397365",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Retrieved archival copy of NSPM-19 and confirmed operative text parity with whitehouse.gov."
+        }
+      ]
+    },
+    {
+      "id": "EV-200002",
+      "title": "Executive Order 14409: Promoting Advanced Artificial Intelligence Innovation and Security",
+      "kind": "regulatory_filing",
+      "publisher": "Office of the Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security",
+      "publicationDate": "2026-06-05",
+      "retrievalDate": "2026-12-15",
+      "summary": "Signed June 2, 2026 (published June 5, 2026, Document 2026-11415). Section 2(c)-(d) directs CISA defensive AI services and a Treasury/NSA/CISA/NCD AI cybersecurity clearinghouse referenced in NSPM-19 Sections 1 and 3(a).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 via Federal Register API and full-text HTML on December 15, 2026.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Retrieved official Federal Register publication of EO 14409 referenced in NSPM-19."
+        }
+      ]
+    },
+    {
+      "id": "EV-200003",
+      "title": "The White House official contact portal",
+      "kind": "public_record",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/contact/",
+      "retrievalDate": "2026-12-15",
+      "summary": "Official White House public contact endpoint verified HTTP 200 on December 15, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 directly on December 15, 2026.",
+      "archiveUrl": "https://www.whitehouse.gov/contact/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Verified official executive branch contact URL for civic-response reference."
+        }
+      ]
     }
   ]
 }

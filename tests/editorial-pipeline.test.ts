@@ -704,7 +704,14 @@ describe('pipeline failure-recovery and White House discovery regressions', () =
     const dir = makeTempDir();
     const store = createStateStore({ stateDir: dir, actor: 'test' });
     const bundle = store.load();
-    const inventory = scanRepositoryInventory({ includeRemote: false });
+    const inventory = {
+      articles: [],
+      evidenceMap: new Map(),
+      evidenceIds: new Set(),
+      evidenceUrls: new Map(),
+      remoteCandidates: [],
+      pullRequests: [],
+    };
 
     const wl = join(dir, 'wh.json');
     writeFileSync(

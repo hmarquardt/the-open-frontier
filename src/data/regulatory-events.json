@@ -38,6 +38,26 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "us-nspm-19-cybersecurity-super-intelligence",
+      "jurisdiction": "United States (federal)",
+      "body": "Executive Office of the President",
+      "eventType": "guidance",
+      "title": "National Security Presidential Memorandum/NSPM-19 on Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "date": "2026-12-11",
+      "docketId": "NSPM-19",
+      "status": "enacted",
+      "relatedLegislation": [],
+      "evidence": ["EV-200000", "EV-200001"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded signed NSPM-19 (December 11, 2026) from whitehouse.gov and UC Santa Barbara archival corroboration.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }
