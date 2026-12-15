@@ -4,9 +4,9 @@
   "slug": "national-security-presidential-memorandum-nspm-19",
   "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
   "category": "regulation",
-  "state": "discovered",
+  "state": "preparing_handoff",
   "discoveredAt": "2026-12-15T16:17:57.516Z",
-  "updatedAt": "2026-12-15T16:17:57.516Z",
+  "updatedAt": "2026-12-15T16:18:20.355Z",
   "leadOrigin": "watchlist:whitehouse-presidential-actions",
   "fingerprints": {
     "billKeys": [],
@@ -23,9 +23,12 @@
       "publisher": "The White House",
       "retrievalDate": "2026-12-15",
       "publicationDate": "2026-12-11",
-      "httpStatus": 0,
-      "accessStatus": "pending",
-      "summary": "White House Presidential Actions RSS item: National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence"
+      "httpStatus": 200,
+      "sha256": "32a5f964605a03b7da814970175b611a796eb2739eceb82d974ada71c7703493",
+      "accessStatus": "ok",
+      "summary": "White House Presidential Actions RSS item: National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "excerpt": "Presidential Actions\n\t\t\t\t\tNATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19\t\t\t\t\nPresidential Memoranda\nDecember 11, 2026\nMEMORANDUM FOR THE VICE PRESIDENT\nTHE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES\nTHE ASSISTANT TO THE PRESIDENT AND CHIEF OF STAFF\nTHE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS\nTHE ASSISTANT TO THE PRESIDENT AND HOMELAND SECURITY ADVISOR\nTHE ASSISTANT TO THE PRESIDENT AND DEPUTY CHIEF OF STAFF FOR POLICY\nTHE ASSISTANT TO THE PRESIDENT FOR SCIENCE AND TECHNOLOGY\nSUBJECT:&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Strengthening American Cybersecurity in the Era of Super Intelligence\nBy the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct the following:\nSection\n1\n.  \nPurpose and Policy\n.\n  Super Intelligence (SI) is a transformative technology invented by the United States and is driving unprecedented gains in productivity, competitiveness, and growth.  As with any transformative digital technology, the tremendous innovations brought about by SI can also create cybersecurity risks when Federal Government entities and the private sector fail to efficiently adapt their systems.  Because digital systems have become ubiquitous across our critical infrastructure, cybersecurity risks are present across many aspects of our society.  Many of these digital systems are aging and increasingly vulnerable to cyberattack.\nIn Executive Order 14409 of June 2, 2026 (Promoting Advanced Artificial Intelligence Innovation and Security), I directed the Secretary of Homeland Security, through the Director of the Cybersecurity and Infrastructure Security Agency (CISA), to establish cybersecurity services that enhance SI-enabled defensive tools and to accelerate the use of advanced SI models and SI-enabled tools for cyber defense.  In that order, I also directed the establishment of an SI cybersecurity clearinghouse, in collaboration with the SI industry and operators of critical infrastructure, to coordinate the discovery, validation, and remediation of software vulnerabilities. \nContinued investment in America&#8217;s SI capabilities is vital to strengthening our defenses.  SI can significantly enhance the speed and sophistication with which we confront and defend against cyber threats.  At the same time, our adversaries seek to steal and use our SI innovations against our country.  It remains the policy of my Administration to advance America&#8217;s leadership in SI while harnessing its capabilities to secure Federal Government systems and the critical infrastructure and services upon which our Nation relies.\nSec\n. \n2\n.  \nStrengthening Federal Cybersecurity with SI\n.\n  (a)  To reduce the Federal Government&#8217;s exposure to cyber threats and to harden the security of Federal Government systems, each Federal civilian agency, as defined in section 7(a) of this memorandum, shall take the following actions, using SI models and SI-enabled tools as authorized, appropriate, and effective:\n(i)&nbsp; &nbsp;&nbsp;&nbsp;within 30 days of the date of this memorandum, identify and create a dynamically maintained inventory of internet-facing information technology (IT) (technology used to acquire, store, process, or transmit information) and operational technology (OT) (programmable systems or devices that interact with the physical environment) systems, using automated discovery methods where appropriate;\n(ii)&nbsp; &nbsp;&nbsp;within 90 days of the date of this memorandum, conduct a comprehensive risk assessment of each system identified through subsection (a)(i) of this section, and, on a risk-prioritized timeline:\n(A)&nbsp; where operationally feasible, remediate any vulnerabilities identified through this subsection;\n(B)&nbsp; where timely remediation is not operationally feasible, implement and document appropriate controls; and\n(C)&nbsp; remove any internet exposure that is not operationally necessary;\n(iii)&nbsp; &nbsp;establish a prioritized roadmap to ensure th"
     }
   ],
   "handoff": null,
@@ -56,6 +59,20 @@
       "at": "2026-12-15T16:17:57.516Z",
       "actor": "editorial-discover",
       "reason": "Discovered White House presidential action national-security-presidential-memorandum-nspm-19"
+    },
+    {
+      "from": "discovered",
+      "to": "verifying_primary",
+      "at": "2026-12-15T16:18:20.287Z",
+      "actor": "editorial-verify",
+      "reason": "Starting primary-source verification"
+    },
+    {
+      "from": "verifying_primary",
+      "to": "preparing_handoff",
+      "at": "2026-12-15T16:18:20.355Z",
+      "actor": "editorial-verify",
+      "reason": "Verified 1 primary source(s)"
     }
   ]
 }
