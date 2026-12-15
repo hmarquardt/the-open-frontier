@@ -115,9 +115,12 @@ export function scanRepositoryInventory({
       const storyId = pr.head.ref.replace(/^editorial\//, '');
       pullRequests.push(pr);
 
+      const localRefSha = gitOptional('rev-parse', `origin/${pr.head.ref}`);
       const readRefFile = (path) =>
-        gitOptional('show', `origin/${pr.head.ref}:${path}`) ??
-        getFileContentFromRef(repo, pr.head.ref, path)?.text ??
+        (localRefSha && localRefSha === pr.head.sha
+          ? gitOptional('show', `origin/${pr.head.ref}:${path}`)
+          : null) ??
+        getFileContentFromRef(repo, pr.head.sha, path)?.text ??
         null;
 
       const candidateHandoffText = readRefFile(`editorial/candidates/${storyId}/handoff.json`);
@@ -232,9 +235,15 @@ export function reconcileExistingInventory(
 
     if (existing) {
       // Preserve terminal/paused/in-progress remediation states, but refresh PR metadata if it moved forward.
+      const nextRevision = Math.max(handoff?.revision ?? 0, existing.submission.revision);
+      const hasNewerHandoff =
+        Boolean(rc.handoff) &&
+        (!existing.handoff || rc.handoff.revision >= existing.handoff.revision);
       const shouldUpdate =
         existing.submission.prNumber !== rc.prNumber ||
         existing.submission.validatedHeadSha !== validatedHeadSha ||
+        nextRevision > existing.submission.revision ||
+        (rc.reviewMd && rc.reviewMd !== existing.submission.reviewSummary) ||
         (observedState === 'ready_for_owner_review' &&
           existing.state === 'awaiting_validation') ||
         (observedState === 'released' &&
@@ -258,9 +267,10 @@ export function reconcileExistingInventory(
 
         setCandidate(bundle, {
           ...existing,
+          title: hasNewerHandoff ? rc.handoff.headline : existing.title,
           state: observedState !== existing.state ? observedState : existing.state,
           updatedAt: now,
-          handoff: existing.handoff ?? handoff,
+          handoff: hasNewerHandoff ? rc.handoff : (existing.handoff ?? handoff),
           submission: {
             ...existing.submission,
             branch: rc.headRef,
@@ -272,7 +282,7 @@ export function reconcileExistingInventory(
             prUrl: rc.prUrl,
             validatedHeadSha,
             validationRunUrl,
-            revision: handoff?.revision ?? existing.submission.revision,
+            revision: nextRevision,
             reviewSummary: rc.reviewMd ?? existing.submission.reviewSummary,
           },
           history: nextHistory,
