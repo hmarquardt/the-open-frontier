@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:34:58.808Z",
+  "updatedAt": "2026-12-15T16:36:50.650Z",
   "lastDiscoveryAt": "2026-12-15T16:17:57.516Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -64,8 +64,8 @@
       "storyId": "national-security-presidential-memorandum-nspm-19",
       "slug": "national-security-presidential-memorandum-nspm-19",
       "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-15T16:34:47.209Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-15T16:36:40.271Z",
       "prNumber": 24,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/24",
       "revision": 1,
