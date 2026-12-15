@@ -18,6 +18,26 @@
           "verificationStatus": "verified_secondary"
         }
       ]
+    },
+    {
+      "id": "california-eo-n-16-26-ai-readiness",
+      "jurisdiction": "California",
+      "body": "Office of Governor Gavin Newsom (State of California)",
+      "eventType": "guidance",
+      "title": "California Executive Order N-16-26 on AI safety implementation readiness and state cryptographic upgrades",
+      "date": "2026-12-11",
+      "docketId": "EO N-16-26",
+      "status": "enacted",
+      "relatedLegislation": ["ab-1-assure-act", "sb-27-keeping-human-control"],
+      "evidence": ["EV-162600", "EV-162601"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded signed California Executive Order N-16-26 from official PDF and Governor press release.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }
