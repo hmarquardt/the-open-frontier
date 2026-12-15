@@ -1,6 +1,6 @@
-# Open Frontier — Morning Editorial Briefing (2026-12-14, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2026-12-15, America/Chicago)
 
-Generated at 2026-12-14T17:20:21.727Z. Actionable items: 5.
+Generated at 2026-12-15T14:00:12.811Z. Actionable items: 5.
 
 ### Editorial Candidate Ready · Black Forest Labs outlines open-model regulatory proposals in House testimony
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/4

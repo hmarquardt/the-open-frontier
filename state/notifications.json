@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T13:49:55.469Z",
+  "updatedAt": "2026-12-15T14:00:13.053Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -121,6 +121,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
       "summary": "### Editorial Candidate Ready · Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/19\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/frontier-model-visibility-act-banks-kim/editorial/candidates/frontier-model-visibility-act-banks-kim/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49423694967\n- **Factual Summary:** Proposed Frontier Model Visibility Act targets major closed frontier labs with 72-hour risk notices, embedded Commerce examiners and 120-day cease-and-desist orders while carving out open-weight models without defining them.\n- **Evidence Status:** 4 evidence record"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-15:black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:0|house-cyber-defense-authorized-ai-testing:ready_for_owner_review:1:0|",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-15T14:00:12.811Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-15)",
+      "summary": "5 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [ready_for_owner_review]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
     }
   ]
 }
