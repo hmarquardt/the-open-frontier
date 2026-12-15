@@ -166,5 +166,7 @@ export const assetUrl = (path: string): string => new URL(path, SITE_ORIGIN).hre
  * The site id is public (it is a `data-` attribute in the emitted HTML), but a
  * site must be registered and authorized before it is used.
  */
-export const analyticsSiteId = (import.meta.env.PUBLIC_CFLAB_SITE_ID ?? '').trim();
+export const analyticsSiteId = (
+  (import.meta.env ? import.meta.env.PUBLIC_CFLAB_SITE_ID : '') ?? ''
+).trim();
 export const analyticsEnabled = /^as_[A-Za-z0-9]{8,64}$/.test(analyticsSiteId);

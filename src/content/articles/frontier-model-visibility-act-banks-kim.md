@@ -21,6 +21,52 @@ rightOfReply:
   status: not_required
   note: Reports official legislative text and sponsor statements; makes no adverse factual allegations against private parties.
 reviewedBy: 'Repository owner (PR #19 rev 1, 766fce8)'
+civicResponse:
+  version: 1
+  policyId: frontier-model-visibility-act-banks-kim
+  actionKind: unnumbered_legislative_proposal
+  policyRef:
+    recordType: none
+  identifier: Frontier Model Visibility Act (Banks-Kim Senate Draft WAL26765 1PY)
+  jurisdiction:
+    kind: federal_legislature
+    code: US
+    name: United States Congress
+  status: 'Proposed legislation (not enacted law): announced Dec 14, 2026 as draft S. __ by Sens. Jim Banks (R-IN) and Andy Kim (D-NJ); official Senate bill number pending on GovInfo.'
+  verifiedOn: '2026-12-14'
+  evidence:
+    - EV-267650
+    - EV-267651
+    - EV-101526
+    - EV-101527
+  provisions:
+    - text: Section 2(2) and Section 7(b) cover frontier developers with $500M revenue, $1B R&D spend, or Commerce designation for comparable capability or risk.
+      evidence:
+        - EV-267651
+    - text: Sections 3, 4 and 6 create quarterly and 72-hour risk reporting, 180-day embedded examinations and up to 120-day cease-and-desist orders without pre-deployment licensing.
+      evidence:
+        - EV-267651
+    - text: Section 10(3) excludes open-weight models from Commerce regulation under this Act without defining the term in Section 2 or limiting other federal laws.
+      evidence:
+        - EV-267651
+  topics:
+    - open-weight-models
+    - due-process
+    - regulatory-capture
+  channels:
+    - kind: website
+      value: https://www.house.gov/representatives/find-your-representative
+      verifiedOn: '2026-12-14'
+      office: U.S. House of Representatives
+      label: Find your U.S. House representative
+      evidence: EV-101526
+    - kind: website
+      value: https://www.senate.gov/senators/senators-contact.htm
+      verifiedOn: '2026-12-14'
+      office: U.S. Senate
+      label: Contact your U.S. senators
+      evidence: EV-101527
+  deadlines: []
 ---
 
 **verified fact** — Senators Jim Banks &#40;R-IN&#41; and Andy Kim &#40;D-NJ&#41; announced the Frontier Model Visibility Act on December 14, 2026, releasing a draft bill to grant the Commerce Department reporting, examination and temporary enforcement powers over major U.S. frontier AI developers. [EV-267650](https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/) [EV-267651](https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0)

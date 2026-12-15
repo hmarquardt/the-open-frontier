@@ -408,6 +408,55 @@ async function checkArticlePanels(browser, origin, shots) {
       .locator('.civic-article--intro')
       .screenshot({ path: join(shots, 'journey-article.png') });
 
+    // Generalized civic-response panels on published non-bill articles (FMVA unnumbered proposal & CA EO N-16-26)
+    const generalizedChecks = [
+      {
+        slug: 'frontier-model-visibility-act-banks-kim',
+        headingRegex: /Track or contact representatives about this proposal/,
+        expectedLinks: [
+          '/civic-response/?policy=frontier-model-visibility-act-banks-kim#directory',
+          '/civic-response/?policy=frontier-model-visibility-act-banks-kim#composer',
+          'https://www.house.gov/representatives/find-your-representative',
+          'https://www.senate.gov/senators/senators-contact.htm',
+        ],
+        mustContain: /without an assigned official bill number/i,
+      },
+      {
+        slug: 'california-executive-order-n-16-26-ai-readiness',
+        headingRegex: /Track this executive order/,
+        expectedLinks: [
+          '/civic-response/?policy=california-eo-n-16-26-ai-readiness#composer',
+          'https://findyourrep.legislature.ca.gov/',
+        ],
+        mustContain: /not voted on like bills/i,
+      },
+    ];
+    for (const check of generalizedChecks) {
+      await page.goto(`${origin}/ledger/${check.slug}/`, { waitUntil: 'networkidle' });
+      assert.equal(await page.locator('#article-civic').count(), 1, check.slug);
+      assert.equal(await page.locator('#article-civic-end').count(), 1, check.slug);
+      assert.match(await page.locator('#article-civic').innerText(), check.headingRegex);
+      assert.match(
+        await page.locator('.civic-article--intro').innerText(),
+        check.mustContain,
+        `${check.slug} must preserve policy distinction`,
+      );
+      for (const href of check.expectedLinks) {
+        assert.ok(
+          (await page.locator(`.civic-article--intro a[href="${href}"]`).count()) >= 1,
+          `${check.slug} missing verified link ${href}`,
+        );
+      }
+      const badAnchors = await page.evaluate(() => {
+        const panel = document.querySelector('.civic-article--intro');
+        if (!panel) return ['missing panel'];
+        return [...panel.querySelectorAll('a[href^="#civic-EV-"]')]
+          .map((link) => link.getAttribute('href')?.slice(1) ?? '')
+          .filter((id) => !document.getElementById(id));
+      });
+      assert.deepEqual(badAnchors, [], `${check.slug} dangling civic panel anchors`);
+    }
+
     await page.goto(`${origin}/ledger/intelligence-belongs-to-everyone/`, {
       waitUntil: 'networkidle',
     });

@@ -214,22 +214,73 @@ const CongressionalProceeding = z
   })
   .strict();
 
+export const PolicyActionKindSchema = z.enum([
+  'numbered_legislation',
+  'unnumbered_legislative_proposal',
+  'executive_order',
+  'regulatory_proceeding',
+  'agency_consultation',
+  'other_policy_action',
+]);
+
+export type PolicyActionKind = z.infer<typeof PolicyActionKindSchema>;
+
+export const PolicyReferenceSchema = z
+  .object({
+    recordType: z.enum([
+      'legislation',
+      'regulatory_event',
+      'corporate_policy',
+      'research_restriction',
+      'none',
+    ]),
+    recordId: EntityIdSchema.optional(),
+  })
+  .strict()
+  .superRefine((ref, ctx) => {
+    if (ref.recordType === 'none' && ref.recordId !== undefined) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['recordId'],
+        message: 'recordId must be omitted when recordType is "none"',
+      });
+    }
+    if (ref.recordType !== 'none' && ref.recordId === undefined) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['recordId'],
+        message: `recordId is required when recordType is "${ref.recordType}"`,
+      });
+    }
+  });
+
+export type PolicyReference = z.infer<typeof PolicyReferenceSchema>;
+
 export const CivicResponseSchema = z
   .object({
     version: z.literal(1),
     /**
      * Stable legislative identifier of the tracker record this metadata belongs
-     * to (`src/data/legislation.json`). Articles, tracker rows and the
-     * correspondence context are joined on this value, never on a title string.
+     * to (`src/data/legislation.json`). Retained for full backward compatibility.
      */
     billId: EntityIdSchema.optional(),
+    /**
+     * Stable identifier for generalized non-bill policy actions (or an explicit
+     * identifier aligned with `policyRef.recordId`).
+     */
+    policyId: EntityIdSchema.optional(),
+    actionKind: PolicyActionKindSchema.optional(),
+    policyRef: PolicyReferenceSchema.optional(),
     identifier: Text(2, 120),
     jurisdiction: z
       .object({
         kind: z.enum([
           'federal_legislature',
           'state_legislature',
+          'federal_executive',
+          'state_executive',
           'federal_regulator',
+          'state_regulator',
           'other',
         ]),
         code: z.string().regex(/^[A-Z]{2}(?:-[A-Z0-9]{1,12})?$/),
@@ -258,7 +309,34 @@ export const CivicResponseSchema = z
       )
       .max(8),
   })
-  .strict();
+  .strict()
+  .superRefine((response, ctx) => {
+    if (
+      response.billId &&
+      response.policyRef &&
+      (response.policyRef.recordType !== 'legislation' ||
+        response.policyRef.recordId !== response.billId)
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['policyRef'],
+        message:
+          'When billId is present, policyRef must reference that exact legislation record',
+      });
+    }
+    if (
+      response.congressional &&
+      response.actionKind &&
+      response.actionKind !== 'numbered_legislation'
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['actionKind'],
+        message:
+          'congressional proceedings metadata requires actionKind "numbered_legislation"',
+      });
+    }
+  });
 
 export type CivicResponse = z.infer<typeof CivicResponseSchema>;
 export type CivicChannel = z.infer<typeof CivicChannel>;

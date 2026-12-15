@@ -1,44 +1,88 @@
 ---
 import { channelHref, deadlineStatus, isStale } from '../../lib/civic-browser.ts';
 import { civicPanelSources } from '../../lib/civic-context.ts';
-import type { CivicBillView } from '../../lib/civic-context.ts';
+import type { CivicPolicyView } from '../../lib/civic-context.ts';
 import { congressionalIdentifier } from '../../lib/congress.ts';
 
 /**
- * The civic action panel for a legislative article.
+ * The civic action panel for an article covering legislation, unnumbered
+ * proposals, executive orders, regulatory proceedings, or consultations.
  *
- * `intro` sits immediately after the article introduction, before the body, so a
- * reader who wants to act never has to reach the foot of a long piece. `end` is
- * a second, compact entry point after the body; both carry the same stable bill
- * identifier into the correspondence page, and neither is the only route to the
- * reader's own offices.
- *
- * A federal record that is no longer pending renders with its actions closed and
- * a statement of what it is: a historical record, not live business. The browser
- * re-checks the same rule at the congressional rollover.
+ * Actions and labels follow the policy type: numbered or unnumbered bills can
+ * route readers to legislators; executive orders clarify they are not voted on
+ * and show verified links only; agency consultations highlight comment windows
+ * and hide submission CTAs once deadlines expire.
  */
 interface Props {
-  view: CivicBillView;
+  view: CivicPolicyView;
   variant: 'intro' | 'end';
 }
 const { view, variant } = Astro.props;
-const federal = view.jurisdictionKind === 'federal_legislature';
+const isBill = view.actionKind === 'numbered_legislation';
+const hasCongressional = Boolean(view.congressional);
+const queryParam = isBill ? `bill=${view.id}` : `policy=${view.id}`;
 const links = {
   record: view.officialRecord.url,
-  find: `/civic-response/?bill=${view.id}#directory`,
-  compose: `/civic-response/?bill=${view.id}#composer`,
+  find: `/civic-response/?${queryParam}#directory`,
+  compose: `/civic-response/?${queryParam}#composer`,
 };
 const stale = isStale(view.verifiedOn);
 const headingId = variant === 'intro' ? 'article-civic' : 'article-civic-end';
 const panelSources = civicPanelSources(view);
-const lifecycleProps = federal
-  ? {
-      'data-civic-congress': view.congressional?.congress ?? '',
-      'data-civic-proceeding': view.congressional?.state,
-      'data-civic-ends-at': view.congressional?.endsAt,
-      'data-civic-verified': view.verifiedOn,
-    }
-  : {};
+
+const eyebrow = isBill ? 'Civic action' : `Civic action · ${view.actionCategoryLabel}`;
+
+const headingText = (() => {
+  switch (view.actionKind) {
+    case 'numbered_legislation':
+      return `Contact your legislators about ${view.billNumber}`;
+    case 'unnumbered_legislative_proposal':
+      return 'Track or contact representatives about this proposal';
+    case 'executive_order':
+      return view.channels.length > 0
+        ? 'Track this executive order and related legislation'
+        : 'Track this executive order';
+    case 'agency_consultation':
+      return view.activeActionsHidden
+        ? 'Agency consultation (comment period closed)'
+        : 'Submit formal comments on this consultation';
+    case 'regulatory_proceeding':
+      return view.channels.length > 0 || view.deadlines.length > 0
+        ? 'Follow or contact the agency on this proceeding'
+        : 'Follow this regulatory proceeding';
+    case 'other_policy_action':
+      return 'Track this policy action';
+  }
+})();
+
+const composeLabel = (() => {
+  switch (view.actionKind) {
+    case 'numbered_legislation':
+      return 'Prepare a message about this bill';
+    case 'unnumbered_legislative_proposal':
+      return 'Prepare a message about this proposal';
+    case 'executive_order':
+      return view.jurisdictionKind === 'state_legislature'
+        ? 'Prepare a message to state representatives'
+        : 'Prepare a message';
+    case 'agency_consultation':
+      return 'Prepare a comment draft';
+    case 'regulatory_proceeding':
+    case 'other_policy_action':
+      return 'Prepare a message';
+  }
+})();
+
+const lifecycleProps: Record<string, string | undefined> = {};
+if (hasCongressional && view.congressional) {
+  lifecycleProps['data-civic-congress'] = String(view.congressional.congress);
+  lifecycleProps['data-civic-proceeding'] = view.congressional.state;
+  lifecycleProps['data-civic-ends-at'] = view.congressional.endsAt;
+  lifecycleProps['data-civic-verified'] = view.verifiedOn;
+}
+if (view.actionKind === 'agency_consultation' || (view.deadlines.length > 0 && !isBill)) {
+  lifecycleProps['data-civic-consultation'] = view.id;
+}
 ---
 
 {
@@ -48,14 +92,19 @@ const lifecycleProps = federal
       aria-labelledby={headingId}
       {...lifecycleProps}
     >
-      <p class="civic-article__eyebrow">Civic action</p>
-      <h2 id={headingId}>Contact your legislators about {view.billNumber}</h2>
+      <p class="civic-article__eyebrow">{eyebrow}</p>
+      <h2 id={headingId}>{headingText}</h2>
       <p class="civic-article__bill">
         <strong>{view.identifier}</strong> · {view.jurisdictionName}
       </p>
       <p class="civic-meta">
         {view.congressional && <span>{congressionalIdentifier(view.congressional)} · </span>}
-        Session {view.session} · {view.statusText}
+        {view.session ? (
+          <span>Session {view.session} · </span>
+        ) : (
+          <span>{view.actionCategoryLabel} · </span>
+        )}
+        {view.statusText}
       </p>
       <p class="civic-meta">
         Status verified <time datetime={view.verifiedOn}>{view.verifiedOn}</time>.{' '}
@@ -63,12 +112,13 @@ const lifecycleProps = federal
           {stale ? 'This status is dated. Check the official record before relying on it.' : ''}
         </span>
       </p>
-      {federal && (
+      {(hasCongressional || view.lifecycleMessage) && (
         <p data-civic-proceeding-status aria-live="polite">
           {view.lifecycleMessage ??
             'This is a dated legislative record. Check the official sources for current activity.'}
         </p>
       )}
+      {!isBill && <p class="civic-meta">{view.engagementGuidance}</p>}
 
       <div class="civic-actions civic-actions--primary">
         <a class="civic-button" href={links.record} rel="noopener noreferrer external">
@@ -76,18 +126,24 @@ const lifecycleProps = federal
         </a>
       </div>
 
-      <div
-        class="civic-actions civic-actions--primary"
-        data-civic-active-actions
-        hidden={view.activeActionsHidden}
-      >
-        <a class="civic-button" href={links.find}>
-          Find my legislators
-        </a>
-        <a class="civic-button" href={links.compose}>
-          Prepare a message about this bill
-        </a>
-      </div>
+      {(view.supportsLegislatorDirectory || view.supportsComposer) && (
+        <div
+          class="civic-actions civic-actions--primary"
+          data-civic-active-actions
+          hidden={view.activeActionsHidden}
+        >
+          {view.supportsLegislatorDirectory && (
+            <a class="civic-button" href={links.find}>
+              Find my legislators
+            </a>
+          )}
+          {view.supportsComposer && (
+            <a class="civic-button" href={links.compose}>
+              {composeLabel}
+            </a>
+          )}
+        </div>
+      )}
 
       {view.topics.length > 0 && (
         <div class="civic-article__points">
@@ -140,8 +196,11 @@ const lifecycleProps = federal
         </p>
       )}
 
-      {view.channels.length > 0 && (
-        <div data-civic-proceeding-actions hidden={federal}>
+      {view.channels.length > 0 ? (
+        <div
+          data-civic-proceeding-actions={hasCongressional ? '' : undefined}
+          hidden={hasCongressional ? true : undefined}
+        >
           <h3>Official participation channels</h3>
           <ul>
             {view.channels.map((item) => (
@@ -159,10 +218,20 @@ const lifecycleProps = federal
             ))}
           </ul>
         </div>
+      ) : (
+        !isBill && (
+          <p class="civic-meta">
+            No verified direct contact channel is recorded for this action. We do not synthesize
+            or guess contact routes.
+          </p>
+        )
       )}
 
       {view.deadlines.length > 0 && (
-        <div data-civic-proceeding-actions hidden={federal}>
+        <div
+          data-civic-proceeding-actions={hasCongressional ? '' : undefined}
+          hidden={hasCongressional ? true : undefined}
+        >
           <h3>Consultation deadlines</h3>
           <ul>
             {view.deadlines.map((deadline) => (
@@ -202,11 +271,11 @@ const lifecycleProps = federal
       aria-labelledby={headingId}
       {...lifecycleProps}
     >
-      <h2 id={headingId}>Contact your legislators about {view.billNumber}</h2>
+      <h2 id={headingId}>{headingText}</h2>
       <p class="civic-meta">
         <strong>{view.identifier}</strong> · {view.jurisdictionName} · {view.statusText}
       </p>
-      {federal && (
+      {(hasCongressional || view.lifecycleMessage) && (
         <p class="civic-meta" data-civic-proceeding-status aria-live="polite">
           {view.lifecycleMessage ??
             'This is a dated legislative record. Check the official sources for current activity.'}
@@ -217,14 +286,20 @@ const lifecycleProps = federal
           {view.officialRecord.label}
         </a>
       </div>
-      <div class="civic-actions" data-civic-active-actions hidden={view.activeActionsHidden}>
-        <a class="civic-button" href={links.find}>
-          Find my legislators
-        </a>
-        <a class="civic-button" href={links.compose}>
-          Prepare a message about this bill
-        </a>
-      </div>
+      {(view.supportsLegislatorDirectory || view.supportsComposer) && (
+        <div class="civic-actions" data-civic-active-actions hidden={view.activeActionsHidden}>
+          {view.supportsLegislatorDirectory && (
+            <a class="civic-button" href={links.find}>
+              Find my legislators
+            </a>
+          )}
+          {view.supportsComposer && (
+            <a class="civic-button" href={links.compose}>
+              {composeLabel}
+            </a>
+          )}
+        </div>
+      )}
     </aside>
   )
 }

@@ -77,6 +77,18 @@ function checkProceedings() {
   for (const channel of document.querySelectorAll<HTMLElement>('[data-civic-channel-checked]'))
     channel.hidden = isStale(channel.dataset.civicChannelChecked ?? '', now);
 
+  // Close consultation action CTAs in the browser if all recorded deadlines have passed.
+  for (const panel of document.querySelectorAll<HTMLElement>('[data-civic-consultation]')) {
+    const deadlines = [...panel.querySelectorAll<HTMLElement>('[data-civic-deadline]')];
+    if (
+      deadlines.length > 0 &&
+      deadlines.every((d) => deadlineStatus(d.dataset.civicDeadline ?? '') === 'passed')
+    ) {
+      for (const actions of panel.querySelectorAll<HTMLElement>('[data-civic-active-actions]'))
+        actions.hidden = true;
+    }
+  }
+
   timer = setTimeout(checkProceedings, Math.max(1, checkAt - now));
 }
 
