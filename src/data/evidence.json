@@ -931,6 +931,167 @@
           "summary": "Recorded the inspection method and its limits."
         }
       ]
+    },
+    {
+      "id": "EV-267651",
+      "title": "Frontier Model Visibility Act — Senate Legislative Counsel Draft WAL26765 1PY",
+      "kind": "public_record",
+      "publisher": "Office of Senator Jim Banks (Senate Legislative Counsel Draft WAL26765 1PY)",
+      "sourceUrl": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-14",
+      "quote": "Nothing in this Act shall be construed to— (3) authorize the Secretary to regulate the development, release, distribution, modification, or use of open-weight models; or (4) limit, alter, or supersede any authority under any other provision of law.",
+      "summary": "11-page Senate Legislative Counsel draft dated December 9, 2026 (WAL26765 1PY, marked S. __) introduced by Sens. Jim Banks and Andy Kim. Sets $500M revenue / $1B R&D thresholds and Sec. 7(b) designation power, quarterly and 72-hour national security reporting, 180-day embedded examinations, whistleblower protections, 30/120-day temporary cease-and-desist orders, daily civil penalties and Sec. 10(3) open-weight exclusion.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly on 2026-12-14 via link on banks.senate.gov (HTTP 200 PDF, 11 pages). Official GPO bill print not yet published on GovInfo; source permalink used as archiveUrl because no separate third-party web archive was captured.",
+      "archiveUrl": "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and verified full 11-page draft bill text linked by Sen. Banks."
+        }
+      ]
+    },
+    {
+      "id": "EV-267650",
+      "title": "Sen. Banks, Kim Introduce Bill to Improve Visibility into Frontier Models",
+      "kind": "public_record",
+      "publisher": "Office of Senator Jim Banks",
+      "sourceUrl": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-14",
+      "quote": "The legislation only applies to closed models and explicitly excludes open-weight models.",
+      "summary": "Official Senate press release dated December 14, 2026 announcing bipartisan introduction of the Frontier Model Visibility Act by Sens. Jim Banks (R-IN) and Andy Kim (D-NJ), summarizing reporting, acute-risk notification, examination, cease-and-desist and open-weight exclusion provisions, plus third-party endorsements.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK official Senate press release on 2026-12-14; source permalink used as archiveUrl.",
+      "archiveUrl": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official announcement and endorsement statements."
+        }
+      ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-162600",
+      "title": "California Executive Order N-16-26 (Signed Final Order)",
+      "kind": "public_record",
+      "publisher": "Office of Governor Gavin Newsom (State of California)",
+      "sourceUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-14",
+      "quote": "Within 72 hours of this order, the California Department of Technology shall, in order to protect state systems and data in the face of evolving threats, direct state entities to retire known and suspected weak encryption protocols and algorithms...",
+      "summary": "Signed 3-page Executive Order N-16-26 dated December 11, 2026. Orders 72-hour CDT direction to retire weak state encryption, Cal OES/Cal-CSIC critical-infrastructure cryptographic coordination, GovOps draft RSI disclosure metrics and Cal OES emergency shutdown protocol guidance contingent on authorizing legislation, plus CalHR hiring updates and trade-secret security duties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK signed 3-page PDF retrieved directly from gov.ca.gov on 2026-12-14; official gov.ca.gov PDF permalink used as archiveUrl.",
+      "archiveUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and verified full signed 3-page Executive Order N-16-26."
+        }
+      ]
+    },
+    {
+      "id": "EV-162601",
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "kind": "public_record",
+      "publisher": "Office of Governor Gavin Newsom",
+      "sourceUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-14",
+      "quote": "With the legislative process underway, California is jump-starting work to advance new safeguards, including the ability to enforce a cap on the development and use of RSI, clear guidance for risk-containment protocols to facilitate model shutdowns in an emergency, and stronger state encryption standards.",
+      "summary": "Official December 11, 2026 Governor press release contextualizing Executive Order N-16-26 alongside California’s enacted SB 53, SB 813 and AB 1405 statutes, November expert report and newly introduced legislative proposals.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK official state press release on 2026-12-14; gov.ca.gov permalink used as archiveUrl.",
+      "archiveUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official announcement and Governor quotes."
+        }
+      ]
+    },
+    {
+      "id": "EV-10008",
+      "title": "Find Your California Representatives",
+      "kind": "public_record",
+      "publisher": "California Legislature",
+      "sourceUrl": "https://findyourrep.legislature.ca.gov/",
+      "retrievalDate": "2026-12-11",
+      "summary": "The official Legislature tool uses an address to find the corresponding California Assembly and Senate districts and representatives.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/b053fea7485fb0685c45cdeeb7ba593dda78e680/docs/civic-sources/california-representative-lookup-2026-12-11.txt",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the official publication for the civic information library."
+        }
+      ]
     }
   ]
 }
