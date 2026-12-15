@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:18:20.356Z",
+  "updatedAt": "2026-12-15T16:19:22.202Z",
   "lastDiscoveryAt": "2026-12-15T16:17:57.516Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -65,7 +65,7 @@
       "slug": "national-security-presidential-memorandum-nspm-19",
       "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
       "state": "preparing_handoff",
-      "updatedAt": "2026-12-15T16:18:20.355Z",
+      "updatedAt": "2026-12-15T16:17:57.516Z",
       "prNumber": null,
       "prUrl": null,
       "revision": 0,

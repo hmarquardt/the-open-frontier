@@ -6,7 +6,7 @@
   "category": "regulation",
   "state": "preparing_handoff",
   "discoveredAt": "2026-12-15T16:17:57.516Z",
-  "updatedAt": "2026-12-15T16:18:20.355Z",
+  "updatedAt": "2026-12-15T16:17:57.516Z",
   "leadOrigin": "watchlist:whitehouse-presidential-actions",
   "fingerprints": {
     "billKeys": [],
@@ -44,12 +44,12 @@
     "reviewSummary": null
   },
   "retries": {
-    "count": 0,
+    "count": 1,
     "maxAttempts": 3,
-    "lastError": null,
-    "lastFailureKind": null,
-    "lastFailedStage": null,
-    "nextRetryAfter": null
+    "lastError": "External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^\n\nZodError: [\n  {\n    \"code\": \"custom\",\n    \"path\": [\n      \"body\",\n      11,\n      \"evidence\"\n    ],\n    \"message\": \"An \\\"unknown\\\" claim cannot cite evidence that resolves it\"\n  }\n]\n    at get error (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39:31)\n    at ZodObject.parse (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:114:22)\n    at file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:268:29 {\n  issues: [\n    {\n      code: 'custom',\n      path: [ 'body', 11, 'evidence' ],\n      message: 'An \"unknown\" claim cannot cite evidence that resolves it'\n    }\n  ],\n  addIssue: [Function (anonymous)],\n  addIssues: [Function (anonymous)]\n}\n\nNode.js v26.13.0\n: file:///Users/hmarquardt/.local/state/the-ope",
+    "lastFailureKind": "schema_or_content",
+    "lastFailedStage": "preparing_handoff",
+    "nextRetryAfter": "2026-12-15T16:32:57.516Z"
   },
   "actionableNotes": [],
   "history": [
