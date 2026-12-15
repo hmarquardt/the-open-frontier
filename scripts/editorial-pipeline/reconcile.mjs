@@ -178,7 +178,9 @@ export function reconcileCandidate(
           ...cand.submission,
           validatedHeadSha: headSha,
           validationRunUrl: intakeStatus.target_url ?? cand.submission.validationRunUrl,
-          reviewSummary: reviewFile?.text ?? cand.submission.reviewSummary,
+          reviewSummary: reviewFile?.text
+            ? reviewFile.text.slice(0, 12000)
+            : cand.submission.reviewSummary,
         },
         retries: {
           ...cand.retries,
@@ -252,7 +254,9 @@ export function reconcileCandidate(
           ...cand.submission,
           validatedHeadSha: headSha,
           validationRunUrl: latestRun.html_url,
-          reviewSummary: reviewFile?.text ?? cand.submission.reviewSummary,
+          reviewSummary: reviewFile?.text
+            ? reviewFile.text.slice(0, 12000)
+            : cand.submission.reviewSummary,
         },
         retries: {
           ...cand.retries,

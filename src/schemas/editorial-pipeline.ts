@@ -221,7 +221,7 @@ export const SubmissionInfoSchema = z
       .nullable(),
     validationRunUrl: HttpsUrlSchema.nullable(),
     revision: z.number().int().min(0).default(0),
-    reviewSummary: z.string().max(4000).nullable().default(null),
+    reviewSummary: z.string().max(12000).nullable().default(null),
   })
   .strict();
 

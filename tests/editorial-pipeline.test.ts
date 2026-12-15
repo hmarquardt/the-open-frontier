@@ -938,7 +938,7 @@ describe('pipeline failure-recovery and White House discovery regressions', () =
           headSha: 'c'.repeat(40),
           baseRef: 'main',
           handoff: h2,
-          reviewMd: '# Review rev 2',
+          reviewMd: '# Review rev 2\n' + 'x'.repeat(5000),
         },
       ],
     });
@@ -947,6 +947,6 @@ describe('pipeline failure-recovery and White House discovery regressions', () =
     assert.equal(updated.submission.revision, 2);
     assert.equal(updated.handoff?.revision, 2);
     assert.equal(updated.title, 'Updated headline on revision 2');
-    assert.equal(updated.submission.reviewSummary, '# Review rev 2');
+    assert.equal(updated.submission.reviewSummary?.length, 5015);
   });
 });

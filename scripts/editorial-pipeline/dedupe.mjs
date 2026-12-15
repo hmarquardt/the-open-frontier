@@ -283,7 +283,9 @@ export function reconcileExistingInventory(
             validatedHeadSha,
             validationRunUrl,
             revision: nextRevision,
-            reviewSummary: rc.reviewMd ?? existing.submission.reviewSummary,
+            reviewSummary: rc.reviewMd
+              ? rc.reviewMd.slice(0, 12000)
+              : existing.submission.reviewSummary,
           },
           history: nextHistory,
         });
@@ -344,7 +346,7 @@ export function reconcileExistingInventory(
         validatedHeadSha,
         validationRunUrl,
         revision: handoff.revision,
-        reviewSummary: rc.reviewMd ?? null,
+        reviewSummary: rc.reviewMd ? rc.reviewMd.slice(0, 12000) : null,
       },
       retries: {
         count: 0,
