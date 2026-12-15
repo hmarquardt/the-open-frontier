@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-200004",
+      "title": "Doral Declaration",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-15",
+      "summary": "White House publication of the G20 leaders’ Doral Declaration following their Miami summit. The reviewed text covers economic growth, regulatory modernization, smaller enterprises, energy security, critical minerals and emerging technology policy. It advocates risk-based deployment, intellectual property and trade secret protection, interoperability and attention to Super Intelligence cybersecurity risks. The available excerpt ends during the innovation section and does not include the referenced footnote defining or explaining Super Intelligence.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded the verified White House publication and documented the limits of the available excerpt."
+        }
+      ]
+    }
+  ]
+}
