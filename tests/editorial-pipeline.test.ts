@@ -26,7 +26,10 @@ import {
   runDiscovery,
   slugify,
 } from '../scripts/editorial-pipeline/discover.mjs';
+import { normalizeDraftPayload } from '../scripts/editorial-pipeline/drafter.mjs';
 import { prepareCandidateHandoff } from '../scripts/editorial-pipeline/prepare.mjs';
+import { validate as validateHandoff } from '../scripts/editorial/import.mjs';
+import { Handoff } from '../src/schemas/editorial-handoff.ts';
 import { classifyValidationFailure } from '../scripts/editorial-pipeline/reconcile.mjs';
 import { executeTick, seedCandidateFromHandoff } from '../scripts/editorial-pipeline/run.mjs';
 import {
@@ -850,5 +853,33 @@ describe('pipeline failure-recovery and White House discovery regressions', () =
       remoteCandidates: [],
     });
     assert.deepEqual(invRes, { updatedCount: 0, validatedCount: 0 });
+  });
+
+  it('normalizes unknown claims with accidental evidence citations to empty evidence plus testNote', () => {
+    const raw = sampleHandoff();
+    raw.storyId = 'normalize-unknown-test';
+    raw.slug = 'normalize-unknown-test';
+    raw.headline = 'Test headline for unknown claim normalization';
+    raw.body = [
+      ...raw.body,
+      {
+        id: 'C-099',
+        text: 'Whether agencies will define specific metrics remains unpublished.\nPending release.',
+        claimType: 'unknown',
+        evidence: [raw.anchorEvidence],
+      },
+    ];
+    const normalized = normalizeDraftPayload(raw, {
+      storyId: 'normalize-unknown-test',
+      slug: 'normalize-unknown-test',
+      discoveredAt: raw.discoveredAt,
+    });
+    const parsed = Handoff.parse(normalized);
+    validateHandoff(parsed);
+    const unknownClaim = parsed.body.at(-1)!;
+    assert.equal(unknownClaim.claimType, 'unknown');
+    assert.deepEqual(unknownClaim.evidence, []);
+    assert.ok(unknownClaim.testNote && unknownClaim.testNote.length >= 8);
+    assert.ok(!/[\r\n\t]/.test(unknownClaim.text));
   });
 });
