@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:36:50.650Z",
+  "updatedAt": "2026-12-15T16:37:07.035Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -131,6 +131,16 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-15)",
       "summary": "5 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [ready_for_owner_review]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "national-security-presidential-memorandum-nspm-19:ready_for_owner_review:1:56d8e01f0fc736451d70f17a7e97eacb4d4b1983",
+      "kind": "ready_for_owner_review",
+      "storyId": "national-security-presidential-memorandum-nspm-19",
+      "sentAt": "2026-12-15T16:36:40.271Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: NSPM-19 directs federal civilian agencies to inventory and assess internet-facing systems",
+      "summary": "### Editorial Candidate Ready · NSPM-19 directs federal civilian agencies to inventory and assess internet-facing systems\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/24\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/national-security-presidential-memorandum-nspm-19/editorial/candidates/national-security-presidential-memorandum-nspm-19/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49591051588\n- **Factual Summary:** A December 11 presidential memorandum directs federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days. It calls for the use of Super Intelligence models and tools where authorized, appropriate and effect"
     }
   ]
 }
