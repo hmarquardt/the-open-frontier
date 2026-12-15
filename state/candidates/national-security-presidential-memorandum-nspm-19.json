@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "storyId": "national-security-presidential-memorandum-nspm-19",
+  "slug": "national-security-presidential-memorandum-nspm-19",
+  "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+  "category": "regulation",
+  "state": "discovered",
+  "discoveredAt": "2026-12-15T16:17:57.516Z",
+  "updatedAt": "2026-12-15T16:17:57.516Z",
+  "leadOrigin": "watchlist:whitehouse-presidential-actions",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+    ],
+    "normalizedHeadline": "national security presidential memorandum nspm 19 strengthening american cybersecurity in the era of super intelligence"
+  },
+  "sources": [
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "retrievalDate": "2026-12-15",
+      "publicationDate": "2026-12-11",
+      "httpStatus": 0,
+      "accessStatus": "pending",
+      "summary": "White House Presidential Actions RSS item: National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence"
+    }
+  ],
+  "handoff": null,
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 0,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "discovered",
+      "at": "2026-12-15T16:17:57.516Z",
+      "actor": "editorial-discover",
+      "reason": "Discovered White House presidential action national-security-presidential-memorandum-nspm-19"
+    }
+  ]
+}
