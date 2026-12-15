@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "storyId": "doral-declaration",
+  "slug": "doral-declaration",
+  "title": "Doral Declaration",
+  "category": "regulation",
+  "state": "discovered",
+  "discoveredAt": "2026-12-15T20:18:33.944Z",
+  "updatedAt": "2026-12-15T20:18:33.944Z",
+  "leadOrigin": "watchlist:whitehouse-presidential-actions",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+    ],
+    "normalizedHeadline": "doral declaration"
+  },
+  "sources": [
+    {
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "title": "Doral Declaration",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "retrievalDate": "2026-12-15",
+      "publicationDate": "2026-12-15",
+      "httpStatus": 0,
+      "accessStatus": "pending",
+      "summary": "White House Presidential Actions RSS item: Doral Declaration"
+    }
+  ],
+  "handoff": null,
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 0,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "discovered",
+      "at": "2026-12-15T20:18:33.944Z",
+      "actor": "editorial-discover",
+      "reason": "Discovered White House presidential action doral-declaration"
+    }
+  ]
+}
