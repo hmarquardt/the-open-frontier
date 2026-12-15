@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-200000",
+      "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-15",
+      "summary": "The presidential memorandum states the administration's cybersecurity and Super Intelligence policy. Section 2 directs federal civilian agencies to create a dynamically maintained inventory of internet-facing IT and operational technology systems within 30 days and conduct comprehensive risk assessments within 90 days. It requires risk-prioritized corrective measures and qualifies the use of SI models and tools. The verified excerpt ends during the prioritized roadmap provision in section 2(a)(iii).",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded the supplied primary-source excerpt and identified the boundary of verified operative text."
+        }
+      ]
+    }
+  ]
+}
