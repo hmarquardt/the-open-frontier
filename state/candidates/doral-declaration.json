@@ -4,9 +4,9 @@
   "slug": "doral-declaration",
   "title": "Doral Declaration",
   "category": "regulation",
-  "state": "ready_for_submission",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-15T20:18:33.944Z",
-  "updatedAt": "2026-12-15T20:19:58.989Z",
+  "updatedAt": "2026-12-15T20:20:18.788Z",
   "leadOrigin": "watchlist:whitehouse-presidential-actions",
   "fingerprints": {
     "billKeys": [],
@@ -209,11 +209,11 @@
     "publicDisclosureConfirmed": true
   },
   "submission": {
-    "branch": null,
+    "branch": "editorial/doral-declaration",
     "base": "main",
-    "prNumber": null,
-    "prUrl": null,
-    "submittedInputSha": null,
+    "prNumber": 28,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/28",
+    "submittedInputSha": "86efc915b8099e6f6b9a7764bbb8ce8966822b9f",
     "validatedHeadSha": null,
     "validationRunUrl": null,
     "revision": 1,
@@ -256,6 +256,20 @@
       "at": "2026-12-15T20:19:58.989Z",
       "actor": "editorial-prepare",
       "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
+    },
+    {
+      "from": "ready_for_submission",
+      "to": "submitting_draft",
+      "at": "2026-12-15T20:20:11.268Z",
+      "actor": "editorial-submit",
+      "reason": "Submitting intake revision 1 to editorial/doral-declaration"
+    },
+    {
+      "from": "submitting_draft",
+      "to": "awaiting_validation",
+      "at": "2026-12-15T20:20:18.788Z",
+      "actor": "editorial-submit",
+      "reason": "Draft PR #28 awaiting Editorial intake validation"
     }
   ]
 }
