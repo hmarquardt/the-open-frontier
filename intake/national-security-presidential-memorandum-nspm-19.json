@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "storyId": "national-security-presidential-memorandum-nspm-19",
+  "revision": 1,
+  "revisionNote": "Initial dispatch covering the verified portions of NSPM-19, its federal cybersecurity deadlines and potential implications for independent AI developers.",
+  "eventAt": "2026-12-11",
+  "discoveredAt": "2026-12-15T16:17:57.516Z",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "NSPM-19 directs federal civilian agencies to inventory and assess internet-facing systems",
+  "slug": "national-security-presidential-memorandum-nspm-19",
+  "summary": "A December 11 presidential memorandum directs federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days. It calls for the use of Super Intelligence models and tools where authorized, appropriate and effective.",
+  "epistemicNote": "The White House memorandum is the sole primary source. The supplied excerpt ends during section 2(a)(iii), leaving subsequent provisions and the section 7(a) definition unverified. This dispatch distinguishes operative directives from administration policy statements, prospective implementation and editorial analysis of implications for independent developers. It does not establish agency compliance.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 11, 2026, the President issued National Security Presidential Memorandum 19, titled Strengthening American Cybersecurity in the Era of Super Intelligence. The memorandum directs executive branch action under presidential authority.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The administration describes Super Intelligence, or SI, as a source of economic and defensive gains. It argues that aging digital systems and slow adaptation create cybersecurity risks and that adversaries seek to acquire and exploit American SI innovations.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Section 1 says Executive Order 14409 of June 2, 2026, previously directed the establishment of cybersecurity services through the Cybersecurity and Infrastructure Security Agency and an SI cybersecurity clearinghouse involving industry and critical infrastructure operators.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Section 2(a) directs each federal civilian agency, as defined in section 7(a), to undertake specified cybersecurity measures. It qualifies the use of SI models and SI-enabled tools by requiring that such use be authorized, appropriate and effective.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Within 30 days of the memorandum, covered agencies must identify and create a dynamically maintained inventory of internet-facing information technology and operational technology systems. The directive calls for automated discovery methods where appropriate.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "Within 90 days of the memorandum, covered agencies must conduct a comprehensive risk assessment of every system identified through the inventory requirement. The directive places the resulting corrective actions on a risk-prioritized timeline.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "Agencies must remediate identified vulnerabilities where operationally feasible. Where timely remediation is operationally infeasible, they must implement and document appropriate controls. They must also remove internet exposure that is unnecessary for operations.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "Section 2(a)(iii) begins a further requirement for covered agencies to establish a prioritized roadmap. The supplied excerpt ends before specifying the roadmap's objective or remaining conditions.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "One reading emphasizes the memorandum's potential to accelerate federal adoption of AI-assisted cybersecurity. A narrower reading emphasizes agency discretion over which tools meet the authorization, appropriateness and effectiveness conditions. The visible provisions support both considerations.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "Independent researchers and AI developers could find opportunities to demonstrate defensive tools for inventory management, risk assessment and remediation tracking. The visible directives establish operational needs, but they do not establish a procurement opportunity, funding commitment or right of access to federal systems.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "Open-weight models could appeal to agencies seeking locally deployable or independently inspectable tools. Authorization and evaluation requirements could also create barriers for smaller developers with limited compliance resources. The supplied provisions establish no explicit preference for or prohibition on open-weight models.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-200000"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "The full scope of covered agencies, further operative requirements and any additional conditions affecting independent researchers or open-weight developers remain unverified.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Obtain the complete White House memorandum and review the remainder of section 2(a)(iii), all subsequent provisions and the section 7(a) definition. Check published implementing guidance for participation and model eligibility conditions."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-200000",
+      "title": "National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-15",
+      "summary": "The presidential memorandum states the administration's cybersecurity and Super Intelligence policy. Section 2 directs federal civilian agencies to create a dynamically maintained inventory of internet-facing IT and operational technology systems within 30 days and conduct comprehensive risk assessments within 90 days. It requires risk-prioritized corrective measures and qualifies the use of SI models and tools. The verified excerpt ends during the prioritized roadmap provision in section 2(a)(iii).",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded the supplied primary-source excerpt and identified the boundary of verified operative text."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-200000",
+  "recordUpdates": [
+    {
+      "recordType": "regulatory_event",
+      "recordKey": "national-security-presidential-memorandum-nspm-19",
+      "proposedChange": "Record NSPM-19 as a presidential directive issued December 11, 2026. Include the 30-day inventory and 90-day risk assessment requirements, risk-prioritized corrective duties and conditional use of SI tools. Flag remaining provisions and the complete agency definition for verification. Track implementation separately from issuance.",
+      "evidence": [
+        "EV-200000"
+      ]
+    }
+  ],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The supplied primary-source excerpt ends mid-sentence in section 2(a)(iii). Complete coverage of all operative sections is therefore unavailable.",
+    "Section 7(a), which defines federal civilian agencies for purposes of the memorandum, is absent from the supplied text.",
+    "Executive Order 14409 is described in the memorandum. Its original text and implementation have not been independently verified.",
+    "The supplied material establishes directives and relative deadlines without documenting agency compliance, procurement decisions or cybersecurity outcomes.",
+    "The evidence record uses the original White House URL for both source and archive fields. No independent archival snapshot was supplied."
+  ],
+  "unresolvedQuestions": [
+    "What objectives, deadlines and reporting obligations appear in the remainder of the prioritized roadmap provision and subsequent sections?",
+    "Which entities are included or excluded by the section 7(a) definition of federal civilian agencies?",
+    "What criteria will agencies use to determine whether SI models and tools are authorized, appropriate and effective?",
+    "Will implementation guidance provide participation pathways for independent researchers and developers of open-weight models?",
+    "What public records will demonstrate whether covered agencies meet the inventory and risk assessment deadlines?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The dispatch reports a public presidential directive and identifies potential ecosystem implications. It makes no materially adverse factual allegations about any private individual or organization."
+  },
+  "socialCard": {
+    "title": "NSPM-19 sets 30-day and 90-day federal cybersecurity deadlines"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "NSPM-19 directs federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days. It calls for SI tools where authorized, appropriate and effective. The Open Frontier examines what those conditions could mean for independent AI developers and open-weight models. Our coverage is limited to the verified excerpt, which ends during section 2(a)(iii)."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
