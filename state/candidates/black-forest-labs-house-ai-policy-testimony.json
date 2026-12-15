@@ -146,6 +146,7 @@
     "maxAttempts": 3,
     "lastError": null,
     "lastFailureKind": null,
+    "lastFailedStage": null,
     "nextRetryAfter": null
   },
   "actionableNotes": [],
