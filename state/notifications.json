@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:40:38.372Z",
+  "updatedAt": "2026-12-15T16:40:54.017Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -141,6 +141,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: NSPM-19 directs federal civilian agencies to inventory and assess internet-facing systems",
       "summary": "### Editorial Candidate Ready · NSPM-19 directs federal civilian agencies to inventory and assess internet-facing systems\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/24\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/national-security-presidential-memorandum-nspm-19/editorial/candidates/national-security-presidential-memorandum-nspm-19/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49591051588\n- **Factual Summary:** A December 11 presidential memorandum directs federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days. It calls for the use of Super Intelligence models and tools where authorized, appropriate and effect"
+    },
+    {
+      "dedupeKey": "national-security-presidential-memorandum-nspm-19:ready_for_owner_review:1:6689d533501a1802894cb4ae01009cffcb4e7847",
+      "kind": "ready_for_owner_review",
+      "storyId": "national-security-presidential-memorandum-nspm-19",
+      "sentAt": "2026-12-15T16:40:28.833Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
+      "summary": "### Editorial Candidate Ready · NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/24\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/national-security-presidential-memorandum-nspm-19/editorial/candidates/national-security-presidential-memorandum-nspm-19/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49591910493\n- **Factual Summary:** Issued December 11, 2026, NSPM-19 sets 15-day to 12-month federal civilian cyber deadlines using Super Intelligence tools, reviews critical-infrastructure funding conditions, and directs conditional enforcement discretion and civil-penalty relief"
     }
   ]
 }
