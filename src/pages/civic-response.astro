@@ -5,7 +5,7 @@ import CorrespondenceComposer from '../components/civic/CorrespondenceComposer.a
 import LegislatorLookup from '../components/civic/LegislatorLookup.astro';
 import TopicLibrary from '../components/civic/TopicLibrary.astro';
 import { civicLibrary } from '../lib/civic.ts';
-import { civicBillIndex } from '../lib/civic-context.ts';
+import { civicPolicyIndex } from '../lib/civic-context.ts';
 import type { CivicArticleRef } from '../lib/civic-context.ts';
 import { getCorpus } from '../lib/corpus.ts';
 import { isPublishable } from '../lib/publication.ts';
@@ -27,7 +27,7 @@ const refs: CivicArticleRef[] = articles.map((article) => ({
   title: article.data.title,
   civicResponse: article.data.civicResponse,
 }));
-const bills = civicBillIndex(corpus, refs);
+const bills = civicPolicyIndex(corpus, refs);
 const topics = civicLibrary.records.map((topic) => ({
   id: topic.id,
   title: topic.title,
@@ -60,12 +60,18 @@ const description =
       {
         bills.length > 0 && (
           <nav aria-label="Bills you can act on" class="civic-actions civic-actions--bills">
-            <span class="civic-meta">Act on a bill we track:</span>
-            {bills.map((bill) => (
-              <a class="civic-button" href={`/civic-response/?bill=${bill.id}#composer`}>
-                {bill.billNumber} · {bill.jurisdictionName}
-              </a>
-            ))}
+            <span class="civic-meta">Act on a bill or policy we track:</span>
+            {bills.map((bill) => {
+              const query =
+                bill.actionKind === 'numbered_legislation'
+                  ? `bill=${bill.id}`
+                  : `policy=${bill.id}`;
+              return (
+                <a class="civic-button" href={`/civic-response/?${query}#composer`}>
+                  {bill.billNumber} · {bill.jurisdictionName}
+                </a>
+              );
+            })}
           </nav>
         )
       }

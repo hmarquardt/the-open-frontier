@@ -462,6 +462,42 @@
               "type": "string",
               "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+){0,7}$"
             },
+            "policyId": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+){0,7}$"
+            },
+            "actionKind": {
+              "type": "string",
+              "enum": [
+                "numbered_legislation",
+                "unnumbered_legislative_proposal",
+                "executive_order",
+                "regulatory_proceeding",
+                "agency_consultation",
+                "other_policy_action"
+              ]
+            },
+            "policyRef": {
+              "type": "object",
+              "properties": {
+                "recordType": {
+                  "type": "string",
+                  "enum": [
+                    "legislation",
+                    "regulatory_event",
+                    "corporate_policy",
+                    "research_restriction",
+                    "none"
+                  ]
+                },
+                "recordId": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+){0,7}$"
+                }
+              },
+              "required": ["recordType"],
+              "additionalProperties": false
+            },
             "identifier": {
               "type": "string",
               "minLength": 2,
@@ -475,7 +511,10 @@
                   "enum": [
                     "federal_legislature",
                     "state_legislature",
+                    "federal_executive",
+                    "state_executive",
                     "federal_regulator",
+                    "state_regulator",
                     "other"
                   ]
                 },

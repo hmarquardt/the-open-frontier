@@ -8,7 +8,11 @@ import CivicResponse from '../../components/civic/CivicResponse.astro';
 import ClaimChip from '../../components/ClaimChip.astro';
 import FundingDisclosure from '../../components/FundingDisclosure.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { civicCoverage, buildCivicBillView } from '../../lib/civic-context.ts';
+import {
+  buildCivicPolicyView,
+  civicPolicyCoverage,
+  civicPolicyKey,
+} from '../../lib/civic-context.ts';
 import type { CivicArticleRef } from '../../lib/civic-context.ts';
 import { getCorpus, resolveEvidence } from '../../lib/corpus.ts';
 import { fundingDisclosuresForEvidence } from '../../lib/funding-disclosure.ts';
@@ -44,18 +48,11 @@ const coverageRefs: CivicArticleRef[] = published.map((entry) => ({
 const civic = (() => {
   const response = article.data.civicResponse;
   if (!response) return undefined;
-  const bill = corpus.legislation.find((record) => record.id === response.billId);
-  if (!bill) {
-    throw new Error(
-      `${article.id}: civicResponse names bill "${response.billId}", which the tracker does not record`,
-    );
-  }
-  return buildCivicBillView(
-    corpus,
-    bill,
-    response,
-    civicCoverage(bill.id, coverageRefs, article.id),
-  );
+  const key = civicPolicyKey(response);
+  return buildCivicPolicyView(corpus, response, {
+    slug: article.id,
+    coverage: key ? civicPolicyCoverage(key, coverageRefs, article.id) : [],
+  });
 })();
 
 const sectionLabel: Record<string, string> = {

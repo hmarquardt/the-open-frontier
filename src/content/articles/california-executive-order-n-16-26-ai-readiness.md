@@ -21,6 +21,43 @@ rightOfReply:
   status: not_required
   note: Reports a signed state executive order and official state announcement without making adverse factual allegations against private entities.
 reviewedBy: 'Repository owner (PR #18 rev 1, 98bd254)'
+civicResponse:
+  version: 1
+  policyId: california-eo-n-16-26-ai-readiness
+  actionKind: executive_order
+  policyRef:
+    recordType: regulatory_event
+    recordId: california-eo-n-16-26-ai-readiness
+  identifier: California Executive Order N-16-26 (and linked state AI bills)
+  jurisdiction:
+    kind: state_legislature
+    code: US-CA
+    name: California Legislature
+  status: Signed executive order binding state agencies only (Dec 11, 2026); private-sector RSI disclosure/caps and emergency shutoff mandates remain pending legislative authorization.
+  verifiedOn: '2026-12-14'
+  evidence:
+    - EV-162600
+    - EV-162601
+    - EV-10008
+  provisions:
+    - text: Directive 3(b) directs CDT within 72 hours to have state entities replace weak encryption with AI- and quantum-robust cryptography.
+      evidence:
+        - EV-162600
+    - text: Directives 2(a) and 2(b) prepare automated-R&D disclosure metrics and frontier emergency-shutdown guidance contingent on authorizing state legislation.
+      evidence:
+        - EV-162600
+  topics:
+    - proportionate-safety
+    - open-weight-models
+    - due-process
+  channels:
+    - kind: website
+      value: https://findyourrep.legislature.ca.gov/
+      verifiedOn: '2026-12-11'
+      office: California Legislature
+      label: Find your California Assembly and Senate representatives
+      evidence: EV-10008
+  deadlines: []
 ---
 
 **verified fact** — On December 11, 2026, California Governor Gavin Newsom signed Executive Order N-16-26, attested by Secretary of State Shirley N. Weber, directing state agencies to harden encryption immediately and build technical readiness ahead of pending state AI safety bills. [EV-162600](https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf) [EV-162601](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/)

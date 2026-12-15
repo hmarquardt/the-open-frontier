@@ -1,20 +1,25 @@
 import type { EvidenceRecord } from '../schemas/evidence.ts';
-import type { Legislation } from '../schemas/policy.ts';
-import type { CivicResponse, CivicTopic } from '../schemas/civic.ts';
+import type { Legislation, RegulatoryEvent } from '../schemas/policy.ts';
+import type {
+  CivicResponse,
+  CivicTopic,
+  PolicyActionKind,
+  PolicyReference,
+} from '../schemas/civic.ts';
 import type { Corpus } from './corpus.ts';
+import { deadlineStatus } from './civic-browser.ts';
 import { civicLibrary, stateLookup, validateCivicResponse } from './civic.ts';
 import { PROCEEDING_MESSAGES, proceedingIsActive, proceedingStatus } from './congress.ts';
 import type { ProceedingState } from './congress.ts';
 
 /**
- * The bill-specific context carried from a tracker row or an article into the
- * correspondence experience.
+ * Policy-specific context shared across tracker rows, article panels, and the
+ * correspondence hub.
  *
- * One shape, one join key (`Legislation.id`), so a reader who arrives from an
- * article, from the tracker or with a shared `?bill=` link sees the same
- * identifier, jurisdiction, provisions, sources and topics. Everything here is
- * plain JSON: the same object renders the article panel on the server and ships
- * to the browser as the bill index, so the two cannot drift.
+ * One shape, keyed by stable policy identifier (`Legislation.id` for tracked
+ * bills, `policyId` / typed record id for executive orders, unnumbered
+ * proposals, regulatory proceedings and consultations), so every surface shows
+ * consistent status, sources, channels and guidance without inventing actions.
  */
 
 export interface CivicSourceView {
@@ -60,33 +65,41 @@ export interface CivicCoverageView {
   href: string;
 }
 
+export type CivicRecipientMode =
+  'state_legislature' | 'federal_legislature' | 'executive_agency' | 'public_comment' | 'other';
+
 export interface CivicBillView {
   id: string;
   identifier: string;
   billNumber: string;
   title: string;
-  jurisdictionKind: CivicResponse['jurisdiction']['kind'];
-  jurisdictionName: string;
-  session: string;
-  chamber: Legislation['chamber'];
-  status: Legislation['status'];
+  session: string | null;
+  chamber: Legislation['chamber'] | null;
+  status: string;
   statusDate: string;
   lastVerified: string;
   verifiedOn: string;
   statusText: string;
-  /** `editorial` when the article carries Civic Response metadata; `record` when
-   *  the view falls back to the tracker record and says so. */
+  actionKind: PolicyActionKind;
+  actionCategoryLabel: string;
+  engagementGuidance: string;
+  policyRef: PolicyReference;
+  jurisdictionKind: CivicResponse['jurisdiction']['kind'];
+  jurisdictionName: string;
+  /** `editorial` when an article carries Civic Response metadata; `record` when falling back to a tracker record. */
   contextSource: 'editorial' | 'record';
-  /** Where the official recipient path comes from. A state bill resolves the
-   *  jurisdiction lookup even when no article recorded channels. */
+  /** Where official recipient paths come from; never synthesized when absent. */
   channelsSource: 'editorial' | 'jurisdiction' | 'none';
-  /** The kind of public office a reader should be routed to for this bill. */
-  recipientMode: 'state_legislature' | 'federal_legislature' | 'other';
-  /** Congressional lifecycle at review time. Absent for non-congressional bills. */
+  recipientMode: CivicRecipientMode;
+  supportsLegislatorDirectory: boolean;
+  supportsComposer: boolean;
+  /** Congressional lifecycle at review time. Absent outside numbered congressional measures. */
   lifecycle?: ProceedingState;
   lifecycleMessage?: string;
-  /** True when a congressional record is not pending: active actions must not render as live. */
+  /** True when congressional rollovers or closed comment windows bar active action links. */
   activeActionsHidden: boolean;
+  hasActiveDeadlines: boolean;
+  hasExpiredDeadlines: boolean;
   officialRecord: { label: string; url: string; source: CivicSourceView };
   provisions: CivicProvisionView[];
   topics: CivicTopicView[];
@@ -95,6 +108,8 @@ export interface CivicBillView {
   congressional?: CivicResponse['congressional'];
   coverage: CivicCoverageView[];
 }
+
+export type CivicPolicyView = CivicBillView;
 
 const STATUS_LABELS: Record<Legislation['status'], string> = {
   introduced: 'Introduced',
@@ -108,7 +123,16 @@ const STATUS_LABELS: Record<Legislation['status'], string> = {
   unknown: 'Status unknown',
 };
 
-/** Federal vs. state is read from the jurisdiction name recorded on the bill. */
+const ACTION_CATEGORY_LABELS: Record<PolicyActionKind, string> = {
+  numbered_legislation: 'Legislation',
+  unnumbered_legislative_proposal: 'Proposed legislation (unnumbered)',
+  executive_order: 'Executive order',
+  regulatory_proceeding: 'Regulatory proceeding',
+  agency_consultation: 'Agency consultation',
+  other_policy_action: 'Governmental policy action',
+};
+
+/** Federal vs. state is read from the jurisdiction name recorded on a bill. */
 export const legislatureKind = (
   jurisdiction: string,
 ): 'federal_legislature' | 'state_legislature' =>
@@ -137,13 +161,86 @@ const resolveSources = (
     return sourceView(record);
   });
 
+function summarizeDeadlines(deadlines: readonly CivicDeadlineView[], reviewDate: string) {
+  const reviewDay = new Date(`${reviewDate}T12:00:00Z`);
+  return {
+    hasActiveDeadlines: deadlines.some(
+      (deadline) => deadlineStatus(deadline.date, reviewDay) !== 'passed',
+    ),
+    hasExpiredDeadlines: deadlines.some(
+      (deadline) => deadlineStatus(deadline.date, reviewDay) === 'passed',
+    ),
+  };
+}
+
+function buildActionGuidance(
+  actionKind: PolicyActionKind,
+  jurisdictionKind: CivicResponse['jurisdiction']['kind'],
+  jurisdictionName: string,
+  channelCount: number,
+  deadlineCount: number,
+  activeActionsHidden: boolean,
+): string {
+  switch (actionKind) {
+    case 'numbered_legislation':
+      return jurisdictionKind === 'state_legislature'
+        ? `${jurisdictionName} bill. Choose your own state legislators at the verified state lookup; no federal office is required to prepare a message.`
+        : 'Federal bill before Congress. Use the congressional directory to find your senators and representative and prepare a message.';
+    case 'unnumbered_legislative_proposal':
+      return 'Proposed legislation without an assigned official bill number yet. Review the draft text, follow official introduction status, or contact your representatives about this proposal.';
+    case 'executive_order':
+      return jurisdictionKind === 'state_legislature' && channelCount > 0
+        ? 'Executive orders bind government agencies and are not voted on like bills, and no public-comment docket applies here. Use the verified legislative lookup below only to contact state representatives about linked pending bills.'
+        : 'Executive orders bind government agencies and are not voted on like bills. Review the signed order below; no separate legislative vote or public-comment docket is recorded here.';
+    case 'agency_consultation':
+      return activeActionsHidden
+        ? 'Formal agency consultation whose recorded public-comment deadline has passed. Review the official notice for post-comment agency updates.'
+        : 'Formal agency consultation accepting public input. Use the verified agency notice or comment channel below before the listed deadline.';
+    case 'regulatory_proceeding':
+      return channelCount > 0 || deadlineCount > 0
+        ? 'Executive or regulatory agency proceeding (distinct from a legislative vote). Review the official record and any verified agency channels or comment deadlines below.'
+        : 'Executive or regulatory agency proceeding (distinct from a legislative vote). No direct comment or contact channel is recorded for this proceeding.';
+    case 'other_policy_action':
+      return channelCount > 0
+        ? 'Verified governmental policy action. Review the primary record and only the verified contact or participation channels listed below.'
+        : 'Verified governmental policy action. Review the primary record; no direct contact channel or comment deadline is recorded.';
+  }
+}
+
+function recipientModeForAction(
+  actionKind: PolicyActionKind,
+  jurisdictionKind: CivicResponse['jurisdiction']['kind'],
+  channels: readonly CivicResponse['channels'][number][],
+  deadlines: readonly CivicResponse['deadlines'][number][],
+): CivicRecipientMode {
+  if (actionKind === 'agency_consultation') return 'public_comment';
+  if (jurisdictionKind === 'federal_regulator' || jurisdictionKind === 'state_regulator') {
+    return channels.some((c) => c.kind === 'consultation') || deadlines.length > 0
+      ? 'public_comment'
+      : 'executive_agency';
+  }
+  if (jurisdictionKind === 'federal_executive' || jurisdictionKind === 'state_executive') {
+    return 'executive_agency';
+  }
+  if (jurisdictionKind === 'state_legislature') return 'state_legislature';
+  if (jurisdictionKind === 'federal_legislature') return 'federal_legislature';
+  return 'other';
+}
+
+function pickPrimaryOfficialSource(records: readonly EvidenceRecord[]): CivicSourceView {
+  const gov = records.find((record) => {
+    try {
+      return new URL(record.sourceUrl).hostname.endsWith('.gov');
+    } catch {
+      return false;
+    }
+  });
+  return sourceView(gov ?? records[0]!);
+}
+
 /**
- * Build the reader-facing context for one bill.
- *
- * When `response` is absent the view is derived from the tracker record alone and
- * reports `contextSource: 'record'`: the provisions are our paraphrase of the
- * official text, there are no recorded policy topics, and the reader is told so
- * rather than being given invented ones.
+ * Build the reader-facing context for one tracked bill (`src/data/legislation.json`).
+ * Preserves all existing invariants for bill-backed civic metadata and fallback views.
  */
 export function buildCivicBillView(
   corpus: Corpus,
@@ -186,8 +283,6 @@ export function buildCivicBillView(
     `${bill.id}.officialRecord`,
   ).find((source) => source.url === bill.officialRecord.url);
   if (!officialSource) {
-    // The schema and the integrity rules already require this to resolve; the
-    // throw keeps a renderer from silently printing a link with no source.
     throw new Error(`The official record for ${bill.id} has no matching evidence record`);
   }
 
@@ -195,12 +290,6 @@ export function buildCivicBillView(
     ? response.jurisdiction.kind
     : legislatureKind(bill.jurisdiction);
 
-  /**
-   * The recipient path is chosen by jurisdiction. An article may add its own
-   * verified channel, but a California bill resolves the California lookup even
-   * when it carries no editorial metadata at all, so the reader is never routed
-   * to federal offices for state legislation.
-   */
   const lookup =
     jurisdictionKind === 'state_legislature' ? stateLookup(bill.jurisdiction) : undefined;
   const editorialChannels = response?.channels ?? [];
@@ -220,6 +309,7 @@ export function buildCivicBillView(
   const lifecycle: ProceedingState | undefined = response?.congressional
     ? proceedingStatus(response.congressional, Date.parse(`${reviewDate}T12:00:00Z`))
     : undefined;
+  const activeActionsHidden = lifecycle ? !proceedingIsActive(lifecycle) : false;
 
   const channelsSource: CivicBillView['channelsSource'] =
     editorialChannels.length > 0
@@ -228,10 +318,13 @@ export function buildCivicBillView(
         ? 'jurisdiction'
         : 'none';
 
-  const recipientMode: CivicBillView['recipientMode'] =
+  const recipientMode: CivicRecipientMode =
     jurisdictionKind === 'state_legislature' || jurisdictionKind === 'federal_legislature'
       ? jurisdictionKind
       : 'other';
+
+  const actionKind: PolicyActionKind = response?.actionKind ?? 'numbered_legislation';
+  const jurisdictionName = response ? response.jurisdiction.name : bill.jurisdiction;
 
   const base = {
     id: bill.id,
@@ -242,11 +335,26 @@ export function buildCivicBillView(
     status: bill.status,
     statusDate: bill.statusDate,
     lastVerified: bill.lastVerified,
+    actionKind,
+    actionCategoryLabel: ACTION_CATEGORY_LABELS[actionKind],
+    engagementGuidance: buildActionGuidance(
+      actionKind,
+      jurisdictionKind,
+      jurisdictionName,
+      mergedChannels.length,
+      response?.deadlines.length ?? 0,
+      activeActionsHidden,
+    ),
+    policyRef: response?.policyRef ?? { recordType: 'legislation' as const, recordId: bill.id },
     jurisdictionKind,
+    jurisdictionName,
     recipientMode,
+    supportsLegislatorDirectory:
+      recipientMode === 'federal_legislature' || recipientMode === 'state_legislature',
+    supportsComposer: true,
     lifecycle,
     lifecycleMessage: lifecycle ? PROCEEDING_MESSAGES[lifecycle] : undefined,
-    activeActionsHidden: lifecycle ? !proceedingIsActive(lifecycle) : false,
+    activeActionsHidden,
     channelsSource,
     channels: mergedChannels.map((channel) => ({
       office: channel.office,
@@ -273,29 +381,34 @@ export function buildCivicBillView(
     return {
       ...base,
       identifier: `${bill.billNumber} — ${bill.title}`,
-      jurisdictionName: bill.jurisdiction,
       verifiedOn: bill.lastVerified,
       statusText: `${STATUS_LABELS[bill.status]} — status as of ${bill.statusDate}.`,
       contextSource: 'record',
       provisions: bill.keyProvisions.map((text) => ({ text, sources: recordSources })),
       topics: [],
       deadlines: [],
+      hasActiveDeadlines: false,
+      hasExpiredDeadlines: false,
     };
   }
 
-  // Reuse the rules that already gate published civic metadata: every cited
-  // record must be primary, every topic must exist, and the federal term must
-  // match the recorded Congress.
   const checked = validateCivicResponse(
     response,
     [...corpus.evidence, ...civicLibrary.evidence],
     reviewDate,
   );
+  const mappedDeadlines = response.deadlines
+    .map((deadline) => ({
+      label: deadline.label,
+      date: deadline.date,
+      url: deadline.url,
+      source: resolveSources([deadline.evidence], index, `${bill.id}.deadlines`)[0]!,
+    }))
+    .sort((a, b) => a.date.localeCompare(b.date));
 
   return {
     ...base,
     identifier: response.identifier,
-    jurisdictionName: response.jurisdiction.name,
     verifiedOn: response.verifiedOn,
     statusText: response.status,
     contextSource: 'editorial',
@@ -304,15 +417,227 @@ export function buildCivicBillView(
       sources: resolveSources(provision.evidence, index, `${bill.id}.provisions`),
     })),
     topics: checked.topics.map((topic) => topicView(topic, index)),
-    deadlines: response.deadlines
-      .map((deadline) => ({
-        label: deadline.label,
-        date: deadline.date,
-        url: deadline.url,
-        source: resolveSources([deadline.evidence], index, `${bill.id}.deadlines`)[0]!,
-      }))
-      .sort((a, b) => a.date.localeCompare(b.date)),
+    deadlines: mappedDeadlines,
+    ...summarizeDeadlines(mappedDeadlines, reviewDate),
     congressional: response.congressional,
+  };
+}
+
+function resolveNonBillReference(
+  corpus: Corpus,
+  response: CivicResponse,
+): {
+  ref: PolicyReference;
+  title: string;
+  labelNumber: string;
+  status: string;
+  date: string;
+  inferredKind?: PolicyActionKind;
+} {
+  const ref: PolicyReference = response.policyRef ?? { recordType: 'none' };
+  if (ref.recordType === 'regulatory_event') {
+    const event: RegulatoryEvent | undefined = corpus.regulatoryEvents.find(
+      (item) => item.id === ref.recordId,
+    );
+    if (!event) {
+      throw new Error(
+        `Civic metadata names regulatory_event "${ref.recordId}", which the corpus does not record`,
+      );
+    }
+    return {
+      ref,
+      title: event.title,
+      labelNumber: event.docketId ?? response.identifier,
+      status: event.status,
+      date: event.date,
+      inferredKind: event.docketId?.toUpperCase().startsWith('EO')
+        ? 'executive_order'
+        : 'regulatory_proceeding',
+    };
+  }
+  if (ref.recordType === 'corporate_policy') {
+    const policy = corpus.corporatePolicies.find((item) => item.id === ref.recordId);
+    if (!policy) {
+      throw new Error(
+        `Civic metadata names corporate_policy "${ref.recordId}", which the corpus does not record`,
+      );
+    }
+    return {
+      ref,
+      title: policy.title,
+      labelNumber: response.identifier,
+      status: policy.policyType,
+      date: policy.announcedDate,
+    };
+  }
+  if (ref.recordType === 'research_restriction') {
+    const restriction = corpus.researchRestrictions.find((item) => item.id === ref.recordId);
+    if (!restriction) {
+      throw new Error(
+        `Civic metadata names research_restriction "${ref.recordId}", which the corpus does not record`,
+      );
+    }
+    return {
+      ref,
+      title: restriction.description,
+      labelNumber: response.identifier,
+      status: restriction.scope,
+      date: restriction.effectiveDate,
+    };
+  }
+  return {
+    ref: { recordType: 'none' },
+    title: response.identifier,
+    labelNumber: response.identifier,
+    status: response.status,
+    date: response.verifiedOn,
+  };
+}
+
+/**
+ * Generalized resolver for any published Civic Response block: numbered
+ * federal/state legislation, unnumbered legislative proposals, executive
+ * orders, regulatory proceedings, agency consultations and other policy actions.
+ */
+export function buildCivicPolicyView(
+  corpus: Corpus,
+  response: CivicResponse,
+  {
+    slug,
+    coverage = [],
+    reviewDate = new Date().toISOString().slice(0, 10),
+  }: { slug?: string; coverage?: CivicCoverageView[]; reviewDate?: string } = {},
+): CivicPolicyView {
+  if (response.billId || response.policyRef?.recordType === 'legislation') {
+    const targetBillId = response.billId ?? response.policyRef?.recordId;
+    if (!targetBillId) {
+      throw new Error(
+        `Civic metadata for ${slug ?? response.identifier} references legislation without a bill id`,
+      );
+    }
+    const bill = corpus.legislation.find((record) => record.id === targetBillId);
+    if (!bill) {
+      throw new Error(
+        `${slug ?? response.identifier}: civicResponse names bill "${targetBillId}", which the tracker does not record`,
+      );
+    }
+    const normalized: CivicResponse = response.billId
+      ? response
+      : { ...response, billId: targetBillId };
+    return buildCivicBillView(corpus, bill, normalized, coverage, reviewDate);
+  }
+
+  const policyId = response.policyId ?? response.policyRef?.recordId;
+  if (!policyId || !response.actionKind) {
+    throw new Error(
+      `${slug ?? response.identifier}: non-bill civicResponse must declare policyId and actionKind`,
+    );
+  }
+  if (response.actionKind === 'numbered_legislation') {
+    throw new Error(
+      `${slug ?? policyId}: numbered_legislation civicResponse must reference a tracked bill via billId`,
+    );
+  }
+
+  const index = evidenceIndex(corpus);
+  const checked = validateCivicResponse(
+    response,
+    [...corpus.evidence, ...civicLibrary.evidence],
+    reviewDate,
+  );
+  const resolvedRef = resolveNonBillReference(corpus, response);
+  const actionKind: PolicyActionKind =
+    response.actionKind ?? resolvedRef.inferredKind ?? 'other_policy_action';
+  const primaryOfficial = pickPrimaryOfficialSource(
+    response.evidence.map((id) => index.get(id)!).filter(Boolean),
+  );
+
+  const mappedDeadlines = response.deadlines
+    .map((deadline) => ({
+      label: deadline.label,
+      date: deadline.date,
+      url: deadline.url,
+      source: resolveSources([deadline.evidence], index, `${policyId}.deadlines`)[0]!,
+    }))
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const deadlineFlags = summarizeDeadlines(mappedDeadlines, reviewDate);
+  const deadlineClosed =
+    mappedDeadlines.length > 0 &&
+    !deadlineFlags.hasActiveDeadlines &&
+    (actionKind === 'agency_consultation' || actionKind === 'regulatory_proceeding');
+
+  const lifecycleMessage = deadlineClosed
+    ? 'The recorded public-comment deadline has passed. Check the official notice before submitting.'
+    : undefined;
+
+  const recipientMode = recipientModeForAction(
+    actionKind,
+    response.jurisdiction.kind,
+    response.channels,
+    response.deadlines,
+  );
+  const supportsLegislatorDirectory =
+    actionKind === 'unnumbered_legislative_proposal' &&
+    (response.jurisdiction.kind === 'federal_legislature' ||
+      response.jurisdiction.kind === 'state_legislature');
+  const supportsComposer =
+    !deadlineClosed && (supportsLegislatorDirectory || response.channels.length > 0);
+
+  return {
+    id: policyId,
+    identifier: response.identifier,
+    billNumber: resolvedRef.labelNumber,
+    title: resolvedRef.title,
+    session: null,
+    chamber: null,
+    status: resolvedRef.status,
+    statusDate: resolvedRef.date,
+    lastVerified: response.verifiedOn,
+    verifiedOn: response.verifiedOn,
+    statusText: response.status,
+    actionKind,
+    actionCategoryLabel: ACTION_CATEGORY_LABELS[actionKind],
+    engagementGuidance: buildActionGuidance(
+      actionKind,
+      response.jurisdiction.kind,
+      response.jurisdiction.name,
+      response.channels.length,
+      response.deadlines.length,
+      deadlineClosed,
+    ),
+    policyRef: resolvedRef.ref,
+    jurisdictionKind: response.jurisdiction.kind,
+    jurisdictionName: response.jurisdiction.name,
+    contextSource: 'editorial',
+    channelsSource: response.channels.length > 0 ? 'editorial' : 'none',
+    recipientMode,
+    supportsLegislatorDirectory,
+    supportsComposer,
+    lifecycle: undefined,
+    lifecycleMessage,
+    activeActionsHidden: deadlineClosed,
+    ...deadlineFlags,
+    channels: response.channels.map((channel) => ({
+      office: channel.office,
+      label: channel.label,
+      kind: channel.kind,
+      value: channel.value,
+      verifiedOn: channel.verifiedOn,
+      source: resolveSources([channel.evidence], index, `${policyId}.channels`)[0]!,
+    })),
+    officialRecord: {
+      label: primaryOfficial.title,
+      url: primaryOfficial.url,
+      source: primaryOfficial,
+    },
+    provisions: response.provisions.map((provision) => ({
+      text: provision.text,
+      sources: resolveSources(provision.evidence, index, `${policyId}.provisions`),
+    })),
+    topics: checked.topics.map((topic) => topicView(topic, index)),
+    deadlines: mappedDeadlines,
+    congressional: undefined,
+    coverage,
   };
 }
 
@@ -340,6 +665,10 @@ export interface CivicArticleRef {
   civicResponse?: CivicResponse;
 }
 
+export function civicPolicyKey(response: CivicResponse): string | undefined {
+  return response.billId ?? response.policyId ?? response.policyRef?.recordId;
+}
+
 /** Published articles that carry the same stable bill id. */
 export const civicCoverage = (
   billId: string,
@@ -350,11 +679,22 @@ export const civicCoverage = (
     .filter((article) => article.civicResponse?.billId === billId && article.slug !== exclude)
     .map((article) => ({ title: article.title, href: `/ledger/${article.slug}/` }));
 
+/** Published articles referencing the same policy action (bill or non-bill). */
+export const civicPolicyCoverage = (
+  policyKey: string,
+  articles: readonly CivicArticleRef[],
+  exclude?: string,
+): CivicCoverageView[] =>
+  articles
+    .filter((article) => {
+      if (!article.civicResponse || article.slug === exclude) return false;
+      return civicPolicyKey(article.civicResponse) === policyKey;
+    })
+    .map((article) => ({ title: article.title, href: `/ledger/${article.slug}/` }));
+
 /**
  * Every tracked bill, keyed by its stable id, with the article metadata that
- * describes it when one exists. The tracker, the article panel and the
- * correspondence hub all read this, so a bill cannot appear in one and be
- * unknown to the others.
+ * describes it when one exists.
  */
 export function civicBillIndex(
   corpus: Corpus,
@@ -372,6 +712,38 @@ export function civicBillIndex(
         reviewDate,
       ),
     );
+}
+
+/**
+ * Full civic index combining tracked legislation with published non-bill policy
+ * actions (executive orders, unnumbered proposals, regulatory proceedings,
+ * agency consultations) so the correspondence hub handles `?bill=` and `?policy=`.
+ */
+export function civicPolicyIndex(
+  corpus: Corpus,
+  articles: readonly CivicArticleRef[],
+  reviewDate?: string,
+): CivicPolicyView[] {
+  const bills = civicBillIndex(corpus, articles, reviewDate);
+  const seen = new Set(bills.map((bill) => bill.id));
+  const extra: CivicPolicyView[] = [];
+  for (const article of articles) {
+    const response = article.civicResponse;
+    if (!response || response.billId || response.policyRef?.recordType === 'legislation') {
+      continue;
+    }
+    const key = civicPolicyKey(response);
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    extra.push(
+      buildCivicPolicyView(corpus, response, {
+        slug: article.slug,
+        coverage: civicPolicyCoverage(key, articles),
+        reviewDate,
+      }),
+    );
+  }
+  return [...bills, ...extra];
 }
 
 const topicView = (topic: CivicTopic, index: Map<string, EvidenceRecord>): CivicTopicView => ({

@@ -59,7 +59,8 @@ const billIndex = readIndex<BillIndex>('civic-bill-index', { bills: [] });
 const topicIndex = readIndex<{ topics: TopicIndexEntry[] }>('civic-topic-index', {
   topics: [],
 });
-const requestedBill = new URLSearchParams(location.search).get('bill') ?? '';
+const searchParams = new URLSearchParams(location.search);
+const requestedBill = searchParams.get('bill') ?? searchParams.get('policy') ?? '';
 const activeBill = billIndex.bills.find((bill) => bill.id === requestedBill);
 const topicById = (id: string) => topicIndex.topics.find((topic) => topic.id === id);
 
@@ -142,7 +143,7 @@ const LOOKUP_LEDE =
  * itself as the recipient selector for state legislation.
  */
 function federalModeFor(bill?: CivicBillView) {
-  return !bill || bill.recipientMode !== 'state_legislature';
+  return !bill || bill.recipientMode === 'federal_legislature';
 }
 
 function renderJurisdiction(bill?: CivicBillView) {
@@ -154,32 +155,91 @@ function renderJurisdiction(bill?: CivicBillView) {
   const federalSummary = element('civic-federal-summary');
   const federalNote = element('civic-federal-note');
   const lede = element('civic-lookup-lede');
+  const stateCompose = element('civic-state-compose');
   list.replaceChildren();
 
   if (federalModeFor(bill)) {
-    // Federal or no bill: the congressional directory is the primary path.
+    // Federal legislation/proposal or no policy: the congressional directory is the primary path.
     box.hidden = true;
     federal.open = true;
     federalSummary.textContent = FEDERAL_SUMMARY;
     federalNote.hidden = true;
     federalNote.textContent = '';
     lede.textContent = LOOKUP_LEDE;
+    if (bill && bill.channels.length > 0) {
+      box.hidden = false;
+      title.textContent = `${bill.jurisdictionName}: verified contact directories`;
+      note.textContent = bill.engagementGuidance;
+      for (const channel of bill.channels) {
+        const item = document.createElement('li');
+        item.dataset.civicChannelChecked = channel.verifiedOn;
+        const link = addLink(item, channelHref(channel.kind, channel.value), channel.label);
+        link.rel = 'noopener noreferrer external';
+        item.append(` · ${channel.office} · checked ${channel.verifiedOn} · `);
+        addSource(item, channel.source);
+        list.append(item);
+      }
+      stateCompose.textContent =
+        bill.actionKind === 'unnumbered_legislative_proposal'
+          ? 'Prepare a message about this proposal'
+          : 'Prepare a message about this bill';
+    }
     return;
   }
 
-  // State legislation.
-  const stateBill = bill!;
+  const policy = bill!;
   box.hidden = false;
   federal.open = false;
   federalSummary.textContent = FEDERAL_SEPARATE_SUMMARY;
   federalNote.hidden = false;
-  federalNote.textContent = `This bill is ${stateBill.jurisdictionName} legislation. Federal offices are not the recipients for it. This directory is our general congressional resource if you also want to contact federal representatives.`;
-  lede.textContent = `This bill is state legislation. Your state legislators are the recipients; the federal directory below is a separate resource.`;
 
-  if (stateBill.channels.length > 0) {
-    title.textContent = `${stateBill.jurisdictionName}: official lookup`;
-    note.textContent = `The verified official lookup for ${stateBill.jurisdictionName}, with the date we checked it and the evidence record behind it. It applies to every ${stateBill.jurisdictionName} bill we track.`;
-    for (const channel of stateBill.channels) {
+  if (policy.recipientMode === 'state_legislature') {
+    const isBill = policy.actionKind === 'numbered_legislation';
+    federalNote.textContent = isBill
+      ? `This bill is ${policy.jurisdictionName} legislation. Federal offices are not the recipients for it. This directory is our general congressional resource if you also want to contact federal representatives.`
+      : `This policy belongs to ${policy.jurisdictionName} state context, not federal Congress. This directory is kept as a separate federal resource.`;
+    lede.textContent = isBill
+      ? `This bill is state legislation. Your state legislators are the recipients; the federal directory below is a separate resource.`
+      : policy.engagementGuidance;
+    stateCompose.textContent = isBill
+      ? 'Prepare a message about this bill'
+      : 'Prepare a message to state representatives';
+    stateCompose.hidden = !policy.supportsComposer;
+
+    title.textContent = `${policy.jurisdictionName}: official lookup`;
+    if (policy.channels.length > 0) {
+      note.textContent = isBill
+        ? `The verified official lookup for ${policy.jurisdictionName}, with the date we checked it and the evidence record behind it. It applies to every ${policy.jurisdictionName} bill we track.`
+        : policy.engagementGuidance;
+      for (const channel of policy.channels) {
+        const item = document.createElement('li');
+        item.dataset.civicChannelChecked = channel.verifiedOn;
+        const link = addLink(item, channelHref(channel.kind, channel.value), channel.label);
+        link.rel = 'noopener noreferrer external';
+        item.append(` · ${channel.office} · checked ${channel.verifiedOn} · `);
+        addSource(item, channel.source);
+        list.append(item);
+      }
+      return;
+    }
+
+    note.textContent = `No official state lookup is recorded for ${policy.jurisdictionName} yet. We do not substitute an unverified link; use the state legislature's own site to confirm your state representatives. You can still write and copy your message below without selecting a federal office.`;
+    return;
+  }
+
+  // Executive order, agency consultation, regulatory proceeding, or other non-congressional action.
+  federalNote.textContent = `This ${policy.actionCategoryLabel.toLowerCase()} is distinct from federal legislation before Congress. The congressional directory below is separate.`;
+  lede.textContent = policy.engagementGuidance;
+  title.textContent = `${policy.jurisdictionName}: ${policy.actionCategoryLabel.toLowerCase()} channels`;
+  stateCompose.textContent =
+    policy.actionKind === 'agency_consultation'
+      ? 'Prepare a comment draft'
+      : 'Prepare a message';
+  stateCompose.hidden = !policy.supportsComposer;
+
+  if (policy.channels.length > 0) {
+    note.textContent = policy.engagementGuidance;
+    for (const channel of policy.channels) {
       const item = document.createElement('li');
       item.dataset.civicChannelChecked = channel.verifiedOn;
       const link = addLink(item, channelHref(channel.kind, channel.value), channel.label);
@@ -188,11 +248,11 @@ function renderJurisdiction(bill?: CivicBillView) {
       addSource(item, channel.source);
       list.append(item);
     }
-    return;
+  } else {
+    note.textContent =
+      policy.engagementGuidance +
+      ' No verified direct contact channel or public-comment submission link is recorded.';
   }
-
-  title.textContent = `${stateBill.jurisdictionName}: official lookup`;
-  note.textContent = `No official state lookup is recorded for ${stateBill.jurisdictionName} yet. We do not substitute an unverified link; use the state legislature's own site to confirm your state representatives. You can still write and copy your message below without selecting a federal office.`;
 }
 
 /* ------------------------------------------------------- recipient discovery */
@@ -541,14 +601,13 @@ function renderBillContext(bill: CivicBillView) {
   const box = element('civic-bill-context');
   box.hidden = false;
   element('civic-bill-identifier').textContent = bill.identifier;
-  element('civic-bill-meta').textContent =
-    `${bill.jurisdictionName} · Session ${bill.session} · ${bill.billNumber}`;
+  element('civic-bill-meta').textContent = bill.session
+    ? `${bill.jurisdictionName} · Session ${bill.session} · ${bill.billNumber}`
+    : `${bill.jurisdictionName} · ${bill.actionCategoryLabel}`;
   element('civic-bill-status').textContent = bill.statusText;
   const lifecycle = element('civic-bill-lifecycle');
-  lifecycle.textContent = bill.lifecycleMessage ?? '';
-  lifecycle.hidden = !bill.lifecycleMessage;
-  // Only a congressional record has a lifecycle to re-check at the rollover. A
-  // state bill must never be labelled with an unverified Congress.
+  lifecycle.textContent = bill.lifecycleMessage ?? bill.engagementGuidance;
+  lifecycle.hidden = !bill.lifecycleMessage && bill.actionKind === 'numbered_legislation';
   if (bill.congressional) {
     box.dataset.civicCongress = String(bill.congressional.congress);
     box.dataset.civicProceeding = bill.congressional.state;
@@ -558,21 +617,24 @@ function renderBillContext(bill: CivicBillView) {
   }
   element('civic-bill-freshness').textContent =
     bill.contextSource === 'editorial'
-      ? `Civic metadata verified ${bill.verifiedOn}; the tracker record was last verified ${bill.lastVerified}.` +
+      ? `Civic metadata verified ${bill.verifiedOn}; the official record was last verified ${bill.lastVerified}.` +
         (isStale(bill.verifiedOn)
           ? ' This status is dated. Check the official record before relying on it.'
           : '')
       : `No article has recorded Civic Response metadata for this bill yet, so this view comes from the tracker record alone, last verified ${bill.lastVerified}.`;
 
-  // A state bill is written to its own legislature, so the draft names a state
-  // legislator until the reader picks an office at the official lookup. No federal
-  // office is required, and none is selected for them.
   const stateMode = !federalModeFor(bill);
   if (stateMode) {
-    recipientName.textContent = 'Your state legislators';
+    recipientName.textContent =
+      bill.recipientMode === 'state_legislature'
+        ? 'Your state legislators'
+        : bill.jurisdictionName;
     const note = element('civic-recipient-note');
     note.hidden = false;
-    note.textContent = `${bill.jurisdictionName} bill. Choose your own state legislators at the official lookup above; no federal office is needed to prepare, copy or edit this message.`;
+    note.textContent =
+      bill.actionKind === 'numbered_legislation'
+        ? `${bill.jurisdictionName} bill. Choose your own state legislators at the official lookup above; no federal office is needed to prepare, copy or edit this message.`
+        : bill.engagementGuidance;
   }
 
   const record = element<HTMLAnchorElement>('civic-bill-record');
@@ -691,7 +753,12 @@ function createDraft(phone = false) {
   const input: DraftInput = {
     subject: subject.value,
     office:
-      recipient?.name ?? (activeBill && !federalModeFor(activeBill) ? 'state legislator' : ''),
+      recipient?.name ??
+      (activeBill && !federalModeFor(activeBill)
+        ? activeBill.recipientMode === 'state_legislature'
+          ? 'state legislator'
+          : activeBill.jurisdictionName
+        : ''),
     context: personalContext.value,
     position: position.value,
     question: ownQuestion.value,
@@ -738,7 +805,7 @@ if (activeBill) {
   renderJurisdiction(activeBill);
   if (!subject.value) subject.value = activeBill.identifier.slice(0, 160);
 } else if (requestedBill) {
-  contextStatus.textContent = `No tracked bill has the identifier “${requestedBill.slice(0, 60)}”. Choose a bill from the Legislation Tracker, or write a message without one.`;
+  contextStatus.textContent = `No tracked bill or policy has the identifier “${requestedBill.slice(0, 60)}”. Choose a tracked item from the Legislation Tracker, or write a message without one.`;
 }
 
 state.addEventListener('change', () => {
