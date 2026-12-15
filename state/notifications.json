@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:49:28.801Z",
+  "updatedAt": "2026-12-15T16:49:46.342Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -151,6 +151,36 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
       "summary": "### Editorial Candidate Ready · NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/24\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/national-security-presidential-memorandum-nspm-19/editorial/candidates/national-security-presidential-memorandum-nspm-19/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49591910493\n- **Factual Summary:** Issued December 11, 2026, NSPM-19 sets 15-day to 12-month federal civilian cyber deadlines using Super Intelligence tools, reviews critical-infrastructure funding conditions, and directs conditional enforcement discretion and civil-penalty relief"
+    },
+    {
+      "dedupeKey": "national-security-presidential-memorandum-nspm-19:ready_for_owner_review:2:6689d533501a1802894cb4ae01009cffcb4e7847",
+      "kind": "ready_for_owner_review",
+      "storyId": "national-security-presidential-memorandum-nspm-19",
+      "sentAt": "2026-12-15T16:49:19.226Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
+      "summary": "### Editorial Candidate Ready · NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/24\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/national-security-presidential-memorandum-nspm-19/editorial/candidates/national-security-presidential-memorandum-nspm-19/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49591910493\n- **Factual Summary:** Issued December 11, 2026, NSPM-19 sets 15-day to 12-month federal civilian cyber deadlines using Super Intelligence tools, reviews critical-infrastructure funding conditions, and directs conditional enforcement discretion and civil-penalty relief"
+    },
+    {
+      "dedupeKey": "open-source-ai-leadership-act-senate-companion:ready_for_owner_review:2:eebe84b402022dcf95019ce7131759492e857128",
+      "kind": "ready_for_owner_review",
+      "storyId": "open-source-ai-leadership-act-senate-companion",
+      "sentAt": "2026-12-15T16:49:19.226Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy",
+      "summary": "### Editorial Candidate Ready · Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/15\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/open-source-ai-leadership-act-senate-companion/editorial/candidates/open-source-ai-leadership-act-senate-companion/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49344286771\n- **Factual Summary:** Senator Tom Cotton introduced S. 5896 on December 10 as a companion to H.R. 10152, ordered reported 26-21 by House Energy and Commerce. Neither bill is enacted law; both direct Commerce open-model coordination and deny ban authority under this Act.\n- **Evidence Status:** 8 evidence rec"
+    },
+    {
+      "dedupeKey": "trace-act-ai-platform-registration:ready_for_owner_review:3:92b22c660f76eaa37b6f3919d6c79d2f65598a6b",
+      "kind": "ready_for_owner_review",
+      "storyId": "trace-act-ai-platform-registration",
+      "sentAt": "2026-12-15T16:49:19.226Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: TRACE Act text details user ID rules, derived models and safe harbor",
+      "summary": "### Editorial Candidate Ready · TRACE Act text details user ID rules, derived models and safe harbor\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49344394687\n- **Factual Summary:** Official GPO text for H.R. 11301 (TRACE Act) shows covered platforms must verify downloader contact details and uploader government IDs or beneficial owners for covered foreign-entity models and derivatives, subject to Commerce parameter thresholds.\n- **Evidence Status:** 7 evidence record(s) (7 `verified_primary`"
     }
   ]
 }
