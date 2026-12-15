@@ -4,9 +4,9 @@
   "slug": "national-security-presidential-memorandum-nspm-19",
   "title": "NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-15T16:17:57.516Z",
-  "updatedAt": "2026-12-15T16:49:19.226Z",
+  "updatedAt": "2026-12-15T17:13:47.543Z",
   "leadOrigin": "watchlist:whitehouse-presidential-actions",
   "fingerprints": {
     "billKeys": [],
@@ -446,6 +446,20 @@
       "at": "2026-12-15T16:40:28.833Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #24 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-15T17:13:46.753Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #24 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-15T17:13:47.543Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49599411227)"
     }
   ]
 }
