@@ -131,7 +131,7 @@ async function runCli() {
   for (const s of input.sources || []) {
     let excerpt = s.excerpt || s.summary;
     if (
-      (!s.excerpt || String(s.excerpt).length < 4000) &&
+      (!s.excerpt || String(s.excerpt).length <= 4000) &&
       !String(s.url).toLowerCase().endsWith('.pdf') &&
       !String(s.url).includes('BILLSTATUS-')
     ) {

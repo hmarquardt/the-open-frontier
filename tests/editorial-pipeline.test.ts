@@ -882,4 +882,71 @@ describe('pipeline failure-recovery and White House discovery regressions', () =
     assert.ok(unknownClaim.testNote && unknownClaim.testNote.length >= 8);
     assert.ok(!/[\r\n\t]/.test(unknownClaim.text));
   });
+
+  it('upgrades an existing candidate from revision 1 to revision 2 during inventory reconciliation', () => {
+    const dir = makeTempDir();
+    const store = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = store.load();
+    const h1 = sampleHandoff();
+    h1.storyId = 'rev-upgrade-story';
+    h1.slug = 'rev-upgrade-story';
+    h1.revision = 1;
+
+    bundle.candidates.set(
+      'rev-upgrade-story',
+      makeCandidate({
+        storyId: 'rev-upgrade-story',
+        slug: 'rev-upgrade-story',
+        state: 'ready_for_owner_review',
+        handoff: h1,
+        submission: {
+          branch: 'editorial/rev-upgrade-story',
+          base: 'main',
+          prNumber: 77,
+          prUrl: 'https://github.com/hmarquardt/the-open-frontier/pull/77',
+          submittedInputSha: 'a'.repeat(40),
+          validatedHeadSha: 'b'.repeat(40),
+          validationRunUrl: 'https://github.com/hmarquardt/the-open-frontier/actions/runs/1',
+          revision: 1,
+          reviewSummary: '# Review rev 1',
+        },
+      }),
+    );
+
+    const h2 = {
+      ...h1,
+      revision: 2,
+      headline: 'Updated headline on revision 2',
+      revisionNote: 'Revision 2 with complete primary-source corroboration.',
+    };
+
+    const res = reconcileExistingInventory(bundle, {
+      articles: [],
+      evidenceMap: new Map(),
+      evidenceIds: new Set(),
+      evidenceUrls: new Map(),
+      pullRequests: [],
+      remoteCandidates: [
+        {
+          storyId: 'rev-upgrade-story',
+          prNumber: 77,
+          prUrl: 'https://github.com/hmarquardt/the-open-frontier/pull/77',
+          prState: 'open',
+          isDraft: true,
+          mergedAt: null,
+          headRef: 'editorial/rev-upgrade-story',
+          headSha: 'c'.repeat(40),
+          baseRef: 'main',
+          handoff: h2,
+          reviewMd: '# Review rev 2',
+        },
+      ],
+    });
+    assert.equal(res.updatedCount, 1);
+    const updated = bundle.candidates.get('rev-upgrade-story')!;
+    assert.equal(updated.submission.revision, 2);
+    assert.equal(updated.handoff?.revision, 2);
+    assert.equal(updated.title, 'Updated headline on revision 2');
+    assert.equal(updated.submission.reviewSummary, '# Review rev 2');
+  });
 });
