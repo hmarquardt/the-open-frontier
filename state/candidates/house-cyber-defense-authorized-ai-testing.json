@@ -4,9 +4,9 @@
   "slug": "house-cyber-defense-authorized-ai-testing",
   "title": "House hearing submissions debate AI defense and legal protections for security testing",
   "category": "institutional",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-11T16:51:07Z",
-  "updatedAt": "2026-12-16T16:52:19.057Z",
+  "updatedAt": "2026-12-16T21:25:04.022Z",
   "leadOrigin": "existing-pr-6",
   "fingerprints": {
     "billKeys": [],
@@ -214,6 +214,20 @@
       "at": "2026-12-14T16:43:15.580Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #6 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-16T21:25:03.387Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #6 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-16T21:25:04.022Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
     }
   ]
 }

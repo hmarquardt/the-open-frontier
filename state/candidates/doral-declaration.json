@@ -4,9 +4,9 @@
   "slug": "doral-declaration",
   "title": "G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-15T20:18:33.944Z",
-  "updatedAt": "2026-12-16T16:52:19.057Z",
+  "updatedAt": "2026-12-16T21:25:01.633Z",
   "leadOrigin": "watchlist:whitehouse-presidential-actions",
   "fingerprints": {
     "billKeys": [],
@@ -264,6 +264,20 @@
       "at": "2026-12-15T20:25:07.289Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #28 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-16T21:25:00.918Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #28 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-16T21:25:01.633Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
     }
   ]
 }
