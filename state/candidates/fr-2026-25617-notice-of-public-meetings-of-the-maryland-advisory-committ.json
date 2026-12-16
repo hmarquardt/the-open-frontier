@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
   "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
-  "title": "Federal Register lists public meetings of Maryland civil rights advisory committee",
+  "title": "USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
   "category": "regulation",
   "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T15:49:44.846Z",
+  "updatedAt": "2026-12-16T16:43:37.175Z",
   "leadOrigin": "watchlist:federal-register-ai-governance",
   "fingerprints": {
     "billKeys": [],
@@ -39,92 +39,72 @@
   "handoff": {
     "schemaVersion": 1,
     "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
-    "revision": 1,
-    "revisionNote": "Initial dispatch documenting the Federal Register notice and identifying verification gaps caused by the automated access challenge.",
+    "revision": 2,
+    "revisionNote": "Incorporate complete Federal Register notice (FR Doc. 2026-25617) via Federal Register API and official GovInfo PDF, verifying AI-in-voting-administration topic, 2027 meeting dates, and public comment channels.",
     "eventAt": "2026-12-16",
-    "discoveredAt": "2026-12-16T08:43:52.574Z",
+    "discoveredAt": "2026-12-16T16:30:00Z",
     "category": "regulation",
     "disposition": "news_dispatch",
-    "headline": "Federal Register lists public meetings of Maryland civil rights advisory committee",
+    "headline": "USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
     "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
-    "summary": "A December 16 Federal Register notice concerns public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. An automated access challenge prevented verification of the meeting schedule, agenda and participation procedures.",
-    "epistemicNote": "The supplied Federal Register record verifies the document title, publication date, agency, number and classification. The retrieved excerpt contains an access challenge instead of the notice text. Meeting details, legal scope and any connection to AI remain unverified. Analysis of research access and potential ecosystem implications is explicitly labeled as editorial interpretation.",
+    "summary": "A December 16 Federal Register notice sets January 14 and February 10, 2027 public Zoom meetings for the Maryland Advisory Committee to hear expert testimony on AI in voting administration and accept written comments.",
+    "epistemicNote": "The Federal Register API full-text notice and official GovInfo PDF establish the meeting dates, AI-in-voting topic, registration details, and comment windows. Federal Advisory Committee Act proceedings are advisory only, and open-research implications are editorial interpretation.",
     "body": [
       {
         "id": "C-001",
-        "text": "The Federal Register lists document 2026-25617 with a publication date of December 16, 2026.",
+        "text": "The U.S. Commission on Civil Rights published Federal Register Document 2026-25617 on December 16, 2026 (dated December 14 and filed December 15), announcing two public virtual meetings of its Maryland Advisory Committee under the Federal Advisory Committee Act.",
         "claimType": "verified_fact",
         "evidence": [
-          "EV-200005"
+          "EV-200005",
+          "EV-200006"
         ]
       },
       {
         "id": "C-002",
-        "text": "The document title identifies public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. The Federal Register metadata identifies the Civil Rights Commission as the agency and classifies the document as a notice.",
+        "text": "According to the notice summary, the meetings will allow the committee to begin hearing expert testimony and continue briefing planning on its chosen topic: artificial intelligence and its application in voting administration.",
         "claimType": "verified_fact",
         "evidence": [
-          "EV-200005"
+          "EV-200006"
         ]
       },
       {
         "id": "C-003",
-        "text": "The retrieved Federal Register page displayed an automated access challenge and did not provide the substantive text of the meeting notice.",
+        "text": "The committee scheduled meetings for Thursday, January 14, 2027 at 12:00 p.m. (Webinar ID 165 145 7295 #) and Wednesday, February 10, 2027 at 12:00 p.m. (Webinar ID 165 240 2639 #), accessible via ZoomGov registration links and toll-free audio at 1-833-435-1820.",
         "claimType": "verified_fact",
         "evidence": [
-          "EV-200005"
+          "EV-200006"
         ]
       },
       {
         "id": "C-004",
-        "text": "FederalRegister.gov attributes its restrictions on programmatic website access to aggressive automated scraping and directs automated users to its developer APIs.",
-        "claimType": "attributed_statement",
+        "text": "Open public comment periods will be provided at each meeting, and members of the public may submit written comments to Evelyn Bohor at ebohor@usccr.gov within 30 days following each scheduled meeting; accommodation requests are due at least 10 business days in advance.",
+        "claimType": "verified_fact",
         "evidence": [
-          "EV-200005"
+          "EV-200006"
         ]
       },
       {
         "id": "C-005",
-        "text": "The meeting dates, times, locations, remote attendance arrangements and any registration or public comment deadlines remain unverified.",
-        "claimType": "unknown",
-        "evidence": [],
-        "testNote": "Retrieve the complete text of document 2026-25617 through the Federal Register API or official published edition and check its dates, addresses and participation instructions."
+        "text": "Meeting minutes listing attendees and related committee records will be maintained for public inspection at the Regional Programs Coordination Unit Office, in an online file-sharing repository, and via facadatabase.gov; the Designated Federal Officer listed is Brooke Peery (bpeery@usccr.gov, 1-202-701-1376).",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-200006"
+        ]
       },
       {
         "id": "C-006",
-        "text": "The committee's agenda, stated purposes and any planned discussion of artificial intelligence, automated decision-making or algorithmic discrimination remain unknown.",
-        "claimType": "unknown",
-        "evidence": [],
-        "testNote": "Examine the complete notice and any official meeting agendas it references for specific topics, invited testimony and planned committee actions."
+        "text": "The notice initiates fact-finding and public comment under a state advisory committee to a federal civil rights commission; it does not enact binding election regulations, AI deployment mandates, or statutory obligations.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-200006"
+        ]
       },
       {
         "id": "C-007",
-        "text": "The available record supports treating this publication as a public meeting announcement. It provides no verified basis for characterizing it as an enacted statute, proposed legislation, binding AI directive or new compliance obligation.",
+        "text": "Because expert testimony, meeting records, and 30-day written comment windows enter the FACA public record, independent AI researchers and election-technology practitioners have an open venue to submit empirical evidence before advisory findings are drafted.",
         "claimType": "editorial_interpretation",
         "evidence": [
-          "EV-200005"
-        ]
-      },
-      {
-        "id": "C-008",
-        "text": "Whether the notice specifies statutory authority, procedural requirements, discretionary participation arrangements or conditions on submitting materials remains unverified.",
-        "claimType": "unknown",
-        "evidence": [],
-        "testNote": "Review the full notice for cited authorities, mandatory language, participation conditions and any discretion reserved to committee or Commission officials."
-      },
-      {
-        "id": "C-009",
-        "text": "For independent researchers monitoring federal proceedings, the access challenge illustrates a potential obstacle to automated document collection. The site's stated API alternative may reduce that obstacle, although retrieval of this notice through that route has not been verified.",
-        "claimType": "editorial_interpretation",
-        "evidence": [
-          "EV-200005"
-        ]
-      },
-      {
-        "id": "C-010",
-        "text": "Independent AI developers and open-weight model researchers could have an opportunity to contribute technical evidence if the committee addresses relevant issues and accepts public input. The available record establishes neither condition, so any opportunity or regulatory impact remains speculative.",
-        "claimType": "editorial_interpretation",
-        "evidence": [
-          "EV-200005"
+          "EV-200006"
         ]
       }
     ],
@@ -137,8 +117,9 @@
         "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
         "publicationDate": "2026-12-16",
         "retrievalDate": "2026-12-16",
-        "summary": "Federal Register metadata identifies document 2026-25617 as a Civil Rights Commission notice concerning public meetings of its Maryland Advisory Committee. The supplied retrieval returned an automated access challenge directing programmatic users to developer APIs. Verification is limited to the supplied bibliographic information, document classification and access message. The substantive notice text was unavailable.",
+        "summary": "Official Federal Register notice page (FR Doc. 2026-25617) published December 16, 2026; full notice text subsequently verified via the Federal Register API full-text endpoint (2026-25617.json / full_text/html) and corroborated by the official GovInfo PDF.",
         "verificationStatus": "verified_primary",
+        "verificationNote": "HTML web route returned an automated access message on initial retrieval, resolved via Federal Register public API full-text HTML and GovInfo PDF on 2026-12-16.",
         "archiveUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
         "language": "en",
         "accessRestricted": false,
@@ -148,6 +129,34 @@
             "revision": 1,
             "date": "2026-12-16",
             "summary": "Recorded the primary document metadata and automated access challenge, with substantive meeting details pending verification."
+          },
+          {
+            "revision": 2,
+            "date": "2026-12-16",
+            "summary": "Verified complete notice text via Federal Register public API full-text endpoint and corroborated against official GovInfo PDF."
+          }
+        ]
+      },
+      {
+        "id": "EV-200006",
+        "title": "Federal Register FR Doc. 2026-25617 official GovInfo PDF",
+        "kind": "primary_document",
+        "publisher": "U.S. Government Publishing Office (Federal Register)",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+        "publicationDate": "2026-12-16",
+        "retrievalDate": "2026-12-16",
+        "summary": "Official Federal Register notice establishing January 14 and February 10, 2027 public Zoom meetings of the USCCR Maryland Advisory Committee on artificial intelligence and its application in voting administration, ZoomGov links, toll-free dial-in, and 30-day written comment email (ebohor@usccr.gov).",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved directly from GPO GovInfo PDF endpoint with HTTP 200 on 2026-12-16.",
+        "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-16",
+            "summary": "Retrieved complete official Federal Register PDF from GovInfo."
           }
         ]
       }
@@ -157,26 +166,22 @@
       {
         "recordType": "regulatory_event",
         "recordKey": "fr-2026-25617",
-        "proposedChange": "Register the December 16, 2026 publication of the Maryland Advisory Committee public meetings notice. Leave meeting dates, participation deadlines, substantive agenda, legal effects and AI relevance unconfirmed until the complete notice is obtained.",
+        "proposedChange": "Record USCCR Maryland Advisory Committee public meetings (Jan 14 and Feb 10, 2027) and 30-day written comment windows examining AI and its application in voting administration.",
         "evidence": [
-          "EV-200005"
+          "EV-200005",
+          "EV-200006"
         ]
       }
     ],
     "relatedStories": [],
     "knownLimitations": [
-      "The supplied primary source excerpt contains an automated access challenge instead of the substantive notice.",
-      "The publication date establishes when the notice was published and does not establish when any meeting will occur.",
-      "No meeting schedule, participation deadline, agenda, statutory citation or operative provision could be verified from the supplied text.",
-      "The document's relevance to artificial intelligence, independent developers and open-weight models has not been established.",
-      "The website describes an API access route, but successful retrieval of this document through that route has not been verified."
+      "Final meeting agendas are not yet published; the notice states they will be posted to the listed Box folder prior to the meeting dates.",
+      "The DATES field lists 12:00 p.m. without explicitly stating the time zone in the printed notice text.",
+      "State advisory committee hearings and reports are advisory under FACA and do not create binding rules."
     ],
     "unresolvedQuestions": [
-      "When and where will the committee meet, and will remote attendance be available?",
-      "What subjects will the committee consider, and do any concern AI systems or automated decision-making?",
-      "What registration, public comment, accessibility request or written submission deadlines apply?",
-      "What legal authorities and procedural conditions does the complete notice identify?",
-      "Can the complete notice be retrieved through the Federal Register API or an official published edition?"
+      "Which experts and institutions will testify at the January 14 and February 10, 2027 sessions?",
+      "Will the committee examine open-source or proprietary AI tools in voter registration, ballot administration, or election communications?"
     ],
     "adverseClaims": [],
     "rightOfReply": {
@@ -186,14 +191,101 @@
       "note": "This dispatch reports public agency document metadata and an official website access message. It makes no materially adverse claims about private individuals or organizations."
     },
     "socialCard": {
-      "title": "Maryland civil rights advisory committee public meetings notice published"
+      "title": "USCCR Maryland AI-in-voting meetings set for Jan-Feb 2027"
     },
     "distributionCopy": [
       {
         "channel": "manual",
-        "text": "The Federal Register lists a December 16 notice concerning public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. An automated access challenge prevented verification of the schedule, agenda and participation deadlines. Any connection to AI policy remains unconfirmed."
+        "text": "The U.S. Commission on Civil Rights Maryland Advisory Committee scheduled Jan. 14 and Feb. 10, 2027 public Zoom meetings to hear expert testimony on AI in voting administration, with open public comment periods and 30-day written comment windows."
       }
     ],
+    "civicResponse": {
+      "version": 1,
+      "policyId": "fr-2026-25617",
+      "actionKind": "agency_consultation",
+      "policyRef": {
+        "recordType": "none"
+      },
+      "identifier": "FR Doc. 2026-25617 (USCCR Maryland Advisory Committee)",
+      "jurisdiction": {
+        "kind": "federal_regulator",
+        "code": "US",
+        "name": "U.S. Commission on Civil Rights"
+      },
+      "status": "Open federal advisory committee public meetings and written comment windows (Jan 14 and Feb 10, 2027); non-binding advisory proceeding.",
+      "verifiedOn": "2026-12-16",
+      "evidence": [
+        "EV-200005",
+        "EV-200006"
+      ],
+      "provisions": [
+        {
+          "text": "Public Zoom meetings on January 14 and February 10, 2027 at 12:00 p.m. to hear expert testimony on AI and its application in voting administration.",
+          "evidence": [
+            "EV-200006"
+          ]
+        },
+        {
+          "text": "Open oral comment periods at each meeting plus written public comments accepted via email within 30 days after each scheduled meeting.",
+          "evidence": [
+            "EV-200006"
+          ]
+        }
+      ],
+      "topics": [
+        "due-process",
+        "proportionate-safety",
+        "research-freedom"
+      ],
+      "channels": [
+        {
+          "kind": "email",
+          "value": "ebohor@usccr.gov",
+          "verifiedOn": "2026-12-16",
+          "office": "USCCR Regional Programs Coordination Unit",
+          "label": "Submit written comments or accommodation requests (Evelyn Bohor)",
+          "evidence": "EV-200006"
+        },
+        {
+          "kind": "email",
+          "value": "bpeery@usccr.gov",
+          "verifiedOn": "2026-12-16",
+          "office": "USCCR Maryland Advisory Committee",
+          "label": "Contact Designated Federal Officer (Brooke Peery)",
+          "evidence": "EV-200006"
+        },
+        {
+          "kind": "phone",
+          "value": "+12027011376",
+          "verifiedOn": "2026-12-16",
+          "office": "USCCR Designated Federal Officer",
+          "label": "Call Designated Federal Officer Brooke Peery",
+          "evidence": "EV-200006"
+        },
+        {
+          "kind": "website",
+          "value": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+          "verifiedOn": "2026-12-16",
+          "office": "Federal Register / GovInfo",
+          "label": "Read official notice PDF with ZoomGov registration links",
+          "evidence": "EV-200006"
+        }
+      ],
+      "deadlines": [
+        {
+          "label": "First public Zoom meeting (AI in voting administration)",
+          "date": "2027-01-14",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+          "evidence": "EV-200006"
+        },
+        {
+          "label": "Second public Zoom meeting (AI in voting administration)",
+          "date": "2027-02-10",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+          "evidence": "EV-200006"
+        }
+      ]
+    },
     "publicDisclosureConfirmed": true
   },
   "submission": {
@@ -202,10 +294,10 @@
     "prNumber": 29,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/29",
     "submittedInputSha": "b7e64faa66d858aad8ab52af9d3eb6624e87b801",
-    "validatedHeadSha": "4d1e7925070f106206d4065dd8149ab5d3775a50",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49756546020",
-    "revision": 1,
-    "reviewSummary": "# Owner review\n\nFederal Register lists public meetings of Maryland civil rights advisory committee\n\nRevision 1 · Initial dispatch documenting the Federal Register notice and identifying verification gaps caused by the automated access challenge.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe supplied Federal Register record verifies the document title, publication date, agency, number and classification. The retrieved excerpt contains an access challenge instead of the notice text. Meeting details, legal scope and any connection to AI remain unverified. Analysis of research access and potential ecosystem implications is explicitly labeled as editorial interpretation.\n\n- The supplied primary source excerpt contains an automated access challenge instead of the substantive notice.\n- The publication date establishes when the notice was published and does not establish when any meeting will occur.\n- No meeting schedule, participation deadline, agenda, statutory citation or operative provision could be verified from the supplied text.\n- The document&#39;s relevance to artificial intelligence, independent developers and open-weight models has not been established.\n- The website describes an API access route, but successful retrieval of this document through that route has not been verified.\n- When and where will the committee meet, and will remote attendance be available&#63;\n- What subjects will the committee consider, and do any concern AI systems or automated decision-making&#63;\n- What registration, public comment, accessibility request or written submission deadlines apply&#63;\n- What legal authorities and procedural conditions does the complete notice identify&#63;\n- Can the complete notice be retrieved through the Federal Register API or an official published edition&#63;\n\n## Right of reply\n\nThis dispatch reports public agency document metadata and an official website access message. It makes no materially adverse claims about private individuals or organizations.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / fr-2026-25617 — Register the December 16, 2026 publication of the Maryland Advisory Committee public meetings notice. Leave meeting dates, participation deadlines, substantive agenda, legal effects and AI relevance unconfirmed until the complete notice is obtained. (EV-200005)\n\n## Draft distribution copy\n\nmanual — The Federal Register lists a December 16 notice concerning public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. An automated access challenge prevented verification of the schedule, agenda and participation deadlines. Any connection to AI policy remains unconfirmed. https://theopenfrontier.org/ledger/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
+    "validatedHeadSha": "86c09b82d575167cf33b9f7954ac29ec030eb25b",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49849246359",
+    "revision": 2,
+    "reviewSummary": "# Owner review\n\nUSCCR Maryland committee schedules 2027 public meetings on AI in voting administration\n\nRevision 2 · Incorporate complete Federal Register notice &#40;FR Doc. 2026-25617&#41; via Federal Register API and official GovInfo PDF, verifying AI-in-voting-administration topic, 2027 meeting dates, and public comment channels.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe Federal Register API full-text notice and official GovInfo PDF establish the meeting dates, AI-in-voting topic, registration details, and comment windows. Federal Advisory Committee Act proceedings are advisory only, and open-research implications are editorial interpretation.\n\n- Final meeting agendas are not yet published&#59; the notice states they will be posted to the listed Box folder prior to the meeting dates.\n- The DATES field lists 12:00 p.m. without explicitly stating the time zone in the printed notice text.\n- State advisory committee hearings and reports are advisory under FACA and do not create binding rules.\n- Which experts and institutions will testify at the January 14 and February 10, 2027 sessions&#63;\n- Will the committee examine open-source or proprietary AI tools in voter registration, ballot administration, or election communications&#63;\n\n## Right of reply\n\nThis dispatch reports public agency document metadata and an official website access message. It makes no materially adverse claims about private individuals or organizations.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-200005, EV-200006\n\n## Proposed record changes\n\n- regulatory_event / fr-2026-25617 — Record USCCR Maryland Advisory Committee public meetings &#40;Jan 14 and Feb 10, 2027&#41; and 30-day written comment windows examining AI and its application in voting administration. (EV-200005, EV-200006)\n\n## Draft distribution copy\n\nmanual — The U.S. Commission on Civil Rights Maryland Advisory Committee scheduled Jan. 14 and Feb. 10, 2027 public Zoom meetings to hear expert testimony on AI in voting administration, with open public comment periods and 30-day written comment windows. https://theopenfrontier.org/ledger/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,

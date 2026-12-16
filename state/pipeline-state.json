@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:37:05.931Z",
+  "updatedAt": "2026-12-16T16:43:50.573Z",
   "lastDiscoveryAt": "2026-12-16T12:58:50.861Z",
   "lastBriefingDate": "2026-12-16",
   "discoveryIntervalMinutes": 240,
@@ -32,21 +32,21 @@
       "slug": "doral-declaration",
       "title": "G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-16T15:49:44.846Z",
+      "updatedAt": "2026-12-16T16:43:37.175Z",
       "prNumber": 28,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/28",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ": {
       "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
       "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
-      "title": "Federal Register lists public meetings of Maryland civil rights advisory committee",
+      "title": "USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-16T15:49:44.846Z",
+      "updatedAt": "2026-12-16T16:43:37.175Z",
       "prNumber": 29,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/29",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "frontier-model-visibility-act-banks-kim": {
@@ -74,12 +74,12 @@
     "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen": {
       "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
       "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
-      "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
-      "state": "needs_human_escalation",
-      "updatedAt": "2026-12-16T09:36:48.522Z",
-      "prNumber": null,
-      "prUrl": null,
-      "revision": 0,
+      "title": "House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-16T16:43:37.175Z",
+      "prNumber": 32,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/32",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi": {
@@ -87,10 +87,10 @@
       "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "title": "Senate bill would make AI model developers liable for certain injuries to nonusers",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-16T16:36:28.880Z",
+      "updatedAt": "2026-12-16T16:43:37.175Z",
       "prNumber": 17,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 1
     },
     "national-security-presidential-memorandum-nspm-19": {

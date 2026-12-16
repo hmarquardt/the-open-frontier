@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:37:05.931Z",
+  "updatedAt": "2026-12-16T16:43:50.573Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -261,6 +261,46 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: TRACE Act text details user ID rules, derived models and safe harbor",
       "summary": "### Editorial Candidate Ready · TRACE Act text details user ID rules, derived models and safe harbor\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49846579896\n- **Factual Summary:** Official GPO text for H.R. 11301 (TRACE Act) shows covered platforms must verify downloader contact details and uploader government IDs or beneficial owners for covered foreign-entity models and derivatives, subject to Commerce parameter thresholds.\n- **Evidence Status:** 9 evidence record(s) (9 `verified_primary`"
+    },
+    {
+      "dedupeKey": "doral-declaration:ready_for_owner_review:2:20f3fef034c7ed5992ed981074b849ce739e9524",
+      "kind": "ready_for_owner_review",
+      "storyId": "doral-declaration",
+      "sentAt": "2026-12-16T16:43:44.505Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
+      "summary": "### Editorial Candidate Ready · G20 Doral Declaration backs risk-based technology deployment and stronger IP protection\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/28\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/doral-declaration/editorial/candidates/doral-declaration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49848809056\n- **Factual Summary:** G20 leaders endorsed sector-specific, risk-based approaches to emerging technologies, including Super Intelligence, alongside intellectual property protection, technical interoperability and regulatory modernization.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-200004`, revision 2.\n- **Right of"
+    },
+    {
+      "dedupeKey": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ:ready_for_owner_review:2:86c09b82d575167cf33b9f7954ac29ec030eb25b",
+      "kind": "ready_for_owner_review",
+      "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
+      "sentAt": "2026-12-16T16:43:44.505Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
+      "summary": "### Editorial Candidate Ready · USCCR Maryland committee schedules 2027 public meetings on AI in voting administration\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/29\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/editorial/candidates/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49849246359\n- **Factual Summary:** A December 16 Federal Register notice sets January 14 and February 10, 2027 public Zoom meetings for the Maryland Advisory Committee to hear expert testimony on AI in voting administration and accept written comments.\n-"
+    },
+    {
+      "dedupeKey": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen:ready_for_owner_review:1:d49c277461ba79b9af062c6666e7d805d6b7deae",
+      "kind": "ready_for_owner_review",
+      "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
+      "sentAt": "2026-12-16T16:43:44.505Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal",
+      "summary": "### Editorial Candidate Ready · House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/32\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen/editorial/candidates/lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49848400234\n- **Factual Summary:** House bill H.R. 11312 would let nonusers sue AI model developers under strict liability rules matching S. 5886. Rep. Lori Trahan introduced the bill on December 9 and the House referred it to the Judiciary Committee.\n- **Evidence Statu"
+    },
+    {
+      "dedupeKey": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:ready_for_owner_review:2:3c25796eaddc372f2f7560dc48835c5ddb0aa89b",
+      "kind": "ready_for_owner_review",
+      "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+      "sentAt": "2026-12-16T16:43:44.505Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Senate bill would make AI model developers liable for certain injuries to nonusers",
+      "summary": "### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/editorial/candidates/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847889692\n- **Factual Summary:** The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.\n- **Evidence Stat"
     }
   ]
 }
