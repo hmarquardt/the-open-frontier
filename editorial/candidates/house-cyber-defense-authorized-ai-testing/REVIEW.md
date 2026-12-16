@@ -2,7 +2,7 @@
 
 House hearing submissions debate AI defense and legal protections for security testing
 
-Revision 1 · Initial dispatch on two written statements filed for the December 10 Homeland Security subcommittee hearing.
+Revision 2 · Editorial quality pass: record full December 10 Homeland Security subcommittee hearing title and add manual distribution copy.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -29,6 +29,8 @@ Status: not_required. Recipients: none.
 - regulatory_event / house-homeland-ai-cyber-hearing-dec-2026 — Record the published December 10 hearing submissions and the contrasting policy recommendations&#59; do not treat these recommendations as enacted law. (EV-119613, EV-119614)
 
 ## Draft distribution copy
+
+manual — Two written submissions to the December 10 House Homeland Security AI-cyber hearing diverge on policy priorities: Armadin calls for legal clarity protecting authorized AI security testing, while AI Now urges basic cybersecurity investment over reliance on defensive AI tools. https://theopenfrontier.org/ledger/house-cyber-defense-authorized-ai-testing/
 
 ## Decision
 

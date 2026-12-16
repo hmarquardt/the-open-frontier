@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "storyId": "house-cyber-defense-authorized-ai-testing",
-  "revision": 1,
-  "revisionNote": "Initial dispatch on two written statements filed for the December 10 Homeland Security subcommittee hearing.",
+  "revision": 2,
+  "revisionNote": "Editorial quality pass: record full December 10 Homeland Security subcommittee hearing title and add manual distribution copy.",
   "eventAt": "2026-12-10",
-  "discoveredAt": "2026-12-11T16:51:07Z",
+  "discoveredAt": "2026-12-16T16:30:00Z",
   "category": "institutional",
   "disposition": "news_dispatch",
   "headline": "House hearing submissions debate AI defense and legal protections for security testing",
@@ -14,7 +14,7 @@
   "body": [
     {
       "id": "C-001",
-      "text": "The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing on frontier AI, encryption risks and preparedness. Two submissions came from Stacy O'Mara, Armadin's chief policy officer, and Aya Ibrahim, a senior fellow at the AI Now Institute.",
+      "text": "The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing, \"Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident,\" including submissions from Stacy O'Mara of Armadin and Aya Ibrahim of the AI Now Institute.",
       "claimType": "verified_fact",
       "evidence": ["EV-119613", "EV-119614"]
     },
@@ -120,6 +120,11 @@
   "socialCard": {
     "title": "AI defense and security research at the House"
   },
-  "distributionCopy": [],
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "Two written submissions to the December 10 House Homeland Security AI-cyber hearing diverge on policy priorities: Armadin calls for legal clarity protecting authorized AI security testing, while AI Now urges basic cybersecurity investment over reliance on defensive AI tools."
+    }
+  ],
   "publicDisclosureConfirmed": true
 }

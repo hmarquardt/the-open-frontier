@@ -1,7 +1,7 @@
 ---
 title: House hearing submissions debate AI defense and legal protections for security testing
 description: Armadin's policy chief urged Congress to protect authorized security testing while regulating harmful behavior. AI Now's written testimony stressed basic cybersecurity investment and questioned reliance on defensive AI tools.
-pubDate: 2026-12-11
+pubDate: 2026-12-16
 section: briefing
 author: The Open Frontier editorial desk
 epistemicNote: The dated written statements establish the witnesses' positions, not the validity of their technical or economic assertions. This dispatch compares selected recommendations, not all testimony or the oral proceedings. It does not establish new law or infer corporate motives.
@@ -24,7 +24,7 @@ rightOfReply:
   note: The draft reports attributed public policy recommendations and contrasts their emphasis without repeating accusations about particular companies or asserting misconduct. The owner retains clearance authority.
 ---
 
-**verified fact** — The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing on frontier AI, encryption risks and preparedness. Two submissions came from Stacy O&#39;Mara, Armadin&#39;s chief policy officer, and Aya Ibrahim, a senior fellow at the AI Now Institute. [EV-119613](https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf) [EV-119614](https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf)
+**verified fact** — The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing, &#34;Not If, But When: Frontier AI, Encryption Risks, and America&#39;s Readiness for a Major Incident,&#34; including submissions from Stacy O&#39;Mara of Armadin and Aya Ibrahim of the AI Now Institute. [EV-119613](https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf) [EV-119614](https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf)
 
 **attributed statement** — O&#39;Mara&#39;s recommendations distinguish harmful uses of AI from legitimate defensive applications. She asks Congress to clarify the law around authorized security testing, working with NIST and CISA on definitions. Her argument is that broad restrictions could deprive defenders of useful capabilities. [EV-119613](https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf)
 
