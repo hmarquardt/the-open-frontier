@@ -2,7 +2,7 @@
 
 Black Forest Labs outlines open-model regulatory proposals in House testimony
 
-Revision 1 · Initial dispatch on the written testimony posted to the House committee repository.
+Revision 2 · Editorial quality pass: record exact House Judiciary subcommittee hearing title, detail page 2-4 open-model recommendations, add editorial interpretation and regulatory&#95;event update.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -24,6 +24,8 @@ The dispatch attributes policy recommendations to the witness and makes no mater
 Status: not_required. Recipients: none.
 
 ## Proposed record changes
+
+- regulatory_event / house-judiciary-ai-policy-hearing-dec-2026 — Record the December 10, 2026 House Judiciary subcommittee hearing &#34;Agents of Change: The Current State of AI Policy&#34; and Black Forest Labs written submission. (EV-119635)
 
 ## Draft distribution copy
 
