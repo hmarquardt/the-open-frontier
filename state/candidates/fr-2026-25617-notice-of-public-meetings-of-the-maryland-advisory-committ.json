@@ -4,9 +4,9 @@
   "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
   "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
   "category": "regulation",
-  "state": "ready_for_submission",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T08:45:21.647Z",
+  "updatedAt": "2026-12-16T08:45:42.304Z",
   "leadOrigin": "watchlist:federal-register-ai-governance",
   "fingerprints": {
     "billKeys": [],
@@ -197,11 +197,11 @@
     "publicDisclosureConfirmed": true
   },
   "submission": {
-    "branch": null,
+    "branch": "editorial/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
     "base": "main",
-    "prNumber": null,
-    "prUrl": null,
-    "submittedInputSha": null,
+    "prNumber": 29,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/29",
+    "submittedInputSha": "b7e64faa66d858aad8ab52af9d3eb6624e87b801",
     "validatedHeadSha": null,
     "validationRunUrl": null,
     "revision": 1,
@@ -244,6 +244,20 @@
       "at": "2026-12-16T08:45:21.647Z",
       "actor": "editorial-prepare",
       "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
+    },
+    {
+      "from": "ready_for_submission",
+      "to": "submitting_draft",
+      "at": "2026-12-16T08:45:34.717Z",
+      "actor": "editorial-submit",
+      "reason": "Submitting intake revision 1 to editorial/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ"
+    },
+    {
+      "from": "submitting_draft",
+      "to": "awaiting_validation",
+      "at": "2026-12-16T08:45:42.304Z",
+      "actor": "editorial-submit",
+      "reason": "Draft PR #29 awaiting Editorial intake validation"
     }
   ]
 }
