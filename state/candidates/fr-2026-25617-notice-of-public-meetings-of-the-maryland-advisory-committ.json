@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
+  "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
+  "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+  "category": "regulation",
+  "state": "discovered",
+  "discoveredAt": "2026-12-16T08:43:52.574Z",
+  "updatedAt": "2026-12-16T08:43:52.574Z",
+  "leadOrigin": "watchlist:federal-register-ai-governance",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights"
+    ],
+    "normalizedHeadline": "notice of public meetings of the maryland advisory committee to the u s commission on civil rights"
+  },
+  "sources": [
+    {
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "kind": "regulatory_filing",
+      "publisher": "Federal Register",
+      "retrievalDate": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "sha256": "f2bd08d95bac35ba4beb0ab22188d9e5a28a8727b3c37d04d169abcf2a2185b8",
+      "accessStatus": "ok",
+      "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+      "metadata": {
+        "documentNumber": "2026-25617",
+        "agencies": [
+          "Civil Rights Commission"
+        ],
+        "type": "Notice"
+      }
+    }
+  ],
+  "handoff": null,
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 0,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "discovered",
+      "at": "2026-12-16T08:43:52.574Z",
+      "actor": "editorial-discover",
+      "reason": "Discovered Federal Register document 2026-25617"
+    }
+  ]
+}

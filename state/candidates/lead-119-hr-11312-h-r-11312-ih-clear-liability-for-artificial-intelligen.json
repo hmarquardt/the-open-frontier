@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
+  "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
+  "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
+  "category": "legislation",
+  "state": "discovered",
+  "discoveredAt": "2026-12-16T08:43:52.574Z",
+  "updatedAt": "2026-12-16T08:43:52.574Z",
+  "leadOrigin": "watchlist:govinfo-bills-feed",
+  "fingerprints": {
+    "billKeys": [
+      "119-hr-11312"
+    ],
+    "anchorUrls": [
+      "https://www.govinfo.gov/app/details/BILLS-119hr11312ih"
+    ],
+    "normalizedHeadline": "h r 11312 ih clear liability for artificial intelligence misconduct act"
+  },
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-16",
+      "httpStatus": 200,
+      "sha256": "834a0e214b6aa1e271ab0699422e0f3c18ff82122123b709d3c5b282bef328a3",
+      "accessStatus": "ok",
+      "summary": "GovInfo Congressional Bills RSS item: H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act"
+    }
+  ],
+  "handoff": null,
+  "submission": {
+    "branch": null,
+    "base": "main",
+    "prNumber": null,
+    "prUrl": null,
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 0,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "discovered",
+      "at": "2026-12-16T08:43:52.574Z",
+      "actor": "editorial-discover",
+      "reason": "Discovered GovInfo RSS item 119-hr-11312"
+    }
+  ]
+}
