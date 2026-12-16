@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T13:45:44.839Z",
+  "updatedAt": "2026-12-16T14:00:20.283Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -211,6 +211,16 @@
       "channel": "macos-notification",
       "title": "Action required: H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
       "summary": "### Escalation · H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act\n- **PR / Branch:** (PR pending) (`lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen`)\n- **Validation Run:** n/a\n- **Failed Stage:** `preparing_handoff`\n- **Failure Kind:** `schema_or_content` (3/3 attempts)\n- **Diagnostics:** External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^\n\nZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invali"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-16:black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:0|doral-declaration:ready_for_owner_review:1:0|fr-2026-25617-notice-of-",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-16T14:00:20.054Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-16)",
+      "summary": "8 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; doral-declaration [ready_for_owner_review]; fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen [needs_human_escalation]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [ready_for_owner_review]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
     }
   ]
 }
