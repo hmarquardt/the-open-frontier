@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:47:31.248Z",
+  "updatedAt": "2026-12-16T09:02:59.415Z",
   "lastDiscoveryAt": "2026-12-16T08:43:52.574Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -41,9 +41,9 @@
     "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ": {
       "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
       "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
-      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-16T08:45:42.304Z",
+      "title": "Federal Register lists public meetings of Maryland civil rights advisory committee",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-16T09:02:45.043Z",
       "prNumber": 29,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/29",
       "revision": 1,

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
   "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
-  "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+  "title": "Federal Register lists public meetings of Maryland civil rights advisory committee",
   "category": "regulation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T08:45:42.304Z",
+  "updatedAt": "2026-12-16T09:02:45.043Z",
   "leadOrigin": "watchlist:federal-register-ai-governance",
   "fingerprints": {
     "billKeys": [],
@@ -202,10 +202,10 @@
     "prNumber": 29,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/29",
     "submittedInputSha": "b7e64faa66d858aad8ab52af9d3eb6624e87b801",
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "4d1e7925070f106206d4065dd8149ab5d3775a50",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49756546020",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nFederal Register lists public meetings of Maryland civil rights advisory committee\n\nRevision 1 · Initial dispatch documenting the Federal Register notice and identifying verification gaps caused by the automated access challenge.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe supplied Federal Register record verifies the document title, publication date, agency, number and classification. The retrieved excerpt contains an access challenge instead of the notice text. Meeting details, legal scope and any connection to AI remain unverified. Analysis of research access and potential ecosystem implications is explicitly labeled as editorial interpretation.\n\n- The supplied primary source excerpt contains an automated access challenge instead of the substantive notice.\n- The publication date establishes when the notice was published and does not establish when any meeting will occur.\n- No meeting schedule, participation deadline, agenda, statutory citation or operative provision could be verified from the supplied text.\n- The document&#39;s relevance to artificial intelligence, independent developers and open-weight models has not been established.\n- The website describes an API access route, but successful retrieval of this document through that route has not been verified.\n- When and where will the committee meet, and will remote attendance be available&#63;\n- What subjects will the committee consider, and do any concern AI systems or automated decision-making&#63;\n- What registration, public comment, accessibility request or written submission deadlines apply&#63;\n- What legal authorities and procedural conditions does the complete notice identify&#63;\n- Can the complete notice be retrieved through the Federal Register API or an official published edition&#63;\n\n## Right of reply\n\nThis dispatch reports public agency document metadata and an official website access message. It makes no materially adverse claims about private individuals or organizations.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / fr-2026-25617 — Register the December 16, 2026 publication of the Maryland Advisory Committee public meetings notice. Leave meeting dates, participation deadlines, substantive agenda, legal effects and AI relevance unconfirmed until the complete notice is obtained. (EV-200005)\n\n## Draft distribution copy\n\nmanual — The Federal Register lists a December 16 notice concerning public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. An automated access challenge prevented verification of the schedule, agenda and participation deadlines. Any connection to AI policy remains unconfirmed. https://theopenfrontier.org/ledger/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,
@@ -258,6 +258,13 @@
       "at": "2026-12-16T08:45:42.304Z",
       "actor": "editorial-submit",
       "reason": "Draft PR #29 awaiting Editorial intake validation"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-16T09:02:45.043Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #29 (ready_for_owner_review)"
     }
   ]
 }
