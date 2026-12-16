@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-200005",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "kind": "regulatory_filing",
+      "publisher": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-16",
+      "summary": "Federal Register metadata identifies document 2026-25617 as a Civil Rights Commission notice concerning public meetings of its Maryland Advisory Committee. The supplied retrieval returned an automated access challenge directing programmatic users to developer APIs. Verification is limited to the supplied bibliographic information, document classification and access message. The substantive notice text was unavailable.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded the primary document metadata and automated access challenge, with substantive meeting details pending verification."
+        }
+      ]
+    }
+  ]
+}
