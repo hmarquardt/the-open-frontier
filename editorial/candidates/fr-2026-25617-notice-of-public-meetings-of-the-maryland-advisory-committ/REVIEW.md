@@ -1,8 +1,8 @@
 # Owner review
 
-Federal Register lists public meetings of Maryland civil rights advisory committee
+USCCR Maryland committee schedules 2027 public meetings on AI in voting administration
 
-Revision 1 · Initial dispatch documenting the Federal Register notice and identifying verification gaps caused by the automated access challenge.
+Revision 2 · Incorporate complete Federal Register notice &#40;FR Doc. 2026-25617&#41; via Federal Register API and official GovInfo PDF, verifying AI-in-voting-administration topic, 2027 meeting dates, and public comment channels.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -10,18 +10,13 @@ Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release au
 
 ## Evidence and open questions
 
-The supplied Federal Register record verifies the document title, publication date, agency, number and classification. The retrieved excerpt contains an access challenge instead of the notice text. Meeting details, legal scope and any connection to AI remain unverified. Analysis of research access and potential ecosystem implications is explicitly labeled as editorial interpretation.
+The Federal Register API full-text notice and official GovInfo PDF establish the meeting dates, AI-in-voting topic, registration details, and comment windows. Federal Advisory Committee Act proceedings are advisory only, and open-research implications are editorial interpretation.
 
-- The supplied primary source excerpt contains an automated access challenge instead of the substantive notice.
-- The publication date establishes when the notice was published and does not establish when any meeting will occur.
-- No meeting schedule, participation deadline, agenda, statutory citation or operative provision could be verified from the supplied text.
-- The document&#39;s relevance to artificial intelligence, independent developers and open-weight models has not been established.
-- The website describes an API access route, but successful retrieval of this document through that route has not been verified.
-- When and where will the committee meet, and will remote attendance be available&#63;
-- What subjects will the committee consider, and do any concern AI systems or automated decision-making&#63;
-- What registration, public comment, accessibility request or written submission deadlines apply&#63;
-- What legal authorities and procedural conditions does the complete notice identify&#63;
-- Can the complete notice be retrieved through the Federal Register API or an official published edition&#63;
+- Final meeting agendas are not yet published&#59; the notice states they will be posted to the listed Box folder prior to the meeting dates.
+- The DATES field lists 12:00 p.m. without explicitly stating the time zone in the printed notice text.
+- State advisory committee hearings and reports are advisory under FACA and do not create binding rules.
+- Which experts and institutions will testify at the January 14 and February 10, 2027 sessions&#63;
+- Will the committee examine open-source or proprietary AI tools in voter registration, ballot administration, or election communications&#63;
 
 ## Right of reply
 
@@ -29,13 +24,18 @@ This dispatch reports public agency document metadata and an official website ac
 
 Status: not_required. Recipients: none.
 
+## Civic response
+
+Review the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.
+Civic evidence: EV-200005, EV-200006
+
 ## Proposed record changes
 
-- regulatory_event / fr-2026-25617 — Register the December 16, 2026 publication of the Maryland Advisory Committee public meetings notice. Leave meeting dates, participation deadlines, substantive agenda, legal effects and AI relevance unconfirmed until the complete notice is obtained. (EV-200005)
+- regulatory_event / fr-2026-25617 — Record USCCR Maryland Advisory Committee public meetings &#40;Jan 14 and Feb 10, 2027&#41; and 30-day written comment windows examining AI and its application in voting administration. (EV-200005, EV-200006)
 
 ## Draft distribution copy
 
-manual — The Federal Register lists a December 16 notice concerning public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. An automated access challenge prevented verification of the schedule, agenda and participation deadlines. Any connection to AI policy remains unconfirmed. https://theopenfrontier.org/ledger/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/
+manual — The U.S. Commission on Civil Rights Maryland Advisory Committee scheduled Jan. 14 and Feb. 10, 2027 public Zoom meetings to hear expert testimony on AI in voting administration, with open public comment periods and 30-day written comment windows. https://theopenfrontier.org/ledger/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/
 
 ## Decision
 
