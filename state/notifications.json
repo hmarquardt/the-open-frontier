@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:36:43.939Z",
+  "updatedAt": "2026-12-16T16:37:05.931Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -221,6 +221,46 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-16)",
       "summary": "8 actionable item(s): black-forest-labs-house-ai-policy-testimony [ready_for_owner_review]; doral-declaration [ready_for_owner_review]; fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ [ready_for_owner_review]; house-cyber-defense-authorized-ai-testing [ready_for_owner_review]; lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen [needs_human_escalation]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [ready_for_owner_review]; open-source-ai-leadership-act-senate-companion [ready_for_owner_review]; trace-act-ai-platform-registration [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:2:19fd0fa853898d0120cd9f2bebd96e4d53bcf316",
+      "kind": "ready_for_owner_review",
+      "storyId": "black-forest-labs-house-ai-policy-testimony",
+      "sentAt": "2026-12-16T16:36:28.880Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Black Forest Labs outlines open-model regulatory proposals in House testimony",
+      "summary": "### Editorial Candidate Ready · Black Forest Labs outlines open-model regulatory proposals in House testimony\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/4\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/black-forest-labs-house-ai-policy-testimony/editorial/candidates/black-forest-labs-house-ai-policy-testimony/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847032524\n- **Factual Summary:** Written testimony submitted to the House Judiciary subcommittee on December 10 calls for pre-release risk evaluation and rules that account for the limits of developer control over distributed models.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-119635`,"
+    },
+    {
+      "dedupeKey": "house-cyber-defense-authorized-ai-testing:ready_for_owner_review:2:9360aa4623f996e6e0dd3de6a67ccaef1e806079",
+      "kind": "ready_for_owner_review",
+      "storyId": "house-cyber-defense-authorized-ai-testing",
+      "sentAt": "2026-12-16T16:36:28.880Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: House hearing submissions debate AI defense and legal protections for security testing",
+      "summary": "### Editorial Candidate Ready · House hearing submissions debate AI defense and legal protections for security testing\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/6\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/house-cyber-defense-authorized-ai-testing/editorial/candidates/house-cyber-defense-authorized-ai-testing/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847443952\n- **Factual Summary:** Armadin's policy chief urged Congress to protect authorized security testing while regulating harmful behavior. AI Now's written testimony stressed basic cybersecurity investment and questioned reliance on defensive AI tools.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_"
+    },
+    {
+      "dedupeKey": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:ready_for_owner_review:1:43a198189adf294b1d15ce443973e0ea7dd33877",
+      "kind": "ready_for_owner_review",
+      "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+      "sentAt": "2026-12-16T16:36:28.880Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Senate bill would make AI model developers liable for certain injuries to nonusers",
+      "summary": "### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/editorial/candidates/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49345671168\n- **Factual Summary:** The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.\n- **Evidence Stat"
+    },
+    {
+      "dedupeKey": "trace-act-ai-platform-registration:ready_for_owner_review:4:1e43992de3435189269f04b2cdec0dd77263f9a3",
+      "kind": "ready_for_owner_review",
+      "storyId": "trace-act-ai-platform-registration",
+      "sentAt": "2026-12-16T16:36:28.880Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: TRACE Act text details user ID rules, derived models and safe harbor",
+      "summary": "### Editorial Candidate Ready · TRACE Act text details user ID rules, derived models and safe harbor\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49846579896\n- **Factual Summary:** Official GPO text for H.R. 11301 (TRACE Act) shows covered platforms must verify downloader contact details and uploader government IDs or beneficial owners for covered foreign-entity models and derivatives, subject to Commerce parameter thresholds.\n- **Evidence Status:** 9 evidence record(s) (9 `verified_primary`"
     }
   ]
 }
