@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "storyId": "doral-declaration",
-  "revision": 1,
-  "revisionNote": "Initial dispatch documenting the G20 Doral Declaration, its emerging technology policy commitments and potential implications for independent AI development.",
+  "revision": 2,
+  "revisionNote": "Incorporate complete White House Doral Declaration text including footnote 1 on Super Intelligence, Carolina Principles endorsement, national sovereignty language, and endorsing nations.",
   "eventAt": "2026-12-15",
-  "discoveredAt": "2026-12-15T20:18:33.944Z",
+  "discoveredAt": "2026-12-16T16:30:00Z",
   "category": "regulation",
   "disposition": "news_dispatch",
   "headline": "G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
   "slug": "doral-declaration",
   "summary": "G20 leaders endorsed sector-specific, risk-based approaches to emerging technologies, including Super Intelligence, alongside intellectual property protection, technical interoperability and regulatory modernization.",
-  "epistemicNote": "The White House publication establishes the leaders’ stated positions and commitments. The available excerpt ends during the innovation section. It establishes no binding domestic AI directive or implementation deadline in the reviewed passages. Implications for independent researchers and open-weight developers are editorial interpretations. The remaining provisions and subsequent implementation are unresolved.",
+  "epistemicNote": "The complete White House publication establishes the G20 leaders’ stated commitments, Footnote 1 terminology note, and endorsing countries. Statements of intent and policy principles are attributed to the declaration; implications for open-weight developers and independent researchers are editorial interpretation.",
   "body": [
     {
       "id": "C-001",
-      "text": "On December 15, 2026, the White House published the Doral Declaration under Proclamations. The document records positions of G20 leaders assembled in Miami, Florida, at a summit hosted by President Donald J. Trump.",
+      "text": "On December 15, 2026, the White House published the Doral Declaration recording commitments by G20 leaders assembled in Miami, Florida, at a summit hosted by President Donald J. Trump and endorsed by G20 members alongside 17 guest observer nations.",
       "claimType": "verified_fact",
       "evidence": [
         "EV-200004"
@@ -22,15 +22,15 @@
     },
     {
       "id": "C-002",
-      "text": "The leaders reaffirmed the G20’s role as a consensus-based forum for international economic cooperation. They committed to simplifying overly burdensome regulation, encouraging investment and improving smaller enterprises’ access to finance, markets and digital tools.",
-      "claimType": "attributed_statement",
+      "text": "Footnote 1 of the declaration states verbatim: \"Out of respect for the Presidency, this statement refers to Super Intelligence (SI), which some countries refer to as Artificial Intelligence (AI).\"",
+      "claimType": "verified_fact",
       "evidence": [
         "EV-200004"
       ]
     },
     {
       "id": "C-003",
-      "text": "The economic growth section addresses fiscal sustainability, workforce participation, financial literacy, sovereign debt, illicit financial flows and global imbalances. Leaders also urged countries to avoid unnecessary export restrictions and called for international standard-setting bodies to engage businesses and other stakeholders.",
+      "text": "In the innovation section, leaders backed sector-specific, risk-based approaches to emerging technologies including SI, alongside well-calibrated, fit-for-purpose regulation and simplifying overly burdensome rules.",
       "claimType": "attributed_statement",
       "evidence": [
         "EV-200004"
@@ -38,7 +38,7 @@
     },
     {
       "id": "C-004",
-      "text": "G20 leaders supported investment in diversified energy supplies, electricity grids, storage and transmission while reaffirming each member’s authority to choose its energy mix. They expressed an intention to streamline permitting within domestic regulatory frameworks while maintaining environmental protections.",
+      "text": "The declaration calls for robust protection of intellectual property and trade secrets and supports standards that promote technical interoperability and open, fair, non-discriminatory, and transparent market competition.",
       "claimType": "attributed_statement",
       "evidence": [
         "EV-200004"
@@ -46,7 +46,7 @@
     },
     {
       "id": "C-005",
-      "text": "The declaration prioritizes clean cooking access and supports voluntary cooperation on water reuse and critical mineral supply chains. Leaders identified critical minerals as important to digital infrastructure and emerging technologies and encouraged recycling, processing and supply diversification.",
+      "text": "Leaders highlighted SI cybersecurity risks and public-sector deployment, pledged workforce upskilling and reskilling partnerships, and encouraged nations to leverage the Carolina Principles for Emerging Technologies endorsed at the G20 Innovation Ministerial.",
       "claimType": "attributed_statement",
       "evidence": [
         "EV-200004"
@@ -54,7 +54,7 @@
     },
     {
       "id": "C-006",
-      "text": "The innovation section uses the term Super Intelligence (SI). Leaders endorsed secure and reliable deployment and identified sector-specific, risk-based approaches as a possible way to support human-centric innovation, where appropriate, consistent with applicable law and fundamental freedoms.",
+      "text": "Consistent with those principles, leaders favored focusing new regulation on novel technology considerations that existing frameworks cannot address while preserving national sovereignty in governance alongside voluntary international cooperation.",
       "claimType": "attributed_statement",
       "evidence": [
         "EV-200004"
@@ -62,7 +62,7 @@
     },
     {
       "id": "C-007",
-      "text": "Leaders advocated robust protection of intellectual property and trade secrets, encouraged capacity building for intellectual property frameworks and supported standards that promote technical interoperability and open, fair, nondiscriminatory and transparent market competition.",
+      "text": "Elsewhere, the declaration urges avoiding unnecessary export restrictions, prioritizing diversified energy supplies and streamlined permitting, securing critical mineral supply chains, opposing food weaponization and forced labor, and welcoming $2.5 billion in Ebola pledges.",
       "claimType": "attributed_statement",
       "evidence": [
         "EV-200004"
@@ -70,15 +70,15 @@
     },
     {
       "id": "C-008",
-      "text": "The leaders described Super Intelligence as a potential driver of productivity, competitiveness and scientific progress. They emphasized addressing cybersecurity risks and using the technology to improve the resilience of digital and critical infrastructure.",
-      "claimType": "attributed_statement",
+      "text": "Looking ahead, the declaration welcomes upcoming G20 host years for the United Kingdom in 2027—noting its intention to place innovation at the heart of its presidency—followed by the Republic of Korea (2028), Mexico (2029), and Saudi Arabia (2030).",
+      "claimType": "verified_fact",
       "evidence": [
         "EV-200004"
       ]
     },
     {
       "id": "C-009",
-      "text": "The reviewed passages express collective policy commitments, recommendations and intentions. They specify no mandatory AI compliance deadline, domestic agency implementation order, model licensing requirement or obligation to release model weights. Several commitments expressly preserve domestic discretion or voluntary participation.",
+      "text": "The Doral Declaration is a non-binding summit communiqué; it sets no domestic statutory mandates, licensing deadlines, or model-weight release rules, and contains no explicit provisions on open-weight AI models or independent evaluation access.",
       "claimType": "verified_fact",
       "evidence": [
         "EV-200004"
@@ -86,26 +86,11 @@
     },
     {
       "id": "C-010",
-      "text": "Sector-specific risk assessment and interoperable standards could make it easier for independent researchers and smaller AI developers to demonstrate compliance and build compatible tools if national authorities adopt proportionate requirements. Better access to finance, digital tools and reliable electricity could also lower some development barriers.",
+      "text": "For independent researchers and open-model developers, the pairing of sector-specific risk regulation with strong IP and trade-secret protection leaves open whether future domestic standards under G20 members will protect third-party research access or favor closed proprietary systems.",
       "claimType": "editorial_interpretation",
       "evidence": [
         "EV-200004"
       ]
-    },
-    {
-      "id": "C-011",
-      "text": "Stronger trade secret protection could help independent developers safeguard their work while also making proprietary systems harder for outside researchers to examine. Support for competitive markets and interoperability leaves open whether future policies will facilitate access to model weights, training information or independent evaluations.",
-      "claimType": "editorial_interpretation",
-      "evidence": [
-        "EV-200004"
-      ]
-    },
-    {
-      "id": "C-012",
-      "text": "Whether the remainder of the declaration defines Super Intelligence, addresses open-weight models or establishes additional implementation commitments and deadlines remains unverified.",
-      "claimType": "unknown",
-      "evidence": [],
-      "testNote": "Obtain the complete White House publication, inspect footnote 1 and the remaining sections, and check for definitions, model access provisions, assigned responsibilities and dated commitments."
     }
   ],
   "evidence": [
@@ -117,8 +102,9 @@
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
       "publicationDate": "2026-12-15",
       "retrievalDate": "2026-12-15",
-      "summary": "White House publication of the G20 leaders’ Doral Declaration following their Miami summit. The reviewed text covers economic growth, regulatory modernization, smaller enterprises, energy security, critical minerals and emerging technology policy. It advocates risk-based deployment, intellectual property and trade secret protection, interoperability and attention to Super Intelligence cybersecurity risks. The available excerpt ends during the innovation section and does not include the referenced footnote defining or explaining Super Intelligence.",
+      "summary": "Complete White House publication of the G20 leaders’ Doral Declaration from the Miami summit, including the full Innovation section, Footnote 1 clarifying Super Intelligence (SI) vs. Artificial Intelligence (AI), Carolina Principles endorsement, national sovereignty language, Trade, Ebola, and Future Presidencies (2027–2030).",
       "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved complete 27,766-character White House page text directly with HTTP 200 on 2026-12-16, resolving earlier excerpt truncation and verifying Footnote [1].",
       "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
       "language": "en",
       "accessRestricted": false,
@@ -128,6 +114,11 @@
           "revision": 1,
           "date": "2026-12-15",
           "summary": "Recorded the verified White House publication and documented the limits of the available excerpt."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-16",
+          "summary": "Verified complete White House text including Footnote [1] on Super Intelligence (SI), Carolina Principles, national sovereignty commitment, and endorsing G20 and guest observer nations."
         }
       ]
     }
@@ -145,17 +136,13 @@
   ],
   "relatedStories": [],
   "knownLimitations": [
-    "The supplied primary source excerpt ends mid-sentence in the innovation section, preventing verification of subsequent provisions and any additional sections.",
-    "The text references footnote 1 after Super Intelligence, but the footnote is absent from the available material. The term’s precise scope cannot be established.",
-    "The reviewed passages contain no explicit treatment of open-weight AI models, independent model evaluations or research access to proprietary systems.",
-    "No domestic implementing legislation, agency rules, funding allocations or subsequent enforcement records were supplied for verification."
+    "The Doral Declaration is a non-binding international summit statement; domestic legal effects depend on subsequent national legislation or agency rulemaking.",
+    "The declaration contains no explicit treatment of open-weight AI models, model-weight distribution, or independent third-party evaluation rights.",
+    "The text references the Carolina Principles for Emerging Technologies from the G20 Innovation Ministerial without attaching the ministerial text."
   ],
   "unresolvedQuestions": [
-    "How does footnote 1 define or qualify Super Intelligence?",
-    "Does the complete declaration contain additional AI provisions, implementation deadlines or responsibilities for specific institutions?",
-    "Which G20 members will translate the declaration’s technology policy positions into domestic legislation, regulatory guidance or binding rules?",
-    "Will future interoperability standards or intellectual property frameworks address independent research, model weight distribution and third-party evaluation?",
-    "Will smaller AI developers and independent researchers qualify for any resulting infrastructure, financing or digital access initiatives?"
+    "Which G20 members will translate the declaration’s sector-specific risk-based principles and Carolina Principles into domestic legislation or binding regulatory rules?",
+    "Will future G20 interoperability standards and IP frameworks under the 2027 UK presidency address independent research access and open-weight model distribution?"
   ],
   "adverseClaims": [],
   "rightOfReply": {
