@@ -58,9 +58,28 @@ function resolveAllocatedEvidenceIds(existing, providedAllocated, count) {
   return ids;
 }
 
+function normalizeRecordKey(raw, fallbackSlug) {
+  const cleaned = String(raw || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  const prefixed = cleaned && !/^[a-z]/.test(cleaned) ? `rec-${cleaned}` : cleaned;
+  const trimmed = prefixed.slice(0, 72).replace(/-+$/, '');
+  if (trimmed.length >= 3 && /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/.test(trimmed)) {
+    return trimmed;
+  }
+  const fb = String(fallbackSlug || 'record-update')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 72)
+    .replace(/-+$/, '');
+  return fb.length >= 3 && /^[a-z]/.test(fb) ? fb : 'record-update';
+}
+
 /**
  * Normalizes a model-generated handoff payload to satisfy strict repository schema
- * invariants (such as empty evidence lists and testNotes on `unknown` claims).
+ * invariants (such as empty evidence lists, valid recordKey slugs, and testNotes on `unknown` claims).
  * @param {Record<string, any>} parsed
  * @param {{ storyId: string, slug: string, discoveredAt: string }} input
  */
@@ -72,6 +91,15 @@ export function normalizeDraftPayload(parsed, input) {
   out.discoveredAt = input.discoveredAt;
   out.publicDisclosureConfirmed = true;
   delete out.civicResponse;
+
+  if (Array.isArray(out.recordUpdates)) {
+    out.recordUpdates = out.recordUpdates.map((item) => ({
+      recordType: item.recordType,
+      recordKey: normalizeRecordKey(item.recordKey, input.slug),
+      proposedChange: item.proposedChange,
+      evidence: item.evidence,
+    }));
+  }
 
   const fallbackQuestion =
     Array.isArray(out.unresolvedQuestions) && out.unresolvedQuestions[0]
