@@ -1,7 +1,7 @@
 ---
 title: TRACE Act text details user ID rules, derived models and safe harbor
 description: Official GPO text for H.R. 11301 (TRACE Act) shows covered platforms must verify downloader contact details and uploader government IDs or beneficial owners for covered foreign-entity models and derivatives, subject to Commerce parameter thresholds.
-pubDate: 2026-12-14
+pubDate: 2026-12-16
 section: briefing
 author: The Open Frontier editorial desk
 epistemicNote: GovInfo BILLSTATUS XML and official GPO Introduced in House text establish introduction, sponsorship, and operative statutory text. H.R. 11301 is a referred bill, not enacted law, and numeric parameter thresholds await Commerce rulemaking.
@@ -13,6 +13,8 @@ sources:
   - EV-113014
   - EV-113015
   - EV-113016
+  - EV-101526
+  - EV-101527
 socialImage: /social/og-trace-act-ai-platform-registration.png
 draft: true
 publicationStatus: ready_for_owner_review
@@ -26,6 +28,54 @@ rightOfReply:
   recipients: []
   status: not_required
   note: The article reports public legislative actions and attributes the proposed scope. It makes no materially adverse claim about a platform.
+civicResponse:
+  version: 1
+  identifier: H.R. 11301 (TRACE Act)
+  jurisdiction:
+    kind: federal_legislature
+    code: US
+    name: United States Congress
+  status: 'Proposed legislation (not enacted law): introduced Dec 9, 2026 by Reps. Josh Gottheimer and John Moolenaar and referred to House Energy and Commerce.'
+  congressional:
+    congress: 119
+    session: 2
+    measure: hr
+    number: 11301
+    state: pending
+  verifiedOn: 2026-12-16
+  evidence:
+    - EV-113015
+    - EV-113016
+    - EV-101526
+    - EV-101527
+  provisions:
+    - text: Section 2(a) directs Commerce (via OICTS within one year) to require covered platforms to collect downloader contact details and uploader government IDs or beneficial-owner records.
+      evidence:
+        - EV-113016
+    - text: Section 2(f) covers foundation models, AI agents, and tools of foreign entities of concern and any models derived via fine-tuning, distilling, merging, or quantizing.
+      evidence:
+        - EV-113016
+    - text: Section 2(b) and safe-harbor rules restrict data use to compliance, require two-year deletion, bar pre-upload review mandates, and cap platform fines at $50,000 per violation.
+      evidence:
+        - EV-113016
+  topics:
+    - open-weight-models
+    - privacy-civil-liberties
+    - developer-user-duties
+  channels:
+    - kind: website
+      value: https://www.house.gov/representatives/find-your-representative
+      verifiedOn: 2026-12-14
+      office: U.S. House of Representatives
+      label: Find your U.S. House representative
+      evidence: EV-101526
+    - kind: website
+      value: https://www.senate.gov/senators/senators-contact.htm
+      verifiedOn: 2026-12-14
+      office: U.S. Senate
+      label: Contact your U.S. senators
+      evidence: EV-101527
+  deadlines: []
 ---
 
 **verified fact** — Representatives Josh Gottheimer and John Moolenaar introduced the TRACE Act &#40;H.R. 11301&#41; on December 9, 2026, and the House referred it to the Committee on Energy and Commerce&#59; the bill has not passed either chamber or become law. [EV-113010](https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools) [EV-113011](https://www.congress.gov/bill/119th-congress/house-bill/11301) [EV-113012](https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors) [EV-113014](https://www.congress.gov/bill/119th-congress/house-bill/11301/all-actions) [EV-113015](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml)

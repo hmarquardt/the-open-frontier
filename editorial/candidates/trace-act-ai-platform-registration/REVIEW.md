@@ -2,7 +2,7 @@
 
 TRACE Act text details user ID rules, derived models and safe harbor
 
-Revision 3 · Incorporate newly published official GPO Introduced in House text &#40;BILLS-119hr11301ih&#41; and updated GovInfo BILLSTATUS record.
+Revision 4 · Add verified federal civicResponse metadata &#40;H.R. 11301&#41; using existing House&#47;Senate contact records and confirm no new legislative actions as of December 16.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -22,6 +22,11 @@ GovInfo BILLSTATUS XML and official GPO Introduced in House text establish intro
 The article reports public legislative actions and attributes the proposed scope. It makes no materially adverse claim about a platform.
 
 Status: not_required. Recipients: none.
+
+## Civic response
+
+Review the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.
+Civic evidence: EV-113015, EV-113016, EV-101526, EV-101527
 
 ## Proposed record changes
 

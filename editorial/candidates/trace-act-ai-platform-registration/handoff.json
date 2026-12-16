@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "storyId": "trace-act-ai-platform-registration",
-  "revision": 3,
-  "revisionNote": "Incorporate newly published official GPO Introduced in House text (BILLS-119hr11301ih) and updated GovInfo BILLSTATUS record.",
+  "revision": 4,
+  "revisionNote": "Add verified federal civicResponse metadata (H.R. 11301) using existing House/Senate contact records and confirm no new legislative actions as of December 16.",
   "eventAt": "2026-12-09",
-  "discoveredAt": "2026-12-14T17:12:00Z",
+  "discoveredAt": "2026-12-16T16:30:00Z",
   "category": "legislation",
   "disposition": "news_dispatch",
   "headline": "TRACE Act text details user ID rules, derived models and safe harbor",
@@ -212,6 +212,50 @@
           "summary": "Retrieved and reviewed full Introduced in House text of H.R. 11301."
         }
       ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
     }
   ],
   "anchorEvidence": "EV-113010",
@@ -248,5 +292,58 @@
       "text": "The official GPO text for H.R. 11301 (TRACE Act) is now published. Our updated dispatch covers downloader/uploader ID mandates, derived-model scope, two-year deletion limits, and the 10-day platform safe harbor."
     }
   ],
+  "civicResponse": {
+    "version": 1,
+    "identifier": "H.R. 11301 (TRACE Act)",
+    "jurisdiction": {
+      "kind": "federal_legislature",
+      "code": "US",
+      "name": "United States Congress"
+    },
+    "status": "Proposed legislation (not enacted law): introduced Dec 9, 2026 by Reps. Josh Gottheimer and John Moolenaar and referred to House Energy and Commerce.",
+    "congressional": {
+      "congress": 119,
+      "session": 2,
+      "measure": "hr",
+      "number": 11301,
+      "state": "pending"
+    },
+    "verifiedOn": "2026-12-16",
+    "evidence": ["EV-113015", "EV-113016", "EV-101526", "EV-101527"],
+    "provisions": [
+      {
+        "text": "Section 2(a) directs Commerce (via OICTS within one year) to require covered platforms to collect downloader contact details and uploader government IDs or beneficial-owner records.",
+        "evidence": ["EV-113016"]
+      },
+      {
+        "text": "Section 2(f) covers foundation models, AI agents, and tools of foreign entities of concern and any models derived via fine-tuning, distilling, merging, or quantizing.",
+        "evidence": ["EV-113016"]
+      },
+      {
+        "text": "Section 2(b) and safe-harbor rules restrict data use to compliance, require two-year deletion, bar pre-upload review mandates, and cap platform fines at $50,000 per violation.",
+        "evidence": ["EV-113016"]
+      }
+    ],
+    "topics": ["open-weight-models", "privacy-civil-liberties", "developer-user-duties"],
+    "channels": [
+      {
+        "kind": "website",
+        "value": "https://www.house.gov/representatives/find-your-representative",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. House of Representatives",
+        "label": "Find your U.S. House representative",
+        "evidence": "EV-101526"
+      },
+      {
+        "kind": "website",
+        "value": "https://www.senate.gov/senators/senators-contact.htm",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. Senate",
+        "label": "Contact your U.S. senators",
+        "evidence": "EV-101527"
+      }
+    ],
+    "deadlines": []
+  },
   "publicDisclosureConfirmed": true
 }
