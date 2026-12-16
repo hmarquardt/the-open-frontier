@@ -36,9 +36,9 @@ describe('committed corpus', () => {
   it('reports the corpus size accurately, with no invented records', () => {
     // Phase 1: the corpus contains verified research. If these counts change, the
     // homepage counters and the Phase 1 report must change with them.
-    assert.equal(corpus.evidence.length, 40);
+    assert.equal(corpus.evidence.length, 46);
     assert.equal(corpus.relationships.length, 9);
-    assert.equal(corpus.legislation.length, 2);
+    assert.equal(corpus.legislation.length, 4);
     assert.equal(corpus.financialDisclosures.length, 3);
     assert.ok(corpus.organizations.length >= 10);
     assert.ok(corpus.people.length >= 5);

@@ -57,6 +57,7 @@ const publishedArticles = (): CivicArticleRef[] =>
 describe('civic bill context', () => {
   const { corpus } = loadCorpus();
   const articles = publishedArticles();
+  const CORPUS_REVIEW_DATE = '2026-12-16';
   const bill = corpus.legislation.find((record) => record.id === 'ab-1-assure-act');
   const response = articles.find(
     (article) => article.civicResponse?.billId === 'ab-1-assure-act',
@@ -150,7 +151,7 @@ describe('civic bill context', () => {
   });
 
   it('links every published article that cites the same bill, without self-reference', () => {
-    const index = civicBillIndex(corpus, articles, FIXTURE_REVIEW_DATE);
+    const index = civicBillIndex(corpus, articles, CORPUS_REVIEW_DATE);
     assert.deepEqual(
       index.map((view) => view.id).sort(),
       corpus.legislation.map((record) => record.id).sort(),
@@ -168,7 +169,7 @@ describe('civic bill context', () => {
   });
 
   it('routes every California bill to the state lookup, with its evidence and check date', () => {
-    const index = civicBillIndex(corpus, articles, FIXTURE_REVIEW_DATE);
+    const index = civicBillIndex(corpus, articles, CORPUS_REVIEW_DATE);
     for (const id of ['ab-1-assure-act', 'sb-27-keeping-human-control']) {
       const view = index.find((candidate) => candidate.id === id)!;
       assert.equal(view.recipientMode, 'state_legislature', `${id} is state legislation`);
@@ -226,7 +227,7 @@ describe('civic bill context', () => {
   });
 
   it('lists a source for every evidence anchor the article panel links to', () => {
-    const index = civicBillIndex(corpus, articles, FIXTURE_REVIEW_DATE);
+    const index = civicBillIndex(corpus, articles, CORPUS_REVIEW_DATE);
     for (const view of index) {
       const linked = new Set([
         view.officialRecord.source.id,

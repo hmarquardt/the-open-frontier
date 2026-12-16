@@ -150,6 +150,93 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "us-119-s-5896",
+      "billNumber": "S. 5896",
+      "title": "Open-Source AI Leadership Act",
+      "jurisdiction": "United States",
+      "chamber": "upper",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-10",
+      "introducedDate": "2026-12-10",
+      "keyProvisions": [
+        "Official BILLSTATUS title is 'A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes'; Section 1 of the released Senate Legislative Counsel draft sets the short title 'Open-Source AI Leadership Act'.",
+        "Introduced December 10, 2026 by Sen. Tom Cotton with original cosponsor Sen. Mike Rounds and referred to the Senate Committee on Commerce, Science, and Transportation; proposed legislation, not enacted law.",
+        "Section 2 directs the Secretary of Commerce to designate a point of contact, review Commerce programs, identify adoption barriers, and enter voluntary agreements with private-sector entities (including startups), agencies, States, and qualified foreign partners, without creating a new grant fund or mandatory procurement preference.",
+        "Section 3 mandates annual public Commerce reports starting within 18 months (with a 10-year sunset) comparing foreign adversary open models against U.S. qualified open models on adoption, cost, capability, performance, unauthorized training, supply-chain resilience, output risks, safeguard efficacy, and CBRN risks.",
+        "Section 4 states that nothing in the Act may be construed to authorize the Secretary of Commerce to ban, restrict, or otherwise make unavailable an open artificial intelligence model in interstate or foreign commerce.",
+        "Section 5(6) defines an open AI model disjunctively (publicly released model weights for download or distribution, or source code and weights under an open license); Sections 5(8) and 5(11) restrict qualified open models to entities domiciled, headquartered, and organized in the United States.",
+        "Operative wording caveat: GPO GovInfo had not yet posted the official introduced print (BILLS-119s5896is) as of December 16, 2026; statutory wording rests on Sen. Cotton's released December 10 Senate Legislative Counsel draft PDF (HEY26G74 KP1)."
+      ],
+      "sponsors": [
+        {
+          "name": "Tom Cotton",
+          "role": "sponsor",
+          "evidence": ["EV-101520"]
+        },
+        {
+          "name": "Mike Rounds",
+          "role": "cosponsor",
+          "evidence": ["EV-101520"]
+        }
+      ],
+      "officialRecord": {
+        "label": "S. 5896 — official GovInfo BILLSTATUS record",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml",
+        "evidence": ["EV-101520"]
+      },
+      "lastVerified": "2026-12-16",
+      "evidence": ["EV-101520", "EV-101521", "EV-101522"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Added S. 5896 from official GovInfo BILLSTATUS XML and Sen. Cotton's December 10 Senate Legislative Counsel draft PDF (PR #15 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "us-119-hr-10152",
+      "billNumber": "H.R. 10152",
+      "title": "Open-Source AI Leadership Act",
+      "jurisdiction": "United States",
+      "chamber": "lower",
+      "session": "119th Congress, 2d Session",
+      "status": "in_committee",
+      "statusDate": "2026-09-16",
+      "introducedDate": "2026-08-27",
+      "keyProvisions": [
+        "Introduced August 27, 2026 by Rep. Gabe Evans (R-CO-8), forwarded by the Commerce, Manufacturing, and Trade Subcommittee by voice vote on September 1, and ordered reported 26 to 21 by the House Committee on Energy and Commerce on September 16, 2026; proposed legislation, not enacted law.",
+        "As introduced (BILLS-119hr10152ih), directs Commerce to support adoption of U.S. qualified open models through a point of contact, program reviews, barrier identification, and voluntary agreements (Section 2) without creating a new grant fund or mandatory procurement preference.",
+        "Requires annual public Commerce reports beginning within 18 months (with a 10-year sunset) assessing foreign adversary open models and comparing them against qualified U.S. open models (Section 3), and includes a rule of construction denying ban authority under this Act (Section 4).",
+        "Section 5(6) defines an open AI model disjunctively to cover either publicly released weights or open-licensed code and weights; Sections 5(8) and 5(11) restrict qualified open models to U.S. persons.",
+        "Official BILLSTATUS XML indexes a December 1, 2026 CBO cost estimate (publication 62943) for the bill as ordered reported; direct automated requests to cbo.gov/publication/62943 returned HTTP 403 (DataDome) and GPO had not posted a reported-in-House print or committee report as of December 16, 2026."
+      ],
+      "sponsors": [
+        {
+          "name": "Gabe Evans",
+          "role": "sponsor",
+          "evidence": ["EV-101523"]
+        }
+      ],
+      "officialRecord": {
+        "label": "H.R. 10152 as Introduced in House — official GPO text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/html/BILLS-119hr10152ih.htm",
+        "evidence": ["EV-101524"]
+      },
+      "lastVerified": "2026-12-16",
+      "evidence": ["EV-101523", "EV-101524", "EV-101525"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Added H.R. 10152 from official GovInfo BILLSTATUS XML and GPO Introduced in House print (PR #15 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }

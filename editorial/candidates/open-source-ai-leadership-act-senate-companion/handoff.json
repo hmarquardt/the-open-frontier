@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "storyId": "open-source-ai-leadership-act-senate-companion",
+  "revision": 2,
+  "revisionNote": "Editorial quality pass: explain open-weight vs. open-source definitions, ecosystem implications, Sec. 4 scope limit, and add verified federal contact channels.",
+  "eventAt": "2026-12-10",
+  "discoveredAt": "2026-12-14T17:10:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy",
+  "slug": "open-source-ai-leadership-act-senate-companion",
+  "summary": "Senator Tom Cotton introduced S. 5896 on December 10 as a companion to H.R. 10152, ordered reported 26-21 by House Energy and Commerce. Neither bill is enacted law; both direct Commerce open-model coordination and deny ban authority under this Act.",
+  "epistemicNote": "GovInfo XML and GPO bill text establish S. 5896 introduction and H.R. 10152 House committee action. Senate text rests on Sen. Cotton's released Senate Legislative Counsel draft PDF because GPO has not posted S. 5896, and cbo.gov returned HTTP 403.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Official Library of Congress and GPO BILLSTATUS records show Senator Tom Cotton introduced S. 5896 on December 10, 2026, with Senator Mike Rounds as an original cosponsor, and the Senate referred the proposal to the Committee on Commerce, Science, and Transportation.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101520"]
+    },
+    {
+      "id": "C-002",
+      "text": "Cotton's December 10 press release identifies S. 5896 as the Senate companion to H.R. 10152, introduced by Representative Gabe Evans, and attaches an eight-page Senate Legislative Counsel draft dated December 10; neither bill has passed either chamber or become law.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-101521", "EV-101522", "EV-101523"]
+    },
+    {
+      "id": "C-003",
+      "text": "In the House, official records establish that H.R. 10152 was introduced on August 27, 2026, forwarded by subcommittee voice vote on September 1, and ordered reported 26 to 21 by the full House Energy and Commerce Committee on September 16.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101523", "EV-101525"]
+    },
+    {
+      "id": "C-004",
+      "text": "Although the short title names open-source AI, Section 5(6) in both H.R. 10152 and the Cotton draft defines an open artificial intelligence model in the disjunctive: either publicly released model weights for download or distribution, or source code and weights under an open license.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-005",
+      "text": "That distinction matters to independent developers and researchers because open-weight releases without open training data or permissive licenses still qualify, while Section 5(8) and 5(11) restrict qualified open models to entities domiciled, headquartered, and organized in the United States.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-006",
+      "text": "Section 2 directs the Secretary of Commerce to designate a point of contact, review Commerce programs, identify adoption barriers, and enter voluntary agreements with startups, agencies, states, and qualified foreign partners, without creating a new grant fund or mandatory procurement preference.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-007",
+      "text": "Section 3 mandates annual public Commerce reports starting within 18 months comparing foreign adversary open models against U.S. qualified models on adoption, cost, capability, performance, unauthorized training, supply-chain resilience, censorship, safeguard efficacy, and CBRN risks.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-008",
+      "text": "For open-model builders, those comparative benchmarks could shape federal procurement and enterprise risk guidance even though Section 2 relies on voluntary coordination and the bill creates no direct compliance penalties.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-009",
+      "text": "Section 4 states that nothing in this Act may be construed to authorize the Secretary of Commerce to ban, restrict, or otherwise make unavailable an open artificial intelligence model in interstate or foreign commerce.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-010",
+      "text": "Section 4 limits authority granted by this specific Act rather than establishing a universal ban on future AI restrictions; separate bills or existing export-control and federal statutes remain unaffected.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-101522", "EV-101524"]
+    },
+    {
+      "id": "C-011",
+      "text": "Official BILLSTATUS metadata indexes a December 1 CBO cost estimate for H.R. 10152 as ordered reported, but automated requests to cbo.gov returned HTTP 403, GPO has not posted reported House text or official S. 5896 print, and any differences in committee-reported prints remain unverified.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-101523"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-101520",
+      "title": "S. 5896, 119th Congress, GovInfo BILLSTATUS XML",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official XML record confirming S. 5896 was introduced December 10, 2026 by Sen. Tom Cotton (R-AR) with original cosponsor Sen. Mike Rounds (R-SD) and referred to Senate Commerce, Science, and Transportation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved official BILLSTATUS XML for S. 5896."
+        }
+      ]
+    },
+    {
+      "id": "EV-101521",
+      "title": "Sen. Tom Cotton press release introducing the Open Source AI Leadership Act",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Tom Cotton",
+      "sourceUrl": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-accelerate-american-open-ai-model-development-and-adoption/",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-14",
+      "summary": "Press release identifying Cotton's December 10 bill as the Senate companion to H.R. 10152 led by Rep. Gabe Evans and linking to the Senate bill draft PDF.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from cotton.senate.gov with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.cotton.senate.gov/news/press-releases/cotton-introduces-bill-to-accelerate-american-open-ai-model-development-and-adoption/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved Sen. Cotton December 10 announcement."
+        }
+      ]
+    },
+    {
+      "id": "EV-101522",
+      "title": "Senate Legislative Counsel draft of Open-Source AI Leadership Act (HEY26G74 KP1)",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Tom Cotton",
+      "sourceUrl": "https://www.cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-14",
+      "summary": "Eight-page Senate Legislative Counsel draft released by Cotton's office setting Commerce open-model support duties (Sec. 2), foreign adversary risk assessments with 10-year report sunset (Sec. 3), a no-ban rule of construction (Sec. 4), and definitions (Sec. 5).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded PDF directly from cotton.senate.gov and extracted all 8 pages via pypdf on 2026-12-14.",
+      "archiveUrl": "https://www.cotton.senate.gov/wp-content/uploads/2026/12/12.10.26-Open-AI-Bill.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Extracted full Senate draft text from official Senate office PDF."
+        }
+      ]
+    },
+    {
+      "id": "EV-101523",
+      "title": "H.R. 10152, 119th Congress, GovInfo BILLSTATUS XML",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10152.xml",
+      "publicationDate": "2026-12-01",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official XML record documenting August 27 introduction by Rep. Gabe Evans (R-CO-8), September 1 subcommittee voice vote, September 16 Energy and Commerce 26-21 markup vote, and December 1 CBO cost estimate publication URL (cbo.gov/publication/62943).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10152.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved official BILLSTATUS XML for H.R. 10152."
+        }
+      ]
+    },
+    {
+      "id": "EV-101524",
+      "title": "H.R. 10152 as Introduced in House (BILLS-119hr10152ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/html/BILLS-119hr10152ih.htm",
+      "publicationDate": "2026-08-27",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official GPO HTML print of H.R. 10152 as introduced August 27, 2026, setting out Commerce open-model adoption duties, foreign adversary assessments, no-ban rule of construction, and statutory definitions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full official GPO bill text with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/html/BILLS-119hr10152ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved full introduced House bill text."
+        }
+      ]
+    },
+    {
+      "id": "EV-101525",
+      "title": "Rep. Gabe Evans press release on H.R. 10152 subcommittee passage",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Gabe Evans",
+      "sourceUrl": "https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce",
+      "publicationDate": "2026-09-01",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official House press release dated September 1, 2026 describing subcommittee passage of the Open-Source AI Leadership Act.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from gabeevans.house.gov with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://gabeevans.house.gov/media/press-releases/rep-gabe-evans-open-source-ai-leadership-act-passes-energy-commerce",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved Rep. Evans September 1 announcement."
+        }
+      ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-101520",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-s-5896",
+      "proposedChange": "Add S. 5896 (119th Congress, 2d Session) introduced December 10, 2026 by Sen. Tom Cotton with original cosponsor Sen. Mike Rounds and referred to Senate Commerce, Science, and Transportation.",
+      "evidence": ["EV-101520", "EV-101522"]
+    },
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-hr-10152",
+      "proposedChange": "Add H.R. 10152 (119th Congress, 2d Session) introduced August 27, 2026 by Rep. Gabe Evans, ordered reported 26-21 by House Energy and Commerce on September 16, 2026, with December 1 CBO cost estimate indexed.",
+      "evidence": ["EV-101523", "EV-101524"]
+    }
+  ],
+  "relatedStories": [],
+  "knownLimitations": [
+    "GPO GovInfo has not yet posted the official introduced print for S. 5896 (BILLS-119s5896is returned HTTP 302 to /error on 2026-12-14); Senate wording rests on Sen. Cotton's released Senate Legislative Counsel draft PDF and has not been verified against an official GPO print.",
+    "GPO GovInfo has not yet posted a reported-in-House print (RH) or committee report for H.R. 10152 after the September 16 markup, so any committee amendments explaining the 26-21 vote split remain unverified.",
+    "Direct automated requests to cbo.gov/publication/62943 returned HTTP 403 (DataDome challenge) and congress.gov returned HTTP 403 (Cloudflare challenge); the CBO cost estimate dollar figure is omitted."
+  ],
+  "unresolvedQuestions": [
+    "Did House Energy and Commerce adopt amendments during the September 16 markup that explain the 26-21 committee vote?",
+    "Will the official GPO-printed S. 5896 text differ from the December 10 Senate Legislative Counsel draft PDF?",
+    "What budgetary cost and mandate findings appear in CBO publication 62943 once inspected directly?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "This dispatch reports official congressional filings, committee votes, and sponsor-released statutory drafts without making materially adverse allegations against private parties."
+  },
+  "socialCard": {
+    "title": "S. 5896 & H.R. 10152: Federal open-AI bills"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "S. 5896 joins House-advanced H.R. 10152 as the Open-Source AI Leadership Act. Neither is enacted law. Our dispatch examines the statutory open-weight vs. open-source definition, Commerce risk benchmarks, Sec. 4 scope limits, and pending GPO/CBO gaps."
+    }
+  ],
+  "civicResponse": {
+    "version": 1,
+    "identifier": "S. 5896 / H.R. 10152 (Open-Source AI Leadership Act)",
+    "jurisdiction": {
+      "kind": "federal_legislature",
+      "code": "US",
+      "name": "United States Congress"
+    },
+    "status": "Proposed legislation (not enacted law): S. 5896 introduced Dec 10, 2026 in Senate Commerce; H.R. 10152 ordered reported 26-21 by House Energy and Commerce Sept 16, 2026.",
+    "congressional": {
+      "congress": 119,
+      "session": 2,
+      "measure": "s",
+      "number": 5896,
+      "state": "pending"
+    },
+    "verifiedOn": "2026-12-14",
+    "evidence": ["EV-101520", "EV-101522", "EV-101523", "EV-101524", "EV-101526", "EV-101527"],
+    "provisions": [
+      {
+        "text": "Section 2 directs Commerce to designate a contact point, identify barriers, and enter voluntary agreements supporting qualified U.S. open AI models.",
+        "evidence": ["EV-101522", "EV-101524"]
+      },
+      {
+        "text": "Section 3 requires annual public Commerce reports comparing covered-nation open models against U.S. qualified open models.",
+        "evidence": ["EV-101522", "EV-101524"]
+      },
+      {
+        "text": "Section 4 clarifies nothing in this Act authorizes Commerce to ban or restrict an open AI model (does not bind other statutes).",
+        "evidence": ["EV-101522", "EV-101524"]
+      }
+    ],
+    "topics": ["open-weight-models", "research-freedom", "competition"],
+    "channels": [
+      {
+        "kind": "website",
+        "value": "https://www.house.gov/representatives/find-your-representative",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. House of Representatives",
+        "label": "Find your U.S. House representative",
+        "evidence": "EV-101526"
+      },
+      {
+        "kind": "website",
+        "value": "https://www.senate.gov/senators/senators-contact.htm",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. Senate",
+        "label": "Contact your U.S. senators",
+        "evidence": "EV-101527"
+      }
+    ],
+    "deadlines": []
+  },
+  "publicDisclosureConfirmed": true
+}
