@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:26:21.339Z",
+  "updatedAt": "2026-12-16T08:28:22.385Z",
   "lastDiscoveryAt": "2026-12-16T04:36:06.261Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -32,7 +32,7 @@
       "slug": "doral-declaration",
       "title": "G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-16T08:26:01.322Z",
+      "updatedAt": "2026-12-16T08:28:10.612Z",
       "prNumber": 28,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/28",
       "revision": 1,
