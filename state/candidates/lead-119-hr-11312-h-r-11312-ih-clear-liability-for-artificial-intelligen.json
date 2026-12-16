@@ -4,9 +4,9 @@
   "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
   "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
   "category": "legislation",
-  "state": "preparing_handoff",
+  "state": "needs_human_escalation",
   "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T09:02:45.043Z",
+  "updatedAt": "2026-12-16T09:36:48.522Z",
   "leadOrigin": "watchlist:govinfo-bills-feed",
   "fingerprints": {
     "billKeys": [
@@ -88,12 +88,12 @@
     "reviewSummary": null
   },
   "retries": {
-    "count": 2,
+    "count": 3,
     "maxAttempts": 3,
     "lastError": "External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^\n\nZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"recordUpdates\",\n      0,\n      \"recordKey\"\n    ]\n  }\n]\n    at get error (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39:31)\n    at ZodObject.parse (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:114:22)\n    at runCli (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:331:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:340:3 {\n  issues: [\n    {\n      validation: 'regex',\n      code: 'invalid_string',\n      message: 'Invali",
     "lastFailureKind": "schema_or_content",
     "lastFailedStage": "preparing_handoff",
-    "nextRetryAfter": "2026-12-16T09:32:45.043Z"
+    "nextRetryAfter": null
   },
   "actionableNotes": [],
   "history": [
@@ -117,6 +117,13 @@
       "at": "2026-12-16T08:45:55.587Z",
       "actor": "editorial-verify",
       "reason": "Verified 2 primary source(s)"
+    },
+    {
+      "from": "preparing_handoff",
+      "to": "needs_human_escalation",
+      "at": "2026-12-16T09:36:48.522Z",
+      "actor": "editorial-prepare",
+      "reason": "Escalated (schema_or_content) [stage: preparing_handoff]: External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39"
     }
   ]
 }
