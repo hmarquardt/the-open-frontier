@@ -956,4 +956,88 @@ describe('pipeline failure-recovery and White House discovery regressions', () =
     assert.equal(updated.title, 'Updated headline on revision 2');
     assert.equal(updated.submission.reviewSummary?.length, 5015);
   });
+
+  it('normalizes non-slug recordUpdates recordKey values to valid StoryKey slugs', () => {
+    const base = {
+      schemaVersion: 1,
+      storyId: 'lead-119-hr-11312-claim-act',
+      revision: 1,
+      revisionNote: 'Initial House CLAIM Act dispatch.',
+      eventAt: '2026-12-09',
+      discoveredAt: '2026-12-16T09:35:00Z',
+      category: 'legislation',
+      disposition: 'news_dispatch',
+      headline: 'House CLAIM Act H.R. 11312 introduced on AI nonuser liability',
+      slug: 'lead-119-hr-11312-claim-act',
+      summary:
+        'House bill H.R. 11312 mirrors Senate nonuser AI liability rules and refers them to the House Judiciary Committee.',
+      epistemicNote:
+        'Official GovInfo records establish introduction and committee referral as of December 9.',
+      body: [
+        {
+          id: 'C-001',
+          text: 'Rep. Lori Trahan introduced H.R. 11312 on December 9, 2026, and the House referred it to the Committee on the Judiciary.',
+          claimType: 'verified_fact',
+          evidence: ['EV-113120'],
+        },
+      ],
+      evidence: [
+        {
+          id: 'EV-113120',
+          title: 'H.R. 11312 BILLSTATUS XML',
+          kind: 'public_record',
+          publisher: 'Library of Congress / GPO',
+          sourceUrl:
+            'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml',
+          retrievalDate: '2026-12-16',
+          summary:
+            'Official XML record confirming H.R. 11312 introduction and Judiciary referral.',
+          verificationStatus: 'verified_primary',
+          archiveUrl:
+            'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml',
+          language: 'en',
+          accessRestricted: false,
+          relatedRecords: [],
+          revisions: [{ revision: 1, date: '2026-12-16', summary: 'Retrieved XML.' }],
+        },
+      ],
+      anchorEvidence: 'EV-113120',
+      recordUpdates: [
+        {
+          recordType: 'legislation',
+          recordKey: 'H.R. 11312',
+          proposedChange: 'Add H.R. 11312 as introduced and referred to House Judiciary.',
+          evidence: ['EV-113120'],
+        },
+        {
+          recordType: 'legislation',
+          recordKey: '119-hr-11312',
+          proposedChange: 'Track 119th Congress House Judiciary bill H.R. 11312.',
+          evidence: ['EV-113120'],
+        },
+      ],
+      relatedStories: [],
+      knownLimitations: ['Introduced text only; no committee hearing or markup recorded.'],
+      unresolvedQuestions: ['Will the House Judiciary Committee hold a hearing?'],
+      adverseClaims: [],
+      rightOfReply: {
+        required: false,
+        recipients: [],
+        status: 'not_required',
+        note: 'Reports official legislative filings without adverse allegations against private parties.',
+      },
+      socialCard: { title: 'H.R. 11312 CLAIM Act' },
+      distributionCopy: [{ channel: 'manual', text: 'House CLAIM Act H.R. 11312 introduced.' }],
+      publicDisclosureConfirmed: true,
+    };
+
+    const normalized = normalizeDraftPayload(base, {
+      storyId: base.storyId,
+      slug: base.slug,
+      discoveredAt: base.discoveredAt,
+    });
+    assert.equal(normalized.recordUpdates[0].recordKey, 'h-r-11312');
+    assert.equal(normalized.recordUpdates[1].recordKey, 'rec-119-hr-11312');
+    assert.doesNotThrow(() => Handoff.parse(normalized));
+  });
 });
