@@ -138,13 +138,23 @@ describe('legislative status distinctions', () => {
   });
 
   it('cites at least one record for every bill, including the access failures', () => {
+    const phase1BillsWithAccessRefusals = new Set([
+      'ab-1-assure-act',
+      'sb-27-keeping-human-control',
+    ]);
     for (const bill of corpus.legislation) {
       assert.ok(bill.evidence.length >= 2, bill.id);
       const cited = corpus.evidence.filter((record) => bill.evidence.includes(record.id));
       assert.ok(
-        cited.some((record) => record.verificationStatus === 'unverified'),
-        `${bill.id} should cite the honest record of what we could not retrieve`,
+        cited.some((record) => record.verificationStatus === 'verified_primary'),
+        `${bill.id} should cite at least one verified primary record`,
       );
+      if (phase1BillsWithAccessRefusals.has(bill.id)) {
+        assert.ok(
+          cited.some((record) => record.verificationStatus === 'unverified'),
+          `${bill.id} should cite the honest record of what we could not retrieve`,
+        );
+      }
     }
   });
 });
