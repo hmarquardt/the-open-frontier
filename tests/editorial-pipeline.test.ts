@@ -256,6 +256,25 @@ describe('deduplication, resumption, and anti-bot handling', () => {
     h.storyId = 'unattended-test-story';
     h.slug = 'unattended-test-story';
     h.headline = 'Unattended test story on open AI governance';
+    h.evidence = [
+      {
+        ...h.evidence[0],
+        id: 'EV-999001',
+        sourceUrl: 'https://example.gov/bills/unattended-test-story',
+        archiveUrl: 'https://example.gov/bills/unattended-test-story',
+        verificationStatus: 'verified_primary',
+        kind: 'public_record',
+      },
+    ];
+    h.anchorEvidence = 'EV-999001';
+    h.body = h.body.map((c: { evidence: string[] }) => ({
+      ...c,
+      evidence: c.evidence.length ? ['EV-999001'] : [],
+    }));
+    h.recordUpdates = h.recordUpdates.map((u: { evidence: string[] }) => ({
+      ...u,
+      evidence: ['EV-999001'],
+    }));
 
     const seeded = seedCandidateFromHandoff(store, h, { includeRemote: false });
     assert.equal(seeded.created, true);

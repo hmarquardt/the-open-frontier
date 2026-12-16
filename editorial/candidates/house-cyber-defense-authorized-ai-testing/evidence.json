@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-119613",
+      "title": "Written testimony of Stacy O'Mara, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. House Committee on Homeland Security",
+      "sourceUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11",
+      "summary": "Section IX recommends legal clarity for permission-based security testing, agent oversight, provenance measures and sustained support for cybersecurity programs. The author represents a cybersecurity vendor.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official House committee document permalink, checked against the published PDF; no independent archive capture or oral transcript verification.",
+      "archiveUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the published written statement; identified recommendations and attributed claims."
+        }
+      ]
+    },
+    {
+      "id": "EV-119614",
+      "title": "Written testimony of Aya Ibrahim, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. House Committee on Homeland Security",
+      "sourceUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11",
+      "summary": "Pages 2–3 emphasize traditional cyber hygiene and under-resourced institutions; the author challenges the prioritization of AI tools as a security remedy.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official House committee document permalink, checked against the published PDF; no independent archive capture or oral transcript verification.",
+      "archiveUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the published written statement; identified recommendations and attributed claims."
+        }
+      ]
+    }
+  ]
+}

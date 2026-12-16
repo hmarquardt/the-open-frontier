@@ -1326,6 +1326,437 @@
           "summary": "Retrieved Rep. Evans September 1 announcement."
         }
       ]
+    },
+    {
+      "id": "EV-113010",
+      "title": "Gottheimer office announcement of the TRACE Act",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Josh Gottheimer",
+      "sourceUrl": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "retrievalDate": "2026-12-10",
+      "summary": "The office describes a proposal to register people who transfer certain foreign-developed AI models, agents and tools through open platforms.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/announcement.txt",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113011",
+      "title": "H.R. 11301, 119th Congress, bill record",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "retrievalDate": "2026-12-10",
+      "summary": "The bill record identifies Gottheimer as sponsor, gives a December 9 introduction date and records referral to the House Committee on Energy and Commerce.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/bill.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113012",
+      "title": "H.R. 11301, original cosponsors",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors",
+      "retrievalDate": "2026-12-10",
+      "summary": "The official cosponsor list records John Moolenaar as an original cosponsor on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/cosponsors.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113013",
+      "title": "H.R. 11301, available text versions",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/text",
+      "retrievalDate": "2026-12-10",
+      "summary": "The Congress.gov API returned an empty list of text versions when checked on December 10, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/text.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113014",
+      "title": "H.R. 11301, House actions",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/all-actions",
+      "retrievalDate": "2026-12-10",
+      "summary": "The House floor actions system records referral to Energy and Commerce, and the Library of Congress lists introduction on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/actions.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113015",
+      "title": "H.R. 11301, 119th Congress, GovInfo BILLSTATUS XML (updated 2026-12-12)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Updated official XML record confirming introduction by Rep. Josh Gottheimer and cosponsor Rep. John Moolenaar on December 9, referral to House Energy and Commerce, and publication of the Introduced in House text version.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved updated GovInfo BILLSTATUS XML showing published text version."
+        }
+      ]
+    },
+    {
+      "id": "EV-113016",
+      "title": "H.R. 11301 as Introduced in House (BILLS-119hr11301ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official GPO Introduced in House bill text for the TRACE Act setting out platform registration duties for downloaders and uploaders, covered-model definitions (including derived models), ICTS parameter thresholds, 2-year retention, safe harbor, and $50,000/$10,000 penalties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full official GPO bill text with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and reviewed full Introduced in House text of H.R. 11301."
+        }
+      ]
+    },
+    {
+      "id": "EV-119635",
+      "title": "Ben Brooks written testimony, House Judiciary AI policy hearing, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "Ben Brooks, Black Forest Labs; U.S. House Committee on the Judiciary repository",
+      "sourceUrl": "https://docs.house.gov/meetings/JU/JU03/20261210/119635/HHRG-119-JU03-Wstate-BrooksB-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-10",
+      "summary": "The dated congressional PDF records Brooks’s policy recommendations, including risk assessment, feasible obligations for open-model distribution and allocation of responsibilities across the supply chain. See pages 3–4.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee repository PDF and visually checked the recommendations on pages 3–4. The dated congressional document permalink is used as the source artifact; no independent archive capture was created.",
+      "archiveUrl": "https://docs.house.gov/meetings/JU/JU03/20261210/119635/HHRG-119-JU03-Wstate-BrooksB-20261210.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the written testimony from the official House repository and checked its recommendations."
+        }
+      ]
+    },
+    {
+      "id": "EV-119613",
+      "title": "Written testimony of Stacy O'Mara, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. House Committee on Homeland Security",
+      "sourceUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11",
+      "summary": "Section IX recommends legal clarity for permission-based security testing, agent oversight, provenance measures and sustained support for cybersecurity programs. The author represents a cybersecurity vendor.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official House committee document permalink, checked against the published PDF; no independent archive capture or oral transcript verification.",
+      "archiveUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-OMaraS-20261210.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the published written statement; identified recommendations and attributed claims."
+        }
+      ]
+    },
+    {
+      "id": "EV-119614",
+      "title": "Written testimony of Aya Ibrahim, December 10, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. House Committee on Homeland Security",
+      "sourceUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-11",
+      "summary": "Pages 2–3 emphasize traditional cyber hygiene and under-resourced institutions; the author challenges the prioritization of AI tools as a security remedy.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official House committee document permalink, checked against the published PDF; no independent archive capture or oral transcript verification.",
+      "archiveUrl": "https://docs.house.gov/meetings/HM/HM08/20261210/119613/HHRG-119-HM08-Wstate-IbrahimA-20261210.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-11",
+          "summary": "Reviewed the published written statement; identified recommendations and attributed claims."
+        }
+      ]
+    },
+    {
+      "id": "EV-588600",
+      "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
+      "retrievalDate": "2026-12-14",
+      "summary": "GovInfo’s Congressional Bills listing identifies S. 5886 and its title in the version introduced in the Senate.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded the GovInfo listing for the introduced bill."
+        }
+      ]
+    },
+    {
+      "id": "EV-588601",
+      "title": "Official GPO text (BILLS-119s5886is)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "The introduced text sets out the proposed definitions, including the treatment of modified open-weight models, and the provisions governing developer liability, the mental-state presumption, private suits, preservation of state law, applicability, and sunset.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded the introduced text and the provisions covered in the dispatch."
+        }
+      ]
+    },
+    {
+      "id": "EV-588602",
+      "title": "CLAIM Act (BILLSTATUS-119s5886.xml)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
+      "retrievalDate": "2026-12-14",
+      "summary": "The bill status record identifies Richard Blumenthal as sponsor and Adam Schiff as cosponsor. It lists the December 9, 2026, second reading and referral to the Senate Judiciary Committee as the latest action.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Recorded sponsorship and the latest action listed in the supplied status record."
+        }
+      ]
+    },
+    {
+      "id": "EV-113120",
+      "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-16",
+      "summary": "GovInfo Congressional Bills package listing identifying H.R. 11312 (CLAIM Act) as Introduced in House on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on GovInfo package details endpoint on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded GovInfo listing for H.R. 11312 as Introduced in House."
+        }
+      ]
+    },
+    {
+      "id": "EV-113121",
+      "title": "Official GPO text of H.R. 11312 (BILLS-119hr11312ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-16",
+      "summary": "Full Introduced in House text of H.R. 11312 setting out nonuser strict liability (Sec. 3), open-weight modification liability transfer (Sec. 2(3)(B)), mental-state presumption (Sec. 4), private suits (Secs. 6-7), and 5-year sunset (Sec. 10).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full GPO HTML print with HTTP 200 on 2026-12-16 and confirmed operative Sections 1-10 match S. 5886 verbatim.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved full introduced House bill text and verified parity with S. 5886."
+        }
+      ]
+    },
+    {
+      "id": "EV-113122",
+      "title": "H.R. 11312, 119th Congress, GovInfo BILLSTATUS XML",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official XML record confirming introduction on December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referral to House Committee on the Judiciary.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved official BILLSTATUS XML for H.R. 11312."
+        }
+      ]
+    },
+    {
+      "id": "EV-200004",
+      "title": "Doral Declaration",
+      "kind": "primary_document",
+      "publisher": "The White House",
+      "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-15",
+      "summary": "Complete White House publication of the G20 leaders’ Doral Declaration from the Miami summit, including the full Innovation section, Footnote 1 clarifying Super Intelligence (SI) vs. Artificial Intelligence (AI), Carolina Principles endorsement, national sovereignty language, Trade, Ebola, and Future Presidencies (2027–2030).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved complete 27,766-character White House page text directly with HTTP 200 on 2026-12-16, resolving earlier excerpt truncation and verifying Footnote [1].",
+      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-15",
+          "summary": "Recorded the verified White House publication and documented the limits of the available excerpt."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-16",
+          "summary": "Verified complete White House text including Footnote [1] on Super Intelligence (SI), Carolina Principles, national sovereignty commitment, and endorsing G20 and guest observer nations."
+        }
+      ]
+    },
+    {
+      "id": "EV-200005",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "kind": "regulatory_filing",
+      "publisher": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official Federal Register notice page (FR Doc. 2026-25617) published December 16, 2026; full notice text subsequently verified via the Federal Register API full-text endpoint (2026-25617.json / full_text/html) and corroborated by the official GovInfo PDF.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "HTML web route returned an automated access message on initial retrieval, resolved via Federal Register public API full-text HTML and GovInfo PDF on 2026-12-16.",
+      "archiveUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded the primary document metadata and automated access challenge, with substantive meeting details pending verification."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-16",
+          "summary": "Verified complete notice text via Federal Register public API full-text endpoint and corroborated against official GovInfo PDF."
+        }
+      ]
+    },
+    {
+      "id": "EV-200006",
+      "title": "Federal Register FR Doc. 2026-25617 official GovInfo PDF",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office (Federal Register)",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official Federal Register notice establishing January 14 and February 10, 2027 public Zoom meetings of the USCCR Maryland Advisory Committee on artificial intelligence and its application in voting administration, ZoomGov links, toll-free dial-in, and 30-day written comment email (ebohor@usccr.gov).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo PDF endpoint with HTTP 200 on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved complete official Federal Register PDF from GovInfo."
+        }
+      ]
     }
   ]
 }

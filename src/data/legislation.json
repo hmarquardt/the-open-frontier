@@ -237,6 +237,146 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "us-119-hr-11301",
+      "billNumber": "H.R. 11301",
+      "title": "TRACE Act",
+      "jurisdiction": "United States",
+      "chamber": "lower",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-09",
+      "introducedDate": "2026-12-09",
+      "keyProvisions": [
+        "Introduced December 9, 2026 by Rep. Josh Gottheimer with original cosponsor Rep. John Moolenaar and referred to the House Committee on Energy and Commerce; proposed legislation, not enacted law.",
+        "Section 2(a) directs the Secretary of Commerce, through the Office of Information and Communications Technology and Services within one year, to require covered platforms to collect registration data before users upload or download covered models.",
+        "Downloaders must provide name, country, affiliation, verified email and phone number, and payment details if applicable; individual uploaders must submit government ID and organizations must provide formation records, EIN if applicable, and beneficial owners.",
+        "Section 2(f) defines covered models to include foundation models, AI agents, and tools of foreign entities of concern and anything derived by fine-tuning, distilling, merging, quantizing, or otherwise modifying their weights, subject to Commerce parameter thresholds.",
+        "Section 2(b) bars data sales, ad targeting, and AI training, mandates deletion within two years of last account access, caps fines at $50,000 per violation ($10,000 for false user data), and creates a 10-business-day platform safe harbor without pre-upload review."
+      ],
+      "sponsors": [
+        {
+          "name": "Josh Gottheimer",
+          "role": "sponsor",
+          "evidence": ["EV-113015"]
+        },
+        {
+          "name": "John R. Moolenaar",
+          "role": "cosponsor",
+          "evidence": ["EV-113015"]
+        }
+      ],
+      "officialRecord": {
+        "label": "H.R. 11301 as Introduced in House — official GPO text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+        "evidence": ["EV-113016"]
+      },
+      "lastVerified": "2026-12-16",
+      "evidence": [
+        "EV-113010",
+        "EV-113011",
+        "EV-113012",
+        "EV-113014",
+        "EV-113015",
+        "EV-113016"
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Added H.R. 11301 (TRACE Act) from GovInfo BILLSTATUS XML and official GPO Introduced in House print (PR #3 rev 4).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "us-119-s-5886",
+      "billNumber": "S. 5886",
+      "title": "Clear Liability for Artificial Intelligence Misconduct Act (CLAIM Act)",
+      "jurisdiction": "United States",
+      "chamber": "upper",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-09",
+      "introducedDate": "2026-12-09",
+      "keyProvisions": [
+        "Introduced December 9, 2026 by Sen. Richard Blumenthal with original cosponsor Sen. Adam Schiff, read twice, and referred to the Senate Committee on the Judiciary; proposed legislation, not enacted law.",
+        "Section 2(3)(B) provides that if a downstream person modifies publicly available weights of an open-weight model and substantially changes a capability or behavior, that modifier—not the original trainer—is deemed the developer for resulting injuries.",
+        "Section 3 excludes defamation and imposes strict developer liability for reasonably foreseeable injuries to nonusers caused by AI system conduct satisfying state-law negligence, intentional tort, or crime elements unless a user or intermediary was negligent or intended the conduct.",
+        "Section 4 creates a rebuttable mental-state presumption, Sections 6 and 7 authorize federal and state private suits with a three-year discovery window while preserving state law, and Sections 9 and 10 apply prospectively with a five-year sunset."
+      ],
+      "sponsors": [
+        {
+          "name": "Richard Blumenthal",
+          "role": "sponsor",
+          "evidence": ["EV-588602"]
+        },
+        {
+          "name": "Adam Schiff",
+          "role": "cosponsor",
+          "evidence": ["EV-588602"]
+        }
+      ],
+      "officialRecord": {
+        "label": "S. 5886 as Introduced in Senate — official GPO text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
+        "evidence": ["EV-588601"]
+      },
+      "lastVerified": "2026-12-16",
+      "evidence": ["EV-588600", "EV-588601", "EV-588602"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Added S. 5886 (CLAIM Act) from GovInfo BILLSTATUS XML and official GPO Introduced in Senate print (PR #17 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "us-119-hr-11312",
+      "billNumber": "H.R. 11312",
+      "title": "Clear Liability for Artificial Intelligence Misconduct Act (CLAIM Act)",
+      "jurisdiction": "United States",
+      "chamber": "lower",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-09",
+      "introducedDate": "2026-12-09",
+      "keyProvisions": [
+        "Introduced December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referred to the House Committee on the Judiciary; proposed legislation, not enacted law.",
+        "Operative Sections 1 through 10 match Senate companion S. 5886 verbatim, defining open-weight models by publicly available weights regardless of license use restrictions.",
+        "Section 2(3)(B) shifts developer liability to any person who modifies publicly available open-weight model weights and thereby substantially changes a capability or behavior causing injury.",
+        "Section 3 imposes strict nonuser injury liability (excluding defamation, subject to user/intermediary fault carve-outs), Section 4 adds a rebuttable mental-state presumption, and Sections 6-10 provide three-year private suits, non-preemption, and a five-year sunset."
+      ],
+      "sponsors": [
+        {
+          "name": "Lori Trahan",
+          "role": "sponsor",
+          "evidence": ["EV-113122"]
+        },
+        {
+          "name": "Becca Balint",
+          "role": "cosponsor",
+          "evidence": ["EV-113122"]
+        }
+      ],
+      "officialRecord": {
+        "label": "H.R. 11312 as Introduced in House — official GPO text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+        "evidence": ["EV-113121"]
+      },
+      "lastVerified": "2026-12-16",
+      "evidence": ["EV-113120", "EV-113121", "EV-113122"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Added H.R. 11312 (CLAIM Act) from GovInfo BILLSTATUS XML and official GPO Introduced in House print (PR #32 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }
