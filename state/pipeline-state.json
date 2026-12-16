@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:45:42.306Z",
+  "updatedAt": "2026-12-16T08:45:55.588Z",
   "lastDiscoveryAt": "2026-12-16T08:43:52.574Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -75,8 +75,8 @@
       "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
       "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
       "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
-      "state": "discovered",
-      "updatedAt": "2026-12-16T08:43:52.574Z",
+      "state": "preparing_handoff",
+      "updatedAt": "2026-12-16T08:45:55.587Z",
       "prNumber": null,
       "prUrl": null,
       "revision": 0,

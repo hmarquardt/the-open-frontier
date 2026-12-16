@@ -4,9 +4,9 @@
   "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
   "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
   "category": "legislation",
-  "state": "discovered",
+  "state": "preparing_handoff",
   "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T08:43:52.574Z",
+  "updatedAt": "2026-12-16T08:45:55.587Z",
   "leadOrigin": "watchlist:govinfo-bills-feed",
   "fingerprints": {
     "billKeys": [
@@ -28,6 +28,51 @@
       "sha256": "834a0e214b6aa1e271ab0699422e0f3c18ff82122123b709d3c5b282bef328a3",
       "accessStatus": "ok",
       "summary": "GovInfo Congressional Bills RSS item: H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act"
+    },
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. (BILLSTATUS-119hr11312.xml)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-16",
+      "httpStatus": 200,
+      "sha256": "8307199fea21b2053d2502dbb2f1939e55b209939db61f1e582d881b221f0c00",
+      "accessStatus": "ok",
+      "summary": "Official GovInfo BILLSTATUS XML: sponsor Rep. Trahan, Lori [D-MA-3], introduced 2026-12-09, latest action 2026-12-09 (Referred to the House Committee on the Judiciary.).",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "excerpt": "{\"title\":\"To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.\",\"shortTitle\":null,\"introducedDate\":\"2026-12-09\",\"sponsor\":\"Rep. Trahan, Lori [D-MA-3]\",\"cosponsors\":[\"Rep. Balint, Becca [D-VT-At Large]\"],\"latestActionDate\":\"2026-12-09\",\"latestActionText\":\"Referred to the House Committee on the Judiciary.\",\"cboItems\":[]}",
+      "metadata": {
+        "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
+        "shortTitle": null,
+        "introducedDate": "2026-12-09",
+        "updateDate": "2026-12-10T09:06:40Z",
+        "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11312",
+        "latestActionDate": "2026-12-09",
+        "latestActionText": "Referred to the House Committee on the Judiciary.",
+        "sponsorFullName": "Rep. Trahan, Lori [D-MA-3]",
+        "cosponsors": [
+          "Rep. Balint, Becca [D-VT-At Large]"
+        ],
+        "textVersionUrls": [],
+        "cboItems": [],
+        "actions": [
+          {
+            "actionDate": "2026-12-09",
+            "text": "Referred to the House Committee on the Judiciary.",
+            "type": "IntroReferral"
+          },
+          {
+            "actionDate": "2026-12-09",
+            "text": "Introduced in House",
+            "type": "IntroReferral"
+          },
+          {
+            "actionDate": "2026-12-09",
+            "text": "Introduced in House",
+            "type": "IntroReferral"
+          }
+        ]
+      }
     }
   ],
   "handoff": null,
@@ -58,6 +103,20 @@
       "at": "2026-12-16T08:43:52.574Z",
       "actor": "editorial-discover",
       "reason": "Discovered GovInfo RSS item 119-hr-11312"
+    },
+    {
+      "from": "discovered",
+      "to": "verifying_primary",
+      "at": "2026-12-16T08:45:55.400Z",
+      "actor": "editorial-verify",
+      "reason": "Starting primary-source verification"
+    },
+    {
+      "from": "verifying_primary",
+      "to": "preparing_handoff",
+      "at": "2026-12-16T08:45:55.587Z",
+      "actor": "editorial-verify",
+      "reason": "Verified 2 primary source(s)"
     }
   ]
 }
