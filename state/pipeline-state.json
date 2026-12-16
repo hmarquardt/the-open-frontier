@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:44:21.387Z",
+  "updatedAt": "2026-12-16T08:45:21.647Z",
   "lastDiscoveryAt": "2026-12-16T08:43:52.574Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -42,11 +42,11 @@
       "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
       "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
       "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
-      "state": "preparing_handoff",
-      "updatedAt": "2026-12-16T08:44:21.386Z",
+      "state": "ready_for_submission",
+      "updatedAt": "2026-12-16T08:45:21.647Z",
       "prNumber": null,
       "prUrl": null,
-      "revision": 0,
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "frontier-model-visibility-act-banks-kim": {
