@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:04:25.677Z",
+  "updatedAt": "2026-12-16T09:04:39.548Z",
   "lastDiscoveryAt": "2026-12-16T08:43:52.574Z",
   "lastBriefingDate": "2026-12-15",
   "discoveryIntervalMinutes": 240,
@@ -128,17 +128,17 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261216084352",
-    "startedAt": "2026-12-16T08:43:52.574Z",
-    "finishedAt": "2026-12-16T08:47:31.247Z",
+    "runId": "run-20261216090245",
+    "startedAt": "2026-12-16T09:02:45.043Z",
+    "finishedAt": "2026-12-16T09:04:39.548Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
-    "resumedCount": 0,
-    "discoveredCount": 2,
-    "submittedCount": 1,
-    "validatedCount": 0,
+    "resumedCount": 2,
+    "discoveredCount": 0,
+    "submittedCount": 0,
+    "validatedCount": 1,
     "escalatedCount": 0,
-    "notificationsSent": 0,
+    "notificationsSent": 1,
     "notificationsSuppressed": 6,
     "errors": [
       "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen [preparing_handoff]: External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^"

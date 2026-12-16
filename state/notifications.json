@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:04:25.677Z",
+  "updatedAt": "2026-12-16T09:04:39.548Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -191,6 +191,16 @@
       "channel": "github-pr-comment",
       "title": "Ready for editorial review: G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
       "summary": "### Editorial Candidate Ready · G20 Doral Declaration backs risk-based technology deployment and stronger IP protection\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/28\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/doral-declaration/editorial/candidates/doral-declaration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49638228673\n- **Factual Summary:** G20 leaders endorsed sector-specific, risk-based approaches to emerging technologies, including Super Intelligence, alongside intellectual property protection, technical interoperability and regulatory modernization.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-200004`, revision 1.\n- **Right of"
+    },
+    {
+      "dedupeKey": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ:ready_for_owner_review:1:4d1e7925070f106206d4065dd8149ab5d3775a50",
+      "kind": "ready_for_owner_review",
+      "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
+      "sentAt": "2026-12-16T09:02:45.043Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Federal Register lists public meetings of Maryland civil rights advisory committee",
+      "summary": "### Editorial Candidate Ready · Federal Register lists public meetings of Maryland civil rights advisory committee\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/29\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/editorial/candidates/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49756546020\n- **Factual Summary:** A December 16 Federal Register notice concerns public meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights. An automated access challenge prevented verification of the meeting schedule, agenda a"
     }
   ]
 }
