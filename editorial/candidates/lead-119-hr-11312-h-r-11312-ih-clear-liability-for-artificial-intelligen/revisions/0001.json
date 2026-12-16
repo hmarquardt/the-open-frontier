@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on House CLAIM Act H.R. 11312 introduction, operative text, open-weight modifier shift, and Senate S. 5886 companion parity.",
+  "eventAt": "2026-12-09",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal",
+  "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
+  "summary": "House bill H.R. 11312 would let nonusers sue AI model developers under strict liability rules matching S. 5886. Rep. Lori Trahan introduced the bill on December 9 and the House referred it to the Judiciary Committee.",
+  "epistemicNote": "GovInfo BILLSTATUS XML and official GPO Introduced in House text (BILLS-119hr11312ih) establish House introduction, referral, and identical operative provisions to S. 5886. H.R. 11312 is referred legislation, not enacted law, and open-weight developer impacts are editorial interpretation.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Rep. Lori Trahan (D-MA-3) introduced H.R. 11312, the Clear Liability for Artificial Intelligence Misconduct Act (CLAIM Act), on December 9, 2026, with Rep. Becca Balint (D-VT-At Large) as an original cosponsor; the House referred the bill to the Committee on the Judiciary.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113120", "EV-113121", "EV-113122"]
+    },
+    {
+      "id": "C-002",
+      "text": "Section 1 through Section 10 of H.R. 11312 match the operative text of Senate companion S. 5886 verbatim, defining an open-weight model as one whose weights are made publicly available regardless of license use restrictions.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113121"]
+    },
+    {
+      "id": "C-003",
+      "text": "Under Section 2(3)(B), a downstream person who modifies publicly available weights of an open-weight model and thereby substantially changes a capability or behavior becomes the developer, instead of the original trainer, for injuries arising from that change.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113121"]
+    },
+    {
+      "id": "C-004",
+      "text": "Section 3 excludes defamation and imposes liability regardless of care for reasonably foreseeable injuries to nonusers if an AI system engages in conduct satisfying state-law negligence, intentional tort, or crime elements and neither the user nor an intermediary intended the conduct or was negligent.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113121"]
+    },
+    {
+      "id": "C-005",
+      "text": "Section 4 establishes a rebuttable presumption for mental-state elements, while Sections 6, 7, 9, and 10 create federal and state private suits with a three-year discovery window, preserve state remedies, apply prospectively, and sunset after five years.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113121"]
+    },
+    {
+      "id": "C-006",
+      "text": "For independent open-weight fine-tuners and researchers, the House companion confirms bicameral sponsorship of a framework that hinges on proving which weight modification substantially altered a capability or behavior and whether downstream deployers acted negligently.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-113121"]
+    },
+    {
+      "id": "C-007",
+      "text": "Official BILLSTATUS records show no House Judiciary hearing, markup, or Congressional Budget Office cost estimate for H.R. 11312 as of December 16.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-113122"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-113120",
+      "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-16",
+      "summary": "GovInfo Congressional Bills package listing identifying H.R. 11312 (CLAIM Act) as Introduced in House on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on GovInfo package details endpoint on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded GovInfo listing for H.R. 11312 as Introduced in House."
+        }
+      ]
+    },
+    {
+      "id": "EV-113121",
+      "title": "Official GPO text of H.R. 11312 (BILLS-119hr11312ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-16",
+      "summary": "Full Introduced in House text of H.R. 11312 setting out nonuser strict liability (Sec. 3), open-weight modification liability transfer (Sec. 2(3)(B)), mental-state presumption (Sec. 4), private suits (Secs. 6-7), and 5-year sunset (Sec. 10).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full GPO HTML print with HTTP 200 on 2026-12-16 and confirmed operative Sections 1-10 match S. 5886 verbatim.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved full introduced House bill text and verified parity with S. 5886."
+        }
+      ]
+    },
+    {
+      "id": "EV-113122",
+      "title": "H.R. 11312, 119th Congress, GovInfo BILLSTATUS XML",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official XML record confirming introduction on December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referral to House Committee on the Judiciary.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved official BILLSTATUS XML for H.R. 11312."
+        }
+      ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-113120",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-hr-11312",
+      "proposedChange": "Add H.R. 11312 (CLAIM Act), introduced December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referred to the House Committee on the Judiciary.",
+      "evidence": ["EV-113120", "EV-113121", "EV-113122"]
+    }
+  ],
+  "relatedStories": [
+    "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi"
+  ],
+  "knownLimitations": [
+    "The dispatch reflects the introduced bill and the December 9 referral recorded in BILLSTATUS XML as of December 16.",
+    "Like S. 5886, the introduced text does not specify how courts should measure whether a weight modification substantially changes a capability or behavior."
+  ],
+  "unresolvedQuestions": [
+    "Will the House Judiciary Committee schedule hearings or amendments on H.R. 11312?",
+    "How would courts establish causation and substantial capability changes across chained open-weight fine-tunes?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The dispatch reports official congressional filings and introduced bill text without making materially adverse claims about private parties."
+  },
+  "socialCard": {
+    "title": "House CLAIM Act H.R. 11312 mirrors AI liability bill"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "House bill H.R. 11312 (CLAIM Act) mirrors Senate S. 5886 verbatim, establishing strict nonuser liability rules for AI model developers and shifting liability to open-weight modifiers whose changes substantially alter capabilities."
+    }
+  ],
+  "civicResponse": {
+    "version": 1,
+    "identifier": "H.R. 11312 (CLAIM Act)",
+    "jurisdiction": {
+      "kind": "federal_legislature",
+      "code": "US",
+      "name": "United States Congress"
+    },
+    "status": "Proposed legislation (not enacted law): introduced Dec 9, 2026 by Reps. Lori Trahan and Becca Balint and referred to the House Committee on the Judiciary.",
+    "congressional": {
+      "congress": 119,
+      "session": 2,
+      "measure": "hr",
+      "number": 11312,
+      "state": "pending"
+    },
+    "verifiedOn": "2026-12-16",
+    "evidence": ["EV-113120", "EV-113121", "EV-113122", "EV-101526", "EV-101527"],
+    "provisions": [
+      {
+        "text": "Section 3 establishes strict developer liability for reasonably foreseeable nonuser injuries (excluding defamation) unless a user or intermediary was negligent or intended the conduct.",
+        "evidence": ["EV-113121"]
+      },
+      {
+        "text": "Section 2(3)(B) shifts developer liability to anyone modifying publicly available open-weight model weights if the change substantially alters a capability or behavior causing injury.",
+        "evidence": ["EV-113121"]
+      },
+      {
+        "text": "Sections 4, 6, 7, and 10 create a rebuttable mental-state presumption, a three-year private right of action preserving state protections, and a five-year sunset.",
+        "evidence": ["EV-113121"]
+      }
+    ],
+    "topics": ["open-weight-models", "developer-user-duties", "due-process"],
+    "channels": [
+      {
+        "kind": "website",
+        "value": "https://www.house.gov/representatives/find-your-representative",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. House of Representatives",
+        "label": "Find your U.S. House representative",
+        "evidence": "EV-101526"
+      },
+      {
+        "kind": "website",
+        "value": "https://www.senate.gov/senators/senators-contact.htm",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. Senate",
+        "label": "Contact your U.S. senators",
+        "evidence": "EV-101527"
+      }
+    ],
+    "deadlines": []
+  },
+  "publicDisclosureConfirmed": true
+}

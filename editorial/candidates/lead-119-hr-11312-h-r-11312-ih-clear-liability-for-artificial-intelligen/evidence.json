@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-113120",
+      "title": "H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-16",
+      "summary": "GovInfo Congressional Bills package listing identifying H.R. 11312 (CLAIM Act) as Introduced in House on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on GovInfo package details endpoint on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded GovInfo listing for H.R. 11312 as Introduced in House."
+        }
+      ]
+    },
+    {
+      "id": "EV-113121",
+      "title": "Official GPO text of H.R. 11312 (BILLS-119hr11312ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-16",
+      "summary": "Full Introduced in House text of H.R. 11312 setting out nonuser strict liability (Sec. 3), open-weight modification liability transfer (Sec. 2(3)(B)), mental-state presumption (Sec. 4), private suits (Secs. 6-7), and 5-year sunset (Sec. 10).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full GPO HTML print with HTTP 200 on 2026-12-16 and confirmed operative Sections 1-10 match S. 5886 verbatim.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved full introduced House bill text and verified parity with S. 5886."
+        }
+      ]
+    },
+    {
+      "id": "EV-113122",
+      "title": "H.R. 11312, 119th Congress, GovInfo BILLSTATUS XML",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "publicationDate": "2026-12-10",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official XML record confirming introduction on December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referral to House Committee on the Judiciary.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved official BILLSTATUS XML for H.R. 11312."
+        }
+      ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
+    }
+  ]
+}
