@@ -6,7 +6,7 @@
   "category": "institutional",
   "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-11T16:51:07Z",
-  "updatedAt": "2026-12-14T16:43:15.580Z",
+  "updatedAt": "2026-12-16T16:36:28.880Z",
   "leadOrigin": "existing-pr-6",
   "fingerprints": {
     "billKeys": [],
@@ -44,10 +44,10 @@
   "handoff": {
     "schemaVersion": 1,
     "storyId": "house-cyber-defense-authorized-ai-testing",
-    "revision": 1,
-    "revisionNote": "Initial dispatch on two written statements filed for the December 10 Homeland Security subcommittee hearing.",
+    "revision": 2,
+    "revisionNote": "Editorial quality pass: record full December 10 Homeland Security subcommittee hearing title and add manual distribution copy.",
     "eventAt": "2026-12-10",
-    "discoveredAt": "2026-12-11T16:51:07Z",
+    "discoveredAt": "2026-12-16T16:30:00Z",
     "category": "institutional",
     "disposition": "news_dispatch",
     "headline": "House hearing submissions debate AI defense and legal protections for security testing",
@@ -57,7 +57,7 @@
     "body": [
       {
         "id": "C-001",
-        "text": "The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing on frontier AI, encryption risks and preparedness. Two submissions came from Stacy O'Mara, Armadin's chief policy officer, and Aya Ibrahim, a senior fellow at the AI Now Institute.",
+        "text": "The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection published written statements for its December 10 hearing, \"Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident,\" including submissions from Stacy O'Mara of Armadin and Aya Ibrahim of the AI Now Institute.",
         "claimType": "verified_fact",
         "evidence": [
           "EV-119613",
@@ -179,7 +179,12 @@
     "socialCard": {
       "title": "AI defense and security research at the House"
     },
-    "distributionCopy": [],
+    "distributionCopy": [
+      {
+        "channel": "manual",
+        "text": "Two written submissions to the December 10 House Homeland Security AI-cyber hearing diverge on policy priorities: Armadin calls for legal clarity protecting authorized AI security testing, while AI Now urges basic cybersecurity investment over reliance on defensive AI tools."
+      }
+    ],
     "publicDisclosureConfirmed": true
   },
   "submission": {
@@ -188,10 +193,10 @@
     "prNumber": 6,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/6",
     "submittedInputSha": null,
-    "validatedHeadSha": "75fd46ab141f137f115ed9a27fb5a35dfa3472f5",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/48829782745",
-    "revision": 1,
-    "reviewSummary": "# Owner review\n\nHouse hearing submissions debate AI defense and legal protections for security testing\n\nRevision 1 · Initial dispatch on two written statements filed for the December 10 Homeland Security subcommittee hearing.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe dated written statements establish the witnesses&#39; positions, not the validity of their technical or economic assertions. This dispatch compares selected recommendations, not all testimony or the oral proceedings. It does not establish new law or infer corporate motives.\n\n- This is a comparison of two written statements, not a comprehensive account of the hearing or a transcript.\n- The witnesses&#39; product-performance and empirical claims have not been independently assessed. The source URLs are dated official document permalinks, not independent archive captures.\n- The text and current status of specific bills mentioned by the witnesses were not independently checked&#59; the article does not assert their status or legal effect.\n- How would a proposed protection for authorized AI-assisted testing define permission, scope and eligible researchers&#63;\n- What evidence compares the cost and efficacy of AI-assisted defense with established security measures for smaller organizations&#63;\n\n## Right of reply\n\nThe draft reports attributed public policy recommendations and contrasts their emphasis without repeating accusations about particular companies or asserting misconduct. The owner retains clearance authority.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / house-homeland-ai-cyber-hearing-dec-2026 — Record the published December 10 hearing submissions and the contrasting policy recommendations&#59; do not treat these recommendations as enacted law. (EV-119613, EV-119614)\n\n## Draft distribution copy\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
+    "validatedHeadSha": "9360aa4623f996e6e0dd3de6a67ccaef1e806079",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49847443952",
+    "revision": 2,
+    "reviewSummary": "# Owner review\n\nHouse hearing submissions debate AI defense and legal protections for security testing\n\nRevision 2 · Editorial quality pass: record full December 10 Homeland Security subcommittee hearing title and add manual distribution copy.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe dated written statements establish the witnesses&#39; positions, not the validity of their technical or economic assertions. This dispatch compares selected recommendations, not all testimony or the oral proceedings. It does not establish new law or infer corporate motives.\n\n- This is a comparison of two written statements, not a comprehensive account of the hearing or a transcript.\n- The witnesses&#39; product-performance and empirical claims have not been independently assessed. The source URLs are dated official document permalinks, not independent archive captures.\n- The text and current status of specific bills mentioned by the witnesses were not independently checked&#59; the article does not assert their status or legal effect.\n- How would a proposed protection for authorized AI-assisted testing define permission, scope and eligible researchers&#63;\n- What evidence compares the cost and efficacy of AI-assisted defense with established security measures for smaller organizations&#63;\n\n## Right of reply\n\nThe draft reports attributed public policy recommendations and contrasts their emphasis without repeating accusations about particular companies or asserting misconduct. The owner retains clearance authority.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / house-homeland-ai-cyber-hearing-dec-2026 — Record the published December 10 hearing submissions and the contrasting policy recommendations&#59; do not treat these recommendations as enacted law. (EV-119613, EV-119614)\n\n## Draft distribution copy\n\nmanual — Two written submissions to the December 10 House Homeland Security AI-cyber hearing diverge on policy priorities: Armadin calls for legal clarity protecting authorized AI security testing, while AI Now urges basic cybersecurity investment over reliance on defensive AI tools. https://theopenfrontier.org/ledger/house-cyber-defense-authorized-ai-testing/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,

@@ -6,7 +6,7 @@
   "category": "legislation",
   "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-10T19:46:00Z",
-  "updatedAt": "2026-12-14T16:43:15.580Z",
+  "updatedAt": "2026-12-16T16:36:28.880Z",
   "leadOrigin": "existing-pr-4",
   "fingerprints": {
     "billKeys": [],
@@ -32,10 +32,10 @@
   "handoff": {
     "schemaVersion": 1,
     "storyId": "black-forest-labs-house-ai-policy-testimony",
-    "revision": 1,
-    "revisionNote": "Initial dispatch on the written testimony posted to the House committee repository.",
+    "revision": 2,
+    "revisionNote": "Editorial quality pass: record exact House Judiciary subcommittee hearing title, detail page 2-4 open-model recommendations, add editorial interpretation and regulatory_event update.",
     "eventAt": "2026-12-10",
-    "discoveredAt": "2026-12-10T19:46:00Z",
+    "discoveredAt": "2026-12-16T16:30:00Z",
     "category": "legislation",
     "disposition": "news_dispatch",
     "headline": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
@@ -45,7 +45,7 @@
     "body": [
       {
         "id": "C-001",
-        "text": "Black Forest Labs policy chief Ben Brooks submitted written testimony for the House Judiciary subcommittee’s December 10 hearing on AI policy. The official committee repository published the document that day.",
+        "text": "Black Forest Labs Head of Public Policy Ben Brooks submitted 25-page written testimony titled \"Open Innovation in AI Doesn't Require a Blank Check, But It Does Require Precise Regulation\" for the December 10, 2026 House Judiciary subcommittee hearing \"Agents of Change: The Current State of AI Policy.\"",
         "claimType": "verified_fact",
         "evidence": [
           "EV-119635"
@@ -53,7 +53,7 @@
       },
       {
         "id": "C-002",
-        "text": "Brooks recommended evaluating risks before release and developing ways to disclose them. He argued that future requirements should account for developers’ inability to control independently hosted copies of distributed models.",
+        "text": "Brooks argued that America needs capable open models to prevent concentration of AI tools under a handful of firms, warning that poorly tailored controls or expanded liability could chill open distribution across language, multimodal, agentic, and robotic systems.",
         "claimType": "attributed_statement",
         "evidence": [
           "EV-119635"
@@ -61,7 +61,7 @@
       },
       {
         "id": "C-003",
-        "text": "His recommendations also include predictable compliance duties, limited safe harbors, and allocating responsibilities among developers, modifiers and deployers according to their respective roles.",
+        "text": "On pages 2–3, Brooks recommended treating model-release restrictions as a last resort and prioritizing near-term trend monitoring, resilience standards, gap analysis of existing use laws, pre-release risk evaluation, and risk disclosure frameworks.",
         "claimType": "attributed_statement",
         "evidence": [
           "EV-119635"
@@ -69,7 +69,31 @@
       },
       {
         "id": "C-004",
-        "text": "The testimony is a policy submission rather than a bill or a legislative decision. It does not establish that Congress adopted any recommendation.",
+        "text": "If Congress enacts mandatory mitigation rules, Brooks urged avoiding measures incompatible with open release, including location-, identity-, or use-based export controls, premarket authorization regimes, and persistent kill-switch or shutdown obligations across third-party copies.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-119635"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "Brooks also recommended focusing first on malicious intent and known pre-training and post-training safeguards rather than capability alone, alongside predictable compliance duties, limited safe harbors, and role-based responsibility across developers, modifiers, and deployers.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-119635"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "For independent open-weight developers and researchers, the line between pre-release evaluation and persistent post-release shutdown or export controls reflects the technical reality of open weights: once weights are published, upstream authors cannot monitor or revoke independent copies.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-119635"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "The written testimony is a private witness submission to a congressional subcommittee rather than a bill, committee finding, or enacted legal requirement.",
         "claimType": "verified_fact",
         "evidence": [
           "EV-119635"
@@ -102,7 +126,16 @@
       }
     ],
     "anchorEvidence": "EV-119635",
-    "recordUpdates": [],
+    "recordUpdates": [
+      {
+        "recordType": "regulatory_event",
+        "recordKey": "house-judiciary-ai-policy-hearing-dec-2026",
+        "proposedChange": "Record the December 10, 2026 House Judiciary subcommittee hearing \"Agents of Change: The Current State of AI Policy\" and Black Forest Labs written submission.",
+        "evidence": [
+          "EV-119635"
+        ]
+      }
+    ],
     "relatedStories": [],
     "knownLimitations": [
       "This dispatch concerns written testimony, not a verified transcript of oral remarks.",
@@ -136,10 +169,10 @@
     "prNumber": 4,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
     "submittedInputSha": null,
-    "validatedHeadSha": "665726632ea744a23efa5755dfedfa339e7898e6",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/48632460739",
-    "revision": 1,
-    "reviewSummary": "# Owner review\n\nBlack Forest Labs outlines open-model regulatory proposals in House testimony\n\nRevision 1 · Initial dispatch on the written testimony posted to the House committee repository.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe official House repository establishes the written testimony. Its recommendations are the witness’s policy positions, not congressional findings, enacted requirements or independently measured regulatory effects.\n\n- This dispatch concerns written testimony, not a verified transcript of oral remarks.\n- Other witnesses’ positions and any subsequent congressional action are outside this dispatch.\n- How do other witnesses address pre-release evaluation, downstream liability and open-model distribution&#63;\n- Will these recommendations appear in any introduced legislative text&#63;\n\n## Right of reply\n\nThe dispatch attributes policy recommendations to the witness and makes no materially adverse claim about any party.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n## Draft distribution copy\n\nmanual — New written testimony from Black Forest Labs addresses pre-release risk assessment, downstream control and the allocation of AI compliance duties. The recommendations are not law. https://theopenfrontier.org/ledger/black-forest-labs-house-ai-policy-testimony/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
+    "validatedHeadSha": "19fd0fa853898d0120cd9f2bebd96e4d53bcf316",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49847032524",
+    "revision": 2,
+    "reviewSummary": "# Owner review\n\nBlack Forest Labs outlines open-model regulatory proposals in House testimony\n\nRevision 2 · Editorial quality pass: record exact House Judiciary subcommittee hearing title, detail page 2-4 open-model recommendations, add editorial interpretation and regulatory&#95;event update.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe official House repository establishes the written testimony. Its recommendations are the witness’s policy positions, not congressional findings, enacted requirements or independently measured regulatory effects.\n\n- This dispatch concerns written testimony, not a verified transcript of oral remarks.\n- Other witnesses’ positions and any subsequent congressional action are outside this dispatch.\n- How do other witnesses address pre-release evaluation, downstream liability and open-model distribution&#63;\n- Will these recommendations appear in any introduced legislative text&#63;\n\n## Right of reply\n\nThe dispatch attributes policy recommendations to the witness and makes no materially adverse claim about any party.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / house-judiciary-ai-policy-hearing-dec-2026 — Record the December 10, 2026 House Judiciary subcommittee hearing &#34;Agents of Change: The Current State of AI Policy&#34; and Black Forest Labs written submission. (EV-119635)\n\n## Draft distribution copy\n\nmanual — New written testimony from Black Forest Labs addresses pre-release risk assessment, downstream control and the allocation of AI compliance duties. The recommendations are not law. https://theopenfrontier.org/ledger/black-forest-labs-house-ai-policy-testimony/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,

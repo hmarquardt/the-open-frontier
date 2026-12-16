@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:22:33.800Z",
+  "updatedAt": "2026-12-16T16:36:43.939Z",
   "lastDiscoveryAt": "2026-12-16T12:58:50.861Z",
   "lastBriefingDate": "2026-12-16",
   "discoveryIntervalMinutes": 240,
@@ -10,10 +10,10 @@
       "slug": "black-forest-labs-house-ai-policy-testimony",
       "title": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "updatedAt": "2026-12-16T16:36:28.880Z",
       "prNumber": 4,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "california-executive-order-n-16-26-ai-readiness": {
@@ -65,10 +65,10 @@
       "slug": "house-cyber-defense-authorized-ai-testing",
       "title": "House hearing submissions debate AI defense and legal protections for security testing",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T16:43:15.580Z",
+      "updatedAt": "2026-12-16T16:36:28.880Z",
       "prNumber": 6,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/6",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen": {
@@ -85,9 +85,9 @@
     "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi": {
       "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
-      "title": "S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act",
+      "title": "Senate bill would make AI model developers liable for certain injuries to nonusers",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-14T17:19:14.207Z",
+      "updatedAt": "2026-12-16T16:36:28.880Z",
       "prNumber": 17,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
       "revision": 1,
@@ -120,10 +120,10 @@
       "slug": "trace-act-ai-platform-registration",
       "title": "TRACE Act text details user ID rules, derived models and safe harbor",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-15T16:49:19.226Z",
+      "updatedAt": "2026-12-16T16:36:28.880Z",
       "prNumber": 3,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
-      "revision": 3,
+      "revision": 4,
       "actionableNoteCount": 1
     }
   },
