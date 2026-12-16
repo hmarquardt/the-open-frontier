@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
-  "revision": 1,
-  "revisionNote": "Initial dispatch on the CLAIM Act’s Senate introduction and proposed liability for AI-related injuries to nonusers.",
+  "revision": 2,
+  "revisionNote": "Add verified federal civicResponse metadata (S. 5886) using existing House/Senate contact records and confirm legislative status as of December 16.",
   "eventAt": "2026-12-09",
-  "discoveredAt": "2026-12-14T16:47:14.870Z",
+  "discoveredAt": "2026-12-16T16:30:00Z",
   "category": "legislation",
   "disposition": "news_dispatch",
   "headline": "Senate bill would make AI model developers liable for certain injuries to nonusers",
@@ -134,6 +134,50 @@
           "summary": "Recorded sponsorship and the latest action listed in the supplied status record."
         }
       ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
     }
   ],
   "anchorEvidence": "EV-588600",
@@ -174,5 +218,74 @@
       "text": "The Senate referred the CLAIM Act (S. 5886) to the Judiciary Committee on December 9. The bill would let people injured by AI systems they did not use sue model developers in specified circumstances. It also sets out when someone who modifies an open-weight model would be treated as its developer for an injury linked to the change."
     }
   ],
+  "civicResponse": {
+    "version": 1,
+    "identifier": "S. 5886 (CLAIM Act)",
+    "jurisdiction": {
+      "kind": "federal_legislature",
+      "code": "US",
+      "name": "United States Congress"
+    },
+    "status": "Proposed legislation (not enacted law): introduced Dec 9, 2026 by Sens. Richard Blumenthal and Adam Schiff and referred to the Senate Committee on the Judiciary.",
+    "congressional": {
+      "congress": 119,
+      "session": 2,
+      "measure": "s",
+      "number": 5886,
+      "state": "pending"
+    },
+    "verifiedOn": "2026-12-16",
+    "evidence": [
+      "EV-588600",
+      "EV-588601",
+      "EV-588602",
+      "EV-101526",
+      "EV-101527"
+    ],
+    "provisions": [
+      {
+        "text": "Section 3 establishes strict developer liability for reasonably foreseeable nonuser injuries (excluding defamation) unless a user or intermediary was negligent or intended the conduct.",
+        "evidence": [
+          "EV-588601"
+        ]
+      },
+      {
+        "text": "Section 2(3)(B) shifts developer liability to anyone modifying publicly available open-weight model weights if the change substantially alters a capability or behavior causing injury.",
+        "evidence": [
+          "EV-588601"
+        ]
+      },
+      {
+        "text": "Sections 4, 6, 7, and 10 create a rebuttable mental-state presumption, a three-year private right of action preserving state protections, and a five-year sunset.",
+        "evidence": [
+          "EV-588601"
+        ]
+      }
+    ],
+    "topics": [
+      "open-weight-models",
+      "developer-user-duties",
+      "due-process"
+    ],
+    "channels": [
+      {
+        "kind": "website",
+        "value": "https://www.house.gov/representatives/find-your-representative",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. House of Representatives",
+        "label": "Find your U.S. House representative",
+        "evidence": "EV-101526"
+      },
+      {
+        "kind": "website",
+        "value": "https://www.senate.gov/senators/senators-contact.htm",
+        "verifiedOn": "2026-12-14",
+        "office": "U.S. Senate",
+        "label": "Contact your U.S. senators",
+        "evidence": "EV-101527"
+      }
+    ],
+    "deadlines": []
+  },
   "publicDisclosureConfirmed": true
 }
