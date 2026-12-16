@@ -2,7 +2,7 @@
 
 Senate bill would make AI model developers liable for certain injuries to nonusers
 
-Revision 1 · Initial dispatch on the CLAIM Act’s Senate introduction and proposed liability for AI-related injuries to nonusers.
+Revision 2 · Add verified federal civicResponse metadata &#40;S. 5886&#41; using existing House&#47;Senate contact records and confirm legislative status as of December 16.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -22,6 +22,11 @@ The supplied bill status record lists introduction and referral as the latest ac
 The dispatch describes a public legislative proposal and its potential effects without alleging misconduct by any private person or organization.
 
 Status: not_required. Recipients: none.
+
+## Civic response
+
+Review the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.
+Civic evidence: EV-588600, EV-588601, EV-588602, EV-101526, EV-101527
 
 ## Proposed record changes
 

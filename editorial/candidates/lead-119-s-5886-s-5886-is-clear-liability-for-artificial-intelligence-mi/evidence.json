@@ -63,6 +63,50 @@
           "summary": "Recorded sponsorship and the latest action listed in the supplied status record."
         }
       ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
     }
   ]
 }

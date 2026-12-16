@@ -1,7 +1,7 @@
 ---
 title: Senate bill would make AI model developers liable for certain injuries to nonusers
 description: The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.
-pubDate: 2026-12-14
+pubDate: 2026-12-16
 section: briefing
 author: The Open Frontier editorial desk
 epistemicNote: The supplied bill status record lists introduction and referral as the latest action. S. 5886 is an introduced bill, and the provisions described here are proposals. The assessment of what the bill could mean for open-weight developers is labeled editorial_interpretation.
@@ -9,6 +9,8 @@ sources:
   - EV-588600
   - EV-588601
   - EV-588602
+  - EV-101526
+  - EV-101527
 socialImage: /social/og-lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi.png
 draft: true
 publicationStatus: ready_for_owner_review
@@ -22,6 +24,55 @@ rightOfReply:
   recipients: []
   status: not_required
   note: The dispatch describes a public legislative proposal and its potential effects without alleging misconduct by any private person or organization.
+civicResponse:
+  version: 1
+  identifier: S. 5886 (CLAIM Act)
+  jurisdiction:
+    kind: federal_legislature
+    code: US
+    name: United States Congress
+  status: 'Proposed legislation (not enacted law): introduced Dec 9, 2026 by Sens. Richard Blumenthal and Adam Schiff and referred to the Senate Committee on the Judiciary.'
+  congressional:
+    congress: 119
+    session: 2
+    measure: s
+    number: 5886
+    state: pending
+  verifiedOn: 2026-12-16
+  evidence:
+    - EV-588600
+    - EV-588601
+    - EV-588602
+    - EV-101526
+    - EV-101527
+  provisions:
+    - text: Section 3 establishes strict developer liability for reasonably foreseeable nonuser injuries (excluding defamation) unless a user or intermediary was negligent or intended the conduct.
+      evidence:
+        - EV-588601
+    - text: Section 2(3)(B) shifts developer liability to anyone modifying publicly available open-weight model weights if the change substantially alters a capability or behavior causing injury.
+      evidence:
+        - EV-588601
+    - text: Sections 4, 6, 7, and 10 create a rebuttable mental-state presumption, a three-year private right of action preserving state protections, and a five-year sunset.
+      evidence:
+        - EV-588601
+  topics:
+    - open-weight-models
+    - developer-user-duties
+    - due-process
+  channels:
+    - kind: website
+      value: https://www.house.gov/representatives/find-your-representative
+      verifiedOn: 2026-12-14
+      office: U.S. House of Representatives
+      label: Find your U.S. House representative
+      evidence: EV-101526
+    - kind: website
+      value: https://www.senate.gov/senators/senators-contact.htm
+      verifiedOn: 2026-12-14
+      office: U.S. Senate
+      label: Contact your U.S. senators
+      evidence: EV-101527
+  deadlines: []
 ---
 
 **verified fact** — Sen. Richard Blumenthal &#40;D-CT&#41; introduced S. 5886, the Clear Liability for Artificial Intelligence Misconduct Act, on December 9, 2026, with Sen. Adam Schiff &#40;D-CA&#41; as a cosponsor. The Senate read the bill twice and referred it to the Judiciary Committee. [EV-588600](https://www.govinfo.gov/app/details/BILLS-119s5886is) [EV-588601](https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm) [EV-588602](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml)
