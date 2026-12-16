@@ -4,9 +4,9 @@
   "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
   "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
   "category": "regulation",
-  "state": "discovered",
+  "state": "preparing_handoff",
   "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T08:43:52.574Z",
+  "updatedAt": "2026-12-16T08:44:21.386Z",
   "leadOrigin": "watchlist:federal-register-ai-governance",
   "fingerprints": {
     "billKeys": [],
@@ -64,6 +64,20 @@
       "at": "2026-12-16T08:43:52.574Z",
       "actor": "editorial-discover",
       "reason": "Discovered Federal Register document 2026-25617"
+    },
+    {
+      "from": "discovered",
+      "to": "verifying_primary",
+      "at": "2026-12-16T08:44:21.384Z",
+      "actor": "editorial-verify",
+      "reason": "Starting primary-source verification"
+    },
+    {
+      "from": "verifying_primary",
+      "to": "preparing_handoff",
+      "at": "2026-12-16T08:44:21.386Z",
+      "actor": "editorial-verify",
+      "reason": "Verified 1 primary source(s)"
     }
   ]
 }
