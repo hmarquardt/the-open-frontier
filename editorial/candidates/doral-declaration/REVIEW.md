@@ -2,7 +2,7 @@
 
 G20 Doral Declaration backs risk-based technology deployment and stronger IP protection
 
-Revision 1 · Initial dispatch documenting the G20 Doral Declaration, its emerging technology policy commitments and potential implications for independent AI development.
+Revision 2 · Incorporate complete White House Doral Declaration text including footnote 1 on Super Intelligence, Carolina Principles endorsement, national sovereignty language, and endorsing nations.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
@@ -10,17 +10,13 @@ Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release au
 
 ## Evidence and open questions
 
-The White House publication establishes the leaders’ stated positions and commitments. The available excerpt ends during the innovation section. It establishes no binding domestic AI directive or implementation deadline in the reviewed passages. Implications for independent researchers and open-weight developers are editorial interpretations. The remaining provisions and subsequent implementation are unresolved.
+The complete White House publication establishes the G20 leaders’ stated commitments, Footnote 1 terminology note, and endorsing countries. Statements of intent and policy principles are attributed to the declaration&#59; implications for open-weight developers and independent researchers are editorial interpretation.
 
-- The supplied primary source excerpt ends mid-sentence in the innovation section, preventing verification of subsequent provisions and any additional sections.
-- The text references footnote 1 after Super Intelligence, but the footnote is absent from the available material. The term’s precise scope cannot be established.
-- The reviewed passages contain no explicit treatment of open-weight AI models, independent model evaluations or research access to proprietary systems.
-- No domestic implementing legislation, agency rules, funding allocations or subsequent enforcement records were supplied for verification.
-- How does footnote 1 define or qualify Super Intelligence&#63;
-- Does the complete declaration contain additional AI provisions, implementation deadlines or responsibilities for specific institutions&#63;
-- Which G20 members will translate the declaration’s technology policy positions into domestic legislation, regulatory guidance or binding rules&#63;
-- Will future interoperability standards or intellectual property frameworks address independent research, model weight distribution and third-party evaluation&#63;
-- Will smaller AI developers and independent researchers qualify for any resulting infrastructure, financing or digital access initiatives&#63;
+- The Doral Declaration is a non-binding international summit statement&#59; domestic legal effects depend on subsequent national legislation or agency rulemaking.
+- The declaration contains no explicit treatment of open-weight AI models, model-weight distribution, or independent third-party evaluation rights.
+- The text references the Carolina Principles for Emerging Technologies from the G20 Innovation Ministerial without attaching the ministerial text.
+- Which G20 members will translate the declaration’s sector-specific risk-based principles and Carolina Principles into domestic legislation or binding regulatory rules&#63;
+- Will future G20 interoperability standards and IP frameworks under the 2027 UK presidency address independent research access and open-weight model distribution&#63;
 
 ## Right of reply
 

@@ -9,8 +9,9 @@
       "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
       "publicationDate": "2026-12-15",
       "retrievalDate": "2026-12-15",
-      "summary": "White House publication of the G20 leaders’ Doral Declaration following their Miami summit. The reviewed text covers economic growth, regulatory modernization, smaller enterprises, energy security, critical minerals and emerging technology policy. It advocates risk-based deployment, intellectual property and trade secret protection, interoperability and attention to Super Intelligence cybersecurity risks. The available excerpt ends during the innovation section and does not include the referenced footnote defining or explaining Super Intelligence.",
+      "summary": "Complete White House publication of the G20 leaders’ Doral Declaration from the Miami summit, including the full Innovation section, Footnote 1 clarifying Super Intelligence (SI) vs. Artificial Intelligence (AI), Carolina Principles endorsement, national sovereignty language, Trade, Ebola, and Future Presidencies (2027–2030).",
       "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved complete 27,766-character White House page text directly with HTTP 200 on 2026-12-16, resolving earlier excerpt truncation and verifying Footnote [1].",
       "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
       "language": "en",
       "accessRestricted": false,
@@ -20,6 +21,11 @@
           "revision": 1,
           "date": "2026-12-15",
           "summary": "Recorded the verified White House publication and documented the limits of the available excerpt."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-16",
+          "summary": "Verified complete White House text including Footnote [1] on Super Intelligence (SI), Carolina Principles, national sovereignty commitment, and endorsing G20 and guest observer nations."
         }
       ]
     }
