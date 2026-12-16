@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-200005",
+      "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+      "kind": "regulatory_filing",
+      "publisher": "Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official Federal Register notice page (FR Doc. 2026-25617) published December 16, 2026; full notice text subsequently verified via the Federal Register API full-text endpoint (2026-25617.json / full_text/html) and corroborated by the official GovInfo PDF.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "HTML web route returned an automated access message on initial retrieval, resolved via Federal Register public API full-text HTML and GovInfo PDF on 2026-12-16.",
+      "archiveUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded the primary document metadata and automated access challenge, with substantive meeting details pending verification."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-16",
+          "summary": "Verified complete notice text via Federal Register public API full-text endpoint and corroborated against official GovInfo PDF."
+        }
+      ]
+    },
+    {
+      "id": "EV-200006",
+      "title": "Federal Register FR Doc. 2026-25617 official GovInfo PDF",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office (Federal Register)",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-16",
+      "summary": "Official Federal Register notice establishing January 14 and February 10, 2027 public Zoom meetings of the USCCR Maryland Advisory Committee on artificial intelligence and its application in voting administration, ZoomGov links, toll-free dial-in, and 30-day written comment email (ebohor@usccr.gov).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo PDF endpoint with HTTP 200 on 2026-12-16.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Retrieved complete official Federal Register PDF from GovInfo."
+        }
+      ]
+    }
+  ]
+}

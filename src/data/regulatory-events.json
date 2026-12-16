@@ -58,6 +58,83 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "house-judiciary-ai-policy-hearing-dec-2026",
+      "jurisdiction": "United States (federal)",
+      "body": "U.S. House Committee on the Judiciary, Subcommittee on the Courts, Intellectual Property, Artificial Intelligence, and the Internet",
+      "eventType": "hearing",
+      "title": "House Judiciary subcommittee hearing: Agents of Change: The Current State of AI Policy (Black Forest Labs written submission)",
+      "date": "2026-12-10",
+      "status": "closed",
+      "relatedLegislation": [],
+      "evidence": ["EV-119635"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded December 10, 2026 House Judiciary subcommittee hearing and Ben Brooks (Black Forest Labs) written submission (PR #4 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "house-homeland-ai-cyber-hearing-dec-2026",
+      "jurisdiction": "United States (federal)",
+      "body": "U.S. House Committee on Homeland Security, Subcommittee on Cybersecurity and Infrastructure Protection",
+      "eventType": "hearing",
+      "title": "House Homeland Security subcommittee hearing: Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident",
+      "date": "2026-12-10",
+      "status": "closed",
+      "relatedLegislation": [],
+      "evidence": ["EV-119613", "EV-119614"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded December 10, 2026 House Homeland Security subcommittee hearing submissions by Stacy O'Mara and Aya Ibrahim (PR #6 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "doral-declaration",
+      "jurisdiction": "International (G20)",
+      "body": "G20 Leaders (Miami Summit, hosted by the United States)",
+      "eventType": "guidance",
+      "title": "G20 Doral Declaration on regulatory modernization, emerging technologies (Super Intelligence), IP protection, and interoperability",
+      "date": "2026-12-15",
+      "status": "announced",
+      "relatedLegislation": [],
+      "evidence": ["EV-200004"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded December 15, 2026 White House publication of the G20 leaders’ Doral Declaration including Footnote 1 on Super Intelligence (PR #28 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "fr-2026-25617",
+      "jurisdiction": "United States (federal)",
+      "body": "U.S. Commission on Civil Rights (Maryland Advisory Committee)",
+      "eventType": "comment_period",
+      "title": "Notice of public meetings on artificial intelligence and its application in voting administration (Jan 14 and Feb 10, 2027)",
+      "date": "2026-12-16",
+      "docketId": "FR Doc. 2026-25617",
+      "status": "open_comment",
+      "relatedLegislation": [],
+      "evidence": ["EV-200005", "EV-200006"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-16",
+          "summary": "Recorded Federal Register Doc. 2026-25617 scheduling Jan 14 and Feb 10, 2027 public meetings and 30-day written comment windows (PR #29 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-113010",
+      "title": "Gottheimer office announcement of the TRACE Act",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Josh Gottheimer",
+      "sourceUrl": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "retrievalDate": "2026-12-10",
+      "summary": "The office describes a proposal to register people who transfer certain foreign-developed AI models, agents and tools through open platforms.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/announcement.txt",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113011",
+      "title": "H.R. 11301, 119th Congress, bill record",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301",
+      "retrievalDate": "2026-12-10",
+      "summary": "The bill record identifies Gottheimer as sponsor, gives a December 9 introduction date and records referral to the House Committee on Energy and Commerce.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/bill.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113012",
+      "title": "H.R. 11301, original cosponsors",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/cosponsors",
+      "retrievalDate": "2026-12-10",
+      "summary": "The official cosponsor list records John Moolenaar as an original cosponsor on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/cosponsors.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113013",
+      "title": "H.R. 11301, available text versions",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/text",
+      "retrievalDate": "2026-12-10",
+      "summary": "The Congress.gov API returned an empty list of text versions when checked on December 10, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/text.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113014",
+      "title": "H.R. 11301, House actions",
+      "kind": "public_record",
+      "publisher": "Library of Congress",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11301/all-actions",
+      "retrievalDate": "2026-12-10",
+      "summary": "The House floor actions system records referral to Energy and Commerce, and the Library of Congress lists introduction on December 9, 2026.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/actions.json",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-10",
+          "summary": "Retrieved the primary record and preserved the cited material."
+        }
+      ]
+    },
+    {
+      "id": "EV-113015",
+      "title": "H.R. 11301, 119th Congress, GovInfo BILLSTATUS XML (updated 2026-12-12)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Updated official XML record confirming introduction by Rep. Josh Gottheimer and cosponsor Rep. John Moolenaar on December 9, referral to House Energy and Commerce, and publication of the Introduced in House text version.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved directly from GPO GovInfo bulkdata endpoint with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved updated GovInfo BILLSTATUS XML showing published text version."
+        }
+      ]
+    },
+    {
+      "id": "EV-113016",
+      "title": "H.R. 11301 as Introduced in House (BILLS-119hr11301ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "publicationDate": "2026-12-12",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official GPO Introduced in House bill text for the TRACE Act setting out platform registration duties for downloaders and uploaders, covered-model definitions (including derived models), ICTS parameter thresholds, 2-year retention, safe harbor, and $50,000/$10,000 penalties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved full official GPO bill text with HTTP 200 on 2026-12-14.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Retrieved and reviewed full Introduced in House text of H.R. 11301."
+        }
+      ]
+    },
+    {
+      "id": "EV-101526",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://www.house.gov/representatives/find-your-representative",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official House constituent lookup URL."
+        }
+      ]
+    },
+    {
+      "id": "EV-101527",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "sourceUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "retrievalDate": "2026-12-14",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified HTTP 200 OK on 2026-12-14.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-14",
+          "summary": "Verified official Senate contact directory URL."
+        }
+      ]
+    }
+  ]
+}
