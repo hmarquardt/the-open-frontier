@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T04:22:06.168Z",
-  "lastDiscoveryAt": "2026-12-17T00:30:12.206Z",
+  "updatedAt": "2026-12-17T08:23:20.145Z",
+  "lastDiscoveryAt": "2026-12-17T08:23:13.333Z",
   "lastBriefingDate": "2026-12-16",
   "discoveryIntervalMinutes": 240,
   "candidates": {
@@ -128,9 +128,9 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261217042158",
-    "startedAt": "2026-12-17T04:21:58.862Z",
-    "finishedAt": "2026-12-17T04:22:06.168Z",
+    "runId": "run-20261217082313",
+    "startedAt": "2026-12-17T08:23:13.333Z",
+    "finishedAt": "2026-12-17T08:23:20.145Z",
     "mode": "tick",
     "actor": "hmarquardt",
     "resumedCount": 0,
