@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-200010",
+      "title": "Matilda Quokka 1 public release commit",
+      "kind": "primary_document",
+      "publisher": "Maincode",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "retrievalDate": "2026-12-17",
+      "summary": "Public release commit 7b1b8040f42f5792c8185c11812ee77bcf156ba6 adds 16 Safetensors shards, configuration, tokenizer, license and notice files. The associated history shows December 17.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Version-specific repository commit; release files listed but weight contents not downloaded or executed.",
+      "archiveUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed original model release artifact and recorded the release commit where available."
+        }
+      ]
+    },
+    {
+      "id": "EV-200011",
+      "title": "Matilda Quokka 1 40B model card",
+      "kind": "primary_document",
+      "publisher": "Maincode",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+      "retrievalDate": "2026-12-17",
+      "summary": "The model card identifies a dense 39.1B-parameter retrofit transformer assembled from Qwen layers; reports base-model training compute and evaluation results, serving requirements and license.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read original developer model card at the sole release commit. The commit permalink identifies the version of the card; reported measurements are not independently replicated.",
+      "archiveUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed original model release artifact and recorded the release commit where available."
+        }
+      ]
+    },
+    {
+      "id": "EV-200012",
+      "title": "Matilda Quokka 1 license and attribution notice",
+      "kind": "primary_document",
+      "publisher": "Maincode",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/blob/main/NOTICE",
+      "retrievalDate": "2026-12-17",
+      "summary": "The notice identifies Qwen3.8-27B and Qwen3.6-27B as upstream models, states Apache 2.0 licensing, and describes Maincode's alterations.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read NOTICE and LICENSE displayed on the single verified release commit; source is the developer's licensing declaration, not independent legal clearance.",
+      "archiveUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed original model release artifact and recorded the release commit where available."
+        }
+      ]
+    }
+  ]
+}
