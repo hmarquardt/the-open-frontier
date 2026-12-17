@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-238500",
+      "title": "H.R. 2385, House-engrossed CREATE AI Act of 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385eh/html/BILLS-119hr2385eh.htm",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-17",
+      "summary": "Official House-engrossed text dated December 14, 2026, including proposed sections 5601–5603 on establishment, eligible users, resources, interoperability, fee structure and research security.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385eh/html/BILLS-119hr2385eh.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Read the official dated GPO record and verified the cited provisions."
+        }
+      ]
+    },
+    {
+      "id": "EV-238501",
+      "title": "Congressional Record, House debate and passage of H.R. 2385",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-17",
+      "summary": "Official December 14 floor proceedings, pages H7120–H7123, record debate and passage as amended under suspension of the rules.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Read the official dated GPO record and verified the cited provisions."
+        }
+      ]
+    }
+  ]
+}
