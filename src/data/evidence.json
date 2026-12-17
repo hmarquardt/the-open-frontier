@@ -1757,6 +1757,249 @@
           "summary": "Retrieved complete official Federal Register PDF from GovInfo."
         }
       ]
+    },
+    {
+      "id": "EV-238500",
+      "title": "H.R. 2385, House-engrossed CREATE AI Act of 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385eh/html/BILLS-119hr2385eh.htm",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-17",
+      "summary": "Official House-engrossed text dated December 14, 2026, including proposed sections 5601–5603 on establishment, eligible users, resources, interoperability, fee structure and research security.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385eh/html/BILLS-119hr2385eh.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Read the official dated GPO record and verified the cited provisions."
+        }
+      ]
+    },
+    {
+      "id": "EV-238501",
+      "title": "Congressional Record, House debate and passage of H.R. 2385",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-17",
+      "summary": "Official December 14 floor proceedings, pages H7120–H7123, record debate and passage as amended under suspension of the rules.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-14/html/CREC-2026-12-14-pt1-PgH7120.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Read the official dated GPO record and verified the cited provisions."
+        }
+      ]
+    },
+    {
+      "id": "EV-596200",
+      "title": "Tax AI Data Centers Act, Senate Legislative Counsel draft GAI26651 5MS",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "sourceUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-TEXT.pdf",
+      "retrievalDate": "2026-12-17",
+      "summary": "Seven-page legislative draft linked from the December 15 announcement, with proposed Internal Revenue Code section 5000E, definitions, rates, taxpayer obligations, reporting and effective date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Official sponsor-hosted, version-identifiable PDF; not a numbered GPO bill print or independently archived copy.",
+      "archiveUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-TEXT.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596201",
+      "title": "Congressional Record, S. 5962 introduction and finance referral",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-17",
+      "summary": "Senate proceedings on December 15 record Elizabeth Warren introducing S. 5962 for herself and Lisa Blunt Rochester, referred to Finance.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596202",
+      "title": "Congressional Record, H.R. 11462 introduction and Ways and Means referral",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-17",
+      "summary": "House proceedings on December 15 record Brad Schneider introducing H.R. 11462, a proposed excise tax on AI data-center energy usage, referred to Ways and Means.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596203",
+      "title": "Warren, Blunt Rochester and Schneider announce Tax AI Data Centers Act",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "sourceUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-17",
+      "summary": "Sponsors explain the proposal and argue that energy-linked taxation could compensate communities and fund support for workers and families. The release links the draft text and Budget Lab estimate.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official announcement permalink; no independent archive capture verified.",
+      "archiveUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596204",
+      "title": "The Budget Lab analysis of Tax AI Data Centers Act",
+      "kind": "primary_document",
+      "publisher": "The Budget Lab at Yale",
+      "sourceUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-SCORE.pdf",
+      "retrievalDate": "2026-12-17",
+      "summary": "Two-page analysis estimates approximately $441 billion in 2027–2036 and discusses efficiency responses, cancellations and bunching below the upper threshold.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Analyst's original analysis linked by the sponsor; a forecast, not official congressional budget scoring or collected revenues.",
+      "archiveUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-SCORE.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-200010",
+      "title": "Matilda Quokka 1 public release commit",
+      "kind": "primary_document",
+      "publisher": "Maincode",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "retrievalDate": "2026-12-17",
+      "summary": "Public release commit 7b1b8040f42f5792c8185c11812ee77bcf156ba6 adds 16 Safetensors shards, configuration, tokenizer, license and notice files. The associated history shows December 17.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Version-specific repository commit; release files listed but weight contents not downloaded or executed.",
+      "archiveUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed original model release artifact and recorded the release commit where available."
+        }
+      ]
+    },
+    {
+      "id": "EV-200011",
+      "title": "Matilda Quokka 1 40B model card",
+      "kind": "primary_document",
+      "publisher": "Maincode",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+      "retrievalDate": "2026-12-17",
+      "summary": "The model card identifies a dense 39.1B-parameter retrofit transformer assembled from Qwen layers; reports base-model training compute and evaluation results, serving requirements and license.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read original developer model card at the sole release commit. The commit permalink identifies the version of the card; reported measurements are not independently replicated.",
+      "archiveUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed original model release artifact and recorded the release commit where available."
+        }
+      ]
+    },
+    {
+      "id": "EV-200012",
+      "title": "Matilda Quokka 1 license and attribution notice",
+      "kind": "primary_document",
+      "publisher": "Maincode",
+      "sourceUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/blob/main/NOTICE",
+      "retrievalDate": "2026-12-17",
+      "summary": "The notice identifies Qwen3.8-27B and Qwen3.6-27B as upstream models, states Apache 2.0 licensing, and describes Maincode's alterations.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read NOTICE and LICENSE displayed on the single verified release commit; source is the developer's licensing declaration, not independent legal clearance.",
+      "archiveUrl": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B/commit/7b1b8040f42f5792c8185c11812ee77bcf156ba6",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed original model release artifact and recorded the release commit where available."
+        }
+      ]
+    },
+    {
+      "id": "EV-238502",
+      "title": "BILLSTATUS record for H.R. 2385, 119th Congress",
+      "kind": "public_record",
+      "publisher": "Library of Congress, Congressional Research Service (GovInfo)",
+      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2385.xml",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-17",
+      "summary": "Machine-readable BILLSTATUS file updated December 16, 2026. It lists Rep. Jay Obernolte (R-CA-23) as sponsor with Rep. Donald S. Beyer (D-VA-8) as an original cosponsor, records House Science, Space, and Technology Committee reporting on December 14 after a June 25 markup, records House passage by voice vote on December 14, and records receipt in the Senate and referral to the Commerce, Science, and Transportation Committee on December 15. The latest action is that Senate referral.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the GovInfo BILLSTATUS XML directly over HTTPS on 2026-12-17 and read the sponsors, cosponsors, committees, actions and latestAction elements. The file is versioned only by its updateDate, so this reading is dated.",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Retrieved BILLSTATUS XML to verify sponsorship, committee reporting and the Senate referral before adding the H.R. 2385 tracker record."
+        }
+      ]
     }
   ]
 }

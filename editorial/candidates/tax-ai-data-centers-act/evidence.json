@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-596200",
+      "title": "Tax AI Data Centers Act, Senate Legislative Counsel draft GAI26651 5MS",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "sourceUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-TEXT.pdf",
+      "retrievalDate": "2026-12-17",
+      "summary": "Seven-page legislative draft linked from the December 15 announcement, with proposed Internal Revenue Code section 5000E, definitions, rates, taxpayer obligations, reporting and effective date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Official sponsor-hosted, version-identifiable PDF; not a numbered GPO bill print or independently archived copy.",
+      "archiveUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-TEXT.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596201",
+      "title": "Congressional Record, S. 5962 introduction and finance referral",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-17",
+      "summary": "Senate proceedings on December 15 record Elizabeth Warren introducing S. 5962 for herself and Lisa Blunt Rochester, referred to Finance.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596202",
+      "title": "Congressional Record, H.R. 11462 introduction and Ways and Means referral",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-17",
+      "summary": "House proceedings on December 15 record Brad Schneider introducing H.R. 11462, a proposed excise tax on AI data-center energy usage, referred to Ways and Means.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596203",
+      "title": "Warren, Blunt Rochester and Schneider announce Tax AI Data Centers Act",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "sourceUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-17",
+      "summary": "Sponsors explain the proposal and argue that energy-linked taxation could compensate communities and fund support for workers and families. The release links the draft text and Budget Lab estimate.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official announcement permalink; no independent archive capture verified.",
+      "archiveUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596204",
+      "title": "The Budget Lab analysis of Tax AI Data Centers Act",
+      "kind": "primary_document",
+      "publisher": "The Budget Lab at Yale",
+      "sourceUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-SCORE.pdf",
+      "retrievalDate": "2026-12-17",
+      "summary": "Two-page analysis estimates approximately $441 billion in 2027–2036 and discusses efficiency responses, cancellations and bunching below the upper threshold.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Analyst's original analysis linked by the sponsor; a forecast, not official congressional budget scoring or collected revenues.",
+      "archiveUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-SCORE.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    }
+  ]
+}

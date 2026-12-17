@@ -670,6 +670,10 @@ main {
 .record__body {
   max-width: var(--measure);
   color: var(--paper-dim);
+  /* Evidence summaries quote full commit hashes and document URLs verbatim. A
+     forty-character token must wrap instead of widening the page past the
+     viewport, which is how a 320px reader would otherwise get a sideways scroll. */
+  overflow-wrap: anywhere;
 }
 
 /* ---------- Definition lists ---------- */

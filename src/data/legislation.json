@@ -377,6 +377,134 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "us-119-hr-2385",
+      "billNumber": "H.R. 2385",
+      "title": "Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 (CREATE AI Act)",
+      "jurisdiction": "United States",
+      "chamber": "lower",
+      "session": "119th Congress, 2d Session",
+      "status": "passed_one_chamber",
+      "statusDate": "2026-12-14",
+      "introducedDate": "2025-03-26",
+      "keyProvisions": [
+        "Introduced March 26, 2025 by Rep. Jay Obernolte with Rep. Donald S. Beyer as an original cosponsor; reported by the House Science, Space, and Technology Committee on December 14, 2026 and passed the House by voice vote that day. Not enacted law.",
+        "Section 3 would add a new title to the National Artificial Intelligence Initiative Act directing NSF to establish the NAIRR if the director finds the existing pilot successful, with goals covering research, workforce skills and domestic research capacity.",
+        "Section 5603(a) limits access to US-based researchers, educators and students at qualifying domestic entities, certain federal and federally funded research-center staff, qualifying small businesses with prior agency funding, and categories NSF and OSTP may add.",
+        "Section 5603(c) permits an NSF fee schedule that must include a free tier tied to appropriated funding, projected costs and demand; additional capacity may carry cost-based charges. No per-user GPU allocation or unlimited free compute is guaranteed.",
+        "Section 5603(b) directs NSF to encourage open-source and cross-platform interoperability where practicable without imposing a universal open-weight release requirement, and requires governance policies on safety, ethics, privacy, security and civil rights.",
+        "Received in the Senate and referred to the Commerce, Science, and Transportation Committee on December 15, 2026; no Senate committee action is recorded in the retrieved record."
+      ],
+      "sponsors": [
+        {
+          "name": "Jay Obernolte",
+          "role": "sponsor",
+          "evidence": ["EV-238502"]
+        },
+        {
+          "name": "Donald S. Beyer",
+          "role": "cosponsor",
+          "evidence": ["EV-238502"]
+        }
+      ],
+      "officialRecord": {
+        "label": "H.R. 2385 as Engrossed in House — official GPO text",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2385eh/html/BILLS-119hr2385eh.htm",
+        "evidence": ["EV-238500"]
+      },
+      "lastVerified": "2026-12-17",
+      "evidence": ["EV-238500", "EV-238501", "EV-238502"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Added H.R. 2385 (CREATE AI Act) from the official GPO engrossed text and Congressional Record, with BILLSTATUS confirming sponsorship, committee reporting and the December 15 Senate referral (PR #34 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "us-119-s-5962",
+      "billNumber": "S. 5962",
+      "title": "Tax AI Data Centers Act",
+      "jurisdiction": "United States",
+      "chamber": "upper",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-15",
+      "introducedDate": "2026-12-15",
+      "keyProvisions": [
+        "Introduced December 15, 2026 by Sen. Elizabeth Warren with Sen. Lisa Blunt Rochester and referred to the Senate Committee on Finance; proposed legislation, not enacted law.",
+        "Sponsor-released Senate Legislative Counsel draft GAI26651 5MS proposes Internal Revenue Code section 5000E: $0.10 per kWh at covered AI data-center facilities with peak demand of 20 through 500 MW and $0.20 above 500 MW, with no rate below 20 MW.",
+        "Excludes facilities exclusively owned or operated by universities, federally funded research and development centers, federal, state, local or tribal governments and wholly owned tribal entities; the taxpayer is the utility account holder or, for self-generated power, the generator.",
+        "Rates would rise with inflation for taxable years beginning after 2027; Treasury would issue implementing and anti-avoidance guidance; utilities would report annual consumption and interconnected peak demand by January 31; the tax would apply to years beginning after December 31, 2026.",
+        "The numbered Senate print was not accessible at retrieval, so the operative details describe the sponsor draft, which carries an unassigned bill number rather than a verified GPO print of S. 5962."
+      ],
+      "sponsors": [
+        {
+          "name": "Elizabeth Warren",
+          "role": "sponsor",
+          "evidence": ["EV-596201"]
+        },
+        {
+          "name": "Lisa Blunt Rochester",
+          "role": "cosponsor",
+          "evidence": ["EV-596201"]
+        }
+      ],
+      "officialRecord": {
+        "label": "Congressional Record, December 15, 2026 — recorded introduction of S. 5962",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+        "evidence": ["EV-596201"]
+      },
+      "lastVerified": "2026-12-17",
+      "evidence": ["EV-596200", "EV-596201", "EV-596203"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Added S. 5962 from the Congressional Record introduction and Finance referral plus the sponsor-released operative draft and announcement (PR #35 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "us-119-hr-11462",
+      "billNumber": "H.R. 11462",
+      "title": "Tax AI Data Centers Act",
+      "jurisdiction": "United States",
+      "chamber": "lower",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-15",
+      "introducedDate": "2026-12-15",
+      "keyProvisions": [
+        "Introduced December 15, 2026 by Rep. Brad Schneider and referred to the House Committee on Ways and Means; a proposed excise tax on AI data-center energy usage, not enacted law.",
+        "Sponsors describe H.R. 11462 as the House companion to S. 5962. The numbered House print was not accessible at retrieval, so rate structure, facility definition and exemptions are not confirmed against the introduced House text."
+      ],
+      "sponsors": [
+        {
+          "name": "Brad Schneider",
+          "role": "sponsor",
+          "evidence": ["EV-596202"]
+        }
+      ],
+      "officialRecord": {
+        "label": "Congressional Record, December 15, 2026 — recorded introduction of H.R. 11462",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+        "evidence": ["EV-596202"]
+      },
+      "lastVerified": "2026-12-17",
+      "evidence": ["EV-596202", "EV-596203"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Added H.R. 11462 from the Congressional Record introduction and Ways and Means referral plus the joint sponsor announcement (PR #35 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }
