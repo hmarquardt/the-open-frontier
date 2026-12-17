@@ -61,7 +61,7 @@
   "snapshots": [
     {
       "congress": 119,
-      "revision": 1,
+      "revision": 2,
       "effectiveFrom": "2025-01-03T17:00:00Z",
       "effectiveUntil": "2027-01-03T17:00:00Z",
       "recordedOn": "2026-12-11",
@@ -454,41 +454,11 @@
           "address": "153 CHOB, Washington, DC 20515"
         },
         {
-          "id": "S001198",
-          "name": "Dan Sullivan",
-          "chamber": "senate",
-          "state": "AK",
-          "committees": ["SSAS00", "SSCM00", "SSEV00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.sullivan.senate.gov/contact/email",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.sullivan.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022243004",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "706 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "M001153",
           "name": "Lisa Murkowski",
           "chamber": "senate",
           "state": "AK",
-          "committees": ["SLIA00", "SSAP00", "SSEG00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -509,7 +479,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIA00", "SSAP00", "SSEG00", "SSHR00"],
           "address": "522 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S001198",
+          "name": "Dan Sullivan",
+          "chamber": "senate",
+          "state": "AK",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.sullivan.senate.gov/contact/email",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.sullivan.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022243004",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SSAS00", "SSCM00", "SSEV00", "SSVA00"],
+          "address": "706 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "M001212",
@@ -720,8 +720,7 @@
           "name": "Katie Boyd Britt",
           "chamber": "senate",
           "state": "AL",
-          "committees": ["JCSE00", "SSAP00", "SSBK00", "SSJU00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -742,6 +741,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SSAP00", "SSBK00", "SSJU00", "SSRA00"],
           "address": "416 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -749,8 +749,7 @@
           "name": "Tommy Tuberville",
           "chamber": "senate",
           "state": "AL",
-          "committees": ["SPAG00", "SSAF00", "SSAS00", "SSHR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -771,6 +770,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SPAG00", "SSAF00", "SSAS00", "SSHR00", "SSVA00"],
           "address": "455 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -928,8 +928,7 @@
           "name": "John Boozman",
           "chamber": "senate",
           "state": "AR",
-          "committees": ["JCSE00", "SSAF00", "SSAP00", "SSEV00", "SSRA00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -950,6 +949,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SSAF00", "SSAP00", "SSEV00", "SSRA00", "SSVA00"],
           "address": "555 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -957,8 +957,7 @@
           "name": "Tom Cotton",
           "chamber": "senate",
           "state": "AR",
-          "committees": ["JSEC00", "SLIN00", "SSAS00", "SSEG00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -979,6 +978,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "SLIN00", "SSAS00", "SSEG00"],
           "address": "326 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -1252,41 +1252,11 @@
           "address": "2057 RHOB, Washington, DC 20515"
         },
         {
-          "id": "K000377",
-          "name": "Mark Kelly",
-          "chamber": "senate",
-          "state": "AZ",
-          "committees": ["JSEC00", "SLIN00", "SPAG00", "SSAS00", "SSEV00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.kelly.senate.gov/contact/contact-form/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.kelly.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242235",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "516 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "G000574",
           "name": "Ruben Gallego",
           "chamber": "senate",
           "state": "AZ",
-          "committees": ["JCSE00", "SSBK00", "SSEG00", "SSGA00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -1307,7 +1277,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SSBK00", "SSEG00", "SSGA00", "SSVA00"],
           "address": "302 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "K000377",
+          "name": "Mark Kelly",
+          "chamber": "senate",
+          "state": "AZ",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.kelly.senate.gov/contact/contact-form/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.kelly.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242235",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JSEC00", "SLIN00", "SPAG00", "SSAS00", "SSEV00"],
+          "address": "516 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "G000607",
@@ -2834,41 +2834,11 @@
           "address": "2467 RHOB, Washington, DC 20515"
         },
         {
-          "id": "S001150",
-          "name": "Adam B. Schiff",
-          "chamber": "senate",
-          "state": "CA",
-          "committees": ["SSAF00", "SSEV00", "SSJU00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.schiff.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.schiff.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022243841",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "112 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "P000145",
           "name": "Alex Padilla",
           "chamber": "senate",
           "state": "CA",
-          "committees": ["JSLC00", "JSPR00", "SSBU00", "SSEG00", "SSEV00", "SSJU00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -2889,7 +2859,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSLC00", "JSPR00", "SSBU00", "SSEG00", "SSEV00", "SSJU00", "SSRA00"],
           "address": "331 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S001150",
+          "name": "Adam B. Schiff",
+          "chamber": "senate",
+          "state": "CA",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.schiff.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.schiff.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022243841",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SSAF00", "SSEV00", "SSJU00", "SSSB00"],
+          "address": "112 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "D000197",
@@ -3132,41 +3132,11 @@
           "address": "1229 LHOB, Washington, DC 20515"
         },
         {
-          "id": "H000273",
-          "name": "John W. Hickenlooper",
-          "chamber": "senate",
-          "state": "CO",
-          "committees": ["SSCM00", "SSEG00", "SSHR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.hickenlooper.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.hickenlooper.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022245941",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "316 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001267",
           "name": "Michael F. Bennet",
           "chamber": "senate",
           "state": "CO",
-          "committees": ["SLIN00", "SSAF00", "SSFI00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -3187,7 +3157,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIN00", "SSAF00", "SSFI00", "SSRA00"],
           "address": "261 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "H000273",
+          "name": "John W. Hickenlooper",
+          "chamber": "senate",
+          "state": "CO",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.hickenlooper.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.hickenlooper.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022245941",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SSCM00", "SSEG00", "SSHR00", "SSSB00"],
+          "address": "316 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "L000557",
@@ -3340,41 +3340,11 @@
           "address": "2049 RHOB, Washington, DC 20515"
         },
         {
-          "id": "M001169",
-          "name": "Christopher Murphy",
-          "chamber": "senate",
-          "state": "CT",
-          "committees": ["SSAP00", "SSFR00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.murphy.senate.gov/contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.murphy.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022244041",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "136 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001277",
           "name": "Richard Blumenthal",
           "chamber": "senate",
           "state": "CT",
-          "committees": ["SCNC00", "SSAS00", "SSGA00", "SSJU00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -3395,7 +3365,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SCNC00", "SSAS00", "SSGA00", "SSJU00", "SSVA00"],
           "address": "503 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "M001169",
+          "name": "Christopher Murphy",
+          "chamber": "senate",
+          "state": "CT",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.murphy.senate.gov/contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.murphy.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022244041",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SSAP00", "SSFR00", "SSHR00"],
+          "address": "136 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "N000147",
@@ -3458,41 +3458,11 @@
           "address": "1306 LHOB, Washington, DC 20515"
         },
         {
-          "id": "C001088",
-          "name": "Christopher A. Coons",
-          "chamber": "senate",
-          "state": "DE",
-          "committees": ["SLET00", "SSAP00", "SSFR00", "SSJU00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.coons.senate.gov/contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.coons.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022245042",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "218 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001303",
           "name": "Lisa Blunt Rochester",
           "chamber": "senate",
           "state": "DE",
-          "committees": ["SSBK00", "SSCM00", "SSEV00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -3513,7 +3483,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSBK00", "SSCM00", "SSEV00", "SSHR00"],
           "address": "513 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "C001088",
+          "name": "Christopher A. Coons",
+          "chamber": "senate",
+          "state": "DE",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.coons.senate.gov/contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.coons.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022245042",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLET00", "SSAP00", "SSFR00", "SSJU00", "SSSB00"],
+          "address": "218 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "P000622",
@@ -4330,8 +4330,7 @@
           "name": "Ashley Moody",
           "chamber": "senate",
           "state": "FL",
-          "committees": ["JSEC00", "SPAG00", "SSAS00", "SSGA00", "SSHR00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -4352,6 +4351,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "SPAG00", "SSAS00", "SSGA00", "SSHR00", "SSJU00"],
           "address": "387 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -4359,8 +4359,7 @@
           "name": "Rick Scott",
           "chamber": "senate",
           "state": "FL",
-          "committees": ["SPAG00", "SSAS00", "SSBU00", "SSFR00", "SSGA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -4381,6 +4380,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SPAG00", "SSAS00", "SSBU00", "SSFR00", "SSGA00"],
           "address": "110 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -4802,8 +4802,7 @@
           "name": "Jon Ossoff",
           "chamber": "senate",
           "state": "GA",
-          "committees": ["SLIN00", "SSAP00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -4824,6 +4823,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIN00", "SSAP00", "SSRA00"],
           "address": "317 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -4831,8 +4831,7 @@
           "name": "Raphael G. Warnock",
           "chamber": "senate",
           "state": "GA",
-          "committees": ["SPAG00", "SSAF00", "SSBK00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -4853,6 +4852,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SPAG00", "SSAF00", "SSBK00", "SSFI00"],
           "address": "717 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -4946,41 +4946,11 @@
           "address": "1027 LHOB, Washington, DC 20515"
         },
         {
-          "id": "S001194",
-          "name": "Brian Schatz",
-          "chamber": "senate",
-          "state": "HI",
-          "committees": ["SLET00", "SLIA00", "SSAP00", "SSCM00", "SSFR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.schatz.senate.gov/contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.schatz.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022243934",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "722 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "H001042",
           "name": "Mazie K. Hirono",
           "chamber": "senate",
           "state": "HI",
-          "committees": ["SSAS00", "SSEG00", "SSJU00", "SSSB00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -5001,7 +4971,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSEG00", "SSJU00", "SSSB00", "SSVA00"],
           "address": "109 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S001194",
+          "name": "Brian Schatz",
+          "chamber": "senate",
+          "state": "HI",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.schatz.senate.gov/contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.schatz.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022243934",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLET00", "SLIA00", "SSAP00", "SSCM00", "SSFR00"],
+          "address": "722 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "M001215",
@@ -5124,41 +5124,11 @@
           "address": "2434 RHOB, Washington, DC 20515"
         },
         {
-          "id": "G000386",
-          "name": "Chuck Grassley",
-          "chamber": "senate",
-          "state": "IA",
-          "committees": ["JSTX00", "SCNC00", "SSAF00", "SSBU00", "SSFI00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.grassley.senate.gov/contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.grassley.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022243744",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "135 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "E000295",
           "name": "Joni Ernst",
           "chamber": "senate",
           "state": "IA",
-          "committees": ["SSAF00", "SSAS00", "SSGA00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -5179,7 +5149,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAF00", "SSAS00", "SSGA00", "SSSB00"],
           "address": "260 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "G000386",
+          "name": "Chuck Grassley",
+          "chamber": "senate",
+          "state": "IA",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.grassley.senate.gov/contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.grassley.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022243744",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JSTX00", "SCNC00", "SSAF00", "SSBU00", "SSFI00", "SSJU00"],
+          "address": "135 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "F000469",
@@ -5242,41 +5242,11 @@
           "address": "2084 RHOB, Washington, DC 20515"
         },
         {
-          "id": "R000584",
-          "name": "James E. Risch",
-          "chamber": "senate",
-          "state": "ID",
-          "committees": ["SCNC00", "SLET00", "SLIN00", "SSEG00", "SSFR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.risch.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.risch.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242752",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "483 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "C000880",
           "name": "Mike Crapo",
           "chamber": "senate",
           "state": "ID",
-          "committees": ["JSTX00", "SSBK00", "SSBU00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -5297,7 +5267,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSTX00", "SSBK00", "SSBU00", "SSFI00"],
           "address": "239 Dirksen Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "R000584",
+          "name": "James E. Risch",
+          "chamber": "senate",
+          "state": "ID",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.risch.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.risch.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242752",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SCNC00", "SLET00", "SLIN00", "SSEG00", "SSFR00", "SSSB00"],
+          "address": "483 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "J000309",
@@ -5814,8 +5814,7 @@
           "name": "Richard J. Durbin",
           "chamber": "senate",
           "state": "IL",
-          "committees": ["SSAF00", "SSAP00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -5836,6 +5835,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAF00", "SSAP00", "SSJU00"],
           "address": "711 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -5843,8 +5843,7 @@
           "name": "Tammy Duckworth",
           "chamber": "senate",
           "state": "IL",
-          "committees": ["SSAS00", "SSCM00", "SSFR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -5865,6 +5864,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSCM00", "SSFR00", "SSVA00"],
           "address": "524 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -6142,8 +6142,7 @@
           "name": "Jim Banks",
           "chamber": "senate",
           "state": "IN",
-          "committees": ["SSAS00", "SSBK00", "SSHR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6164,6 +6163,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSBK00", "SSHR00", "SSVA00"],
           "address": "303 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -6171,8 +6171,7 @@
           "name": "Todd Young",
           "chamber": "senate",
           "state": "IN",
-          "committees": ["SLIN00", "SSCM00", "SSFI00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6193,6 +6192,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIN00", "SSCM00", "SSFI00", "SSSB00"],
           "address": "185 Dirksen Senate Office Building Washington DC\n      20510"
         },
         {
@@ -6320,8 +6320,7 @@
           "name": "Jerry Moran",
           "chamber": "senate",
           "state": "KS",
-          "committees": ["SLIA00", "SLIN00", "SSAF00", "SSAP00", "SSCM00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6342,6 +6341,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIA00", "SLIN00", "SSAF00", "SSAP00", "SSCM00", "SSVA00"],
           "address": "521 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -6349,8 +6349,7 @@
           "name": "Roger Marshall",
           "chamber": "senate",
           "state": "KS",
-          "committees": ["SSAF00", "SSBU00", "SSFI00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6371,6 +6370,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAF00", "SSBU00", "SSFI00", "SSHR00"],
           "address": "479A Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -6558,8 +6558,7 @@
           "name": "Mitch McConnell",
           "chamber": "senate",
           "state": "KY",
-          "committees": ["JSLC00", "JSPR00", "SSAF00", "SSAP00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6580,6 +6579,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSLC00", "JSPR00", "SSAF00", "SSAP00", "SSRA00"],
           "address": "317 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -6587,8 +6587,7 @@
           "name": "Rand Paul",
           "chamber": "senate",
           "state": "KY",
-          "committees": ["SSFR00", "SSGA00", "SSHR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6609,6 +6608,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSFR00", "SSGA00", "SSHR00", "SSSB00"],
           "address": "295 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -6790,8 +6790,7 @@
           "name": "Bill Cassidy",
           "chamber": "senate",
           "state": "LA",
-          "committees": ["SSEG00", "SSFI00", "SSHR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6812,6 +6811,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSEG00", "SSFI00", "SSHR00", "SSVA00"],
           "address": "455 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -6819,8 +6819,7 @@
           "name": "John Kennedy",
           "chamber": "senate",
           "state": "LA",
-          "committees": ["SSAP00", "SSBK00", "SSBU00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -6841,6 +6840,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSBK00", "SSBU00", "SSJU00"],
           "address": "437 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -7118,8 +7118,7 @@
           "name": "Edward J. Markey",
           "chamber": "senate",
           "state": "MA",
-          "committees": ["SSCM00", "SSEV00", "SSHR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -7140,6 +7139,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSCM00", "SSEV00", "SSHR00", "SSSB00"],
           "address": "255 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -7147,8 +7147,7 @@
           "name": "Elizabeth Warren",
           "chamber": "senate",
           "state": "MA",
-          "committees": ["SPAG00", "SSAS00", "SSBK00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -7169,6 +7168,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SPAG00", "SSAS00", "SSBK00", "SSFI00"],
           "address": "311 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -7404,8 +7404,7 @@
           "name": "Angela D. Alsobrooks",
           "chamber": "senate",
           "state": "MD",
-          "committees": ["SPAG00", "SSBK00", "SSEV00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -7426,6 +7425,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SPAG00", "SSBK00", "SSEV00", "SSHR00"],
           "address": "374 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -7433,8 +7433,7 @@
           "name": "Chris Van Hollen",
           "chamber": "senate",
           "state": "MD",
-          "committees": ["SSAP00", "SSBK00", "SSBU00", "SSFR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -7455,6 +7454,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSBK00", "SSBU00", "SSFR00"],
           "address": "730 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -7518,41 +7518,11 @@
           "address": "1107 LHOB, Washington, DC 20515"
         },
         {
-          "id": "K000383",
-          "name": "Angus S., Jr. King",
-          "chamber": "senate",
-          "state": "ME",
-          "committees": ["SLIN00", "SSAS00", "SSEG00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.king.senate.gov/contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.king.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022245344",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "133 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "C001035",
           "name": "Susan M. Collins",
           "chamber": "senate",
           "state": "ME",
-          "committees": ["SLIN00", "SSAP00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -7573,7 +7543,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIN00", "SSAP00", "SSHR00"],
           "address": "413 Dirksen Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "K000383",
+          "name": "Angus S., Jr. King",
+          "chamber": "senate",
+          "state": "ME",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.king.senate.gov/contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.king.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022245344",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLIN00", "SSAS00", "SSEG00", "SSVA00"],
+          "address": "133 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "B001301",
@@ -7960,41 +7960,11 @@
           "address": "154 CHOB, Washington, DC 20515"
         },
         {
-          "id": "S001208",
-          "name": "Elissa Slotkin",
-          "chamber": "senate",
-          "state": "MI",
-          "committees": ["SSAF00", "SSAS00", "SSGA00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.slotkin.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.slotkin.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022244822",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "291 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "P000595",
           "name": "Gary C. Peters",
           "chamber": "senate",
           "state": "MI",
-          "committees": ["SSAP00", "SSAS00", "SSCM00", "SSGA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8015,7 +7985,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSAS00", "SSCM00", "SSGA00"],
           "address": "724 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S001208",
+          "name": "Elissa Slotkin",
+          "chamber": "senate",
+          "state": "MI",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.slotkin.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.slotkin.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022244822",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SSAF00", "SSAS00", "SSGA00", "SSVA00"],
+          "address": "291 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "F000475",
@@ -8262,8 +8262,7 @@
           "name": "Amy Klobuchar",
           "chamber": "senate",
           "state": "MN",
-          "committees": ["JSEC00", "JSIK00", "JSLC00", "SSAF00", "SSCM00", "SSJU00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8284,6 +8283,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "JSIK00", "JSLC00", "SSAF00", "SSCM00", "SSJU00", "SSRA00"],
           "address": "425 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -8291,8 +8291,7 @@
           "name": "Tina Smith",
           "chamber": "senate",
           "state": "MN",
-          "committees": ["SLIA00", "SSAF00", "SSBK00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8313,6 +8312,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIA00", "SSAF00", "SSBK00", "SSFI00"],
           "address": "720 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -8556,41 +8556,11 @@
           "address": "1011 LHOB, Washington, DC 20515"
         },
         {
-          "id": "S001227",
-          "name": "Eric Schmitt",
-          "chamber": "senate",
-          "state": "MO",
-          "committees": ["JSEC00", "SSAS00", "SSCM00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.schmitt.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.schmitt.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022245721",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "404 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "H001089",
           "name": "Josh Hawley",
           "chamber": "senate",
           "state": "MO",
-          "committees": ["SSGA00", "SSHR00", "SSJU00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8611,7 +8581,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSGA00", "SSHR00", "SSJU00", "SSSB00"],
           "address": "381 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S001227",
+          "name": "Eric Schmitt",
+          "chamber": "senate",
+          "state": "MO",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.schmitt.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.schmitt.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022245721",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JSEC00", "SSAS00", "SSCM00", "SSJU00"],
+          "address": "404 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "K000404",
@@ -8768,8 +8768,7 @@
           "name": "Cindy Hyde-Smith",
           "chamber": "senate",
           "state": "MS",
-          "committees": ["JSLC00", "SSAF00", "SSAP00", "SSEG00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8790,6 +8789,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSLC00", "SSAF00", "SSAP00", "SSEG00", "SSRA00"],
           "address": "528 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -8797,8 +8797,7 @@
           "name": "Roger F. Wicker",
           "chamber": "senate",
           "state": "MS",
-          "committees": ["JCSE00", "SLIN00", "SSAS00", "SSCM00", "SSEV00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8819,6 +8818,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SLIN00", "SSAS00", "SSCM00", "SSEV00", "SSRA00"],
           "address": "425 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -8886,8 +8886,7 @@
           "name": "Steve Daines",
           "chamber": "senate",
           "state": "MT",
-          "committees": ["SLIA00", "SSEG00", "SSFI00", "SSFR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8908,6 +8907,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIA00", "SSEG00", "SSFI00", "SSFR00"],
           "address": "320 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -8915,8 +8915,7 @@
           "name": "Tim Sheehy",
           "chamber": "senate",
           "state": "MT",
-          "committees": ["SSAS00", "SSCM00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -8937,6 +8936,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSCM00", "SSVA00"],
           "address": "124 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -9346,8 +9346,7 @@
           "name": "Ted Budd",
           "chamber": "senate",
           "state": "NC",
-          "committees": ["JSEC00", "SLIN00", "SSAS00", "SSCM00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -9368,6 +9367,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "SLIN00", "SSAS00", "SSCM00", "SSSB00"],
           "address": "354 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -9375,8 +9375,7 @@
           "name": "Thom Tillis",
           "chamber": "senate",
           "state": "NC",
-          "committees": ["JCSE00", "SSBK00", "SSFI00", "SSJU00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -9397,6 +9396,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SSBK00", "SSFI00", "SSJU00", "SSVA00"],
           "address": "113 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -9430,41 +9430,11 @@
           "address": "1607 LHOB, Washington, DC 20515"
         },
         {
-          "id": "H001061",
-          "name": "John Hoeven",
-          "chamber": "senate",
-          "state": "ND",
-          "committees": ["SLIA00", "SSAF00", "SSAP00", "SSEG00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.hoeven.senate.gov/contact/contact-the-senator",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.hoeven.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242551",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "338 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "C001096",
           "name": "Kevin Cramer",
           "chamber": "senate",
           "state": "ND",
-          "committees": ["SSAS00", "SSBK00", "SSEV00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -9485,7 +9455,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSBK00", "SSEV00", "SSVA00"],
           "address": "313 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "H001061",
+          "name": "John Hoeven",
+          "chamber": "senate",
+          "state": "ND",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.hoeven.senate.gov/contact/contact-the-senator",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.hoeven.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242551",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLIA00", "SSAF00", "SSAP00", "SSEG00"],
+          "address": "338 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "F000474",
@@ -9582,18 +9582,7 @@
           "name": "Deb Fischer",
           "chamber": "senate",
           "state": "NE",
-          "committees": [
-            "JSIK00",
-            "JSLC00",
-            "JSPR00",
-            "SLET00",
-            "SSAF00",
-            "SSAP00",
-            "SSAS00",
-            "SSCM00",
-            "SSRA00"
-          ],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -9614,6 +9603,17 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": [
+            "JSIK00",
+            "JSLC00",
+            "JSPR00",
+            "SLET00",
+            "SSAF00",
+            "SSAP00",
+            "SSAS00",
+            "SSCM00",
+            "SSRA00"
+          ],
           "address": "448 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -9621,8 +9621,7 @@
           "name": "Pete Ricketts",
           "chamber": "senate",
           "state": "NE",
-          "committees": ["SSBK00", "SSBU00", "SSEV00", "SSFR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -9643,6 +9642,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSBK00", "SSBU00", "SSEV00", "SSFR00"],
           "address": "139 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -9706,41 +9706,11 @@
           "address": "223 CHOB, Washington, DC 20515"
         },
         {
-          "id": "S001181",
-          "name": "Jeanne Shaheen",
-          "chamber": "senate",
-          "state": "NH",
-          "committees": ["JCSE00", "SLET00", "SSAP00", "SSAS00", "SSFR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.shaheen.senate.gov/contact/contact-jeanne",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.shaheen.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242841",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "506 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "H001076",
           "name": "Margaret Wood Hassan",
           "chamber": "senate",
           "state": "NH",
-          "committees": ["JSEC00", "SSFI00", "SSGA00", "SSHR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -9761,7 +9731,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "SSFI00", "SSGA00", "SSHR00", "SSVA00"],
           "address": "324 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S001181",
+          "name": "Jeanne Shaheen",
+          "chamber": "senate",
+          "state": "NH",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.shaheen.senate.gov/contact/contact-jeanne",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.shaheen.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242841",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JCSE00", "SLET00", "SSAP00", "SSAS00", "SSFR00", "SSSB00"],
+          "address": "506 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "N000188",
@@ -10118,41 +10118,11 @@
           "address": "168 CHOB, Washington, DC 20515"
         },
         {
-          "id": "K000394",
-          "name": "Andy Kim",
-          "chamber": "senate",
-          "state": "NJ",
-          "committees": ["SPAG00", "SSBK00", "SSCM00", "SSGA00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.kim.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.kim.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022244744",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "520 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001288",
           "name": "Cory A. Booker",
           "chamber": "senate",
           "state": "NJ",
-          "committees": ["SSAF00", "SSFR00", "SSJU00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -10173,7 +10143,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAF00", "SSFR00", "SSJU00", "SSSB00"],
           "address": "306 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "K000394",
+          "name": "Andy Kim",
+          "chamber": "senate",
+          "state": "NJ",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.kim.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.kim.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022244744",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SPAG00", "SSBK00", "SSCM00", "SSGA00", "SSHR00"],
+          "address": "520 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "S001218",
@@ -10266,41 +10266,11 @@
           "address": "2417 RHOB, Washington, DC 20515"
         },
         {
-          "id": "L000570",
-          "name": "Ben Ray Luján",
-          "chamber": "senate",
-          "state": "NM",
-          "committees": ["SCNC00", "SLIA00", "SSAF00", "SSBU00", "SSCM00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.lujan.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.lujan.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022246621",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "498 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "H001046",
           "name": "Martin Heinrich",
           "chamber": "senate",
           "state": "NM",
-          "committees": ["JSEC00", "SLIN00", "SSAP00", "SSEG00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -10321,7 +10291,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "SLIN00", "SSAP00", "SSEG00"],
           "address": "709 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "L000570",
+          "name": "Ben Ray Luján",
+          "chamber": "senate",
+          "state": "NM",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.lujan.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.lujan.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022246621",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SCNC00", "SLIA00", "SSAF00", "SSBU00", "SSCM00", "SSFI00"],
+          "address": "498 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "T000468",
@@ -10448,8 +10448,7 @@
           "name": "Catherine Cortez Masto",
           "chamber": "senate",
           "state": "NV",
-          "committees": ["SLIA00", "SSBK00", "SSEG00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -10470,6 +10469,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIA00", "SSBK00", "SSEG00", "SSFI00"],
           "address": "309 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -10477,8 +10477,7 @@
           "name": "Jacky Rosen",
           "chamber": "senate",
           "state": "NV",
-          "committees": ["SSAS00", "SSCM00", "SSFR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -10499,6 +10498,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSCM00", "SSFR00", "SSSB00"],
           "address": "713 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -11282,41 +11282,11 @@
           "address": "423 CHOB, Washington, DC 20515"
         },
         {
-          "id": "S000148",
-          "name": "Charles E. Schumer",
-          "chamber": "senate",
-          "state": "NY",
-          "committees": ["JSIK00", "SLIN00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.schumer.senate.gov/contact/email-chuck",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.schumer.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022246542",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "322 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "G000555",
           "name": "Kirsten E. Gillibrand",
           "chamber": "senate",
           "state": "NY",
-          "committees": ["SLIN00", "SPAG00", "SSAP00", "SSAS00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -11337,7 +11307,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIN00", "SPAG00", "SSAP00", "SSAS00"],
           "address": "478 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "S000148",
+          "name": "Charles E. Schumer",
+          "chamber": "senate",
+          "state": "NY",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.schumer.senate.gov/contact/email-chuck",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.schumer.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022246542",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JSIK00", "SLIN00", "SSRA00"],
+          "address": "322 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "L000601",
@@ -11778,41 +11778,11 @@
           "address": "1433 LHOB, Washington, DC 20515"
         },
         {
-          "id": "M001242",
-          "name": "Bernie Moreno",
-          "chamber": "senate",
-          "state": "OH",
-          "committees": ["SCNC00", "SSBK00", "SSBU00", "SSCM00", "SSGA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.moreno.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.moreno.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242315",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "284 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "H001104",
           "name": "Jon Husted",
           "chamber": "senate",
           "state": "OH",
-          "committees": ["SPAG00", "SSAP00", "SSEV00", "SSHR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -11833,7 +11803,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SPAG00", "SSAP00", "SSEV00", "SSHR00", "SSSB00"],
           "address": "304 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "M001242",
+          "name": "Bernie Moreno",
+          "chamber": "senate",
+          "state": "OH",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.moreno.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.moreno.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242315",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SCNC00", "SSBK00", "SSBU00", "SSCM00", "SSGA00"],
+          "address": "284 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "T000493",
@@ -11986,41 +11986,11 @@
           "address": "2402 RHOB, Washington, DC 20515"
         },
         {
-          "id": "L000575",
-          "name": "James Lankford",
-          "chamber": "senate",
-          "state": "OK",
-          "committees": ["SLET00", "SLIN00", "SSFI00", "SSGA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.lankford.senate.gov/contact/email",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.lankford.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022245754",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "731 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "H001082",
           "name": "Kevin Hern",
           "chamber": "senate",
           "state": "OK",
-          "committees": ["SLIA00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -12041,7 +12011,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIA00", "SSHR00"],
           "address": "142 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "L000575",
+          "name": "James Lankford",
+          "chamber": "senate",
+          "state": "OK",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.lankford.senate.gov/contact/email",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.lankford.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022245754",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLET00", "SLIN00", "SSFI00", "SSGA00"],
+          "address": "731 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "B001278",
@@ -12228,8 +12228,7 @@
           "name": "Jeff Merkley",
           "chamber": "senate",
           "state": "OR",
-          "committees": ["JSPR00", "SSAP00", "SSBU00", "SSEV00", "SSFR00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -12250,6 +12249,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSPR00", "SSAP00", "SSBU00", "SSEV00", "SSFR00", "SSRA00"],
           "address": "531 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -12257,8 +12257,7 @@
           "name": "Ron Wyden",
           "chamber": "senate",
           "state": "OR",
-          "committees": ["JSTX00", "SLIN00", "SSBU00", "SSEG00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -12279,6 +12278,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSTX00", "SLIN00", "SSBU00", "SSEG00", "SSFI00"],
           "address": "221 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -12792,41 +12792,11 @@
           "address": "1222 LHOB, Washington, DC 20515"
         },
         {
-          "id": "M001243",
-          "name": "David McCormick",
-          "chamber": "senate",
-          "state": "PA",
-          "committees": ["JSEC00", "SPAG00", "SSBK00", "SSEG00", "SSFR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.mccormick.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://mccormick.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022246324",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "702 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "F000479",
           "name": "John Fetterman",
           "chamber": "senate",
           "state": "PA",
-          "committees": ["JCSE00", "SSAF00", "SSCM00", "SSGA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -12847,7 +12817,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SSAF00", "SSCM00", "SSGA00"],
           "address": "142 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "M001243",
+          "name": "David McCormick",
+          "chamber": "senate",
+          "state": "PA",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.mccormick.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://mccormick.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022246324",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JSEC00", "SPAG00", "SSBK00", "SSEG00", "SSFR00"],
+          "address": "702 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "H001103",
@@ -12944,8 +12944,7 @@
           "name": "Jack Reed",
           "chamber": "senate",
           "state": "RI",
-          "committees": ["SLIN00", "SSAP00", "SSAS00", "SSBK00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -12966,6 +12965,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SLIN00", "SSAP00", "SSAS00", "SSBK00"],
           "address": "728 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -12973,8 +12973,7 @@
           "name": "Sheldon Whitehouse",
           "chamber": "senate",
           "state": "RI",
-          "committees": ["JCSE00", "SCNC00", "SSBU00", "SSEV00", "SSFI00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -12995,6 +12994,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SCNC00", "SSBU00", "SSEV00", "SSFI00", "SSJU00"],
           "address": "530 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -13212,8 +13212,7 @@
           "name": "Darline Graham",
           "chamber": "senate",
           "state": "SC",
-          "committees": ["SSAP00", "SSBU00", "SSEV00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -13234,6 +13233,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSBU00", "SSEV00", "SSJU00"],
           "address": "211 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -13241,8 +13241,7 @@
           "name": "Tim Scott",
           "chamber": "senate",
           "state": "SC",
-          "committees": ["SSBK00", "SSFI00", "SSHR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -13263,6 +13262,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSBK00", "SSFI00", "SSHR00", "SSSB00"],
           "address": "104 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -13296,41 +13296,11 @@
           "address": "1714 LHOB, Washington, DC 20515"
         },
         {
-          "id": "T000250",
-          "name": "John Thune",
-          "chamber": "senate",
-          "state": "SD",
-          "committees": ["SLIN00", "SSAF00", "SSCM00", "SSFI00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.thune.senate.gov/public/index.cfm/contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.thune.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242321",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "511 Dirksen Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "R000605",
           "name": "Mike Rounds",
           "chamber": "senate",
           "state": "SD",
-          "committees": ["JCSE00", "SLIA00", "SLIN00", "SSAP00", "SSAS00", "SSBK00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -13351,7 +13321,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JCSE00", "SLIA00", "SLIN00", "SSAP00", "SSAS00", "SSBK00"],
           "address": "716 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "T000250",
+          "name": "John Thune",
+          "chamber": "senate",
+          "state": "SD",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.thune.senate.gov/public/index.cfm/contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.thune.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242321",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLIN00", "SSAF00", "SSCM00", "SSFI00"],
+          "address": "511 Dirksen Senate Office Building Washington DC 20510"
         },
         {
           "id": "H001086",
@@ -13624,41 +13624,11 @@
           "address": "2268 RHOB, Washington, DC 20515"
         },
         {
-          "id": "H000601",
-          "name": "Bill Hagerty",
-          "chamber": "senate",
-          "state": "TN",
-          "committees": ["JSPR00", "SSAP00", "SSBK00", "SSFR00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.hagerty.senate.gov/email-me/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.hagerty.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022244944",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "251 Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001243",
           "name": "Marsha Blackburn",
           "chamber": "senate",
           "state": "TN",
-          "committees": ["JSEC00", "SSCM00", "SSFI00", "SSJU00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -13679,7 +13649,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSEC00", "SSCM00", "SSFI00", "SSJU00", "SSVA00"],
           "address": "357 Dirksen Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "H000601",
+          "name": "Bill Hagerty",
+          "chamber": "senate",
+          "state": "TN",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.hagerty.senate.gov/email-me/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.hagerty.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022244944",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["JSPR00", "SSAP00", "SSBK00", "SSFR00", "SSRA00"],
+          "address": "251 Russell Senate Office Building Washington DC 20510"
         },
         {
           "id": "M001224",
@@ -14778,8 +14778,7 @@
           "name": "John Cornyn",
           "chamber": "senate",
           "state": "TX",
-          "committees": ["JSTX00", "SCNC00", "SLIN00", "SSBU00", "SSFI00", "SSFR00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -14800,6 +14799,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSTX00", "SCNC00", "SLIN00", "SSBU00", "SSFI00", "SSFR00", "SSJU00"],
           "address": "517 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -14807,8 +14807,7 @@
           "name": "Ted Cruz",
           "chamber": "senate",
           "state": "TX",
-          "committees": ["SSCM00", "SSFR00", "SSJU00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -14829,6 +14828,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSCM00", "SSFR00", "SSJU00", "SSRA00"],
           "address": "167 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -14956,8 +14956,7 @@
           "name": "John R. Curtis",
           "chamber": "senate",
           "state": "UT",
-          "committees": ["SSCM00", "SSEV00", "SSFR00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -14978,6 +14977,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSCM00", "SSEV00", "SSFR00", "SSSB00"],
           "address": "502 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -14985,8 +14985,7 @@
           "name": "Mike Lee",
           "chamber": "senate",
           "state": "UT",
-          "committees": ["SSBU00", "SSEG00", "SSFR00", "SSJU00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -15007,6 +15006,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSBU00", "SSEG00", "SSFR00", "SSJU00"],
           "address": "363 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -15322,41 +15322,11 @@
           "address": "2265 RHOB, Washington, DC 20515"
         },
         {
-          "id": "W000805",
-          "name": "Mark R. Warner",
-          "chamber": "senate",
-          "state": "VA",
-          "committees": ["SLIN00", "SSBK00", "SSBU00", "SSFI00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.warner.senate.gov/public/index.cfm?p=Contact",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.warner.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022242023",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "703 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "K000384",
           "name": "Tim Kaine",
           "chamber": "senate",
           "state": "VA",
-          "committees": ["SSAS00", "SSBU00", "SSFR00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -15377,7 +15347,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAS00", "SSBU00", "SSFR00", "SSHR00"],
           "address": "231 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "W000805",
+          "name": "Mark R. Warner",
+          "chamber": "senate",
+          "state": "VA",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.warner.senate.gov/public/index.cfm?p=Contact",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.warner.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022242023",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SLIN00", "SSBK00", "SSBU00", "SSFI00", "SSRA00"],
+          "address": "703 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "P000610",
@@ -15444,8 +15444,7 @@
           "name": "Bernard Sanders",
           "chamber": "senate",
           "state": "VT",
-          "committees": ["SSBU00", "SSEV00", "SSFI00", "SSHR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -15466,6 +15465,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSBU00", "SSEV00", "SSFI00", "SSHR00", "SSVA00"],
           "address": "332 Dirksen Senate Office Building Washington DC 20510"
         },
         {
@@ -15473,8 +15473,7 @@
           "name": "Peter Welch",
           "chamber": "senate",
           "state": "VT",
-          "committees": ["SSAF00", "SSFI00", "SSJU00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -15495,6 +15494,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAF00", "SSFI00", "SSJU00", "SSRA00"],
           "address": "115 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -15802,8 +15802,7 @@
           "name": "Maria Cantwell",
           "chamber": "senate",
           "state": "WA",
-          "committees": ["JSTX00", "SLIA00", "SSCM00", "SSEG00", "SSFI00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -15824,6 +15823,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["JSTX00", "SLIA00", "SSCM00", "SSEG00", "SSFI00", "SSSB00"],
           "address": "511 Hart Senate Office Building Washington DC 20510"
         },
         {
@@ -15831,8 +15831,7 @@
           "name": "Patty Murray",
           "chamber": "senate",
           "state": "WA",
-          "committees": ["SSAP00", "SSBU00", "SSHR00", "SSVA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -15853,6 +15852,7 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSBU00", "SSHR00", "SSVA00"],
           "address": "154 Russell Senate Office Building Washington DC 20510"
         },
         {
@@ -16096,41 +16096,11 @@
           "address": "424 CHOB, Washington, DC 20515"
         },
         {
-          "id": "J000293",
-          "name": "Ron Johnson",
-          "chamber": "senate",
-          "state": "WI",
-          "committees": ["SPAG00", "SSBU00", "SSFI00", "SSGA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.ronjohnson.senate.gov/public/index.cfm/email-the-senator",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.ronjohnson.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022245323",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "328 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001230",
           "name": "Tammy Baldwin",
           "chamber": "senate",
           "state": "WI",
-          "committees": ["SSAP00", "SSCM00", "SSHR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -16151,7 +16121,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSCM00", "SSHR00"],
           "address": "141 Hart Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "J000293",
+          "name": "Ron Johnson",
+          "chamber": "senate",
+          "state": "WI",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.ronjohnson.senate.gov/public/index.cfm/email-the-senator",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.ronjohnson.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022245323",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SPAG00", "SSBU00", "SSFI00", "SSGA00"],
+          "address": "328 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "M001205",
@@ -16208,41 +16208,11 @@
           "address": "1337 LHOB, Washington, DC 20515"
         },
         {
-          "id": "J000312",
-          "name": "James C. Justice",
-          "chamber": "senate",
-          "state": "WV",
-          "committees": ["SPAG00", "SSAF00", "SSEG00", "SSSB00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.justice.senate.gov/contact/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.justice.senate.gov/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022243954",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "509 Hart Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "C001047",
           "name": "Shelley Moore Capito",
           "chamber": "senate",
           "state": "WV",
-          "committees": ["SSAP00", "SSCM00", "SSEV00", "SSRA00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -16263,7 +16233,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSAP00", "SSCM00", "SSEV00", "SSRA00"],
           "address": "170 Russell Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "J000312",
+          "name": "James C. Justice",
+          "chamber": "senate",
+          "state": "WV",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.justice.senate.gov/contact/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.justice.senate.gov/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022243954",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SPAG00", "SSAF00", "SSEG00", "SSSB00"],
+          "address": "509 Hart Senate Office Building Washington DC 20510"
         },
         {
           "id": "H001096",
@@ -16296,41 +16296,11 @@
           "address": "1227 LHOB, Washington, DC 20515"
         },
         {
-          "id": "L000571",
-          "name": "Cynthia M. Lummis",
-          "chamber": "senate",
-          "state": "WY",
-          "committees": ["SSBK00", "SSCM00", "SSEV00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-          "channels": [
-            {
-              "kind": "contact",
-              "value": "https://www.lummis.senate.gov/contact/contact-form/",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "website",
-              "value": "https://www.lummis.senate.gov",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            },
-            {
-              "kind": "phone",
-              "value": "+12022243424",
-              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
-              "verifiedOn": "2026-12-11"
-            }
-          ],
-          "address": "127A Russell Senate Office Building Washington DC 20510"
-        },
-        {
           "id": "B001261",
           "name": "John Barrasso",
           "chamber": "senate",
           "state": "WY",
-          "committees": ["SSEG00", "SSFI00", "SSFR00"],
-          "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
           "channels": [
             {
               "kind": "contact",
@@ -16351,7 +16321,37 @@
               "verifiedOn": "2026-12-11"
             }
           ],
+          "committees": ["SSEG00", "SSFI00", "SSFR00"],
           "address": "307 Dirksen Senate Office Building Washington DC 20510"
+        },
+        {
+          "id": "L000571",
+          "name": "Cynthia M. Lummis",
+          "chamber": "senate",
+          "state": "WY",
+          "source": "https://www.senate.gov/senators/senators-contact.htm",
+          "channels": [
+            {
+              "kind": "contact",
+              "value": "https://www.lummis.senate.gov/contact/contact-form/",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "website",
+              "value": "https://www.lummis.senate.gov",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            },
+            {
+              "kind": "phone",
+              "value": "+12022243424",
+              "source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+              "verifiedOn": "2026-12-11"
+            }
+          ],
+          "committees": ["SSBK00", "SSCM00", "SSEV00"],
+          "address": "127A Russell Senate Office Building Washington DC 20510"
         }
       ],
       "pendingOffices": []
