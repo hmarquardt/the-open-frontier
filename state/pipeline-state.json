@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:36:57.240Z",
+  "updatedAt": "2026-12-17T12:52:21.588Z",
   "lastDiscoveryAt": "2026-12-17T12:23:44.749Z",
   "lastBriefingDate": "2026-12-16",
   "discoveryIntervalMinutes": 240,
@@ -24,6 +24,17 @@
       "updatedAt": "2026-12-15T00:25:29.462Z",
       "prNumber": 18,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/18",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "create-ai-act-nairr": {
+      "storyId": "create-ai-act-nairr",
+      "slug": "create-ai-act-nairr",
+      "title": "House passes CREATE AI Act, but research compute access has eligibility limits",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-17T12:52:09.580Z",
+      "prNumber": 34,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/34",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -93,6 +104,17 @@
       "revision": 2,
       "actionableNoteCount": 1
     },
+    "matilda-quokka-retrofit-open-weights": {
+      "storyId": "matilda-quokka-retrofit-open-weights",
+      "slug": "matilda-quokka-retrofit-open-weights",
+      "title": "Matilda Quokka 1 releases 40B open weights by reusing trained layers",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-17T12:52:09.580Z",
+      "prNumber": 36,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/36",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "national-security-presidential-memorandum-nspm-19": {
       "storyId": "national-security-presidential-memorandum-nspm-19",
       "slug": "national-security-presidential-memorandum-nspm-19",
@@ -113,6 +135,17 @@
       "prNumber": 15,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
       "revision": 2,
+      "actionableNoteCount": 0
+    },
+    "tax-ai-data-centers-act": {
+      "storyId": "tax-ai-data-centers-act",
+      "slug": "tax-ai-data-centers-act",
+      "title": "Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-17T12:52:09.580Z",
+      "prNumber": 35,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/35",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "trace-act-ai-platform-registration": {
