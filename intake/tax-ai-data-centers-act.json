@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "storyId": "tax-ai-data-centers-act",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on paired congressional introductions and sponsor-released operative tax draft.",
+  "eventAt": "2026-12-15",
+  "discoveredAt": "2026-12-17T12:40:13.731Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh",
+  "slug": "tax-ai-data-centers-act",
+  "summary": "S. 5962 and H.R. 11462 were introduced December 15. The sponsors' published draft taxes electricity at AI facilities with at least 20 MW peak demand, with research and government exceptions.",
+  "epistemicNote": "Congressional records verify introduction and referral. The operative details come from an unnumbered sponsor-released draft, not verified GPO prints of both numbered bills. Revenue is a modelled estimate; possible effects on compute prices, efficiency and facility design are interpretation.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 15, Congress recorded two proposed AI data-center energy taxes: S. 5962, introduced by Senators Elizabeth Warren and Lisa Blunt Rochester and referred to Senate Finance, and H.R. 11462, introduced by Representative Brad Schneider and referred to House Ways and Means. Neither introduction establishes enactment.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-596201",
+        "EV-596202"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Warren's office published a seven-page Senate Legislative Counsel draft, GAI26651 5MS, alongside the joint announcement. The draft is marked with an unassigned Senate bill number; the official numbered introduction records are separate. The following analysis describes the sponsor-released text, not a verified matching GPO print of both bills.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-596200",
+        "EV-596201",
+        "EV-596202",
+        "EV-596203"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Proposed Internal Revenue Code section 5000E(a)–(b) would charge $0.10 for each kilowatt-hour consumed at covered facilities with peak demand from 20 through 500 MW, and $0.20 above 500 MW. No applicable rate is specified below 20 MW. The higher rate is applied to consumption rather than only the power demand above the cutoff.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-596200"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The definition covers facilities used partly or entirely to develop, train, deploy or operate AI, and groups of buildings or connected sites whose principal purpose concerns digital information. It includes associated network, storage, power and cooling equipment. The tax language does not apportion electricity according to the percentage of AI workloads.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-596200"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "The text excludes centers exclusively owned or operated by universities, federally funded research and development centers, federal, state or local governments, tribal governments or wholly owned tribal entities. The designated taxpayer is the person paying the utility account or, for self-generated electricity, the person responsible for generation.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-596200"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "Rates would rise with inflation for taxable years beginning after 2027. Treasury would issue implementing and anti-avoidance guidance; utilities would report annual consumption and interconnected peak demand for centers at or above 20 MW by January 31. The proposed amendments would apply to taxable years beginning after December 31, 2026.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-596200"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "The sponsors frame the tax as a means of addressing grid-related costs and sharing AI-generated economic gains with households and workers. Their accompanying Budget Lab analysis estimates about $441 billion in ten-year revenue, while acknowledging that high rates could alter electricity use, planned construction and the distribution of facilities around the 500 MW breakpoint.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-596203",
+        "EV-596204"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The proposal is aimed at infrastructure rather than model developers as such. A researcher running a model on a workstation or smaller facility would not ordinarily pay the tax directly, but the exemption for small facilities is not a general exemption for independent developers who rent compute from large covered providers. Those customers could face some passed-through costs.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-596200"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "A facility-level tax could reward energy efficiency or favor smaller and distributed facilities. It could also make shared training and inference more expensive and alter infrastructure investment. The balance depends on contracts, competition, power sourcing, Treasury rules and elasticities. The available documents do not prove that prices would rise by a particular amount or that household bills would fall.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-596200",
+        "EV-596204"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "The proposed tax raises a distinct access issue from public compute programs: whether small developers receive affordable capacity when they cannot build their own facilities. The sponsor draft raises revenue but does not itself contain an appropriations mechanism dedicating proceeds to particular households or independent AI research.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-596200",
+        "EV-596203"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-596200",
+      "title": "Tax AI Data Centers Act, Senate Legislative Counsel draft GAI26651 5MS",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "sourceUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-TEXT.pdf",
+      "archiveUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-TEXT.pdf",
+      "retrievalDate": "2026-12-17",
+      "summary": "Seven-page legislative draft linked from the December 15 announcement, with proposed Internal Revenue Code section 5000E, definitions, rates, taxpayer obligations, reporting and effective date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Official sponsor-hosted, version-identifiable PDF; not a numbered GPO bill print or independently archived copy.",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596201",
+      "title": "Congressional Record, S. 5962 introduction and finance referral",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgS6550-2.pdf",
+      "retrievalDate": "2026-12-17",
+      "publicationDate": "2026-12-15",
+      "summary": "Senate proceedings on December 15 record Elizabeth Warren introducing S. 5962 for herself and Lisa Blunt Rochester, referred to Finance.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596202",
+      "title": "Congressional Record, H.R. 11462 introduction and Ways and Means referral",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-pt1-PgH7245-2.pdf",
+      "retrievalDate": "2026-12-17",
+      "publicationDate": "2026-12-15",
+      "summary": "House proceedings on December 15 record Brad Schneider introducing H.R. 11462, a proposed excise tax on AI data-center energy usage, referred to Ways and Means.",
+      "verificationStatus": "verified_primary",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596203",
+      "title": "Warren, Blunt Rochester and Schneider announce Tax AI Data Centers Act",
+      "kind": "primary_document",
+      "publisher": "Office of Senator Elizabeth Warren",
+      "sourceUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "archiveUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+      "retrievalDate": "2026-12-17",
+      "publicationDate": "2026-12-15",
+      "summary": "Sponsors explain the proposal and argue that energy-linked taxation could compensate communities and fund support for workers and families. The release links the draft text and Budget Lab estimate.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Dated official announcement permalink; no independent archive capture verified.",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    },
+    {
+      "id": "EV-596204",
+      "title": "The Budget Lab analysis of Tax AI Data Centers Act",
+      "kind": "primary_document",
+      "publisher": "The Budget Lab at Yale",
+      "sourceUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-SCORE.pdf",
+      "archiveUrl": "https://www.warren.senate.gov/wp-content/uploads/2026/12/Tax-AI-Data-Centers-Act-SCORE.pdf",
+      "retrievalDate": "2026-12-17",
+      "summary": "Two-page analysis estimates approximately $441 billion in 2027–2036 and discusses efficiency responses, cancellations and bunching below the upper threshold.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Analyst's original analysis linked by the sponsor; a forecast, not official congressional budget scoring or collected revenues.",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-17",
+          "summary": "Reviewed the dated primary record and linked the exact source document."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-596200",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-s-5962",
+      "proposedChange": "Add initial Senate referral on December 15; identify sponsor draft GAI26651 5MS and reserve confirmation of the numbered bill text.",
+      "evidence": [
+        "EV-596200",
+        "EV-596201"
+      ]
+    },
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-hr-11462",
+      "proposedChange": "Add initial House referral dated December 15 and sponsor announcement connecting the proposal with S. 5962; separately compare numbered operative text when available.",
+      "evidence": [
+        "EV-596202",
+        "EV-596203"
+      ]
+    }
+  ],
+  "relatedStories": [],
+  "knownLimitations": [
+    "Official GPO introduced bill text endpoints for the numbered Senate and House bills were not accessible during retrieval; this is the sponsor-released Senate draft.",
+    "Sponsor and Budget Lab document URLs are dated source permalinks rather than independent archives.",
+    "Revenue forecast is not a verified outcome or an official congressional score, and the eventual effects on renters, prices and household electricity bills are unknown."
+  ],
+  "unresolvedQuestions": [
+    "Do the numbered House and Senate prints match the sponsor draft?",
+    "How would mixed-use sites, multi-tenant facilities and peak demand be measured in implementing rules?",
+    "How much would operators absorb versus pass on to customers, including small independent developers?",
+    "Will Congress add mechanisms directing revenue to affected households, workers or research?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports the proposal and attributed rationale and forecasts. No materially adverse claims about named companies or organizations are asserted."
+  },
+  "socialCard": {
+    "title": "AI data center tax: 10¢ or 20¢ per kWh"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "New Senate and House proposals target energy use at large AI data centers. The sponsor text sets 10¢ or 20¢ per kWh depending on facility peak demand, with important exceptions. What could it mean for independent developers renting compute?"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
