@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:52:21.588Z",
+  "updatedAt": "2026-12-17T12:52:40.515Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -301,6 +301,36 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Senate bill would make AI model developers liable for certain injuries to nonusers",
       "summary": "### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/editorial/candidates/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847889692\n- **Factual Summary:** The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.\n- **Evidence Stat"
+    },
+    {
+      "dedupeKey": "matilda-quokka-retrofit-open-weights:ready_for_owner_review:1:0cd18fcffb278d80d10d640c77f2725f25f2be51",
+      "kind": "ready_for_owner_review",
+      "storyId": "matilda-quokka-retrofit-open-weights",
+      "sentAt": "2026-12-17T12:52:09.580Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Matilda Quokka 1 releases 40B open weights by reusing trained layers",
+      "summary": "### Editorial Candidate Ready · Matilda Quokka 1 releases 40B open weights by reusing trained layers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/36\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/matilda-quokka-retrofit-open-weights/editorial/candidates/matilda-quokka-retrofit-open-weights/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50055453820\n- **Factual Summary:** Maincode's public model release uses pretrained Qwen layers and reports 8,800 GPU-hours for base-model training. Its estimated compute savings exclude post-training and the cost of the upstream models.\n- **Evidence Status:** 3 evidence record(s) (3 `verified_primary`), anchor `EV-200010`, revision 1.\n- **Righ"
+    },
+    {
+      "dedupeKey": "tax-ai-data-centers-act:ready_for_owner_review:1:e1a563d680da5876a0fbb2e9a71c7684faab94d7",
+      "kind": "ready_for_owner_review",
+      "storyId": "tax-ai-data-centers-act",
+      "sentAt": "2026-12-17T12:52:09.580Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh",
+      "summary": "### Editorial Candidate Ready · Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/35\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/tax-ai-data-centers-act/editorial/candidates/tax-ai-data-centers-act/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50055071049\n- **Factual Summary:** S. 5962 and H.R. 11462 were introduced December 15. The sponsors' published draft taxes electricity at AI facilities with at least 20 MW peak demand, with research and government exceptions.\n- **Evidence Status:** 5 evidence record(s) (5 `verified_primary`), anchor `EV-596200`, revision 1.\n- **Right of Reply:** `not_requi"
+    },
+    {
+      "dedupeKey": "create-ai-act-nairr:ready_for_owner_review:1:64cd5ce56e3af68d7faa2bebb010e8f4b79bc979",
+      "kind": "ready_for_owner_review",
+      "storyId": "create-ai-act-nairr",
+      "sentAt": "2026-12-17T12:52:09.580Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: House passes CREATE AI Act, but research compute access has eligibility limits",
+      "summary": "### Editorial Candidate Ready · House passes CREATE AI Act, but research compute access has eligibility limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/34\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/create-ai-act-nairr/editorial/candidates/create-ai-act-nairr/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50054756192\n- **Factual Summary:** H.R. 2385 passed the House December 14. It would formalize a national AI research resource with conditional free-tier access, eligibility criteria and open-source interoperability guidelines.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-238500`, revision 1.\n- **Right of Reply:** `not_required` (not"
     }
   ]
 }
