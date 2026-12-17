@@ -4,9 +4,9 @@
   "slug": "tax-ai-data-centers-act",
   "title": "Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-17T12:40:13.731Z",
-  "updatedAt": "2026-12-17T13:07:54.649Z",
+  "updatedAt": "2026-12-17T13:10:52.745Z",
   "leadOrigin": "existing-pr-35",
   "fingerprints": {
     "billKeys": [
@@ -371,6 +371,20 @@
       "at": "2026-12-17T12:52:09.580Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #35 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-17T13:10:52.069Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #35 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-17T13:10:52.745Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/50060391761)"
     }
   ]
 }
