@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T13:54:33.739Z",
+  "updatedAt": "2026-12-17T14:00:12.199Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -331,6 +331,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: House passes CREATE AI Act, but research compute access has eligibility limits",
       "summary": "### Editorial Candidate Ready · House passes CREATE AI Act, but research compute access has eligibility limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/34\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/create-ai-act-nairr/editorial/candidates/create-ai-act-nairr/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50054756192\n- **Factual Summary:** H.R. 2385 passed the House December 14. It would formalize a national AI research resource with conditional free-tier access, eligibility criteria and open-source interoperability guidelines.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-238500`, revision 1.\n- **Right of Reply:** `not_required` (not"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-17:lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:verified_live:2:1|trace-act-ai-platform-registration:verified_live:",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-17T14:00:12.034Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-17)",
+      "summary": "2 actionable item(s): lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
     }
   ]
 }
