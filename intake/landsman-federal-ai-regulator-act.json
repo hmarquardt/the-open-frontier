@@ -136,14 +136,15 @@
       "retrievalDate": "2026-12-18",
       "summary": "16-page sponsor-linked legislative draft dated December 7, with unfilled bill number and referral blanks. Sections 1–8 establish a commission; registration 30 days before public release; registration amendments for material modifications; systemic-risk review and licensing, revocation and certification; incident reporting; civil penalties and regulatory authority; and definitions including pre-publication research exclusion.",
       "verificationStatus": "verified_primary",
-      "verificationNote": "Downloaded the sponsor-linked PDF and extracted and read all 16 pages, including sections 1–8. SHA-256 eefe07e282d91a2f217e64d7cd6b745b0e542a142de20cefb279c1a2b935e8c5. Text verified as sponsor draft, not separately authenticated as the numbered introduced bill; mutable public URL; publication date reflects linking announcement.",
+      "verificationNote": "Downloaded the sponsor-linked PDF and extracted and read all 16 pages, including sections 1–8. SHA-256 eefe07e282d91a2f217e64d7cd6b745b0e542a142de20cefb279c1a2b935e8c5. Text verified as sponsor draft, not separately authenticated as the numbered introduced bill; document-specific sponsor permalink; no independently immutable archive; publication date reflects linking announcement.",
       "revisions": [
         {
           "revision": 1,
           "date": "2026-12-18",
           "summary": "Retrieved and reviewed all sections of the sponsor-published draft."
         }
-      ]
+      ],
+      "archiveUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf"
     }
   ],
   "anchorEvidence": "EV-261813",
