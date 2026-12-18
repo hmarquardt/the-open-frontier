@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:58:25.050Z",
+  "updatedAt": "2026-12-18T20:58:52.285Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -351,6 +351,66 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-18)",
       "summary": "2 actionable item(s): lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
+    },
+    {
+      "dedupeKey": "landsman-federal-ai-regulator-act:ready_for_owner_review:1:cf7a0f48e860e7815357571a2a2a4b82960e3111",
+      "kind": "ready_for_owner_review",
+      "storyId": "landsman-federal-ai-regulator-act",
+      "sentAt": "2026-12-18T20:58:07.796Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Landsman introduces bill proposing an independent federal AI commission",
+      "summary": "### Editorial Candidate Ready · Landsman introduces bill proposing an independent federal AI commission\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/43\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/landsman-federal-ai-regulator-act/editorial/candidates/landsman-federal-ai-regulator-act/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385784640\n- **Factual Summary:** H.R. 11497 would establish a federal AI commission according to the recorded title and sponsor. The statutory language governing model registration, pre-release review and licensing awaits direct verification.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-261813`, revision 1.\n- *"
+    },
+    {
+      "dedupeKey": "mistral-5-open-weight-license-conditions:ready_for_owner_review:1:ab440d824b20328ec1f724fe46a7bd0dc9078f3e",
+      "kind": "ready_for_owner_review",
+      "storyId": "mistral-5-open-weight-license-conditions",
+      "sentAt": "2026-12-18T20:58:07.796Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Mistral 5 releases open weights under a conditional commercial license",
+      "summary": "### Editorial Candidate Ready · Mistral 5 releases open weights under a conditional commercial license\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/42\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/mistral-5-open-weight-license-conditions/editorial/candidates/mistral-5-open-weight-license-conditions/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385609525\n- **Factual Summary:** Mistral’s Nano and Flash previews use a modified MIT license with separate licensing triggers for model-as-a-service businesses and companies above a group revenue threshold, plus defined exclusions.\n- **Evidence Status:** 3 evidence record(s) (3 `verified_primary`), anchor `EV-261806`, revision 1."
+    },
+    {
+      "dedupeKey": "anthropic-embedded-evaluator-policy-principles:ready_for_owner_review:1:309438c12ba29db4fc39c77b889c523916623da0",
+      "kind": "ready_for_owner_review",
+      "storyId": "anthropic-embedded-evaluator-policy-principles",
+      "sentAt": "2026-12-18T20:58:07.796Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Anthropic proposes embedded evaluator laws for frontier AI developers",
+      "summary": "### Editorial Candidate Ready · Anthropic proposes embedded evaluator laws for frontier AI developers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/41\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/anthropic-embedded-evaluator-policy-principles/editorial/candidates/anthropic-embedded-evaluator-policy-principles/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385606639\n- **Factual Summary:** Anthropic’s seven principles call for continuous independent review inside selected frontier labs, while proposing government intervention, safeguards for sensitive material and phased evaluator capacity.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-26180"
+    },
+    {
+      "dedupeKey": "perplexity-hydra-open-weight-research-agents:ready_for_owner_review:1:b00af4efa523334adc49c932dc349634e7eed4be",
+      "kind": "ready_for_owner_review",
+      "storyId": "perplexity-hydra-open-weight-research-agents",
+      "sentAt": "2026-12-18T20:58:07.796Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Perplexity releases downloadable Hydra research model and agent harness",
+      "summary": "### Editorial Candidate Ready · Perplexity releases downloadable Hydra research model and agent harness\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/40\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/perplexity-hydra-open-weight-research-agents/editorial/candidates/perplexity-hydra-open-weight-research-agents/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385597192\n- **Factual Summary:** Hydra 1 Flash pairs MIT-licensed model weights with an Apache-licensed research harness. Its 321-billion-parameter architecture makes the distinction between legal access and affordable self-hosting important.\n- **Evidence Status:** 4 evidence record(s) (4 `verified_primary`), anchor `EV-26"
+    },
+    {
+      "dedupeKey": "house-democratic-ai-bill-of-rights:ready_for_owner_review:1:ad90d0f3588476c869733a2653930cadbdc30763",
+      "kind": "ready_for_owner_review",
+      "storyId": "house-democratic-ai-bill-of-rights",
+      "sentAt": "2026-12-18T20:58:07.796Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: House Democrats propose predeployment AI reviews and token fees",
+      "summary": "### Editorial Candidate Ready · House Democrats propose predeployment AI reviews and token fees\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/39\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/house-democratic-ai-bill-of-rights/editorial/candidates/house-democratic-ai-bill-of-rights/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385196565\n- **Factual Summary:** The House Democratic Commission’s AI Bill of Rights sets out an agenda for the incoming Congress, including frontier-model oversight and fees intended to fund public benefits and research compute.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-261803`, revision 1.\n- **Right of Reply:**"
+    },
+    {
+      "dedupeKey": "four-state-frontier-ai-injunction:ready_for_owner_review:1:526bccc94b8679dec2112160b4343de1c33b78a1",
+      "kind": "ready_for_owner_review",
+      "storyId": "four-state-frontier-ai-injunction",
+      "sentAt": "2026-12-18T20:58:07.796Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Four states ask a federal court to oversee high-risk AI development",
+      "summary": "### Editorial Candidate Ready · Four states ask a federal court to oversee high-risk AI development\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/38\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/four-state-frontier-ai-injunction/editorial/candidates/four-state-frontier-ai-injunction/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385019150\n- **Factual Summary:** A Rhode Island federal complaint and narrower preliminary injunction motion seek outside oversight of frontier research and releases. The complaint also proposes computing-resource limits. Neither filing is a court order.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-261801`, revisio"
     }
   ]
 }
