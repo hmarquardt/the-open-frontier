@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "storyId": "four-state-frontier-ai-injunction",
+  "slug": "four-state-frontier-ai-injunction",
+  "title": "Four states ask a federal court to oversee high-risk AI development",
+  "category": "regulation",
+  "state": "ready_for_owner_review",
+  "discoveredAt": "2026-12-18T20:46:06.639Z",
+  "updatedAt": "2026-12-18T20:58:07.796Z",
+  "leadOrigin": "existing-pr-38",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://riag.ri.gov/media/9586/download"
+    ],
+    "normalizedHeadline": "four states ask a federal court to oversee high risk ai development"
+  },
+  "sources": [
+    {
+      "url": "https://riag.ri.gov/media/9586/download",
+      "title": "Rhode Island et al. v. OpenAI Foundation et al., complaint, document 1",
+      "kind": "legal_filing",
+      "publisher": "U.S. District Court for the District of Rhode Island",
+      "retrievalDate": "2026-12-18",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "The docket-stamped 111-page complaint identifies four plaintiff states, names domestic and foreign defendants, pleads claims and requests declaratory and injunctive relief. Section VII, filed pages 106–108, sets out requested monitoring, disclosures, compute allocations and other remedies.",
+      "archiveUrl": "https://riag.ri.gov/media/9586/download"
+    },
+    {
+      "url": "https://riag.ri.gov/media/9591/download",
+      "title": "Rhode Island et al. v. OpenAI Foundation et al., preliminary injunction motion, document 2",
+      "kind": "legal_filing",
+      "publisher": "U.S. District Court for the District of Rhode Island",
+      "retrievalDate": "2026-12-18",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "The docket-stamped 77-page motion requests expedited preliminary relief against the five American developer groups. Footnote 10 and section IV.E, filed pages 69–73, describe scope, independent monitoring, safety certification, open-weight tamper-resistance assessment, reporting, security and limits on AI-led development.",
+      "archiveUrl": "https://riag.ri.gov/media/9591/download"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "four-state-frontier-ai-injunction",
+    "revision": 1,
+    "revisionNote": "Initial dispatch based on reviewed primary sources.",
+    "eventAt": "2026-12-16",
+    "discoveredAt": "2026-12-18T20:46:06.639Z",
+    "category": "regulation",
+    "disposition": "news_dispatch",
+    "headline": "Four states ask a federal court to oversee high-risk AI development",
+    "slug": "four-state-frontier-ai-injunction",
+    "summary": "A Rhode Island federal complaint and narrower preliminary injunction motion seek outside oversight of frontier research and releases. The complaint also proposes computing-resource limits. Neither filing is a court order.",
+    "epistemicNote": "The filed complaint and motion establish what the plaintiffs ask the court to do, not the truth of their allegations. Potential effects on independent developers are editorial interpretations, conditional on any order and later application.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "On December 16, Rhode Island, Kentucky, New Mexico and New Hampshire filed case 1:26-cv-00944 in the US District Court for Rhode Island. The complaint includes American and Chinese developers. Its companion motion narrows the requested preliminary restraint to OpenAI, Anthropic, Google, SpaceX and Meta; footnote 10 expressly excludes the foreign defendants from that motion.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261801",
+          "EV-261802"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "Section IV.E of the motion asks for continuous outside monitoring by entities funded by defendants and approved by the court. Their remit would include evaluating models and their development, safety certification, and checking protections against modification of released weights. It seeks public findings while allowing limited redactions for privacy, security and intellectual property.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261802"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "The motion also requests disclosure of dangerous incidents, stronger model security, restrictions on AI directing development of high-risk systems until the developers establish acceptable safety, whistleblower protections and a separate compliance monitor. It permits modification or dissolution if later lawful government action supplies comparable protection.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261802"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "A distinct request appears in the complaint’s prayer for relief: reserve at least 10 percent of computing resources for safety research and cap resources for capability-advancing research and development at 10 percent. That allocation clause is in the complaint, not the motion’s enumerated preliminary-relief section. The complaint also asks for a declaration concerning abnormally dangerous activity.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261801",
+          "EV-261802"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The plaintiffs argue that advancing model capability without adequate control presents potentially irreversible public-safety risks. They frame the requested intervention as focused on high-risk AI rather than all AI development. These are the plaintiffs’ rationale and allegations, not findings of fact by a court.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-261801",
+          "EV-261802"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "The difference between an order controlling named companies and a generally applicable statute matters. An independent researcher is not automatically subject to this motion. If a court adopted the proposed release assessments, however, developers who depend on upstream open weights could face fewer or delayed releases; the scope and evidence standards would determine the real effect.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-261801",
+          "EV-261802"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "Outside scrutiny can identify genuine hazards, but a court-appointed assessor empowered to help classify models could also shape the development pipeline. The important unresolved questions are who qualifies to assess models, how disputes and corrections are handled, and whether any burdens are proportionate to demonstrated risks.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-261802"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-261801",
+        "title": "Rhode Island et al. v. OpenAI Foundation et al., complaint, document 1",
+        "kind": "legal_filing",
+        "publisher": "U.S. District Court for the District of Rhode Island",
+        "sourceUrl": "https://riag.ri.gov/media/9586/download",
+        "publicationDate": "2026-12-16",
+        "retrievalDate": "2026-12-18",
+        "summary": "The docket-stamped 111-page complaint identifies four plaintiff states, names domestic and foreign defendants, pleads claims and requests declaratory and injunctive relief. Section VII, filed pages 106–108, sets out requested monitoring, disclosures, compute allocations and other remedies.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Examined the docket-stamped caption, claims heading, introduction and prayer for relief. The document-specific official PDF is the source permalink.",
+        "archiveUrl": "https://riag.ri.gov/media/9586/download",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-18",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-261802",
+        "title": "Rhode Island et al. v. OpenAI Foundation et al., preliminary injunction motion, document 2",
+        "kind": "legal_filing",
+        "publisher": "U.S. District Court for the District of Rhode Island",
+        "sourceUrl": "https://riag.ri.gov/media/9591/download",
+        "publicationDate": "2026-12-16",
+        "retrievalDate": "2026-12-18",
+        "summary": "The docket-stamped 77-page motion requests expedited preliminary relief against the five American developer groups. Footnote 10 and section IV.E, filed pages 69–73, describe scope, independent monitoring, safety certification, open-weight tamper-resistance assessment, reporting, security and limits on AI-led development.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Examined the docket-stamped caption, scope clarification and section IV.E governing requested preliminary relief; official document-specific PDF.",
+        "archiveUrl": "https://riag.ri.gov/media/9591/download",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-18",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-261801",
+    "recordUpdates": [
+      {
+        "recordType": "regulatory_event",
+        "recordKey": "rhode-island-frontier-ai-case-2026-12-16",
+        "proposedChange": "Record filing of complaint and narrower Rule 65 motion in case 1:26-cv-00944; keep requested remedies distinct from court orders and monitor subsequent docket entries.",
+        "evidence": [
+          "EV-261801",
+          "EV-261802"
+        ]
+      }
+    ],
+    "relatedStories": [
+      "from-product-safety-to-research-governance"
+    ],
+    "knownLimitations": [
+      "Review covers the operative requested relief and captions; supporting declarations and contested allegations were not independently adjudicated or comprehensively checked.",
+      "No court scheduling order, defendant response, or adjudication was verified in this review; the filing does not itself impose restrictions."
+    ],
+    "unresolvedQuestions": [
+      "What legal grounds and factual record will the defendants contest, and what relief, if any, will the judge actually order?",
+      "How would safety and capability compute allocations be measured and what open-weight releases would be covered?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "This dispatch describes the filing and accurately attributes the plaintiffs’ stated rationale; it does not adopt allegations of misconduct as fact. Reassess reply clearance if the final article adds materially adverse claims."
+    },
+    "socialCard": {
+      "title": "Four states seek frontier AI oversight"
+    },
+    "distributionCopy": [
+      {
+        "channel": "manual",
+        "text": "Four states seek court-imposed oversight of high-risk AI. We read the complaint and preliminary injunction motion separately: the requested compute cap and the motion’s narrower defendant scope matter."
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/four-state-frontier-ai-injunction",
+    "base": "main",
+    "prNumber": 38,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/38",
+    "submittedInputSha": null,
+    "validatedHeadSha": "526bccc94b8679dec2112160b4343de1c33b78a1",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/50385019150",
+    "revision": 1,
+    "reviewSummary": "# Owner review\n\nFour states ask a federal court to oversee high-risk AI development\n\nRevision 1 · Initial dispatch based on reviewed primary sources.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe filed complaint and motion establish what the plaintiffs ask the court to do, not the truth of their allegations. Potential effects on independent developers are editorial interpretations, conditional on any order and later application.\n\n- Review covers the operative requested relief and captions&#59; supporting declarations and contested allegations were not independently adjudicated or comprehensively checked.\n- No court scheduling order, defendant response, or adjudication was verified in this review&#59; the filing does not itself impose restrictions.\n- What legal grounds and factual record will the defendants contest, and what relief, if any, will the judge actually order&#63;\n- How would safety and capability compute allocations be measured and what open-weight releases would be covered&#63;\n\n## Right of reply\n\nThis dispatch describes the filing and accurately attributes the plaintiffs’ stated rationale&#59; it does not adopt allegations of misconduct as fact. Reassess reply clearance if the final article adds materially adverse claims.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / rhode-island-frontier-ai-case-2026-12-16 — Record filing of complaint and narrower Rule 65 motion in case 1:26-cv-00944&#59; keep requested remedies distinct from court orders and monitor subsequent docket entries. (EV-261801, EV-261802)\n\n## Draft distribution copy\n\nmanual — Four states seek court-imposed oversight of high-risk AI. We read the complaint and preliminary injunction motion separately: the requested compute cap and the motion’s narrower defendant scope matter. https://theopenfrontier.org/ledger/four-state-frontier-ai-injunction/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "ready_for_owner_review",
+      "at": "2026-12-18T20:58:07.796Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #38 into durable editorial state"
+    }
+  ]
+}

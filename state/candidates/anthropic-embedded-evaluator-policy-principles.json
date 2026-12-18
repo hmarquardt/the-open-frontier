@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "storyId": "anthropic-embedded-evaluator-policy-principles",
+  "slug": "anthropic-embedded-evaluator-policy-principles",
+  "title": "Anthropic proposes embedded evaluator laws for frontier AI developers",
+  "category": "institutional",
+  "state": "ready_for_owner_review",
+  "discoveredAt": "2026-12-18T20:49:45.811Z",
+  "updatedAt": "2026-12-18T20:58:07.796Z",
+  "leadOrigin": "existing-pr-41",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    ],
+    "normalizedHeadline": "anthropic proposes embedded evaluator laws for frontier ai developers"
+  },
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "retrievalDate": "2026-12-18",
+      "publicationDate": "2026-12-15",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Anthropic sets out seven principles for embedded external evaluators, including applicability, risk focus, independent judgment, government remedies, access and security, public reporting, financial independence and expansion of the evaluator field.",
+      "archiveUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "anthropic-embedded-evaluator-policy-principles",
+    "revision": 1,
+    "revisionNote": "Initial dispatch based on reviewed primary sources.",
+    "eventAt": "2026-12-15",
+    "discoveredAt": "2026-12-18T20:49:45.811Z",
+    "category": "institutional",
+    "disposition": "news_dispatch",
+    "headline": "Anthropic proposes embedded evaluator laws for frontier AI developers",
+    "slug": "anthropic-embedded-evaluator-policy-principles",
+    "summary": "Anthropic’s seven principles call for continuous independent review inside selected frontier labs, while proposing government intervention, safeguards for sensitive material and phased evaluator capacity.",
+    "epistemicNote": "Anthropic’s December 15 policy document establishes its public position, not enacted requirements or proof that the proposed oversight would work. The competitive and institutional implications are explicitly conditional editorial analysis.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "On December 15, Anthropic published seven policy principles and called for mandatory embedded evaluations in 2027. The company proposes a financial applicability threshold based on AI revenue or development spending, together with coverage for models above 10²⁵ training FLOPs. It does not supply dollar figures in these principles.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "Anthropic advocates a sustained presence by independent verification organizations, with access to internal models, relevant records, research compute and voluntary employee conversations. It proposes initially prioritizing loss-of-control and automated AI research risks because qualified evaluators are scarce.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "The proposal would permit governments to seek fines or, for serious cases, judicial restrictions on affected model development, internal use or deployment. The evaluator’s recommendation would not itself bind the developer. In ordinary circumstances the company would be able to respond and correct issues; urgent cases could take an expedited path.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "The principles call for independent publication of findings, opportunities to correct factual errors and narrow redactions for sensitive information. They also propose restricted handling of customer data, privileged materials and sensitive security information, plus independent resolution of access disputes.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "Anthropic favors independent selection and funding of evaluators, potentially through pooled financing. It also describes safeguards if developers temporarily pay evaluators directly, including disclosure of financial links and separating compensation from conclusions. It proposes risk-specific evaluator licensing and phased implementation.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "Anthropic says it has begun embedding a METR team and argues that external review could give governments evidence before serious harm occurs. It describes this practice as experimental and acknowledges unresolved questions about risk standards, assessor capacity and protection of trade secrets.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "A dual financial and compute threshold is narrower than an obligation covering everyone who runs or modifies a model. Nevertheless, recurring inspection, staffing and security costs could become entry barriers if thresholds drift or if a small number of licensed assessors control access to compliance. The proposal’s safeguards deserve to be assessed alongside that possibility.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-261805"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "An independent evaluator market needs independence from developers and from political influence. The decisive questions for independent researchers are how the threshold is calculated, whether derivative models are covered, and whether evaluation providers have transparent accreditation, evidence standards and appeal mechanisms. Neither a finding of regulatory capture nor evidence of deliberate exclusion follows from the proposal alone.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-261805"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-261805",
+        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+        "kind": "corporate_statement",
+        "publisher": "Anthropic",
+        "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "publicationDate": "2026-12-15",
+        "retrievalDate": "2026-12-18",
+        "summary": "Anthropic sets out seven principles for embedded external evaluators, including applicability, risk focus, independent judgment, government remedies, access and security, public reporting, financial independence and expansion of the evaluator field.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read all seven numbered principles and the concluding open questions at the dated canonical document permalink. No independent archival capture was located.",
+        "archiveUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-18",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-261805",
+    "recordUpdates": [
+      {
+        "recordType": "corporate_policy",
+        "recordKey": "anthropic-embedded-evaluation-principles-2026-12",
+        "proposedChange": "Record December 15 policy advocacy separately from operational commitments and law; capture dual threshold and proposed oversight safeguards.",
+        "evidence": [
+          "EV-261805"
+        ]
+      }
+    ],
+    "relatedStories": [
+      "who-evaluates-the-evaluators",
+      "from-product-safety-to-research-governance"
+    ],
+    "knownLimitations": [
+      "The canonical company policy is date-stamped but mutable; no independent archived snapshot was located. Recheck it at owner review.",
+      "No bill text, quantified compliance-cost estimate, assessor funding disclosures or independent assessment of the METR arrangement was established here."
+    ],
+    "unresolvedQuestions": [
+      "How would financial and compute applicability thresholds treat fine-tuning, affiliates and downstream releases?",
+      "Who would license evaluators, audit financial independence, set evidence standards and hear appeals?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "This dispatch reports the company’s own stated proposals, including its safeguards, and labels prospective effects. It makes no adverse allegation of misconduct or hidden motive."
+    },
+    "socialCard": {
+      "title": "Anthropic’s embedded AI evaluator proposal"
+    },
+    "distributionCopy": [
+      {
+        "channel": "manual",
+        "text": "Anthropic proposes permanent embedded AI evaluators for certain frontier labs. The dual threshold, safeguards, funding and limits on government intervention matter as much as the inspection mandate."
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/anthropic-embedded-evaluator-policy-principles",
+    "base": "main",
+    "prNumber": 41,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/41",
+    "submittedInputSha": null,
+    "validatedHeadSha": "309438c12ba29db4fc39c77b889c523916623da0",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/50385606639",
+    "revision": 1,
+    "reviewSummary": "# Owner review\n\nAnthropic proposes embedded evaluator laws for frontier AI developers\n\nRevision 1 · Initial dispatch based on reviewed primary sources.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nAnthropic’s December 15 policy document establishes its public position, not enacted requirements or proof that the proposed oversight would work. The competitive and institutional implications are explicitly conditional editorial analysis.\n\n- The canonical company policy is date-stamped but mutable&#59; no independent archived snapshot was located. Recheck it at owner review.\n- No bill text, quantified compliance-cost estimate, assessor funding disclosures or independent assessment of the METR arrangement was established here.\n- How would financial and compute applicability thresholds treat fine-tuning, affiliates and downstream releases&#63;\n- Who would license evaluators, audit financial independence, set evidence standards and hear appeals&#63;\n\n## Right of reply\n\nThis dispatch reports the company’s own stated proposals, including its safeguards, and labels prospective effects. It makes no adverse allegation of misconduct or hidden motive.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- corporate_policy / anthropic-embedded-evaluation-principles-2026-12 — Record December 15 policy advocacy separately from operational commitments and law&#59; capture dual threshold and proposed oversight safeguards. (EV-261805)\n\n## Draft distribution copy\n\nmanual — Anthropic proposes permanent embedded AI evaluators for certain frontier labs. The dual threshold, safeguards, funding and limits on government intervention matter as much as the inspection mandate. https://theopenfrontier.org/ledger/anthropic-embedded-evaluator-policy-principles/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "ready_for_owner_review",
+      "at": "2026-12-18T20:58:07.796Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #41 into durable editorial state"
+    }
+  ]
+}

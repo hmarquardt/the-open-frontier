@@ -1,10 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:42:52.167Z",
+  "updatedAt": "2026-12-18T20:58:25.050Z",
   "lastDiscoveryAt": "2026-12-18T17:07:02.562Z",
   "lastBriefingDate": "2026-12-18",
   "discoveryIntervalMinutes": 240,
   "candidates": {
+    "anthropic-embedded-evaluator-policy-principles": {
+      "storyId": "anthropic-embedded-evaluator-policy-principles",
+      "slug": "anthropic-embedded-evaluator-policy-principles",
+      "title": "Anthropic proposes embedded evaluator laws for frontier AI developers",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "prNumber": 41,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/41",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "black-forest-labs-house-ai-policy-testimony": {
       "storyId": "black-forest-labs-house-ai-policy-testimony",
       "slug": "black-forest-labs-house-ai-policy-testimony",
@@ -49,6 +60,17 @@
       "revision": 2,
       "actionableNoteCount": 0
     },
+    "four-state-frontier-ai-injunction": {
+      "storyId": "four-state-frontier-ai-injunction",
+      "slug": "four-state-frontier-ai-injunction",
+      "title": "Four states ask a federal court to oversee high-risk AI development",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "prNumber": 38,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/38",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ": {
       "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
       "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
@@ -80,6 +102,28 @@
       "prNumber": 6,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/6",
       "revision": 2,
+      "actionableNoteCount": 0
+    },
+    "house-democratic-ai-bill-of-rights": {
+      "storyId": "house-democratic-ai-bill-of-rights",
+      "slug": "house-democratic-ai-bill-of-rights",
+      "title": "House Democrats propose predeployment AI reviews and token fees",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "prNumber": 39,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/39",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "landsman-federal-ai-regulator-act": {
+      "storyId": "landsman-federal-ai-regulator-act",
+      "slug": "landsman-federal-ai-regulator-act",
+      "title": "Landsman introduces bill proposing an independent federal AI commission",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "prNumber": 43,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/43",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen": {
@@ -115,6 +159,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "mistral-5-open-weight-license-conditions": {
+      "storyId": "mistral-5-open-weight-license-conditions",
+      "slug": "mistral-5-open-weight-license-conditions",
+      "title": "Mistral 5 releases open weights under a conditional commercial license",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "prNumber": 42,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/42",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "national-security-presidential-memorandum-nspm-19": {
       "storyId": "national-security-presidential-memorandum-nspm-19",
       "slug": "national-security-presidential-memorandum-nspm-19",
@@ -135,6 +190,17 @@
       "prNumber": 15,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
       "revision": 2,
+      "actionableNoteCount": 0
+    },
+    "perplexity-hydra-open-weight-research-agents": {
+      "storyId": "perplexity-hydra-open-weight-research-agents",
+      "slug": "perplexity-hydra-open-weight-research-agents",
+      "title": "Perplexity releases downloadable Hydra research model and agent harness",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "prNumber": 40,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/40",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "tax-ai-data-centers-act": {
