@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-261813",
+      "title": "Landsman Bill Would Create Independent Federal AI Agency",
+      "kind": "public_record",
+      "publisher": "Office of Representative Greg Landsman",
+      "sourceUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The sponsor announces the Federal AI Regulator Act and describes an independent commission with presidentially appointed commissioners, model registration, reviews and licensing, safety standards, incident investigations and penalties. The release links a bill-text PDF that could not be read in this review.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the dated official release at its canonical permalink. The linked text PDF was inaccessible; no separate archive of the release located.",
+      "archiveUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261814",
+      "title": "House legislative activity listing for H.R. 11497",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://live.house.gov/?sf125635806=1",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The indexed official legislative activity listing records H.R. 11497, sponsored by Greg Landsman, introduced and referred to Energy and Commerce on December 16. Its official title concerns establishing a federal AI commission and review of general-purpose models presenting systemic risk before public access.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the indexed House listing containing the complete H.R. 11497 entry. The live listing is dynamic and the exact entry did not reappear when reopened; the citation is the official listing URL rather than an archive.",
+      "archiveUrl": "https://live.house.gov/?sf125635806=1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
