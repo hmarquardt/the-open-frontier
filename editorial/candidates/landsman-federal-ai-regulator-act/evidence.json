@@ -9,9 +9,9 @@
       "sourceUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
       "publicationDate": "2026-12-16",
       "retrievalDate": "2026-12-18",
-      "summary": "The sponsor announces the Federal AI Regulator Act and describes an independent commission with presidentially appointed commissioners, model registration, reviews and licensing, safety standards, incident investigations and penalties. The release links a bill-text PDF that could not be read in this review.",
+      "summary": "The sponsor announces the Federal AI Regulator Act, describes its oversight approach and links its proposed legislative text. The linked 16-page PDF was retrieved during the second review.",
       "verificationStatus": "verified_primary",
-      "verificationNote": "Read the dated official release at its canonical permalink. The linked text PDF was inaccessible; no separate archive of the release located.",
+      "verificationNote": "Read the dated official release at its canonical permalink. The linked legislative draft has now been separately retrieved and reviewed; no separate archive of the release located.",
       "archiveUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
       "language": "en",
       "accessRestricted": false,
@@ -21,6 +21,11 @@
           "revision": 1,
           "date": "2026-12-18",
           "summary": "Retrieved and examined the cited primary material."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-18",
+          "summary": "Retrieved the linked sponsor PDF and reconciled the announcement with that draft. Numbered introduced text remains unverified."
         }
       ]
     },
@@ -44,6 +49,29 @@
           "revision": 1,
           "date": "2026-12-18",
           "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261815",
+      "title": "Federal AI Regulator Act — sponsor-linked legislative draft dated December 7, 2026",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Greg Landsman",
+      "sourceUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "16-page sponsor-linked legislative draft dated December 7, with unfilled bill number and referral blanks. Sections 1–8 establish a commission; registration 30 days before public release; registration amendments for material modifications; systemic-risk review and licensing, revocation and certification; incident reporting; civil penalties and regulatory authority; and definitions including pre-publication research exclusion.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the sponsor-linked PDF and extracted and read all 16 pages, including sections 1–8. SHA-256 eefe07e282d91a2f217e64d7cd6b745b0e542a142de20cefb279c1a2b935e8c5. Text verified as sponsor draft, not separately authenticated as the numbered introduced bill; document-specific sponsor permalink; no independently immutable archive; publication date reflects linking announcement.",
+      "archiveUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and reviewed all sections of the sponsor-published draft."
         }
       ]
     }
