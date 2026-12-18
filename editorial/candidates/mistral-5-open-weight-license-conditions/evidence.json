@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-261806",
+      "title": "Mistral 5 Nano Preview ecosystem open-weight license, revision 9cd610c",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version-pinned Nano license grants broad use and modification rights, subject to attribution and separate commercial terms for model-as-a-service businesses or aggregate affiliate revenue exceeding US$1 billion in a consecutive twelve-month span; it defines exclusions and exemptions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full license at immutable revision 9cd610c3f4de49ebdaed5ca745acee74757713d6.",
+      "archiveUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261807",
+      "title": "Mistral 5 Flash Preview ecosystem open-weight license, revision 9f04c09",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/9f04c09b0444936bcae65aff4709310582a5650a/LICENSE.md",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version-pinned Flash license contains the same commercial licensing triggers, definitions, applicable exceptions and attribution obligations as the reviewed Nano license.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full license at immutable revision 9f04c09b0444936bcae65aff4709310582a5650a.",
+      "archiveUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/9f04c09b0444936bcae65aff4709310582a5650a/LICENSE.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261808",
+      "title": "Mistral 5 Nano and Flash release announcement",
+      "kind": "corporate_statement",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "Mistral announces two preview mixture-of-experts models, approximately 95B and 422B total parameters, with approximately 7B and 24B active respectively. It describes development in partnership with NVIDIA and advertises availability to self-host.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the dated publisher announcement; capability and efficiency statements remain publisher claims. Canonical release permalink, not a separate archive.",
+      "archiveUrl": "https://mistral.ai/news/mistral-5/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
