@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-261809",
+      "title": "Hydra 1 Flash public model release commit 09377a5",
+      "kind": "primary_document",
+      "publisher": "Perplexity",
+      "sourceUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash/commit/09377a56dce44570986d58af58847e72b4a653cc",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The initial public release commit adds weight shards, a license file and the model documentation. The repository identifies the MIT license; the original license was read in the file view.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified initial release commit and its license and weight artifacts; immutable commit permalink.",
+      "archiveUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash/commit/09377a56dce44570986d58af58847e72b4a653cc",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261810",
+      "title": "Hydra 1 Flash model card and weight repository, 0932da0",
+      "kind": "primary_document",
+      "publisher": "Perplexity",
+      "sourceUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The card describes a 321B-parameter mixture-of-experts model based on GLM-5.3-Flash, with FP8-GPTQ weights, multi-agent research and self-hosted inference support. The pinned file listing shows a roughly 328 GB repository.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read model card, license and pinned repository file listing; model card revision is preserved by its immutable tree link.",
+      "archiveUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash/tree/0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261811",
+      "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+      "kind": "primary_document",
+      "publisher": "Perplexity Frontier Research",
+      "sourceUrl": "https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The technical report explains the asynchronous research harness, reinforcement learning, shared policy, training resources and reported WANDR and external Vals AI evaluations. Figure 2 reports team-size and reasoning-effort comparisons.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read abstract, introduction and reported scaling findings including Figure 2. The named report PDF is its document permalink.",
+      "archiveUrl": "https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261812",
+      "title": "Perplexity Hydra research harness and CLI",
+      "kind": "primary_document",
+      "publisher": "Perplexity",
+      "sourceUrl": "https://github.com/perplexityai/hydra",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The public code repository documents multi-peer research, installation, sandbox recommendations, API costs and an Apache 2.0 license. The latest commit inspected was a428a0e3e7ec1391db21f8d946bb245d5b9bf402.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the README and license designation and verified the Git commit through the repository API.",
+      "archiveUrl": "https://github.com/perplexityai/hydra/tree/a428a0e3e7ec1391db21f8d946bb245d5b9bf402",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}

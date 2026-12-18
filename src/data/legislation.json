@@ -505,6 +505,46 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "us-119-hr-11497",
+      "billNumber": "H.R. 11497",
+      "title": "Federal AI Regulator Act",
+      "jurisdiction": "United States",
+      "chamber": "lower",
+      "session": "119th Congress, 2d Session",
+      "status": "introduced",
+      "statusDate": "2026-12-16",
+      "introducedDate": "2026-12-16",
+      "keyProvisions": [
+        "Introduced December 16 by Rep. Greg Landsman and referred to the House Committee on Energy and Commerce. The sponsor-linked December 7 draft is unnumbered and the separately numbered introduced print has not been reconciled; all following operative details describe that draft, not enacted law.",
+        "The published draft proposes a five-member commission and requires general-purpose model developers to register at least 30 days before public availability, with amendments for material modifications affecting safety, effectiveness or risk.",
+        "A separate licensing regime applies to general-purpose models with systemic risk as defined by capabilities and consequences; the draft provides for review, revocation and annual compliance certification.",
+        "The draft requires incident reports within 30 days and provides civil penalties for specified violations; a separate provision addresses knowing false certification.",
+        "The draft excludes pre-publication research, development and prototyping from the general-purpose-model definition, but contains no express carveout for open-weight releases or independent developers."
+      ],
+      "sponsors": [
+        {
+          "name": "Greg Landsman",
+          "role": "sponsor",
+          "evidence": ["EV-261813", "EV-261814"]
+        }
+      ],
+      "officialRecord": {
+        "label": "House legislative activity listing — indexed introduction of H.R. 11497 (dynamic listing)",
+        "url": "https://live.house.gov/?sf125635806=1",
+        "evidence": ["EV-261814"]
+      },
+      "lastVerified": "2026-12-18",
+      "evidence": ["EV-261813", "EV-261814", "EV-261815"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Added the indexed official introduction and referral plus sponsor-published December 7 draft, explicitly distinguishing the unnumbered version reviewed from the numbered introduced print (PR #43 rev 2).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }

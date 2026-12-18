@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-261805",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-18",
+      "summary": "Anthropic sets out seven principles for embedded external evaluators, including applicability, risk focus, independent judgment, government remedies, access and security, public reporting, financial independence and expansion of the evaluator field.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read all seven numbered principles and the concluding open questions at the dated canonical document permalink. No independent archival capture was located.",
+      "archiveUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
