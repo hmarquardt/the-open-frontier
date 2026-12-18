@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:58:52.285Z",
+  "updatedAt": "2026-12-18T21:14:28.432Z",
   "lastDiscoveryAt": "2026-12-18T17:07:02.562Z",
   "lastBriefingDate": "2026-12-18",
   "discoveryIntervalMinutes": 240,
@@ -118,12 +118,12 @@
     "landsman-federal-ai-regulator-act": {
       "storyId": "landsman-federal-ai-regulator-act",
       "slug": "landsman-federal-ai-regulator-act",
-      "title": "Landsman introduces bill proposing an independent federal AI commission",
+      "title": "Landsman’s published AI bill draft calls for registration and systemic-risk licensing",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-18T20:58:07.796Z",
+      "updatedAt": "2026-12-18T21:14:09.849Z",
       "prNumber": 43,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/43",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen": {
