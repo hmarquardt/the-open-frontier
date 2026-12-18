@@ -262,6 +262,24 @@
           "summary": "Initial record created from the funder's announcement; recipient-side records not yet obtained."
         }
       ]
+    },
+    {
+      "id": "mistral-ai",
+      "name": "Mistral AI",
+      "shortName": "Mistral",
+      "type": "company",
+      "jurisdiction": "France",
+      "website": "https://mistral.ai/",
+      "summary": "French provider of AI models; the company's December 17, 2026 announcement documents its Mistral 5 Nano and Flash preview release.",
+      "evidence": ["EV-261816", "EV-261808"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Added company identity from Mistral's versioned provider documentation and its release announcement to support the corresponding license record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }

@@ -38,6 +38,42 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "anthropic-embedded-evaluation-principles-2026-12",
+      "organizationId": "anthropic",
+      "title": "Anthropic — policy principles for embedded evaluators",
+      "policyType": "other",
+      "announcedDate": "2026-12-15",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "changeSummary": "Anthropic advocates legislation in 2027 requiring continuous independent evaluations for selected frontier developers, with financial and training-compute applicability thresholds, evaluator access, risk-specific accreditation, safeguards for sensitive information, independent funding and possible government enforcement. These are proposed legislative principles, not a binding law or a new generally applicable corporate usage rule.",
+      "evidence": ["EV-261805"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Recorded the company’s dated advocacy document, not an operational or enacted regulatory requirement (PR #41 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "mistral-5-ecosystem-open-weight-license",
+      "organizationId": "mistral-ai",
+      "title": "Mistral 5 Ecosystem Open-Weight License — Nano and Flash previews",
+      "policyType": "other",
+      "announcedDate": "2026-12-17",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "changeSummary": "The version-pinned Nano and Flash preview licenses generally permit use and modification subject to conditions; a separate commercial agreement is required for model-as-a-service businesses or groups exceeding US$1 billion in combined revenue in any consecutive twelve months. Defined exclusions cover certain embedded-feature products and forwarding requests to third-party-hosted models; separate exemptions cover temporary internal benchmarking and Mistral's own products. This record covers only the two reviewed preview versions.",
+      "evidence": ["EV-261806", "EV-261807", "EV-261808"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Recorded matching terms of two version-pinned preview licenses and the dated release announcement (PR #42 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }

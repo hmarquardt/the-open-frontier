@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "storyId": "landsman-federal-ai-regulator-act",
+  "revision": 2,
+  "revisionNote": "Sponsor-linked 16-page legislative draft retrieved and reviewed in full. Replace the access limitation with section-specific analysis while distinguishing this unnumbered draft from the introduced bill's authoritative text.",
+  "eventAt": "2026-12-16",
+  "discoveredAt": "2026-12-18T20:50:47.664Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Landsman’s published AI bill draft calls for registration and systemic-risk licensing",
+  "slug": "landsman-federal-ai-regulator-act",
+  "summary": "The sponsor’s published draft proposes 30-day advance registration for general-purpose models, a separate licensing regime for systemic-risk models, and incident reporting. The official House record identifies H.R. 11497; its numbered introduced text still needs reconciliation.",
+  "epistemicNote": "The official House listing establishes introduction and referral of H.R. 11497. The sponsor-linked 16-page legislative draft dated December 7 is accessible and was read in full; its bill-number and committee blanks remain unfilled. Specific provisions below describe that published draft, not a separately verified numbered introduced version or enacted law.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 16, Representative Greg Landsman announced the Federal AI Regulator Act. The official House activity listing identifies the measure as H.R. 11497, introduced and referred to Energy and Commerce that day. Its recorded title concerns creating a federal AI commission and reviewing general-purpose models with systemic risk before public access.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261813", "EV-261814"]
+    },
+    {
+      "id": "C-002",
+      "text": "Section 1 of the sponsor’s published draft creates a five-member commission whose members would be nominated by the president and confirmed by the Senate. Section 2(a) requires developers of general-purpose models to submit a registration at least 30 days before making a model public, and section 2(c) requires amendments for material modifications reasonably expected to affect safety, effectiveness or risk materially.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261815"]
+    },
+    {
+      "id": "C-003",
+      "text": "Sections 3 and 4 separate registration from systemic-risk licensing. Section 3 would permit the commission to review classifications and to block a license for a model it determines has systemic risk. Section 4(d) requires a license for public availability of such models and ordinarily directs the licensing director to grant it, subject to specified exceptions and later revocation.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261815"]
+    },
+    {
+      "id": "C-004",
+      "text": "Section 8 defines general-purpose models by broad capabilities and downstream integration, excluding models used for research, development or prototyping before public release. Systemic risk is defined by capabilities and consequences rather than a numerical compute threshold. The text does not expressly carve out open-weight releases or independent developers.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261815"]
+    },
+    {
+      "id": "C-005",
+      "text": "Section 4(d)(3) also conditions licensing when more than 10 percent of a developer’s owners are citizens of a foreign adversary on sequestering specified back-end data, algorithms or information about US users. Section 4(e) sets out revocation petitions and judicial review; section 4(f) requires annual compliance certification of systemic-risk developers.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261815"]
+    },
+    {
+      "id": "C-006",
+      "text": "Section 5 requires general-purpose model developers to report AI-related incidents within 30 days. Section 6 specifies civil penalties of $100,000–$10 million for specified violations including improper public release, materially false filings or missed incident reports. Separate criminal penalties in section 4(f) apply to knowing false compliance certification.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261815"]
+    },
+    {
+      "id": "C-007",
+      "text": "The broad registration duty is important for independent model builders: the published draft distinguishes pre-release research from public release and applies the registration requirement more broadly than the licensing requirement. However, when fine-tuning or distribution makes someone a developer, and how the commission will classify borderline models in practice, remain questions rather than established outcomes.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-261815"]
+    },
+    {
+      "id": "C-008",
+      "text": "Landsman’s office frames its proposed independent commission as an analogue to federal drug-safety oversight. The sponsor's announcement links this PDF, but the version dated December 7 still has a blank bill number and referral field; the separately numbered introduced text has not been verified against it. Neither document establishes a present legal obligation.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261813", "EV-261814", "EV-261815"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-261813",
+      "title": "Landsman Bill Would Create Independent Federal AI Agency",
+      "kind": "public_record",
+      "publisher": "Office of Representative Greg Landsman",
+      "sourceUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The sponsor announces the Federal AI Regulator Act, describes its oversight approach and links its proposed legislative text. The linked 16-page PDF was retrieved during the second review.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the dated official release at its canonical permalink. The linked legislative draft has now been separately retrieved and reviewed; no separate archive of the release located.",
+      "archiveUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-18",
+          "summary": "Retrieved the linked sponsor PDF and reconciled the announcement with that draft. Numbered introduced text remains unverified."
+        }
+      ]
+    },
+    {
+      "id": "EV-261814",
+      "title": "House legislative activity listing for H.R. 11497",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://live.house.gov/?sf125635806=1",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The indexed official legislative activity listing records H.R. 11497, sponsored by Greg Landsman, introduced and referred to Energy and Commerce on December 16. Its official title concerns establishing a federal AI commission and review of general-purpose models presenting systemic risk before public access.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the indexed House listing containing the complete H.R. 11497 entry. The live listing is dynamic and the exact entry did not reappear when reopened; the citation is the official listing URL rather than an archive.",
+      "archiveUrl": "https://live.house.gov/?sf125635806=1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261815",
+      "title": "Federal AI Regulator Act — sponsor-linked legislative draft dated December 7, 2026",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Greg Landsman",
+      "sourceUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "16-page sponsor-linked legislative draft dated December 7, with unfilled bill number and referral blanks. Sections 1–8 establish a commission; registration 30 days before public release; registration amendments for material modifications; systemic-risk review and licensing, revocation and certification; incident reporting; civil penalties and regulatory authority; and definitions including pre-publication research exclusion.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the sponsor-linked PDF and extracted and read all 16 pages, including sections 1–8. SHA-256 eefe07e282d91a2f217e64d7cd6b745b0e542a142de20cefb279c1a2b935e8c5. Text verified as sponsor draft, not separately authenticated as the numbered introduced bill; document-specific sponsor permalink; no independently immutable archive; publication date reflects linking announcement.",
+      "archiveUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and reviewed all sections of the sponsor-published draft."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-261813",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-hr-11497",
+      "proposedChange": "Record the December 16 introduction and referral, and distinguish verified sponsor-draft registration, licensing, incident-reporting and penalty provisions from the still-unreconciled numbered introduced text.",
+      "evidence": ["EV-261813", "EV-261814", "EV-261815"]
+    }
+  ],
+  "relatedStories": [
+    "frontier-model-visibility-act-banks-kim",
+    "from-product-safety-to-research-governance"
+  ],
+  "knownLimitations": [
+    "The retrieved sponsor-published PDF is dated December 7 and has blanks for the bill number and committee. GovInfo and Congress.gov introduced-text endpoints remained inaccessible; equivalence to the numbered H.R. 11497 introduced text is not established.",
+    "The House listing entry was available in indexed official text rather than a pinned snapshot; verify against a fixed official record when accessible.",
+    "The draft contains apparent internal cross-reference and drafting anomalies. This dispatch does not resolve those ambiguities, interpret constitutionality or predict implementation.",
+    "This is proposed legislation, not an enacted law or presently binding requirement. No implementation burden or effect was independently estimated."
+  ],
+  "unresolvedQuestions": [
+    "Is the numbered introduced version substantively identical to the December 7 sponsor draft?",
+    "How would the commission define developer roles for downstream fine-tuning, redistribution, or open-weight models, and classify borderline capabilities?",
+    "How will the registration and licensing timelines interact, including the review provision’s cross-reference to section 3(a)?",
+    "Will the measure be reintroduced or amended in the incoming Congress?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Neutral reporting of the public legislative proposal and its text, with limitations; no adverse allegation of misconduct."
+  },
+  "socialCard": {
+    "title": "Registration and licensing in Landsman’s AI bill draft"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "Landsman’s published AI bill draft would require 30-day advance registration for general-purpose models and licensing for models classified with systemic risk. The sponsor’s draft is verified, but the numbered introduced text remains to be reconciled. https://theopenfrontier.org/ledger/landsman-federal-ai-regulator-act/"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
