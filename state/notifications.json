@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:46:56.150Z",
+  "updatedAt": "2026-12-18T14:00:13.224Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -340,6 +340,16 @@
       "suppressed": false,
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-17)",
+      "summary": "2 actionable item(s): lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-18:lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:verified_live:2:1|trace-act-ai-platform-registration:verified_live:",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-18T14:00:13.050Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-18)",
       "summary": "2 actionable item(s): lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
     }
   ]
