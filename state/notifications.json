@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:57:44.095Z",
+  "updatedAt": "2026-12-19T14:00:22.470Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -421,6 +421,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Landsman’s published AI bill draft calls for registration and systemic-risk licensing",
       "summary": "### Editorial Candidate Ready · Landsman’s published AI bill draft calls for registration and systemic-risk licensing\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/43\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/landsman-federal-ai-regulator-act/editorial/candidates/landsman-federal-ai-regulator-act/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50387444542\n- **Factual Summary:** The sponsor’s published draft proposes 30-day advance registration for general-purpose models, a separate licensing regime for systemic-risk models, and incident reporting. The official House record identifies H.R. 11497; its numbered introduced text still needs reconciliation.\n- **Evidence Status:"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-19:anthropic-embedded-evaluator-policy-principles:ready_for_owner_review:1:0|four-state-frontier-ai-injunction:ready_for_owner_review:1:0|house",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-19T14:00:22.316Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-19)",
+      "summary": "8 actionable item(s): anthropic-embedded-evaluator-policy-principles [ready_for_owner_review]; four-state-frontier-ai-injunction [ready_for_owner_review]; house-democratic-ai-bill-of-rights [ready_for_owner_review]; landsman-federal-ai-regulator-act [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; mistral-5-open-weight-license-conditions [ready_for_owner_review]; perplexity-hydra-open-weight-research-agents [ready_for_owner_review]; trace-act-ai-platform-registration [verified_live]"
     }
   ]
 }
