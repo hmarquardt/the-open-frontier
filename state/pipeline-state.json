@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:22:01.180Z",
+  "updatedAt": "2026-12-19T16:22:16.440Z",
   "lastDiscoveryAt": "2026-12-19T13:57:23.674Z",
   "lastBriefingDate": "2026-12-19",
   "discoveryIntervalMinutes": 240,
@@ -196,8 +196,8 @@
       "storyId": "perplexity-hydra-open-weight-research-agents",
       "slug": "perplexity-hydra-open-weight-research-agents",
       "title": "Perplexity releases downloadable Hydra research model and agent harness",
-      "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-19T16:20:36.459Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-19T16:22:16.439Z",
       "prNumber": 40,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/40",
       "revision": 1,
