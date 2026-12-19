@@ -1,7 +1,7 @@
 {
-  "runId": "run-20261219142836",
-  "startedAt": "2026-12-19T14:28:36.441Z",
-  "finishedAt": "2026-12-19T14:28:55.665Z",
+  "runId": "run-20261219144412",
+  "startedAt": "2026-12-19T14:44:12.530Z",
+  "finishedAt": "2026-12-19T14:44:31.990Z",
   "mode": "tick",
   "actor": "local-editorial-pipeline",
   "resumedCount": 0,
