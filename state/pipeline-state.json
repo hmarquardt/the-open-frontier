@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:51:48.196Z",
+  "updatedAt": "2026-12-20T14:00:18.563Z",
   "lastDiscoveryAt": "2026-12-20T10:44:26.688Z",
-  "lastBriefingDate": "2026-12-19",
+  "lastBriefingDate": "2026-12-20",
   "discoveryIntervalMinutes": 240,
   "candidates": {
     "anthropic-embedded-evaluator-policy-principles": {

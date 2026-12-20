@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:51:48.196Z",
+  "updatedAt": "2026-12-20T14:00:18.563Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -431,6 +431,16 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-19)",
       "summary": "8 actionable item(s): anthropic-embedded-evaluator-policy-principles [ready_for_owner_review]; four-state-frontier-ai-injunction [ready_for_owner_review]; house-democratic-ai-bill-of-rights [ready_for_owner_review]; landsman-federal-ai-regulator-act [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; mistral-5-open-weight-license-conditions [ready_for_owner_review]; perplexity-hydra-open-weight-research-agents [ready_for_owner_review]; trace-act-ai-platform-registration [verified_live]"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-20:lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:verified_live:2:1|trace-act-ai-platform-registration:verified_live:",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-20T14:00:18.378Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-20)",
+      "summary": "2 actionable item(s): lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
     }
   ]
 }
