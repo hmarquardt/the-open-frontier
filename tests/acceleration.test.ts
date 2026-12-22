@@ -16,8 +16,14 @@ describe('The Case for Acceleration feature', () => {
   it('loads and validates against the research corpus', () => {
     assert.equal(feature.slug, 'case-for-acceleration');
     assert.equal(feature.sections.length, 8);
-    assert.equal(claims.length, 79);
-    assert.ok(evidence.length >= 50);
+    assert.equal(claims.length, 76);
+    assert.equal(feature.status, 'approved_for_publication');
+    assert.equal(feature.rightOfReply.status, 'not_required');
+    assert.equal(evidence.length, 57);
+    for (const id of ['EV-900013', 'EV-900014', 'EV-900049']) {
+      assert.ok(!corpus.evidence.some((record) => record.id === id));
+      assert.ok(!referencedEvidenceIds(feature).includes(id));
+    }
   });
 
   it('keeps the requested section anchors in order', () => {

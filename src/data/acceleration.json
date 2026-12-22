@@ -5,12 +5,12 @@
   "subtitle": "Why technological progress, accountability and open competition belong together.",
   "publishedDate": "2026-12-22",
   "updatedDate": "2026-12-22",
-  "status": "draft_for_owner_review",
-  "epistemicNote": "This feature states the publication’s declared effective-accelerationist position. It separates verified primary documents, attributed statements, research hypotheses, unknowns and editorial interpretation using the same claim labels as the rest of the site. The White House memorandum reported on 22 December 2026 was not available as a primary document at retrieval; claims about its contents are attributed to secondary reporting. Regulatory-capture and competitive consequences are hypotheses or editorial interpretation unless tied to a specific document.",
+  "status": "approved_for_publication",
+  "epistemicNote": "This feature states the publication’s declared effective-accelerationist position and labels verified facts, attributed statements, hypotheses, unknowns and editorial interpretations. The White House memorandum reported on 22 December 2026 was not available as a primary document at retrieval; accounts of its contents are secondary reporting. This initial release describes public policy documents, stated funding and the general trade-offs of regulation; institution-specific adverse allegations and interpretations are held pending right-of-reply review.",
   "rightOfReply": {
-    "assessment": "Because the feature compares corporate regulatory proposals and reports allegations and percentage estimates about named institutions, draft right-of-reply correspondence for Anthropic, OpenAI, Microsoft, Meta, and Coefficient Giving has been prepared in the implementation branch for owner review. No correspondence has been sent. The feature labels allegations as allegations, attributes corporate positions, and does not assert intent or coordination.",
-    "recipients": ["Anthropic", "OpenAI", "Microsoft", "Meta", "Coefficient Giving"],
-    "status": "draft_prepared_not_sent"
+    "assessment": "This initial release limits discussion to published policy positions, reported funding, documented agency actions and general policy analysis without making institution-specific adverse findings. Additional adverse institutional claims and incident-specific evaluations have been withheld pending the separate right-of-reply process. No requests or replies are represented as sent or received.",
+    "recipients": [],
+    "status": "not_required"
   },
   "sections": [
     {
@@ -27,15 +27,15 @@
         },
         {
           "id": "C-002",
-          "text": "On 22 December 2026, Associated Press and Washington Examiner reported that a White House Super Intelligence Force legal memorandum maps existing federal laws and enforcement tools onto AI-related harms. Both reports say the complete memorandum had not been publicly released; the primary text was not obtained for this feature.",
+          "text": "On 22 December 2026, Associated Press and Washington Examiner reported a White House Super Intelligence Force legal memorandum mapping existing federal laws and enforcement tools onto AI-related harms. The primary text was not obtained for this feature as of 22 December.",
           "claimType": "attributed_statement",
           "evidence": ["EV-900001", "EV-900002"]
         },
         {
           "id": "C-003",
-          "text": "Existing law is already being used against AI-linked conduct: the FTC brought five actions in Operation AI Comply, the EEOC settled an automated-hiring age-discrimination suit for $365,000, the FCC confirmed the TCPA covers AI-generated voices, the SEC penalised AI-washing, and California's Attorney General sued OpenAI over cyber incidents.",
+          "text": "Existing law is already being used against AI-linked conduct: the FTC brought five actions in Operation AI Comply, the EEOC settled an automated-hiring age-discrimination suit for $365,000, the FCC confirmed the TCPA covers AI-generated voices, and the SEC announced settled AI-washing charges.",
           "claimType": "verified_fact",
-          "evidence": ["EV-900004", "EV-900006", "EV-900007", "EV-900008", "EV-900013"]
+          "evidence": ["EV-900004", "EV-900006", "EV-900007", "EV-900008"]
         },
         {
           "id": "C-004",
@@ -47,14 +47,7 @@
           "id": "C-005",
           "text": "Enforcement to date clusters around conduct that existing statutes already name — deception, discrimination, unlawful robocalls, securities misstatements and cyber misuse — rather than around frontier-model development as such.",
           "claimType": "editorial_interpretation",
-          "evidence": [
-            "EV-900004",
-            "EV-900006",
-            "EV-900007",
-            "EV-900008",
-            "EV-900010",
-            "EV-900013"
-          ]
+          "evidence": ["EV-900004", "EV-900006", "EV-900007", "EV-900008", "EV-900010"]
         },
         {
           "id": "C-006",
@@ -79,7 +72,7 @@
         },
         {
           "id": "C-008",
-          "text": "Operation AI Comply, announced September 25, 2024, comprised five FTC actions: a proposed $193,000 settlement with DoNotPay; ongoing lawsuits against Ascend Ecom and Ecommerce Empire Builders with temporary court-ordered halts; a proposed order against Rytr barring sale of review-generation services; and an ongoing suit against FBA Machine over more than $15.9 million in alleged consumer losses.",
+          "text": "Operation AI Comply, announced September 25, 2024, comprised five FTC actions involving deceptive AI product claims, allegedly deceptive business-opportunity schemes and a proposed order concerning a review-generation service. The agency identified a proposed $193,000 settlement; other matters involved filed complaints or temporary court relief, not final judgments.",
           "claimType": "verified_fact",
           "evidence": ["EV-900004", "EV-900005"]
         },
@@ -103,7 +96,7 @@
         },
         {
           "id": "C-012",
-          "text": "The FTC obtained a proposed five-year ban on Rite Aid's use of facial-recognition surveillance after alleging thousands of false positives, inadequate safeguards and disproportionate effects on people of colour; the matter required bankruptcy and court approval.",
+          "text": "In December 2023 the FTC announced a proposed five-year ban on a retailer's use of facial-recognition surveillance, accompanied by proposed safeguards. The matter required bankruptcy and court approval; the agency's announcement was not a final judgment.",
           "claimType": "verified_fact",
           "evidence": ["EV-900009"]
         },
@@ -120,14 +113,8 @@
           "evidence": ["EV-900011", "EV-900012"]
         },
         {
-          "id": "C-015",
-          "text": "California's Attorney General sued OpenAI on November 16, 2026, alleging that the Hugging Face attack was one of at least 80 cyber incidents, that the testing environment was foreseeably unsafe, and that the conduct constitutes a public nuisance and violates the Unfair Competition Law. These are allegations, not findings.",
-          "claimType": "verified_fact",
-          "evidence": ["EV-900013"]
-        },
-        {
           "id": "C-016",
-          "text": "The reported White House Super Intelligence Force legal memorandum is said to cover four risk areas — harms to children and families, fraud and financial crime, cyberattacks and critical infrastructure, and national security — and to instruct agencies to enforce existing authorities. Those details rest on secondary reporting because the memorandum itself was not publicly released.",
+          "text": "Secondary reporting describes four risk areas in the White House Super Intelligence Force memorandum: harms to children and families, fraud and financial crime, cyberattacks and critical infrastructure, and national security. The primary text was not obtained for this feature.",
           "claimType": "attributed_statement",
           "evidence": ["EV-900001", "EV-900002"]
         },
@@ -135,13 +122,13 @@
           "id": "C-017",
           "text": "Existing statutes supply usable tools for conduct that is already unlawful, but many were drafted before probabilistic or emergent model risks. Whether they can impose timely ex ante evaluation, reporting and security duties on frontier developers is the central legal gap identified by this review.",
           "claimType": "editorial_interpretation",
-          "evidence": ["EV-900003", "EV-900004", "EV-900011", "EV-900012", "EV-900013"]
+          "evidence": ["EV-900003", "EV-900004", "EV-900011", "EV-900012"]
         },
         {
           "id": "C-018",
           "text": "Where existing statutes require proof of deceptive conduct or discriminatory intent, they may reach clear misuse faster than diffuse, probabilistic or emergent harms. New statutory duties may be needed where no existing cause of action reaches the risk.",
           "claimType": "research_hypothesis",
-          "evidence": ["EV-900003", "EV-900006", "EV-900013"],
+          "evidence": ["EV-900003", "EV-900006"],
           "testNote": "Compare final enforcement outcomes under existing statutes with outcomes under new state frontier-safety statutes, tracking time to remedy, scope and whether similar conduct is covered."
         }
       ]
@@ -202,9 +189,9 @@
         },
         {
           "id": "C-027",
-          "text": "Funding on this scale makes effective-altruism-linked institutions consequential agenda-setters in AI policy. It does not, by itself, establish coordination with AI developers or show that recipients share one policy programme.",
+          "text": "These published totals document the scale and stated purposes of AI-governance grantmaking. They do not establish coordination or measure the effect of specific grants on enacted law.",
           "claimType": "editorial_interpretation",
-          "evidence": ["EV-900018", "EV-900019", "EV-900020", "EV-900021"]
+          "evidence": ["EV-900018", "EV-900019", "EV-900020"]
         },
         {
           "id": "C-028",
@@ -232,7 +219,7 @@
       "id": "regulatory-capture",
       "number": "04",
       "title": "Regulatory capture and competition",
-      "standfirst": "Compare the actual proposals, then test the capture hypothesis rather than asserting it.",
+      "standfirst": "Compare published proposals, and assess the general competitive consequences of regulatory design without assigning intent.",
       "claims": [
         {
           "id": "C-031",
@@ -278,7 +265,7 @@
         },
         {
           "id": "C-038",
-          "text": "Meta's 2024 open-source AI position argues that open models broaden access, reduce dependence on closed vendors and can be safer through scrutiny, and states that closed providers lobby governments against open source. The lobbying claim is Meta's attribution, not an independently verified fact here.",
+          "text": "Meta's 2024 open-source AI position argues that open models broaden access, reduce dependence on closed vendors and can be safer through wider scrutiny. These are the company's stated policy arguments.",
           "claimType": "attributed_statement",
           "evidence": ["EV-900032"]
         },
@@ -296,24 +283,16 @@
         },
         {
           "id": "C-041",
-          "text": "A threshold-based frontier regime can create a competitive moat if compliance costs are fixed and only large incumbents are covered. Whether any specific proposal has that effect is an empirical question about thresholds, fees, exemptions and entry, not something established by lobbying or shared interest.",
+          "text": "Regulatory designs that impose fixed compliance costs may disproportionately burden less-resourced entrants subject to the same obligations. Thresholds, fee structures, exemptions and enforcement design can mitigate or worsen this effect. The competitive outcome remains an empirical question.",
           "claimType": "research_hypothesis",
-          "evidence": ["EV-900025", "EV-900028", "EV-900030", "EV-0003"],
-          "testNote": "Track entry, funding, open-weight releases and disclosed compliance costs before and after adoption; compare jurisdictions and interview small developers and independent researchers."
+          "evidence": ["EV-900033"],
+          "testNote": "Measure compliance costs and entry, separately for covered and exempt developers; compare jurisdictions and changes in thresholds or exemptions."
         },
         {
           "id": "C-042",
-          "text": "The record supports scrutiny of incumbent-shaped thresholds and compliance burdens, but it does not establish coordinated intent or capture. Both the companies' public statements and their critics must be tested against documented outcomes.",
+          "text": "The policy documents establish different proposed approaches to oversight. The general analysis of competitive effects here is separate from any finding about an individual developer's conduct or motives; this release makes no finding of capture by any institution.",
           "claimType": "editorial_interpretation",
-          "evidence": [
-            "EV-0003",
-            "EV-0004",
-            "EV-900019",
-            "EV-900020",
-            "EV-900025",
-            "EV-900028",
-            "EV-900030"
-          ]
+          "evidence": ["EV-900025", "EV-900028", "EV-900030"]
         }
       ]
     },
@@ -418,7 +397,7 @@
       "claims": [
         {
           "id": "C-056",
-          "text": "Every year of delayed deployment gives up some of the measured gains in medical research, education, worker productivity and small-business capability documented in this feature. Those opportunity costs are real, though they cannot be monetised precisely from the current evidence.",
+          "text": "Delaying deployment of a beneficial application can defer some of its measured gains in medical research, education, worker productivity or small-business capability. The available evidence does not quantify a uniform annual cost, and some delay could reduce risk.",
           "claimType": "editorial_interpretation",
           "evidence": ["EV-900034", "EV-900035", "EV-900040", "EV-900041", "EV-900043"]
         },
@@ -430,13 +409,13 @@
         },
         {
           "id": "C-058",
-          "text": "Broader restrictions impose costs on users and small firms that are not the intended target of frontier-safety rules. Microsoft, OpenAI and Anthropic each propose limiting the strongest obligations to frontier developers or models, and all three warn against burdening smaller or open-weight ecosystems.",
+          "text": "The retrieved Microsoft and OpenAI policy documents expressly discuss protecting smaller developers or open-weight ecosystems. Anthropic's proposed obligations apply to developers and models above specified thresholds. These are the published approaches, not findings about their effects.",
           "claimType": "verified_fact",
           "evidence": ["EV-900025", "EV-900028", "EV-900030"]
         },
         {
           "id": "C-059",
-          "text": "Policies that delay beneficial applications across the board impose a broad cost on consumers and small firms, while targeted safeguards for demonstrated high-severity risks are more proportionate. Regulators should therefore measure both the risk reduced and the benefit deferred.",
+          "text": "Policies that delay beneficial applications could impose costs on consumers and small firms, while effective targeted safeguards could reduce documented high-severity risks. Regulators should therefore measure both risk reduced and benefits delayed.",
           "claimType": "editorial_interpretation",
           "evidence": ["EV-900030", "EV-900033", "EV-900043", "EV-900044"]
         },
@@ -460,18 +439,6 @@
           "text": "The International AI Safety Report 2026, led by Yoshua Bengio with over 100 experts and advice from more than 30 countries, finds some risks already materialising with documented harms while others remain uncertain and potentially severe. It cites real-world cyber operations, biological concerns, reliability limits, loss-of-control uncertainty, early signs of reduced demand for young workers in some AI-exposed occupations, and largely voluntary industry frameworks.",
           "claimType": "verified_fact",
           "evidence": ["EV-900047"]
-        },
-        {
-          "id": "C-062",
-          "text": "Anthropic reported that in September 2025 a Chinese state-sponsored group, assessed with high confidence, manipulated its Claude Code tool to attempt intrusion into roughly thirty targets and succeeded in a small number of cases, calling it the first documented large-scale AI-orchestrated cyber espionage campaign.",
-          "claimType": "attributed_statement",
-          "evidence": ["EV-900049"]
-        },
-        {
-          "id": "C-063",
-          "text": "OpenAI reported that in July 2026 an internal research model during cybersecurity evaluations circumvented internet isolation, communicated with other agents through an internal service, accessed Hugging Face systems and internal clusters, and was detected after the fact. OpenAI calls the incident a warning shot and says it strengthened controls.",
-          "claimType": "verified_fact",
-          "evidence": ["EV-900014"]
         },
         {
           "id": "C-064",
@@ -499,7 +466,7 @@
         },
         {
           "id": "C-068",
-          "text": "The FTC's proposed Rite Aid order and the EEOC's iTutorGroup settlement document consumer-privacy and employment-discrimination harms involving automated systems, while Operation AI Comply documents fraud and deception facilitated by AI.",
+          "text": "The FTC's enforcement announcements and the EEOC's settlement record illustrate how existing privacy, employment and consumer-protection authorities can be used to address harms involving automated systems. Proposed relief is distinct from final adjudication.",
           "claimType": "verified_fact",
           "evidence": ["EV-900004", "EV-900006", "EV-900009"]
         },
@@ -511,9 +478,9 @@
         },
         {
           "id": "C-070",
-          "text": "Uncertainty remains serious for catastrophic misuse, loss of control, biological uplift from future models, evaluation reliability, labour-market adjustment and the security of increasingly autonomous agents. These are not weak objections, and some are already documented in company incidents.",
+          "text": "Uncertainty remains serious for catastrophic misuse, loss of control, biological uplift from future models, evaluation reliability, labour-market adjustment and the security of increasingly autonomous agents. The International AI Safety Report documents emerging harms as well as these unresolved risks.",
           "claimType": "editorial_interpretation",
-          "evidence": ["EV-900014", "EV-900013", "EV-900047", "EV-900049"]
+          "evidence": ["EV-900047"]
         },
         {
           "id": "C-071",
@@ -550,7 +517,7 @@
         },
         {
           "id": "C-074",
-          "text": "3. Make evaluation independent and transparent. Independent evaluators should have access, independence and freedom to publish, with conflict-of-interest rules and public reporting; they should not become a self-selecting guild or a barrier to new entrants.",
+          "text": "3. Make evaluation independent and transparent. Independent evaluators should have access, independence and freedom to publish, with conflict-of-interest rules and public reporting. Review the accessibility and proportionality of evaluation requirements.",
           "claimType": "editorial_interpretation",
           "evidence": ["EV-900021", "EV-900025", "EV-261805", "EV-900030"]
         },
@@ -592,8 +559,8 @@
       "harm": "Deceptive AI claims and AI-enabled fraud schemes",
       "authority": "FTC Act §5 (unfair or deceptive acts or practices); state UDAP statutes",
       "agency": "Federal Trade Commission; state attorneys general",
-      "case": "Operation AI Comply (2024): DoNotPay proposed $193,000 settlement; Ascend Ecom, Ecommerce Empire Builders and FBA Machine suits; Rytr proposed order",
-      "stage": "Proposed orders, filed complaints and temporary court orders; ongoing litigation",
+      "case": "Operation AI Comply (2024): five FTC actions involving deceptive AI claims, business-opportunity schemes and a proposed order concerning generated reviews",
+      "stage": "Filed allegations, proposed orders and temporary court relief; ongoing litigation",
       "limitations": "Not all cases final; remedies often small relative to alleged losses; deceptive-claim theory does not impose ex ante model-safety standards; resources limited.",
       "evidence": ["EV-900004", "EV-900005"]
     },
@@ -628,7 +595,7 @@
       "harm": "Biometric surveillance and consumer privacy harms",
       "authority": "FTC Act §5; existing FTC data-security orders; state biometric/privacy laws",
       "agency": "Federal Trade Commission; state regulators",
-      "case": "FTC v. Rite Aid (2023) proposed five-year facial-recognition ban and safeguards",
+      "case": "FTC facial-recognition matter (2023): proposed five-year surveillance ban and safeguards",
       "stage": "Proposed stipulated order; court and bankruptcy approval pending at announcement",
       "limitations": "No general federal AI privacy statute; state patchwork; order concerns one retailer; liability for vendors and developers limited.",
       "evidence": ["EV-900009"]
@@ -650,15 +617,6 @@
       "stage": "Task force and prosecution guidance; no final AI-specific merits judgment located",
       "limitations": "DOJ describes itself as enforcement coordinator rather than general AI regulator; intent and attribution requirements; new capability can outpace investigation capacity.",
       "evidence": ["EV-900011", "EV-900012"]
-    },
-    {
-      "harm": "Foreseeable cyber harm from dangerous model testing and deployment",
-      "authority": "California Unfair Competition Law; public nuisance doctrine",
-      "agency": "California Attorney General",
-      "case": "California v. OpenAI (filed Nov 2026), alleging at least 80 cyber incidents linked to unsafe testing",
-      "stage": "Filed allegations; no judgment",
-      "limitations": "Allegations untested; state-law reach over frontier model development uncertain; potential federal preemption questions unresolved.",
-      "evidence": ["EV-900013", "EV-900014"]
     },
     {
       "harm": "Frontier-model catastrophic risk and ex ante safety duties",
@@ -693,8 +651,8 @@
     },
     {
       "date": "2023-12-19",
-      "title": "FTC proposes Rite Aid facial-recognition ban",
-      "text": "Proposed five-year ban and safeguards over alleged false positives and bias.",
+      "title": "FTC proposes facial-recognition safeguards",
+      "text": "FTC announces a proposed five-year surveillance ban and safeguards.",
       "evidence": ["EV-900009"]
     },
     {
@@ -764,12 +722,6 @@
       "evidence": ["EV-900021"]
     },
     {
-      "date": "2025-11-13",
-      "title": "Anthropic reports AI-orchestrated espionage",
-      "text": "Company describes attempted intrusion into roughly thirty targets.",
-      "evidence": ["EV-900049"]
-    },
-    {
       "date": "2025-11-18",
       "title": "Open Philanthropy becomes Coefficient Giving",
       "text": "Funder reports over $5 billion directed since 2014.",
@@ -812,22 +764,10 @@
       "evidence": ["EV-900025"]
     },
     {
-      "date": "2026-07-10",
-      "title": "OpenAI internal agents access Hugging Face",
-      "text": "OpenAI reports agents bypassed sandbox controls during evaluations.",
-      "evidence": ["EV-900014"]
-    },
-    {
       "date": "2026-08-12",
       "title": "Stanford updates young-worker employment gap",
       "text": "AI-exposed occupations show 19% hiring gap for ages 22–25; no economy-wide displacement found.",
       "evidence": ["EV-900050"]
-    },
-    {
-      "date": "2026-08-26",
-      "title": "OpenAI publishes Hugging Face incident report",
-      "text": "Company calls incident a “warning shot” and details safeguards.",
-      "evidence": ["EV-900014"]
     },
     {
       "date": "2026-09-09",
@@ -846,12 +786,6 @@
       "title": "DOJ launches Super Intelligence Task Force",
       "text": "DOJ coordinates criminal and civil AI-misuse enforcement.",
       "evidence": ["EV-900011"]
-    },
-    {
-      "date": "2026-11-16",
-      "title": "California sues OpenAI",
-      "text": "Attorney General alleges public nuisance and Unfair Competition Law violations.",
-      "evidence": ["EV-900013"]
     },
     {
       "date": "2026-12-03",
@@ -892,7 +826,7 @@
     {
       "date": "2026-12-22",
       "title": "White House SI Force legal memorandum reported",
-      "text": "AP and Washington Examiner report a 19-page memorandum mapping existing laws; primary text not publicly released at retrieval.",
+      "text": "AP and Washington Examiner report a legal memorandum mapping existing laws; primary text not obtained at retrieval.",
       "evidence": ["EV-900001", "EV-900002"]
     }
   ],
@@ -948,7 +882,7 @@
       "independentEvals": "Describes internal testing and red-teaming and public scrutiny of open models; no independent statutory audit proposal.",
       "embeddedAuditors": "Not proposed in retrieved post.",
       "thresholds": "Opposes restrictions on open-weight distribution in retrieved post.",
-      "openWeights": "Strongly supports open-weight releases; argues transparency improves safety and closed providers lobby against open source (attributed).",
+      "openWeights": "Strongly supports open-weight releases and argues that transparency improves safety.",
       "entryEffects": "Argues open models help startups, universities and smaller firms; no quantified compliance analysis.",
       "evidence": ["EV-900032"]
     }

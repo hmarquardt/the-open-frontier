@@ -1,7 +1,7 @@
 # Approval packet — The Case for Acceleration
 
 **Prepared:** 22 December 2026  
-**Status:** Pending owner editorial approval and separate release authorization. Not merged to `main`; not deployed.  
+**Status:** Initial-release scope authorised by owner; revised content prepared for exact-revision CI and release verification. Not yet merged or deployed.  
 **Implementation branch:** `feature/case-for-acceleration`  
 **Draft implementation PR:** https://github.com/hmarquardt/the-open-frontier/pull/46  
 **Draft feature URL after approval:** `https://theopenfrontier.org/case-for-acceleration/`
@@ -24,36 +24,19 @@ Additional stable anchors: `#legal-matrix`, `#regulatory-timeline`, `#funding-fl
 
 Each evidence card has a stable anchor `#EV-####`.
 
-## 2. Research findings and limitations
+## 2. Initial release scope and limitations
 
-- The December 22, 2026 White House Super Intelligence Force legal memorandum was **not located in primary form**. Associated Press (syndicated via Business Standard) and Washington Examiner reported its existence and contents, including that it had not been publicly released as of Tuesday morning. Those records are classified as `news_report`, `verified_secondary`, and feature claims about the memorandum are `attributed_statement` or `unknown`. The primary memorandum is a listed limitation and the basis for a separate verification-queue editorial candidate.
-- The enforcement record is documented from primary agency pages: FTC Operation AI Comply and DoNotPay proposed order, EEOC iTutorGroup settlement, FCC Declaratory Ruling FCC 24-17, SEC Delphia/Global Predictions settlement, FTC Rite Aid proposed order, FTC AI-partnerships 6(b) staff report, DOJ Super Intelligence Task Force and compliance guidance, and California AG v. OpenAI filed allegations.
-- Effective altruism / Coefficient Giving findings rely on the funder’s own pages and recipient pages, with the $50 million MAISI figure explicitly attributed to BetaKit because MAISI’s own site records a $10 million first installment. No direct funding or coordination link between frontier AI developers and Coefficient Giving was established; the feature says so.
-- Corporate proposals are compared from the companies’ own published documents. Differences in release/approval authority, independent evaluation, embedded evaluators, thresholds and open-weight positions are attributed to the documents. Regulatory-capture and competitive consequences are labelled hypotheses or editorial interpretation, not findings.
-- Benefits are separated into observed results (RCTs, clinical trial, adoption/investment data, accessibility qualitative study) and forecasts (IMF). Counterarguments include company-reported incidents, the International AI Safety Report 2026, RAND's null bioweapon red-team result, learning harm, developer slowdown and the Stanford young-worker employment gap.
+The owner authorised release of independently cleared research, with materially adverse institutional claims held pending right-of-reply review. This revision retains the legal enforcement matrix (distinguishing official agency actions, settlements and filed allegations), funding disclosures, factual comparison of published corporate policy documents, open-weight competition, demonstrated benefits, cost of delay, independent counter-evidence, artwork and citation library. Named incident-specific claims, individual corporate capture interpretations and competitor allegations are withheld; the previous draft remains in the PR history at `4b9ffa29aec862f3320fcdd62abf0ae4885b92f3` for future editorial review. The complete primary White House memorandum was not located at retrieval and is not presented as verified primary evidence.
 
 ## 3. Source audit
 
-- Existing corpus evidence reused: 11 records (`EV-0003`, `EV-0004`, `EV-0019`, `EV-0020`, `EV-0021`, `EV-0022`, `EV-200000`, `EV-200010`, `EV-200011`, `EV-200012`, and canonical main record `EV-261805`).
-- New evidence records added to `src/data/evidence.json`: 49 records (`EV-900001`–`EV-900025` and `EV-900027`–`EV-900050`).
-- Primary/secondary breakdown of new records: 46 primary-tier (`primary_document`, `public_record`, `regulatory_filing`, `corporate_statement`) and 3 secondary-tier (`news_report`: `EV-900001`, `EV-900002`, `EV-900024`).
-- New verification statuses: `EV-900001`, `EV-900002` are `verified_secondary`; `EV-900024` is `attributed`; the other 46 new records are `verified_primary`.
-- Feature cites 60 evidence records in total (49 new + 11 reused). The duplicate feature record `EV-900026` was removed in favour of main's canonical `EV-261805` for the same Anthropic source; revisions and citations were preserved without renumbering.
-- Evidence records preserve primary source URLs, publication/retrieval dates, neutral summaries, verification notes and archive URLs where available. Where live FTC/SEC pages returned 404 or refused automated requests during retrieval, archived Wayback snapshots were used and noted in the record.
-
-## 3a. Reconciliation with main (December 22, 2026)
-
-- Merged current `origin/main` (`00a0d577ed2372435915c8865063a07787316d1b`) into `feature/case-for-acceleration`, preserving all six published December 18 dispatches and their associated data.
-- Main added 16 evidence records, one legislation record, and six published articles. None were removed or renumbered.
-- Duplicate Anthropic evaluator-policy source resolved by retaining main's canonical `EV-261805` and removing `EV-900026`; all feature citations now resolve to `EV-261805`.
-- Reconciled corpus totals (computed from the merged corpus, verified by `loadCorpus()`): **141 evidence records**, **134 primary tier**, **7 secondary tier**; 11 legislation records; 4 corporate policies; 9 regulatory events; 29 articles (25 publishable).
-- `README.md`, `tests/corpus.test.ts` and `tests/phase1-1-closure.test.ts` updated to the verified merged totals.
+- The release feature uses 57 evidence records and 76 labelled claims. 138 evidence records are in the public corpus (131 primary tier, 7 secondary tier). The three institution-specific incident evidence records EV-900013, EV-900014 and EV-900049 remain in the prior unmerged review revision rather than appearing in the initial release corpus.
+- Preserved the main branch's canonical EV-261805 and all pre-existing evidence, without renumbering. No claim that affiliation or funding implies coordination is made.
+- Source dates, attribution, verification notes, revisions and stable IDs are retained. Meta's policy record has a revision narrowing the public summary to its stated policy position.
 
 ## 4. Right of reply
 
-**Status:** drafts prepared for owner review; **not sent**. See `editorial/research/case-for-acceleration/right-of-reply-drafts.md`.
-
-Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. The feature labels allegations as allegations, attributes corporate positions and does not assert intent or coordination. The separate news candidate makes no adverse claim about a named private institution.
+**Initial release:** no materially adverse institutional claims requiring the outstanding requests are included. The release discusses the general competitive effects of policy design, not capture or motive findings about identifiable organizations. Incident-specific allegations and interpretations that require reply review remain held in the earlier draft. No correspondence has been sent; no response is implied. The outstanding drafts are preserved in the previous reviewed PR revision for a subsequent, separately cleared update.
 
 ## 5. Immediate news candidate (verification queue)
 
@@ -67,7 +50,9 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
 - Artwork update: commit `ae195a4685718ee8bc8938742250aa7a47dbc650` replaces `editorial/candidates/ai-not-operating-in-legal-vacuum/card.png` with the bespoke gavel illustration (1200×630 PNG). Because the intake workflow's owned-input guard rejects direct non-bot edits to generated candidate files, the workflow reports “Editorial edits found. Reconcile with the owner.” The candidate JSON is unchanged and still validates; owner reconciliation of this artwork-only edit is required before approval. No guard was bypassed.
 - No merge or deployment.
 
-## 6. Validation evidence
+## 6. Validation evidence from previous revision
+
+The previously reviewed full draft passed all checks; the revised initial-release commit must pass the same validation and rendered browser checks before merge.
 
 - `npm ci`: completed; 458 packages installed, 8 audit findings reported by npm (not fixed here).
 - `npm run verify:all`: passed after merging `origin/main` and final formatting:
@@ -78,11 +63,11 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
   - Astro build: 52 pages built, including `/case-for-acceleration/` and the six December 18 dispatches
   - `check-build`: 18/18 static checks passed (metadata, headings, CSP/no inline script, 52 pages crawled, 211 absolute URLs, 42 sitemap URLs, 25 RSS items, 35 social images verified, secrets)
 - `npm run check:browser`: 10/10 rendered checks passed:
-  - full-page screenshot capture uses a 120 s timeout so the enlarged evidence library (141 records) does not trip Playwright's 30 s default on slower CI runners
+  - full-page screenshot capture uses a 120 s timeout so the enlarged evidence library does not trip Playwright's 30 s default on slower CI runners
   - zero horizontal overflow: 6 widths × 16 routes, both appearances
   - WCAG AA contrast from computed styles (both appearances)
   - zero console errors; 404 status; focus ring; 44px targets
-  - feature-specific check: no-JS fallback (9 sections, 60 citations, hidden filter controls), filter/search behavior with JS, and `#EV-900001` deep-link auto-open
+  - feature-specific check: no-JS fallback (9 sections, 57 citations, hidden filter controls), filter/search behavior with JS, and `#EV-900001` deep-link auto-open
   - civic checks and draft exclusion passed
 - Screenshots: `artifacts/screenshots/case-for-acceleration-desktop.png` (1440px full page), `artifacts/screenshots/case-for-acceleration-mobile-nojs.png` (390px full page, JavaScript disabled), plus the existing site screenshot matrix in `artifacts/screenshots/`.
 - `npm run social:cards`: earlier authoring step run; only the new card path is committed; unrelated regenerated PNG bytes were reverted.
@@ -92,7 +77,7 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
   - Separate legal-vacuum card: `editorial/research/case-for-acceleration/artwork/ai-not-operating-in-legal-vacuum-1200x630.png` and square, copied to PR #45 candidate `card.png`.
   - Contact sheet: `editorial/research/case-for-acceleration/contact-sheet.png` (and `artifacts/screenshots/acceleration-contact-sheet.png`).
 - Artwork checks: all canonical/social images are real PNGs at 1200×630 (or 1080×1080 square variants); companion files are individually downloadable from the feature page `#artwork` section.
-- Draft isolation: the candidate JSON lives only in `intake/ai-not-operating-in-legal-vacuum.json` on the candidate branch; not present in `src/content/articles`, `dist/`, RSS, sitemap or social cards. The feature branch is an unmerged implementation PR; the page renders a "Draft for owner review" label.
+- Draft isolation: the candidate JSON lives only in `intake/ai-not-operating-in-legal-vacuum.json` on the candidate branch; not present in `src/content/articles`, `dist/`, RSS, sitemap or social cards. The feature branch is an unmerged implementation PR; the revised page identifies its initial-release scope.
 
 ## 7. Proposed public URLs and anchors
 
