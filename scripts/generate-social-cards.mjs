@@ -243,6 +243,15 @@ async function generateAll() {
       footnote: 'Our evidence is public. Our corrections are dated.',
     },
     {
+      file: 'og-case-for-acceleration.png',
+      variant: 'article',
+      title: 'The Case for Acceleration',
+      eyebrow: 'RESEARCH FEATURE · DECLARED POSITION',
+      label: 'RESEARCH FEATURE',
+      footnote: 'Published 2026-12-22 · enforced law, evidence, open competition',
+      tagline: 'Progress and accountability belong together.',
+    },
+    {
       file: 'og-civic-response.png',
       variant: 'civic',
       title: 'Contact your legislators',

@@ -1,0 +1,618 @@
+---
+import ClaimChip from '../components/ClaimChip.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCorpus } from '../lib/corpus.ts';
+import { loadAccelerationFeature } from '../lib/acceleration.ts';
+import { tierForKind } from '../schemas/evidence.ts';
+import { evidenceKindLabels, verificationDescriptions } from '../lib/vocabulary.ts';
+import '../styles/acceleration.css';
+
+const view = loadAccelerationFeature(getCorpus());
+const { feature, evidence } = view;
+const tierOptions = [...new Set(evidence.map((record) => tierForKind(record.kind)))].sort();
+const statusOptions = [...new Set(evidence.map((record) => record.verificationStatus))].sort();
+const kindOptions = [...new Set(evidence.map((record) => record.kind))].sort();
+
+const chartBarGeometry = (rows: { value: number }[]) => {
+  const values = rows.map((row) => row.value);
+  const min = Math.min(0, ...values);
+  const max = Math.max(0, ...values);
+  const range = max - min || 1;
+  return { min, max, range };
+};
+
+const citedAnchors = new Map<string, Set<string>>();
+const addAnchor = (id: string, anchor: string) => {
+  if (!citedAnchors.has(id)) citedAnchors.set(id, new Set());
+  citedAnchors.get(id)!.add(anchor);
+};
+for (const section of feature.sections) {
+  for (const claim of section.claims) {
+    for (const id of claim.evidence) addAnchor(id, `#${section.id}`);
+  }
+}
+for (const row of feature.legalMatrix)
+  for (const id of row.evidence) addAnchor(id, '#legal-matrix');
+for (const event of feature.timeline)
+  for (const id of event.evidence) addAnchor(id, '#regulatory-timeline');
+for (const proposal of feature.proposals) {
+  for (const id of [...proposal.documents, ...proposal.evidence]) addAnchor(id, '#proposals');
+}
+for (const node of feature.fundingFlows.nodes)
+  for (const id of node.evidence) addAnchor(id, '#funding-flows');
+for (const edge of feature.fundingFlows.edges)
+  for (const id of edge.evidence) addAnchor(id, '#funding-flows');
+for (const chart of feature.charts) for (const id of chart.evidence) addAnchor(id, '#charts');
+
+const sectionTitles = new Map(
+  feature.sections.map((section) => [`#${section.id}`, section.title]),
+);
+sectionTitles.set('#legal-matrix', 'Legal authority matrix');
+sectionTitles.set('#regulatory-timeline', 'Regulatory timeline');
+sectionTitles.set('#proposals', 'Corporate policy proposals compared');
+sectionTitles.set('#funding-flows', 'Documented funding and evaluator flows');
+sectionTitles.set('#charts', 'Selected quantitative findings');
+---
+
+<BaseLayout
+  title={feature.title}
+  description="A documented case for responsible AI acceleration: existing-law enforcement, effective-altruism funding, regulatory proposals, demonstrated benefits and counterarguments."
+  path="/case-for-acceleration/"
+  socialImage="/social/og-case-for-acceleration.png"
+  socialImageAlt="The Case for Acceleration — The Open Frontier research feature"
+  ogType="article"
+  publishedTime={feature.publishedDate}
+  modifiedTime={feature.updatedDate}
+>
+  <Fragment slot="head">
+    <script is:inline defer src="/acceleration.js"></script>
+  </Fragment>
+
+  <div class="wrap feature-shell">
+    <header class="page-head feature-head">
+      <p class="feature-eyebrow">Research feature · {feature.publishedDate}</p>
+      <h1>{feature.title}</h1>
+      <p class="page-head__lede feature-subtitle">{feature.subtitle}</p>
+      <p class="feature-status">
+        <span class="chip chip--plain">Draft for owner review</span>
+        <span class="feature-status__text"
+          >Implementation branch only; not merged or deployed.</span
+        >
+      </p>
+      <p class="feature-epistemic"><strong>Epistemic note.</strong> {feature.epistemicNote}</p>
+    </header>
+
+    <nav class="feature-nav" aria-label="Research feature sections">
+      <ol>
+        {
+          feature.sections.map((section) => (
+            <li>
+              <a href={`#${section.id}`}>
+                <span class="feature-nav__num">{section.number}</span> {section.title}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a href="#evidence">
+            <span class="feature-nav__num">09</span> Evidence and citation library
+          </a>
+        </li>
+      </ol>
+    </nav>
+
+    {
+      feature.sections.map((section) => (
+        <section
+          class="feature-section band"
+          id={section.id}
+          aria-labelledby={`${section.id}-title`}
+        >
+          <div class="feature-section__head">
+            <p class="feature-eyebrow">
+              {section.number} · {section.title}
+            </p>
+            <h2 id={`${section.id}-title`}>{section.title}</h2>
+            <p class="feature-standfirst">{section.standfirst}</p>
+          </div>
+
+          {section.id === 'principles' ? (
+            <ol class="feature-claims feature-claims--principles">
+              {section.claims.map((claim) => (
+                <li class="claim-block">
+                  <div class="claim-block__meta">
+                    <ClaimChip claimType={claim.claimType} />
+                    <span class="claim-block__id">{claim.id}</span>
+                  </div>
+                  <p class="claim-block__text">{claim.text}</p>
+                  {claim.evidence.length > 0 && (
+                    <p class="claim-block__evidence">
+                      <span>Evidence:</span>{' '}
+                      {claim.evidence.map((id, index) => (
+                        <>
+                          {index > 0 && <span> · </span>}
+                          <a href={`#${id}`}>{id}</a>
+                        </>
+                      ))}
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <div class="feature-claims">
+              {section.claims.map((claim) => (
+                <article class="claim-block">
+                  <div class="claim-block__meta">
+                    <ClaimChip claimType={claim.claimType} />
+                    <span class="claim-block__id">{claim.id}</span>
+                  </div>
+                  <p class="claim-block__text">{claim.text}</p>
+                  {claim.testNote && (
+                    <p class="claim-block__test">
+                      <strong>What would settle it:</strong> {claim.testNote}
+                    </p>
+                  )}
+                  {claim.evidence.length > 0 && (
+                    <p class="claim-block__evidence">
+                      <span>Evidence:</span>{' '}
+                      {claim.evidence.map((id, index) => (
+                        <>
+                          {index > 0 && <span> · </span>}
+                          <a href={`#${id}`}>{id}</a>
+                        </>
+                      ))}
+                    </p>
+                  )}
+                </article>
+              ))}
+            </div>
+          )}
+
+          {section.id === 'existing-law' && (
+            <>
+              <section
+                class="feature-subsection"
+                id="legal-matrix"
+                aria-labelledby="legal-matrix-title"
+              >
+                <h3 id="legal-matrix-title">Legal authority matrix</h3>
+                <p class="feature-note">
+                  Statutes, agency interpretations, settlements, proposed orders, filed
+                  allegations and open questions are labelled separately in the stage column.
+                  Allegations are not findings.
+                </p>
+                <div class="table-scroll">
+                  <table class="feature-table">
+                    <caption>
+                      AI-related harms, existing authorities, enforcement records and remaining
+                      limitations.
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Harm</th>
+                        <th scope="col">Existing authority</th>
+                        <th scope="col">Enforcement agency</th>
+                        <th scope="col">Documented case</th>
+                        <th scope="col">Stage</th>
+                        <th scope="col">Remaining limitations</th>
+                        <th scope="col">Evidence</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {feature.legalMatrix.map((row) => (
+                        <tr>
+                          <th scope="row">{row.harm}</th>
+                          <td>{row.authority}</td>
+                          <td>{row.agency}</td>
+                          <td>{row.case}</td>
+                          <td>{row.stage}</td>
+                          <td>{row.limitations}</td>
+                          <td>
+                            {row.evidence.map((id, index) => (
+                              <>
+                                {index > 0 && <span> · </span>}
+                                <a href={`#${id}`}>{id}</a>
+                              </>
+                            ))}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section
+                class="feature-subsection"
+                id="regulatory-timeline"
+                aria-labelledby="regulatory-timeline-title"
+              >
+                <h3 id="regulatory-timeline-title">Regulatory and institutional timeline</h3>
+                <ol class="feature-timeline">
+                  {feature.timeline.map((event) => (
+                    <li>
+                      <time datetime={event.date}>{event.date}</time>
+                      <div>
+                        <strong class="timeline__title">{event.title}</strong>
+                        <p>{event.text}</p>
+                        <p class="claim-block__evidence">
+                          {event.evidence.map((id, index) => (
+                            <>
+                              {index > 0 && <span> · </span>}
+                              <a href={`#${id}`}>{id}</a>
+                            </>
+                          ))}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            </>
+          )}
+
+          {section.id === 'effective-altruism' && (
+            <section
+              class="feature-subsection"
+              id="funding-flows"
+              aria-labelledby="funding-flows-title"
+            >
+              <h3 id="funding-flows-title">Documented funding and evaluator flows</h3>
+              <figure class="flow-figure">
+                <figcaption>
+                  Only relationships documented in the cited records are drawn. Arrows describe
+                  a specific reported grant, partnership or access arrangement; they do not
+                  establish coordination or a shared agenda.
+                </figcaption>
+                <div class="flow-edges">
+                  {feature.fundingFlows.edges.map((edge) => {
+                    const from = feature.fundingFlows.nodes.find(
+                      (node) => node.id === edge.from,
+                    );
+                    const to = feature.fundingFlows.nodes.find((node) => node.id === edge.to);
+                    return (
+                      <div class="flow-edge">
+                        <div class="flow-edge__nodes">
+                          <span class="flow-node">{from?.label ?? edge.from}</span>
+                          <span class="flow-arrow" aria-hidden="true">
+                            →
+                          </span>
+                          <span class="flow-node">{to?.label ?? edge.to}</span>
+                        </div>
+                        <p class="flow-edge__label">{edge.label}</p>
+                        <p class="claim-block__evidence">
+                          Evidence:{' '}
+                          {edge.evidence.map((id, index) => (
+                            <>
+                              {index > 0 && <span> · </span>}
+                              <a href={`#${id}`}>{id}</a>
+                            </>
+                          ))}
+                        </p>
+                      </div>
+                    );
+                  })}
+                </div>
+                <p class="feature-note">{feature.fundingFlows.note}</p>
+              </figure>
+            </section>
+          )}
+
+          {section.id === 'regulatory-capture' && (
+            <section
+              class="feature-subsection"
+              id="proposals"
+              aria-labelledby="proposals-title"
+            >
+              <h3 id="proposals-title">Corporate policy proposals compared</h3>
+              <p class="feature-note">
+                Positions are attributed to the companies’ own published documents. The table
+                compares what the documents say, not what the companies intend.
+              </p>
+              <div class="table-scroll">
+                <table class="feature-table">
+                  <caption>
+                    Published corporate proposals on frontier-AI regulation, evaluation and open
+                    weights.
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Company</th>
+                      <th scope="col">Release / approval</th>
+                      <th scope="col">Independent evaluation</th>
+                      <th scope="col">Embedded auditors</th>
+                      <th scope="col">Thresholds</th>
+                      <th scope="col">Open weights</th>
+                      <th scope="col">Entry / compliance notes</th>
+                      <th scope="col">Evidence</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {feature.proposals.map((row) => (
+                      <tr>
+                        <th scope="row">{row.company}</th>
+                        <td>{row.preRelease}</td>
+                        <td>{row.independentEvals}</td>
+                        <td>{row.embeddedAuditors}</td>
+                        <td>{row.thresholds}</td>
+                        <td>{row.openWeights}</td>
+                        <td>{row.entryEffects}</td>
+                        <td>
+                          {row.evidence.map((id, index) => (
+                            <>
+                              {index > 0 && <span> · </span>}
+                              <a href={`#${id}`}>{id}</a>
+                            </>
+                          ))}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          )}
+
+          {section.id === 'benefits' && (
+            <section class="feature-subsection" id="charts" aria-labelledby="charts-title">
+              <h3 id="charts-title">Selected quantitative findings</h3>
+              <p class="feature-note">
+                Each chart uses comparable measures from a single cited study or dataset. Values
+                are rounded only as the source reports them; charts do not pool unlike studies.
+              </p>
+              <div class="chart-grid">
+                {feature.charts.map((chart) => (
+                  <figure class="chart-card" id={`chart-${chart.id}`}>
+                    <figcaption>
+                      <strong>{chart.title}</strong>
+                      <span>{chart.caption}</span>
+                    </figcaption>
+                    {chart.panels.map((panel) => {
+                      const geo = chartBarGeometry(panel.rows);
+                      const zero = ((0 - geo.min) / geo.range) * 100;
+                      return (
+                        <div class="chart-panel">
+                          <h4>{panel.label}</h4>
+                          <div
+                            class="chart-bars"
+                            role="img"
+                            aria-label={`${panel.label}: ${panel.rows
+                              .map((row) => `${row.label} ${row.value} ${panel.unit}`)
+                              .join('; ')}`}
+                          >
+                            {panel.rows.map((row) => {
+                              const left =
+                                ((Math.min(row.value, 0) - geo.min) / geo.range) * 100;
+                              const width = (Math.abs(row.value) / geo.range) * 100;
+                              return (
+                                <div class="chart-row">
+                                  <span class="chart-row__label">{row.label}</span>
+                                  <span class="chart-track" aria-hidden="true">
+                                    <span
+                                      class={`chart-fill ${row.value < 0 ? 'chart-fill--negative' : ''}`}
+                                      style={`left:${left}%;width:${width}%`}
+                                    />
+                                    <span class="chart-zero" style={`left:${zero}%`} />
+                                  </span>
+                                  <span class="chart-row__value">
+                                    {row.value > 0 ? '+' : ''}
+                                    {row.value} {panel.unit}
+                                    {row.detail ? ` (${row.detail})` : ''}
+                                  </span>
+                                </div>
+                              );
+                            })}
+                          </div>
+                          <details class="chart-data">
+                            <summary>View chart data</summary>
+                            <div class="table-scroll">
+                              <table>
+                                <caption>{panel.label}</caption>
+                                <thead>
+                                  <tr>
+                                    <th scope="col">Series</th>
+                                    <th scope="col">Value ({panel.unit})</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  {panel.rows.map((row) => (
+                                    <tr>
+                                      <th scope="row">{row.label}</th>
+                                      <td>{row.value}</td>
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          </details>
+                        </div>
+                      );
+                    })}
+                    <p class="claim-block__evidence">
+                      Source:{' '}
+                      {chart.evidence.map((id, index) => (
+                        <>
+                          {index > 0 && <span> · </span>}
+                          <a href={`#${id}`}>{id}</a>
+                        </>
+                      ))}
+                    </p>
+                  </figure>
+                ))}
+              </div>
+            </section>
+          )}
+        </section>
+      ))
+    }
+
+    <section class="feature-section band" id="evidence" aria-labelledby="evidence-title">
+      <div class="feature-section__head">
+        <p class="feature-eyebrow">09 · Evidence and citation library</p>
+        <h2 id="evidence-title">Complete evidence and citation library</h2>
+        <p class="feature-standfirst">
+          Every source cited in this feature, with permanent identifier, tier, verification
+          status, summary, publication and retrieval dates, and archive where one exists.
+        </p>
+      </div>
+
+      <p class="feature-note">
+        {feature.rightOfReply.assessment}
+      </p>
+
+      <div class="citation-controls" id="citation-controls" hidden>
+        <label for="citation-search">Search citations</label>
+        <input
+          id="citation-search"
+          type="search"
+          placeholder="ID, title, publisher, summary"
+          autocomplete="off"
+        />
+        <label for="citation-tier">Tier</label>
+        <select id="citation-tier">
+          <option value="">All tiers</option>
+          {tierOptions.map((tier) => <option value={tier}>{tier}</option>)}
+        </select>
+        <label for="citation-status">Verification status</label>
+        <select id="citation-status">
+          <option value="">All statuses</option>
+          {
+            statusOptions.map((status) => (
+              <option value={status}>{status.replaceAll('_', ' ')}</option>
+            ))
+          }
+        </select>
+        <label for="citation-kind">Artefact kind</label>
+        <select id="citation-kind">
+          <option value="">All kinds</option>
+          {kindOptions.map((kind) => <option value={kind}>{evidenceKindLabels[kind]}</option>)}
+        </select>
+        <p id="citation-count" class="citation-count" role="status" aria-live="polite">
+          {evidence.length} citations
+        </p>
+      </div>
+      <noscript>
+        <p class="feature-note">
+          Filtering requires JavaScript. Every citation is listed below and every section is
+          readable without it.
+        </p>
+      </noscript>
+
+      <div class="citation-list" id="citation-list">
+        {
+          evidence.map((record) => {
+            const tier = tierForKind(record.kind);
+            const anchors = [...(citedAnchors.get(record.id) ?? [])];
+            const searchText = [
+              record.id,
+              record.title,
+              record.publisher,
+              record.summary,
+              record.kind,
+              record.verificationStatus,
+              tier,
+            ]
+              .join(' ')
+              .toLowerCase();
+            return (
+              <article
+                class="citation-card"
+                id={record.id}
+                data-citation-card
+                data-tier={tier}
+                data-status={record.verificationStatus}
+                data-kind={record.kind}
+                data-text={searchText}
+              >
+                <details>
+                  <summary>
+                    <span class="citation-id">{record.id}</span>
+                    <span class="citation-title">{record.title}</span>
+                    <span class="chip chip--plain">{tier}</span>
+                    <span class="chip chip--{record.verificationStatus === 'verified_primary' ? 'verified' : record.verificationStatus === 'attributed' ? 'attributed' : record.verificationStatus === 'disputed' ? 'disputed' : record.verificationStatus === 'unverified' ? 'unknown' : 'plain'}">
+                      {record.verificationStatus.replaceAll('_', ' ')}
+                    </span>
+                  </summary>
+                  <div class="citation-body">
+                    <p class="record__body">{record.summary}</p>
+                    {record.quote && <blockquote>{record.quote}</blockquote>}
+                    <dl class="meta-list">
+                      <dt>Publisher</dt>
+                      <dd>{record.publisher}</dd>
+                      <dt>Artefact kind</dt>
+                      <dd>
+                        <code>{record.kind}</code> — {evidenceKindLabels[record.kind]}
+                      </dd>
+                      <dt>Publication date</dt>
+                      <dd>{record.publicationDate ?? 'Not stated in the retrieved source'}</dd>
+                      <dt>Retrieval date</dt>
+                      <dd>{record.retrievalDate}</dd>
+                      <dt>Verification</dt>
+                      <dd>
+                        <code>{record.verificationStatus}</code> —{' '}
+                        {verificationDescriptions[record.verificationStatus]}
+                        {record.verificationNote && (
+                          <>
+                            {' '}
+                            <span class="citation-note">{record.verificationNote}</span>
+                          </>
+                        )}
+                      </dd>
+                      {record.accessRestricted && (
+                        <>
+                          <dt>Access</dt>
+                          <dd>Restricted at retrieval</dd>
+                        </>
+                      )}
+                      <dt>Links</dt>
+                      <dd>
+                        <a href={record.sourceUrl} rel="noopener noreferrer external">
+                          Primary source
+                        </a>
+                        {record.archiveUrl && record.archiveUrl !== record.sourceUrl && (
+                          <>
+                            {' · '}
+                            <a href={record.archiveUrl} rel="noopener noreferrer external">
+                              Archived copy
+                            </a>
+                          </>
+                        )}
+                      </dd>
+                      {anchors.length > 0 && (
+                        <>
+                          <dt>Cited in</dt>
+                          <dd>
+                            {anchors.map((anchor, index) => (
+                              <>
+                                {index > 0 && <span> · </span>}
+                                <a href={anchor}>{sectionTitles.get(anchor) ?? anchor}</a>
+                              </>
+                            ))}
+                          </dd>
+                        </>
+                      )}
+                    </dl>
+                  </div>
+                </details>
+              </article>
+            );
+          })
+        }
+      </div>
+
+      <div class="feature-actions">
+        <p>
+          This feature cites {evidence.length} evidence records from the validated corpus. Every record
+          remains available in the <a href="/evidence-library/">Evidence Library</a> and the{
+            ' '
+          }
+          <a href="/data/evidence.json">machine-readable evidence dataset</a>.
+        </p>
+        <p>
+          <a href="#main">Back to top</a>
+        </p>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

@@ -14,6 +14,7 @@ export interface StaticRoute {
 export const STATIC_ROUTES: readonly StaticRoute[] = [
   { path: '/', changefreq: 'weekly', priority: 1 },
   { path: '/ledger/', changefreq: 'weekly', priority: 0.9 },
+  { path: '/case-for-acceleration/', changefreq: 'monthly', priority: 0.9 },
   { path: '/dossier/', changefreq: 'weekly', priority: 0.9 },
   { path: '/evidence-library/', changefreq: 'weekly', priority: 0.8 },
   { path: '/legislation-tracker/', changefreq: 'weekly', priority: 0.8 },
