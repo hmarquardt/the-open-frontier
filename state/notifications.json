@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T21:56:45.926Z",
+  "updatedAt": "2026-12-22T21:57:07.949Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -481,6 +481,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: AI Is Not Operating in a Legal Vacuum",
       "summary": "### Editorial Candidate Ready · AI Is Not Operating in a Legal Vacuum\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/45\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/ai-not-operating-in-legal-vacuum/editorial/candidates/ai-not-operating-in-legal-vacuum/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51140722618\n- **Factual Summary:** The White House Super Intelligence Force reportedly circulated a legal memorandum mapping existing federal laws onto AI harms. The primary memorandum has not been publicly released; this verification-queue draft separates the enforcement record from the unverified text.\n- **Evidence Status:** 9 evidence record(s) (7 `verified_primary`), anchor `no"
+    },
+    {
+      "dedupeKey": "export-controls-modernization-act-2026:ready_for_owner_review:1:09b73cba3ff2972e5a547152476cd5028d80b51b",
+      "kind": "ready_for_owner_review",
+      "storyId": "export-controls-modernization-act-2026",
+      "sentAt": "2026-12-22T21:56:31.298Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Congress passes AI chip export controls, including remote access and model extraction provisions",
+      "summary": "### Editorial Candidate Ready · Congress passes AI chip export controls, including remote access and model extraction provisions\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/47\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/export-controls-modernization-act-2026/editorial/candidates/export-controls-modernization-act-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51178948894\n- **Factual Summary:** S. 6088 passed the House 331–0 after Senate passage. The enrolled bill adds chip licensing and remote access rules, export security, and measures targeting unauthorized industrial-scale extraction of closed-source models.\n- **Evidence Status:** 5 evidence record(s) (5 `verified"
     }
   ]
 }
