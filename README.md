@@ -19,7 +19,7 @@ The [Civic Response guide](docs/civic-response.md) covers the reader journey fro
 | Path                 | What it is                                                                                                   |
 | -------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `src/schemas/`       | 11 research record schemas (Zod) + claim/evidence primitives                                                 |
-| `src/data/`          | The validated JSON corpus — currently 9 dossier items, 14 registered source publishers, 138 evidence records |
+| `src/data/`          | The validated JSON corpus — currently 9 dossier items, 14 registered source publishers, 144 evidence records |
 | `src/lib/`           | Corpus loading, referential + evidentiary integrity checks, published vocabulary                             |
 | `src/pages/`         | 20 routes: home, The Ledger, dossier, evidence library, trackers, methodology, 404, RSS, robots, sitemap     |
 | `src/styles/`        | The design system (tokens + rules), hand-authored, no framework                                              |

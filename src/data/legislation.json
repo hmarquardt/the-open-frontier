@@ -545,6 +545,91 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "us-119-s-6088",
+      "billNumber": "S. 6088",
+      "title": "Export Controls Modernization Act of 2026",
+      "jurisdiction": "United States",
+      "chamber": "upper",
+      "session": "119th Congress, 2d Session",
+      "status": "passed_legislature",
+      "statusDate": "2026-12-21",
+      "introducedDate": "2026-12-20",
+      "keyProvisions": [
+        "Introduced December 20, 2026 by Sen. Tom Cotton (R-AR) with seven original cosponsors; passed the Senate by unanimous consent on December 20 and the House 331–0 on December 21; enrolled December 22. Not enacted: no presidential signature or public-law record established at verification.",
+        "Section 2 would require licenses for qualifying chip transfers to entities located or headquartered in a country of concern, distinguishing covered chips from a higher restricted tier and requiring denial for specified restricted-chip transfers; excludes hardware not designed or marketed for data centers and ordinary non-GPU CPUs.",
+        "For covered-chip approvals involving specified entities, Section 2 would require Commerce to provide Congress the proposed license at least 15 days beforehand, with conditions on domestic availability, shipments to China and Macau relative to US shipments, and screening against unauthorized remote use.",
+        "Section 2 would require final remote access regulations within 60 days of enactment, expressly covering network and cloud access at an aggregate compute threshold to be set by Commerce.",
+        "Section 3 would direct Commerce and State to review manufacturing equipment and seek alignment with allied suppliers, with regulations and certifications due within 150 days subject to a limited waiver. Section 4 calls for chip security mechanisms for exported covered products within one year, with proposed rules due within 270 days.",
+        "Section 5 would increase specified civil penalties, establish a ten-year limitations period and require a public assessment of export controls' effectiveness and impacts on US industry and Chinese capabilities within 360 days after enactment.",
+        "Section 6 addresses unauthorized industrial-scale extraction from closed-source US-owned models, including access-control circumvention, fraudulent credentials or evasion of access revocation; breaching terms alone is insufficient. It directs assessments, a public designation list with procedural protections, consideration of export restrictions and conditional presidential sanctions.",
+        "The Section 6 extraction definition excludes authorized or contract-compliant model training and certain legitimate research, benchmarking and evaluation under specified safeguards; its closed-source definition focuses on proprietary technical information and owner-controlled access, not openly available model weights."
+      ],
+      "sponsors": [
+        {
+          "name": "Tom Cotton",
+          "role": "sponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "Pete Ricketts",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "Jim Banks",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "John Kennedy",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "David McCormick",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "Charles E. Schumer",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "Elizabeth Warren",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        },
+        {
+          "name": "Andy Kim",
+          "role": "cosponsor",
+          "evidence": ["EV-608805"]
+        }
+      ],
+      "officialRecord": {
+        "label": "S. 6088 — official GovInfo BILLSTATUS record",
+        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml",
+        "evidence": ["EV-608805"]
+      },
+      "lastVerified": "2026-12-22",
+      "evidence": [
+        "EV-608800",
+        "EV-608801",
+        "EV-608802",
+        "EV-608803",
+        "EV-608804",
+        "EV-608805"
+      ],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Added S. 6088 from the enrolled bill, House roll call, Senate proceedings and official GovInfo BILLSTATUS XML; passed both chambers, not enacted (PR #47 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }
