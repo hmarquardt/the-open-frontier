@@ -1,10 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T18:48:24.453Z",
+  "updatedAt": "2026-12-22T19:04:06.403Z",
   "lastDiscoveryAt": "2026-12-22T16:26:44.116Z",
   "lastBriefingDate": "2026-12-22",
   "discoveryIntervalMinutes": 240,
   "candidates": {
+    "ai-not-operating-in-legal-vacuum": {
+      "storyId": "ai-not-operating-in-legal-vacuum",
+      "slug": "ai-not-operating-in-legal-vacuum",
+      "title": "AI Is Not Operating in a Legal Vacuum",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-22T19:03:46.053Z",
+      "prNumber": 45,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/45",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "anthropic-embedded-evaluator-policy-principles": {
       "storyId": "anthropic-embedded-evaluator-policy-principles",
       "slug": "anthropic-embedded-evaluator-policy-principles",
