@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-608800",
+      "title": "S. 6088 enrolled bill, December 22, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-22",
+      "summary": "Enrolled text includes technical and jurisdictional chip licensing, congressional certification, remote access rulemaking, allied manufacturing equipment alignment, chip security, enforcement changes, and measures targeting unauthorized industrial-scale extraction of US-owned closed-source models.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined operative provisions in sections 2–7, including definition and research exclusions; the reviewed document is the enrolled bill, not an authenticated public law.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608801",
+      "title": "House roll call 382 on S. 6088",
+      "kind": "public_record",
+      "publisher": "Office of the Clerk, U.S. House of Representatives",
+      "sourceUrl": "https://clerk.house.gov/Votes/2026382?Page=1",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-22",
+      "summary": "Motion to suspend the rules and pass carried 331–0, with 101 not voting. Recorded affirmative votes: 166 Republican and 165 Democratic.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Checked dated roll call and party totals.",
+      "archiveUrl": "https://clerk.house.gov/Votes/2026382?Page=1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608802",
+      "title": "Senate Congressional Record proceedings for S. 6088",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm",
+      "publicationDate": "2026-12-19",
+      "retrievalDate": "2026-12-22",
+      "summary": "Senator Curtis requested consideration and passage by unanimous consent; the record shows no objection and passage.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Checked official Senate proceedings; the sitting's Congressional Record carries December 19, while the engrossed bill is dated December 20.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608803",
+      "title": "GovInfo enrolled bill package metadata for S. 6088",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-22",
+      "summary": "Identifies S. 6088, 119th Congress, as an enrolled bill with December 22 last action date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Checked version metadata; enrollment is not confirmation of presidential signature.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608804",
+      "title": "House Select Committee on China announcement following S. 6088 passage",
+      "kind": "primary_document",
+      "publisher": "U.S. House Select Committee on the CCP",
+      "sourceUrl": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-22",
+      "summary": "The committee states that the Senate had passed the bill and it was moving to the president, describing location verification, US chip supply priority and allied equipment controls.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Reviewed the official committee's attributed statement; page is dated but mutable, no independent archive was established.",
+      "archiveUrl": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    }
+  ]
+}

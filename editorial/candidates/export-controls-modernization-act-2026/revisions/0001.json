@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "storyId": "export-controls-modernization-act-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the House vote and official enrolled text.",
+  "eventAt": "2026-12-21",
+  "discoveredAt": "2026-12-22T21:50:14.662Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Congress passes AI chip export controls, including remote access and model extraction provisions",
+  "slug": "export-controls-modernization-act-2026",
+  "summary": "S. 6088 passed the House 331–0 after Senate passage. The enrolled bill adds chip licensing and remote access rules, export security, and measures targeting unauthorized industrial-scale extraction of closed-source models.",
+  "epistemicNote": "House and Senate records establish congressional passage, and the enrolled bill establishes the text approved by Congress. Enactment has not been established. Effects on smaller providers, research and competition are conditional editorial interpretations, not measured outcomes.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "The House approved S. 6088 on December 21 by 331 votes to zero, with 101 members not voting. The Senate proceedings record passage without objection, and GovInfo identifies the December 22 text as enrolled. The Select Committee on China says the measure is going to the president; this dispatch has not established enactment.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608801", "EV-608802", "EV-608803", "EV-608804"]
+    },
+    {
+      "id": "C-002",
+      "text": "Section 2 would require licenses for qualifying chip transfers to certain entities based on location or corporate headquarters. It distinguishes covered chips from a higher restricted tier and requires denial for specified restricted-chip transfers. Hardware not designed or marketed for data centers and ordinary non-GPU CPUs are excluded from these definitions.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-003",
+      "text": "For covered-chip approvals involving the specified entities, Commerce would have to supply Congress with the proposed license at least 15 days beforehand. Conditions include domestic availability, limits on shipments to China and Macau relative to US shipments, and screening against unauthorized remote use.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-004",
+      "text": "Section 2 also requires final remote access regulations within 60 days of enactment. Network and cloud access are expressly in scope, at an aggregate compute threshold to be set by Commerce. This is not restricted to physical exports.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-005",
+      "text": "Section 3 directs Commerce and State to review manufacturing equipment and seek alignment with allied suppliers, with regulations and certifications due within 150 days, subject to a limited waiver. Section 4 calls for chip security mechanisms for exported covered products within one year, with proposed rules due within 270 days.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-006",
+      "text": "Section 5 increases specified civil penalties, establishes a ten-year limitations period and requires an assessment of export controls' effectiveness and impacts on US industry and Chinese capabilities. The public assessment would be due within 360 days after enactment.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-007",
+      "text": "Section 6 addresses unauthorized industrial-scale extraction from closed-source US-owned models, including specified access-control circumvention, fraudulent credentials or evasion of access revocation. Breaching terms alone is insufficient. The section directs assessments, a public designation list with procedural protections, and consideration of export restrictions; the president may impose sanctions under specified conditions.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-008",
+      "text": "The extraction definition excludes authorized or contract-compliant model training and certain legitimate research, benchmarking and evaluation under specified safeguards. Its closed-source definition focuses on proprietary technical information and owner-controlled access, not openly available model weights.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-009",
+      "text": "For independent AI developers, the consequential distinction is between access to hardware, including hosted compute, and access to model weights. The bill could add compliance work for cross-border compute providers; it does not establish a blanket prohibition on open-weight AI or routine authorized distillation. The actual effects depend on implementing rules and enforcement.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-608800"]
+    },
+    {
+      "id": "C-010",
+      "text": "National-security benefits should be assessed alongside potential effects on researchers, smaller providers, international collaboration and competitive concentration. Section 5's public effectiveness assessment offers an evidence-based way to revisit that tradeoff rather than assuming either success or failure.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-608800"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-608800",
+      "title": "S. 6088 enrolled bill, December 22, 2026",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-22",
+      "summary": "Enrolled text includes technical and jurisdictional chip licensing, congressional certification, remote access rulemaking, allied manufacturing equipment alignment, chip security, enforcement changes, and measures targeting unauthorized industrial-scale extraction of US-owned closed-source models.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined operative provisions in sections 2–7, including definition and research exclusions; the reviewed document is the enrolled bill, not an authenticated public law.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608801",
+      "title": "House roll call 382 on S. 6088",
+      "kind": "public_record",
+      "publisher": "Office of the Clerk, U.S. House of Representatives",
+      "sourceUrl": "https://clerk.house.gov/Votes/2026382?Page=1",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-22",
+      "summary": "Motion to suspend the rules and pass carried 331–0, with 101 not voting. Recorded affirmative votes: 166 Republican and 165 Democratic.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Checked dated roll call and party totals.",
+      "archiveUrl": "https://clerk.house.gov/Votes/2026382?Page=1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608802",
+      "title": "Senate Congressional Record proceedings for S. 6088",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm",
+      "publicationDate": "2026-12-19",
+      "retrievalDate": "2026-12-22",
+      "summary": "Senator Curtis requested consideration and passage by unanimous consent; the record shows no objection and passage.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Checked official Senate proceedings; the sitting's Congressional Record carries December 19, while the engrossed bill is dated December 20.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6844.htm",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608803",
+      "title": "GovInfo enrolled bill package metadata for S. 6088",
+      "kind": "public_record",
+      "publisher": "U.S. Government Publishing Office",
+      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-22",
+      "summary": "Identifies S. 6088, 119th Congress, as an enrolled bill with December 22 last action date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Checked version metadata; enrollment is not confirmation of presidential signature.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119s6088enr",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-608804",
+      "title": "House Select Committee on China announcement following S. 6088 passage",
+      "kind": "primary_document",
+      "publisher": "U.S. House Select Committee on the CCP",
+      "sourceUrl": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-22",
+      "summary": "The committee states that the Senate had passed the bill and it was moving to the president, describing location verification, US chip supply priority and allied equipment controls.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Reviewed the official committee's attributed statement; page is dated but mutable, no independent archive was established.",
+      "archiveUrl": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Retrieved and reviewed the version-specific official record."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-608800",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "us-119-s-6088",
+      "proposedChange": "Add S. 6088 with congressional passage and enrolled version dated December 22; do not treat as enacted absent official signature or public-law record. Verify sponsor and introduction metadata before creating native tracker record. Track remote-access rulemaking, chip security, allied controls and Section 6 model extraction provisions.",
+      "evidence": ["EV-608800", "EV-608801", "EV-608802", "EV-608803"]
+    }
+  ],
+  "relatedStories": [
+    "create-ai-act-nairr",
+    "trace-act-ai-platform-registration",
+    "mistral-5-open-weight-license-conditions"
+  ],
+  "knownLimitations": [
+    "No presidential signature or authenticated public-law artifact was established at retrieval.",
+    "The enrolled bill's remote access threshold is delegated to implementing regulations, so precise cloud coverage is not known.",
+    "No independent economic or compliance-cost estimate was performed; the analysis is limited to selected AI-related provisions and is not legal advice.",
+    "The committee announcement is dated but mutable; no independent archived snapshot was established."
+  ],
+  "unresolvedQuestions": [
+    "Will the president sign the bill, and when would the resulting law take effect?",
+    "How will Commerce define aggregate compute thresholds, covered remote access and compliance procedures?",
+    "What practical compliance cost and access effects will apply to independent international cloud providers and researchers?",
+    "How will Section 6's conditional research exclusions and designation procedures operate in practice?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports legislative proceedings and statutory provisions and labels conditional implications; no materially adverse factual allegations about identifiable third parties are adopted."
+  },
+  "socialCard": {
+    "title": "Congress passes AI chip export controls"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "Congress passed S. 6088 by unanimous House vote. The enrolled text goes beyond chips: remote cloud access and unauthorized model extraction are also in scope, with important research exclusions."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
