@@ -3,6 +3,7 @@
 **Prepared:** 22 December 2026  
 **Status:** Pending owner editorial approval and separate release authorization. Not merged to `main`; not deployed.  
 **Implementation branch:** `feature/case-for-acceleration`  
+**Draft implementation PR:** https://github.com/hmarquardt/the-open-frontier/pull/46  
 **Draft feature URL after approval:** `https://theopenfrontier.org/case-for-acceleration/`
 
 ## 1. What the feature is
