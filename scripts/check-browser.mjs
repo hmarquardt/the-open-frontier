@@ -33,6 +33,7 @@ const VIEWPORTS = [
 
 const ROUTES = [
   '/',
+  '/case-for-acceleration/',
   '/ledger/',
   '/civic-response/',
   '/ledger/december-2026-ai-governance-timeline/',
@@ -404,15 +405,130 @@ record(
 
 await page.screenshot({ path: join(SHOT_DIR, 'home-keyboard-focus.png'), fullPage: false });
 await page.goto(`${ORIGIN}/ledger/intelligence-belongs-to-everyone/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'article-intelligence.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'article-intelligence.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 await page.goto(`${ORIGIN}/evidence-library/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'evidence-library.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'evidence-library.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
+await page.goto(`${ORIGIN}/case-for-acceleration/`, { waitUntil: 'load' });
+await page.screenshot({
+  path: join(SHOT_DIR, 'case-for-acceleration-desktop.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 await page.goto(`${ORIGIN}/influence-map/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'influence-map.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'influence-map.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 await page.goto(`${ORIGIN}/funding/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'funding.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'funding.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 
 await context.close();
+
+// Research feature: no-JS fallback, progressive enhancement and deep links.
+const featureOutcomes = [];
+{
+  const noJsContext = await browser.newContext({
+    viewport: { width: 390, height: 844 },
+    javaScriptEnabled: false,
+  });
+  const noJsPage = await noJsContext.newPage();
+  await noJsPage.goto(`${ORIGIN}/case-for-acceleration/`, { waitUntil: 'load' });
+  const noJs = await noJsPage.evaluate(() => ({
+    h1: document.querySelectorAll('h1').length,
+    sections: document.querySelectorAll('.feature-section').length,
+    cards: document.querySelectorAll('[data-citation-card]').length,
+    controlsHidden: document.getElementById('citation-controls')?.hidden === true,
+    firstClaimVisible:
+      (document.querySelector('.claim-block__text')?.textContent ?? '').length > 20,
+  }));
+  if (noJs.h1 !== 1) featureOutcomes.push(`no-js h1=${noJs.h1}`);
+  if (noJs.sections < 9) featureOutcomes.push(`no-js sections=${noJs.sections}`);
+  if (noJs.cards < 50) featureOutcomes.push(`no-js cards=${noJs.cards}`);
+  if (!noJs.controlsHidden) featureOutcomes.push('no-js filter controls were visible');
+  if (!noJs.firstClaimVisible) featureOutcomes.push('no-js claim text missing');
+  await noJsPage.screenshot({
+    path: join(SHOT_DIR, 'case-for-acceleration-mobile-nojs.png'),
+    fullPage: true,
+    timeout: 120_000,
+  });
+  await noJsContext.close();
+
+  const jsContext = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const jsPage = await jsContext.newPage();
+  await jsPage.goto(`${ORIGIN}/case-for-acceleration/`, { waitUntil: 'load' });
+  await jsPage.waitForFunction(
+    () => document.getElementById('citation-controls')?.hidden === false,
+    undefined,
+    { timeout: 3000 },
+  );
+  const total = await jsPage.locator('[data-citation-card]').count();
+  await jsPage.locator('#citation-search').fill('METR');
+  await jsPage.waitForTimeout(100);
+  const filtered = await jsPage.locator('[data-citation-card]:visible').count();
+  if (!(filtered > 0 && filtered < total)) {
+    featureOutcomes.push(`filter METR yielded ${filtered}/${total}`);
+  }
+  await jsPage.locator('#citation-search').fill('');
+  await jsPage.locator('#citation-tier').selectOption('secondary');
+  await jsPage.waitForTimeout(100);
+  const secondary = await jsPage.locator('[data-citation-card]:visible').count();
+  if (secondary < 1 || secondary >= total) {
+    featureOutcomes.push(`tier filter yielded ${secondary}/${total}`);
+  }
+  const artwork = await jsPage.evaluate(async () => {
+    const images = Array.from(document.querySelectorAll('#artwork img'));
+    for (const image of images) image.setAttribute('loading', 'eager');
+    await Promise.all(images.map((image) => image.decode().catch(() => undefined)));
+    return {
+      count: images.length,
+      loaded: images.every(
+        (image) => image.complete && image.naturalWidth === 1200 && image.naturalHeight === 630,
+      ),
+      downloads: document.querySelectorAll('#artwork a[download]').length,
+    };
+  });
+  if (artwork.count < 7 || !artwork.loaded) {
+    featureOutcomes.push(`artwork images ${JSON.stringify(artwork)}`);
+  }
+  if (artwork.downloads < 14) {
+    featureOutcomes.push(`artwork downloads=${artwork.downloads}`);
+  }
+  await jsPage.goto(`${ORIGIN}/case-for-acceleration/#EV-900001`, { waitUntil: 'load' });
+  await jsPage.waitForFunction(
+    () => document.getElementById('EV-900001')?.querySelector('details')?.open === true,
+    undefined,
+    { timeout: 3000 },
+  );
+  await jsPage.goto(`${ORIGIN}/case-for-acceleration/`, { waitUntil: 'load' });
+  await jsPage.screenshot({
+    path: join(SHOT_DIR, 'case-for-acceleration-desktop.png'),
+    fullPage: true,
+    timeout: 120_000,
+  });
+  await jsPage.locator('#artwork').screenshot({
+    path: join(SHOT_DIR, 'case-for-acceleration-artwork.png'),
+  });
+  await jsContext.close();
+}
+record(
+  'feature: no-js fallback, filters and deep links',
+  featureOutcomes.length === 0,
+  featureOutcomes.join(' | ') || 'sections, citations, filters and hash deep links verified',
+);
+
 if (!screenshotsOnly) {
   try {
     await checkCivicBrowser(browser, ORIGIN, SHOT_DIR);

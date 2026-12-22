@@ -2373,6 +2373,1152 @@
           "summary": "Recorded the legal provider identity from page 1 of the versioned provider document."
         }
       ]
+    },
+    {
+      "id": "EV-900001",
+      "title": "AP: Trump AI task force says it already has tools to protect Americans",
+      "kind": "news_report",
+      "publisher": "Associated Press (syndicated by Business Standard)",
+      "sourceUrl": "https://www.business-standard.com/world-news/trump-ai-task-force-says-it-already-has-tools-to-protect-americans-126122201567_1.html",
+      "retrievalDate": "2026-12-22",
+      "summary": "Associated Press report dated 22 December 2026 stating that the AP obtained a copy of the White House Super Intelligence Force legal memorandum before its public release. It describes a 19-page document prepared by FTC Chairman Andrew Ferguson that addresses four risk categories (children and families; fraud and financial crime; cyberattacks and critical infrastructure; national security and US leadership), says the document does not rule out new authorities in a time of transition, and says the memorandum deals with AI models rather than chips.",
+      "verificationStatus": "verified_secondary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_secondary"
+        }
+      ],
+      "publicationDate": "2026-12-22",
+      "quote": "Before its public release, The Associated Press obtained a copy of the White House Super Intelligence Force’s legal memorandum, a 19-page document that acknowledges broad risks posed by the technology yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides.",
+      "verificationNote": "Secondary reporting, not the memorandum. Retrieved and read on 2026-12-22 via Business Standard syndication. The primary memorandum was not located in a public official repository at retrieval. Corroborated on the same day by Washington Examiner (EV-900002).",
+      "archiveUrl": "https://www.business-standard.com/world-news/trump-ai-task-force-says-it-already-has-tools-to-protect-americans-126122201567_1.html"
+    },
+    {
+      "id": "EV-900002",
+      "title": "Washington Examiner: White House rolls out plan to confront AI dangers",
+      "kind": "news_report",
+      "publisher": "Washington Examiner",
+      "sourceUrl": "https://www.washingtonexaminer.com/news/white-house/4842386/white-house-rolls-out-plan-confront-ai-dangers/",
+      "retrievalDate": "2026-12-22",
+      "summary": "News report dated 22 December 2026 describing the Super Intelligence Force legal memorandum. It states that the document had not been released publicly as of Tuesday morning, quotes a White House social-media statement calling on agencies to monitor and enforce existing authorities, and quotes FTC Chairman Andrew Ferguson saying the memorandum is a call to action and that existing laws apply in full force to super intelligence. It says the memorandum points to the White House Accord and to roles for the Office of National Cyber Defense and CISA.",
+      "verificationStatus": "verified_secondary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_secondary"
+        }
+      ],
+      "publicationDate": "2026-12-22",
+      "quote": "The document has not been released publicly as of Tuesday morning.",
+      "verificationNote": "Secondary reporting, not the memorandum. Retrieved and read on 2026-12-22. Archived copy recorded. The article quotes a White House social-media statement that was not independently retrieved from the original platform.",
+      "archiveUrl": "https://web.archive.org/web/20261222151641/https://www.washingtonexaminer.com/news/white-house/4842386/white-house-rolls-out-plan-confront-ai-dangers/"
+    },
+    {
+      "id": "EV-900003",
+      "title": "FTC, DOJ, CFPB and EEOC joint statement on enforcement against discrimination and bias in automated systems",
+      "kind": "primary_document",
+      "publisher": "Federal Trade Commission (joint statement with DOJ, CFPB and EEOC)",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2023/04/ftc-chair-khan-officials-doj-cfpb-eeoc-release-joint-statement-ai",
+      "retrievalDate": "2026-12-22",
+      "summary": "April 25, 2023 FTC press release announcing a joint statement by FTC Chair Lina Khan and officials from the DOJ Civil Rights Division, CFPB and EEOC committing to enforce their existing laws and regulations against harmful uses of automated systems and AI. The release states that the four agencies will vigorously enforce their collective authorities and monitor automated systems, and quotes Chair Khan that there is no AI exemption to the laws on the books.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2023-04-25",
+      "quote": "There is no AI exemption to the laws on the books, and the FTC will vigorously enforce the law to combat unfair or deceptive practices or unfair methods of competition.",
+      "verificationNote": "Full press-release text read via the editorial web-fetch service on 2026-12-22; direct automated request returned HTTP 404 on the same date. Wayback snapshot recorded. The linked joint-statement PDF was not separately retrieved.",
+      "archiveUrl": "https://web.archive.org/web/20261210153000/https://www.ftc.gov/news-events/news/press-releases/2023/04/ftc-chair-khan-officials-doj-cfpb-eeoc-release-joint-statement-ai"
+    },
+    {
+      "id": "EV-900004",
+      "title": "FTC Announces Crackdown on Deceptive AI Claims and Schemes (Operation AI Comply)",
+      "kind": "primary_document",
+      "publisher": "Federal Trade Commission",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-and-schemes",
+      "retrievalDate": "2026-12-22",
+      "summary": "FTC press release dated September 25, 2024 announcing Operation AI Comply, five law-enforcement actions against operations using AI hype or selling AI tools for deceptive or unfair conduct. It describes actions against DoNotPay (proposed settlement of $193,000 and conduct restrictions), Ascend Ecom (alleged scheme of at least $25 million; court-ordered temporary halt; case ongoing), Ecommerce Empire Builders (alleged scheme; temporary halt; ongoing), Rytr (proposed order barring sale of review-generation services; 3-2 vote) and FBA Machine (alleged scheme costing more than $15.9 million; temporary halt; ongoing). It also lists earlier AI-related cases including Rite Aid and CRI Genetics.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-09-25",
+      "quote": "The FTC’s enforcement actions make clear that there is no AI exemption from the laws on the books.",
+      "verificationNote": "Archived copy of the FTC press release read in full on 2026-12-22; the live FTC URL returned HTTP 404 to direct automated requests. Archived copy used and recorded. Allegations, proposed orders and ongoing litigation are distinguished in the summary.",
+      "archiveUrl": "https://web.archive.org/web/20241121145637/https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes"
+    },
+    {
+      "id": "EV-900005",
+      "title": "FTC DoNotPay case record and proposed settlement order",
+      "kind": "public_record",
+      "publisher": "Federal Trade Commission",
+      "sourceUrl": "https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay",
+      "retrievalDate": "2026-12-22",
+      "summary": "FTC case page for DoNotPay, last updated September 25, 2024. It describes the FTC action against a company that marketed an AI service as “the world’s first robot lawyer,” and states that DoNotPay agreed to a proposed Commission order settling the charges. The proposed settlement would require $193,000, notice to subscribers from 2021 to 2023 about limitations of the legal features, and a prohibition on claims that the service can substitute for professional services without evidence. The case page lists the complaint and proposed order as filed.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-09-25",
+      "quote": "DoNotPay has agreed to a proposed Commission order settling the charges against it.",
+      "verificationNote": "Archived case page read on 2026-12-22; live page returned HTTP 404 to direct automated requests. The underlying complaint and order PDFs were not separately reviewed; the record is a case-page record and does not treat the proposed order as a final judgment.",
+      "archiveUrl": "https://web.archive.org/web/20261202135848/https://www.ftc.gov/legal-library/browse/cases-proceedings/donotpay"
+    },
+    {
+      "id": "EV-900006",
+      "title": "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit",
+      "kind": "primary_document",
+      "publisher": "U.S. Equal Employment Opportunity Commission",
+      "sourceUrl": "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+      "retrievalDate": "2026-12-22",
+      "summary": "EEOC press release dated September 11, 2023 announcing that iTutorGroup and affiliated companies will pay $365,000 and provide non-monetary relief to settle an ADEA lawsuit. The EEOC alleged that the company programmed its tutor application software to automatically reject female applicants aged 55 or older and male applicants aged 60 or older, rejecting more than 200 qualified US-based applicants. The settlement provides for training, a new anti-discrimination policy, injunctions, and at least five years of monitoring. The named case is EEOC v. iTutorGroup, Inc., Civil Action No. 1:22-cv-02565.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2023-09-11",
+      "quote": "iTutorGroup will pay $365,000 and furnish other relief to settle an employment discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC).",
+      "verificationNote": "Read directly from the EEOC website on 2026-12-22. The release reports EEOC allegations and a settlement; it does not quote the consent decree.",
+      "archiveUrl": "https://web.archive.org/web/20261221064754/https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit"
+    },
+    {
+      "id": "EV-900007",
+      "title": "FCC Declaratory Ruling on AI-generated voices in robocalls (FCC 24-17)",
+      "kind": "regulatory_filing",
+      "publisher": "Federal Communications Commission",
+      "sourceUrl": "https://docs.fcc.gov/public/attachments/FCC-24-17A1_Rcd.pdf",
+      "retrievalDate": "2026-12-22",
+      "summary": "FCC declaratory ruling in CG Docket No. 23-362, adopted February 2, 2024 and released February 8, 2024. The Commission confirms that the Telephone Consumer Protection Act’s restrictions on the use of an “artificial or prerecorded voice” encompass current AI technologies that generate human voices, including voice cloning, so calls using such technologies require prior express consent absent an emergency purpose or exemption.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-02-08",
+      "quote": "the TCPA’s restrictions on the use of “artificial or prerecorded voice” encompass current AI technologies that generate human voices.",
+      "verificationNote": "Official FCC PDF retrieved and read on 2026-12-22. Quotation closes a sentence whose opening is in the preceding paragraph; wording is verbatim.",
+      "archiveUrl": "https://docs.fcc.gov/public/attachments/FCC-24-17A1_Rcd.pdf"
+    },
+    {
+      "id": "EV-900008",
+      "title": "SEC Charges Two Investment Advisers with Making False and Misleading Statements About Their Use of Artificial Intelligence",
+      "kind": "primary_document",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2024-36",
+      "retrievalDate": "2026-12-22",
+      "summary": "SEC press release 2024-36 dated March 18, 2024 announcing settled charges against Delphia (USA) Inc. and Global Predictions Inc. for false and misleading statements about their purported use of AI. The firms agreed to settle and pay $400,000 in total civil penalties. The release states that the orders found false claims about AI capabilities and a Marketing Rule violation.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-03-18",
+      "quote": "Investment advisers should not mislead the public by saying they are using an AI model when they are not. Such AI washing hurts investors.",
+      "verificationNote": "Read directly from SEC.gov on 2026-12-22 using a declared research user agent. Archived snapshot recorded.",
+      "archiveUrl": "https://web.archive.org/web/20261214093422/https://www.sec.gov/newsroom/press-releases/2024-36"
+    },
+    {
+      "id": "EV-900009",
+      "title": "Rite Aid Banned from Using AI Facial Recognition After FTC Says Retailer Deployed Technology without Reasonable Safeguards",
+      "kind": "primary_document",
+      "publisher": "Federal Trade Commission",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without",
+      "retrievalDate": "2026-12-22",
+      "summary": "FTC press release dated December 19, 2023 announcing a proposed order that would ban Rite Aid from using facial recognition technology for surveillance for five years. The complaint alleged that from 2012 to 2020 Rite Aid deployed AI-based facial recognition without reasonable safeguards, generated thousands of false positives, failed to consider disproportionate effects on women and people of color, and violated a 2010 data-security order. The proposed order includes notice, deletion, complaint-response and annual-certification requirements. The matter was filed in the Eastern District of Pennsylvania and required bankruptcy and district-court approval.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2023-12-19",
+      "quote": "Rite Aid will be prohibited from using facial recognition technology for surveillance purposes for five years to settle Federal Trade Commission charges that the retailer failed to implement reasonable procedures and prevent harm to consumers in its use of facial recognition technology in hundreds of stores.",
+      "verificationNote": "Archived copy of the FTC release read on 2026-12-22; live URL returned HTTP 404 to direct automated requests. Allegations and proposed relief are distinguished.",
+      "archiveUrl": "https://web.archive.org/web/20261210111720/https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without"
+    },
+    {
+      "id": "EV-900010",
+      "title": "FTC Issues Staff Report on AI Partnerships & Investments Study",
+      "kind": "primary_document",
+      "publisher": "Federal Trade Commission",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-issues-staff-report-ai-partnerships-investments-study",
+      "retrievalDate": "2026-12-22",
+      "summary": "FTC press release dated January 17, 2025 announcing the staff report on partnerships and investments between cloud providers Alphabet, Amazon and Microsoft and AI developers Anthropic and OpenAI, following January 2024 Section 6(b) orders. The release describes equity and revenue-sharing rights, consultation, control and exclusivity terms, commitments to spend a large share of investment on the partner’s cloud, and sharing of technical and business information. It lists potential competition concerns including access to inputs, switching costs and asymmetric access to sensitive information.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-01-17",
+      "quote": "the partnerships may impact access to certain inputs, such as computing resources and engineering talent; the partnerships may increase switching costs for the AI developer partners; and the partnerships provide CSP partners access to sensitive technical and business information that may be unavailable to others.",
+      "verificationNote": "Archived copy of the FTC release read on 2026-12-22; live URL returned HTTP 404 to direct automated requests. The full staff report PDF was not separately reviewed; the record is limited to the Commission’s announced findings.",
+      "archiveUrl": "https://web.archive.org/web/20261220083355/https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-issues-staff-report-ai-partnerships-investments-study"
+    },
+    {
+      "id": "EV-900011",
+      "title": "Department of Justice Launches Super Intelligence Task Force",
+      "kind": "primary_document",
+      "publisher": "U.S. Department of Justice",
+      "sourceUrl": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
+      "retrievalDate": "2026-12-22",
+      "summary": "DOJ press release dated November 5, 2026 announcing the Department of Justice Super Intelligence Task Force (DOJ-SITF), co-chaired by Associate Attorney General Stanley Woodward and Associate Deputy Attorney General Stephen Weiss. The release says the task force will ensure US leadership in super intelligence is not compromised by misuse by foreign states, criminal organizations, or individuals and companies engaged in fraud or other unlawful conduct. The task force coordinates DOJ criminal and civil enforcement and incorporates the earlier AI Task Force.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-11-05",
+      "quote": "The DOJ-SITF will ensure that America's leadership in SI is not compromised by the misuse of SI by foreign state and state-sponsored actors, transnational criminal organizations, and individual or corporate actors engaged in fraud or other unlawful conduct.",
+      "verificationNote": "Read directly from justice.gov on 2026-12-22. A related October 13, 2026 Attorney General memorandum found at a linked URL was also reviewed; it states the task force will coordinate enforcement and advise on legislative and regulatory proposals promoting SI innovation without burdensome regulation.",
+      "archiveUrl": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force"
+    },
+    {
+      "id": "EV-900012",
+      "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+      "kind": "primary_document",
+      "publisher": "U.S. Department of Justice",
+      "sourceUrl": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "retrievalDate": "2026-12-22",
+      "summary": "DOJ press release dated December 3, 2026 announcing guidance prosecutors will use when evaluating corporate compliance programs at companies that develop, deploy or use super intelligence. The release quotes Attorney General Todd Blanche and task-force leaders saying DOJ will investigate and prosecute SI-enabled misconduct while encouraging safe adoption and predictable assessment of compliance with applicable law. A link to the Attorney General memorandum is provided.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-12-03",
+      "quote": "Today’s guidance is intended to encourage companies to safely adopt Super Intelligence and to provide predictability in how the Department will assess corporate compliance with applicable law so that Americans are not inadvertently victimized through this effort.",
+      "verificationNote": "Read directly from justice.gov on 2026-12-22. The linked memorandum PDF did not yield extractable text in our retrieval; this record relies on the DOJ press release and does not claim to reproduce the memorandum’s text.",
+      "archiveUrl": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance"
+    },
+    {
+      "id": "EV-900015",
+      "title": "What is effective altruism?",
+      "kind": "corporate_statement",
+      "publisher": "Effective Altruism",
+      "sourceUrl": "https://www.effectivealtruism.org/what-is-effective-altruism",
+      "retrievalDate": "2026-12-22",
+      "summary": "Introductory page published by Effective Altruism describing effective altruism as an ongoing research project and global movement using evidence and careful reasoning to find the best ways to help others. It says people inspired by effective altruism work on diverse issues, including global poverty and reducing catastrophic risks from AI, and notes that people in the movement often disagree about what matters most.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Effective altruism aims to find the best ways to do good, and put those findings into practice.",
+      "verificationNote": "Read directly on 2026-12-22. An organisational self-description, not a neutral academic history.",
+      "archiveUrl": "https://www.effectivealtruism.org/what-is-effective-altruism"
+    },
+    {
+      "id": "EV-900016",
+      "title": "AI Safety",
+      "kind": "corporate_statement",
+      "publisher": "Effective Altruism",
+      "sourceUrl": "https://www.effectivealtruism.org/cause-prioritization/ai-safety",
+      "retrievalDate": "2026-12-22",
+      "summary": "Effective Altruism cause-prioritisation page on AI safety. It says powerful AI could transform the world for the better or cause devastating harms, describes misuse, loss of control and misalignment, and says some people inspired by effective altruism focus on AI safety, including alignment, interpretability, governance and policy. It also states that the field is small relative to the groups building AI.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Powerful AI systems could transform the world for the better, but they could also lead to devastating harms.",
+      "verificationNote": "Read directly on 2026-12-22. Advocacy organisation self-description; not evidence that every effective altruist shares the same views.",
+      "archiveUrl": "https://www.effectivealtruism.org/cause-prioritization/ai-safety"
+    },
+    {
+      "id": "EV-900017",
+      "title": "Longtermism: An Introduction",
+      "kind": "corporate_statement",
+      "publisher": "Effective Altruism",
+      "sourceUrl": "https://www.effectivealtruism.org/articles/longtermism",
+      "retrievalDate": "2026-12-22",
+      "summary": "Article dated January 27, 2021 by Fin Moorhouse introducing longtermism. It defines longtermism as the view that positively influencing the long-term future is a key moral priority of our time, and describes three ideas: future people matter, the future could be vast, and small effects can shift the long-term future. It presents longtermism as one set of ideas within effective altruism rather than as a single agreed programme.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2021-01-27",
+      "quote": "'Longtermism' is the view that positively influencing the long-term future is a key moral priority of our time.",
+      "verificationNote": "Read directly on 2026-12-22. Educational essay, not a survey of all effective altruists.",
+      "archiveUrl": "https://www.effectivealtruism.org/articles/longtermism"
+    },
+    {
+      "id": "EV-900018",
+      "title": "Open Philanthropy Is Now Coefficient Giving",
+      "kind": "corporate_statement",
+      "publisher": "Coefficient Giving",
+      "sourceUrl": "https://coefficientgiving.org/research/open-philanthropy-is-now-coefficient-giving/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Announcement dated November 18, 2025 by Alexander Berger stating that Open Philanthropy is becoming Coefficient Giving. It says the funder directed over $5 billion in grants since 2014, has a founding partnership with Good Ventures through which it helped direct over $4 billion, directed over $100 million from other donors in 2024 and more than doubled that in 2025, and began supporting AI safety and security in 2015. It describes its approach as choosing causes strategically and scaling grantmaking through donor partnerships.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-11-18",
+      "quote": "Today, Open Philanthropy is becoming Coefficient Giving.",
+      "verificationNote": "Read via the editorial web-fetch service on 2026-12-22; direct automated request was refused. Figures are self-reported by the funder.",
+      "archiveUrl": "https://coefficientgiving.org/research/open-philanthropy-is-now-coefficient-giving/"
+    },
+    {
+      "id": "EV-900019",
+      "title": "GCR Grantmakers and Senior Generalists (AI Governance & Policy team)",
+      "kind": "corporate_statement",
+      "publisher": "Coefficient Giving",
+      "sourceUrl": "https://coefficientgiving.org/gcr-grantmakers-and-senior-generalists/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Coefficient Giving recruitment page for its Global Catastrophic Risks teams. It states that the Global Catastrophic Risks team expects to move around $1 billion in grants in 2026, that the AI Governance & Policy team moved over $140 million to organisations and projects in 2025 and is one of the largest philanthropic funders of frontier AI policy, and that in 2025 Coefficient Giving recommended more than $1 billion to high-impact causes. It describes grantmaking, coalition-building, policy work, Project Tailwind and other priorities.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "In 2025, the AIGP team moved over $140 million to impactful organizations and projects, making it one of the largest philanthropic funders of frontier AI policy.",
+      "verificationNote": "Read via the editorial web-fetch service on 2026-12-22. A recruitment page reporting the funder’s own figures; no independent audited statement was retrieved. Archived snapshot dated 2026-11-17 exists.",
+      "archiveUrl": "https://web.archive.org/web/20261117095940/https://coefficientgiving.org/gcr-grantmakers-and-senior-generalists/"
+    },
+    {
+      "id": "EV-900020",
+      "title": "Request for Proposals: AI Governance",
+      "kind": "corporate_statement",
+      "publisher": "Coefficient Giving",
+      "sourceUrl": "https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-ai-governance/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Coefficient Giving’s AI governance request for proposals, closed January 25, 2026. It lists eligible subject areas including technical AI governance, policy development, frontier company policy, international AI governance, law, and strategic analysis and threat modelling. It says proposals could be funded by Good Ventures or by more than 20 other philanthropists, estimates total philanthropy motivated by catastrophic AI risk at under $200 million per year, and says the funder is a nonpartisan organisation that believes AI governance is a bipartisan issue. A September 2026 update points to Project Tailwind.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "This RFP closed on January 25, 2026.",
+      "verificationNote": "Read via the editorial web-fetch service on 2026-12-22; exact page archived 2026-12-07. Funds and figures are the funder’s own descriptions.",
+      "archiveUrl": "https://web.archive.org/web/20261207115148/https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-ai-governance/"
+    },
+    {
+      "id": "EV-900021",
+      "title": "Our Approach to AI Safety and Security",
+      "kind": "corporate_statement",
+      "publisher": "Coefficient Giving",
+      "sourceUrl": "https://coefficientgiving.org/research/our-approach-to-ai-safety-and-security/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Blog post dated October 1, 2025 by Alexander Berger and Emily Oehlsen describing the funder’s AI safety strategy. It says Open Philanthropy began supporting AI safety and security work in 2015, organises grantmaking around visibility, safeguards and capacity, supports both risk mitigation and efforts to realise AI benefits, and is not uncritically supportive of all AI regulation. It cites prior support for organisations and tools including the RAND Meselson Center, Heron, Cybench, CVEbench and BountyBench, and support for David Baker’s vaccine research.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-10-01",
+      "quote": "we are not uncritically supportive of all AI regulation, and in practice we are typically skeptical of regulation that we don’t think will move the needle on reducing the worst-case risks.",
+      "verificationNote": "Read via the editorial web-fetch service on 2026-12-22. Describes the funder’s stated strategy; grant amounts are not itemised in the retrieved text.",
+      "archiveUrl": "https://coefficientgiving.org/research/our-approach-to-ai-safety-and-security/"
+    },
+    {
+      "id": "EV-900022",
+      "title": "AI Program Update: Navigating Transformative AI",
+      "kind": "corporate_statement",
+      "publisher": "Coefficient Giving",
+      "sourceUrl": "https://coefficientgiving.org/research/ai-program-update-navigating-transformative-ai/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Blog post dated October 15, 2025 announcing the renaming of Open Philanthropy’s Potential Risks from Advanced Artificial Intelligence programme to Navigating Transformative AI. The author corrects a misconception that the funder is broadly opposed to AI development or technological progress, says it is a major funder of scientific research and abundance policies, and says most of its AI grantmaking remains aimed at catastrophic risk mitigation while also supporting work on high-upside outcomes. It notes the programme’s existing RFPs remain open.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-10-15",
+      "quote": "some have mistakenly understood us to be broadly opposed to AI development or technological progress generally. We want to correct that misconception.",
+      "verificationNote": "Read via the editorial web-fetch service on 2026-12-22; archived snapshot dated 2026-11-18 recorded.",
+      "archiveUrl": "https://web.archive.org/web/20261118150840/https://coefficientgiving.org/research/ai-program-update-navigating-transformative-ai/"
+    },
+    {
+      "id": "EV-900023",
+      "title": "Mathematical AI Safety Institute funding statement",
+      "kind": "corporate_statement",
+      "publisher": "Mathematical AI Safety Institute (MAISI)",
+      "sourceUrl": "https://maisi.org/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Website of the Mathematical AI Safety Institute, an independent nonprofit developing mathematical foundations for AI safety. Its funding section states that on September 16, 2026 MAISI received a $10,000,000 grant from Coefficient Giving as its first substantial funding installment. The site describes Jacob Tsimerman as scientific director, a scientific advisory panel including Timothy Gowers, Geoffrey Irving and Paul Christiano, more than 40 researchers and a planned January 2027 first semester.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Sept 16, 2026: MAISI has now received a grant of $10,000,000 from Coefficient Giving, our first substantial funding installment.",
+      "verificationNote": "Read directly on 2026-12-22. Grantee’s own funding statement; the grantor’s grant page was not retrieved.",
+      "archiveUrl": "https://maisi.org/"
+    },
+    {
+      "id": "EV-900024",
+      "title": "BetaKit: Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
+      "kind": "news_report",
+      "publisher": "BetaKit",
+      "sourceUrl": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
+      "retrievalDate": "2026-12-22",
+      "summary": "BetaKit report dated December 18, 2026 stating that the Mathematical AI Safety Institute announced a $50-million USD grant from Coefficient Giving (formerly Open Philanthropy) and recruitment of more than 40 researchers, with its first semester beginning January 4, 2027. The article attributes the funding and researcher numbers to MAISI’s announcement.",
+      "verificationStatus": "attributed",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "attributed"
+        }
+      ],
+      "publicationDate": "2026-12-18",
+      "quote": "Tsimerman’s planned Emeryville, California-based Mathematical AI Safety Institute (MAISI) announced both milestones on Friday as it gears up for its first semester next year.",
+      "verificationNote": "Secondary reporting, read via the editorial web-fetch service on 2026-12-22. Recorded as an attributed statement because the $50 million total is reported by the outlet and was not independently retrieved from the grantor or from a MAISI announcement page; MAISI’s own funding section records a $10 million first installment (EV-900023). Archived copy exists.",
+      "archiveUrl": "https://web.archive.org/web/20261219233143/https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/"
+    },
+    {
+      "id": "EV-900025",
+      "title": "Anthropic’s Advanced AI Framework (June 2026)",
+      "kind": "primary_document",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
+      "retrievalDate": "2026-12-22",
+      "summary": "Policy framework PDF dated June 2026 proposing obligations for covered frontier developers and societal resilience investments. Covered developers would develop models requiring more than 10^25 training FLOPs and earn more than $500 million in annual AI-derived revenue or spend more than $1 billion per year on AI R&D. Obligations include catastrophic-risk testing, engaging independent evaluators, publishing risk reports and incident reporting; enforcement options include civil penalties scaling with global annual revenue and government authority to block or deter deployment, with court enforcement, cabined discretion and judicial review offered as safeguards against overreach. It also proposes evaluator licensing and limited federal preemption only for a federal regime at least as strong.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Rather than having the authority to impose remedies directly, the Agency may pursue them only by initiating a lawsuit seeking the appropriate remedies.",
+      "verificationNote": "Downloaded and read the official PDF on 2026-12-22. Superscript characters in the PDF are rendered here as 10^25; publication day is stated only as June 2026.",
+      "archiveUrl": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
+    },
+    {
+      "id": "EV-900027",
+      "title": "An update on independent evaluators",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "retrievalDate": "2026-12-22",
+      "summary": "Anthropic post dated October 15, 2026 announcing that it has started giving employee-like access to a team from METR, a nonprofit evaluator, and says METR will publish the results of its risk assessments. It also says Anthropic is working with SecureBio and Accenture as evaluators and is in early discussions with other organisations, and lists independence, access and freedom to publish as requirements for evaluators.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-10-15",
+      "quote": "Today, we’re announcing that we’ve started to give employee-like access to a team from METR, a nonprofit that evaluates frontier AI models.",
+      "verificationNote": "Read directly from anthropic.com on 2026-12-22. Records a company-announced evaluator relationship; no contract or payment terms are disclosed in the source.",
+      "archiveUrl": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+    },
+    {
+      "id": "EV-900028",
+      "title": "Democratic Governance of Frontier AI: A blueprint for a federal framework",
+      "kind": "primary_document",
+      "publisher": "OpenAI",
+      "sourceUrl": "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf",
+      "retrievalDate": "2026-12-22",
+      "summary": "OpenAI policy blueprint PDF dated June 2, 2026 (accompanied by a June 3 blog post). It proposes a national framework building on state frontier-safety laws, strengthening CAISI, and a phased federal institution. It says CAISI should conduct evaluations and recommend mitigations rather than approve or block deployments, favours periodic independent technical assessments for developers above specified capability thresholds, emphasises transparency and protecting innovation, and does not propose a general developer licensing regime in the retrieved text.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-06-02",
+      "quote": "CAISI's role should be to conduct evaluations and recommend mitigations—not to approve or block deployments.",
+      "verificationNote": "Downloaded and read the official PDF on 2026-12-22. Page layout sometimes inserts spaces within words; text verified in context.",
+      "archiveUrl": "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf"
+    },
+    {
+      "id": "EV-900029",
+      "title": "The AI policy window is open. We need to act.",
+      "kind": "corporate_statement",
+      "publisher": "OpenAI",
+      "sourceUrl": "https://openai.com/index/ai-policy-window/",
+      "retrievalDate": "2026-12-22",
+      "summary": "OpenAI Global Affairs post dated September 9, 2026 by Chris Lehane. It calls for mandatory, capability-based national AI safety regulation, endorses four California bills (SB 813, AB 1405, SB 1119 and AB 1864), supports industry and international standards, says OpenAI will slow or stop development when systems cannot be sufficiently safeguarded, and says frontier safety policy should not become open-weights policy by another name while acknowledging open models will approach today’s frontier.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-09-09",
+      "quote": "We want to work with Congress on mandatory, capability-based national AI safety regulation.",
+      "verificationNote": "Read from openai.com on 2026-12-22. Corporate policy position, not an enacted rule.",
+      "archiveUrl": "https://openai.com/index/ai-policy-window/"
+    },
+    {
+      "id": "EV-900030",
+      "title": "AI safety can’t wait—We need bold action now to protect the public",
+      "kind": "corporate_statement",
+      "publisher": "Microsoft",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Official Microsoft blog post dated December 8, 2026 by Brad Smith calling for comprehensive US AI safety legislation in the first half of 2027 and proposing five steps: legal limits on the most dangerous capabilities, safety regulation including mandatory government evaluations before release of frontier models and authority to halt or delay releases, ecosystem measures including cloud KYC, societal resilience, and international cooperation. It argues requirements should avoid burdening non-frontier developers and the open-weight ecosystem, proposes treating agents as insider risks, and calls for objective regulators and an independent judiciary to reduce regulatory-capture risk.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-12-08",
+      "quote": "We believe that at the true frontier, there should be government evaluations as well as self-regulatory controls prior to release.",
+      "verificationNote": "Read directly from blogs.microsoft.com on 2026-12-22; the linked white paper (aka.ms/AISafetyPolicyPaper) was not separately reviewed.",
+      "archiveUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "id": "EV-900031",
+      "title": "Introducing the Frontier Safety Framework",
+      "kind": "corporate_statement",
+      "publisher": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/discover/blog/introducing-the-frontier-safety-framework/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Google DeepMind blog post published May 17, 2024 and modified July 6, 2026 introducing its Frontier Safety Framework. It describes protocols to identify future capabilities that could cause severe harm and to apply mitigations, initial Critical Capability Levels in autonomy, biosecurity, cybersecurity and machine-learning R&D, and security and deployment mitigations. It acknowledges that mitigations may slow the rate of innovation and reduce broad accessibility of capabilities, and says the framework is exploratory.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-05-17",
+      "quote": "This Framework focuses on severe risks resulting from powerful capabilities at the model level, such as exceptional agency or sophisticated cyber capabilities.",
+      "verificationNote": "Read from deepmind.google on 2026-12-22. Page metadata records a July 6, 2026 modification; the underlying framework is the company’s own governance document, not a statute or third-party audit.",
+      "archiveUrl": "https://deepmind.google/discover/blog/introducing-the-frontier-safety-framework/"
+    },
+    {
+      "id": "EV-900032",
+      "title": "Open Source AI is the Path Forward",
+      "kind": "corporate_statement",
+      "publisher": "Meta",
+      "sourceUrl": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Meta blog post dated July 23, 2024 by Mark Zuckerberg announcing the release of Llama 3.1 405B and arguing that open-source AI is good for developers and for the world. It argues open models increase access, reduce dependence on closed vendors and can be safer through transparency and wider scrutiny. The page displays a January 27, 2025 date alongside the original publication date.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-22",
+          "summary": "Narrowed public summary to the affirmative open-model policy position; allegations about other firms held for separate editorial clearance.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-07-23",
+      "quote": "Open source will ensure that more people around the world have access to the benefits and opportunities of AI, that power isn’t concentrated in the hands of a small number of companies, and that the technology can be deployed more evenly and safely across society.",
+      "verificationNote": "Read directly from about.fb.com on 2026-12-22. This record summarises the published corporate policy position; separate claims concerning competitor conduct are held for editorial review.",
+      "archiveUrl": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/"
+    },
+    {
+      "id": "EV-900033",
+      "title": "Dual-Use Foundation Models with Widely Available Model Weights (NTIA report)",
+      "kind": "primary_document",
+      "publisher": "National Telecommunications and Information Administration (US Department of Commerce)",
+      "sourceUrl": "https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf",
+      "retrievalDate": "2026-12-22",
+      "summary": "NTIA report dated July 2024 on dual-use foundation models with widely available model weights. It analyses marginal risks and benefits across public safety, geopolitical considerations, societal well-being, and competition, innovation and research; notes benefits such as broader access, research and scrutiny alongside risks; concludes that current evidence is not sufficient to determine definitively whether restrictions on open-weight models are warranted or will never be appropriate; and recommends collecting evidence, evaluating it and acting on evaluations.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "at the time of this Report, current evidence is not sufficient to definitively determine either that restrictions on such open-weight models are warranted, or that restrictions will never be appropriate in the future.",
+      "verificationNote": "Official PDF retrieved and read on 2026-12-22. Report text extracted from the PDF.",
+      "archiveUrl": "https://www.ntia.gov/sites/default/files/publications/ntia-ai-open-model-report.pdf"
+    },
+    {
+      "id": "EV-900034",
+      "title": "Generative AI at Work",
+      "kind": "primary_document",
+      "publisher": "National Bureau of Economic Research (NBER)",
+      "sourceUrl": "https://www.nber.org/papers/w31161",
+      "retrievalDate": "2026-12-22",
+      "summary": "NBER working paper 31161 by Erik Brynjolfsson, Danielle Li and Lindsey Raymond, issued April 2023 and revised November 2023. Using data from 5,179 customer-support agents, it finds that access to a generative AI assistant increased productivity, measured by issues resolved per hour, by 14% on average, including a 34% improvement for novice and low-skilled workers, with minimal impact on experienced workers. It reports improved customer sentiment, increased retention and suggestive evidence of learning.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Access to the tool increases productivity, as measured by issues resolved per hour, by 14% on average, including a 34% improvement for novice and low-skilled workers but with minimal impact on experienced and highly skilled workers.",
+      "verificationNote": "NBER working-paper page and abstract read on 2026-12-22. The paper is a working paper; the peer-reviewed version is published in the Quarterly Journal of Economics (2025).",
+      "archiveUrl": "https://www.nber.org/papers/w31161"
+    },
+    {
+      "id": "EV-900035",
+      "title": "AI tutoring outperforms in-class active learning: an RCT in an authentic educational setting",
+      "kind": "primary_document",
+      "publisher": "Scientific Reports (Nature Portfolio)",
+      "sourceUrl": "https://www.nature.com/articles/s41598-025-97652-6",
+      "retrievalDate": "2026-12-22",
+      "summary": "Peer-reviewed randomized controlled trial published June 3, 2025 by Kestin, Miller and colleagues. In an introductory physics course at Harvard (194 participants), students using a custom AI tutor had a median post-test score of 4.5 versus 3.5 in the in-class active-learning condition, and median time on task of 49 minutes versus 60 minutes. The authors report effect sizes of roughly 0.73 to 1.3 standard deviations, higher engagement and motivation, and caution that results depend on careful pedagogical design and may not generalise to all contexts.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-06-03",
+      "quote": "We find that students learn significantly more in less time when using the AI tutor, compared with the in-class active learning.",
+      "verificationNote": "Open-access article read on 2026-12-22. The intervention used a designed tutor with expert-prepared prompts and answers; it is not a test of unstructured chatbot use.",
+      "archiveUrl": "https://www.nature.com/articles/s41598-025-97652-6"
+    },
+    {
+      "id": "EV-900036",
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+      "kind": "primary_document",
+      "publisher": "Proceedings of the National Academy of Sciences (PNAS)",
+      "sourceUrl": "https://doi.org/10.1073/pnas.2422633122",
+      "retrievalDate": "2026-12-22",
+      "summary": "Peer-reviewed field experiment published in 2025 by Bastani and colleagues with nearly a thousand high-school mathematics students. Students with unrestricted GPT-4 access improved performance during practice by 48% but performed 17% worse than control students on later exams after access was removed. A safeguarded tutor with teacher-designed hints and guardrails mitigated the negative learning effect, while producing larger practice gains. The authors conclude design choices determine whether generative AI helps or harms learning.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "when access is subsequently taken away, students actually perform worse than those who never had access (17% reduction in grades for GPT Base)",
+      "verificationNote": "Abstract and key results read via PubMed/Europe PMC and Semantic Scholar metadata on 2026-12-22; publisher page blocked automated retrieval. A correction notice exists (PNAS 2025 correction); the retrieved abstract reflects the original findings. Recorded as peer-reviewed but with that retrieval limitation.",
+      "archiveUrl": "https://doi.org/10.1073/pnas.2422633122"
+    },
+    {
+      "id": "EV-900037",
+      "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+      "kind": "primary_document",
+      "publisher": "arXiv (Peng, Kalliamvakou, Cihon and Demirer)",
+      "sourceUrl": "https://arxiv.org/abs/2302.06590",
+      "retrievalDate": "2026-12-22",
+      "summary": "Working paper submitted February 13, 2023 reporting a controlled experiment with GitHub Copilot. Recruited developers implementing an HTTP server in JavaScript completed the task 55.8% faster with access to the AI pair programmer than the control group. The task is narrow and the paper is a preprint; the result should not be generalised to all software work without qualification.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2023-02-13",
+      "quote": "The treatment group, with access to the AI pair programmer, completed the task 55.8% faster than the control group.",
+      "verificationNote": "arXiv abstract read on 2026-12-22. Preprint, not peer-reviewed at retrieval; small task-specific experiment.",
+      "archiveUrl": "https://arxiv.org/abs/2302.06590"
+    },
+    {
+      "id": "EV-900038",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "kind": "primary_document",
+      "publisher": "METR",
+      "sourceUrl": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "retrievalDate": "2026-12-22",
+      "summary": "METR randomized controlled trial published July 10, 2025. Sixteen experienced open-source developers completed 246 real tasks in mature repositories; when AI tools were allowed, tasks took 19% longer than when disallowed. Developers had forecast a 24% speedup and still estimated a 20% speedup after the study. The authors caution that the result is a snapshot of early-2025 tools in one setting and does not show that AI slows most developers.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-07-10",
+      "quote": "when developers use AI tools, they take 19% longer than without—AI makes them slower.",
+      "verificationNote": "Read directly from metr.org on 2026-12-22. METR itself notes on the page that the results are historical and superseded by a 2026 follow-up (EV-900039). Peer-reviewed companion arXiv:2507.09089.",
+      "archiveUrl": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+    },
+    {
+      "id": "EV-900039",
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "kind": "primary_document",
+      "publisher": "METR",
+      "sourceUrl": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "retrievalDate": "2026-12-22",
+      "summary": "METR update dated February 24, 2026 on its developer-productivity experiment. It says the initial early-2025 study found a 19% slowdown, while a new 2025-2026 experiment yielded an estimated 18% speedup for returning developers (confidence interval -38% to +9%) and a 4% speedup for new recruits (-15% to +9%). METR concludes the new data are unreliable because of selection effects, including developers declining to participate without AI, and is redesigning the study; it says speedup is likely larger now but weakly evidenced.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-02-24",
+      "quote": "Our raw results show some evidence for speedup.",
+      "verificationNote": "Read directly from metr.org on 2026-12-22. The confidence intervals include zero and the authors explicitly warn the estimates are weak evidence.",
+      "archiveUrl": "https://metr.org/blog/2026-02-24-uplift-update/"
+    },
+    {
+      "id": "EV-900040",
+      "title": "The Nobel Prize in Chemistry 2024 – press release",
+      "kind": "primary_document",
+      "publisher": "Royal Swedish Academy of Sciences (NobelPrize.org)",
+      "sourceUrl": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Press release dated October 9, 2024 awarding the Nobel Prize in Chemistry 2024 to David Baker for computational protein design and jointly to Demis Hassabis and John Jumper for protein structure prediction. It states that AlphaFold2 has predicted structures for virtually all 200 million identified proteins and has been used by more than two million people in 190 countries, with applications including antibiotic resistance and enzymes that decompose plastic.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-10-09",
+      "quote": "With its help, they have been able to predict the structure of virtually all the 200 million proteins that researchers have identified. Since their breakthrough, AlphaFold2 has been used by more than two million people from 190 countries.",
+      "verificationNote": "Read directly from nobelprize.org on 2026-12-22. John Jumper’s Nobel lecture PDF was also retrieved and read; it shows 200M+ AlphaFold DB structures versus 190k experimental PDB structures.",
+      "archiveUrl": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "id": "EV-900041",
+      "title": "A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial",
+      "kind": "primary_document",
+      "publisher": "Nature Medicine",
+      "sourceUrl": "https://doi.org/10.1038/s41591-025-03743-2",
+      "retrievalDate": "2026-12-22",
+      "summary": "Peer-reviewed phase 2a multicenter, double-blind, randomized, placebo-controlled trial published June 3, 2025 testing rentosertib (ISM001-055), an AI-generated small molecule inhibitor of a target discovered using generative AI, in idiopathic pulmonary fibrosis. Across 71 patients, adverse-event rates were similar across arms; at 60 mg once daily, mean forced vital capacity increased by 98.4 ml versus a decrease of 20.3 ml with placebo (95% CIs reported). The authors say the results support further trials; the study is small and lasted 12 weeks.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-06-03",
+      "quote": "We observed increased forced vital capacity at the highest dosage with a mean change of +98.4 ml (95% confidence interval 10.9 to 185.9) for patients in the 60 mg rentosertib QD group, compared with -20.3 ml (95% confidence interval -116.1 to 75.6) for the placebo group.",
+      "verificationNote": "Open-access article read on 2026-12-22; abstract and author list from the publisher and Europe PMC. Result is from a 71-patient phase 2a trial, not regulatory approval.",
+      "archiveUrl": "https://doi.org/10.1038/s41591-025-03743-2"
+    },
+    {
+      "id": "EV-900042",
+      "title": "AI Index Report 2025, Chapter 4: Economy",
+      "kind": "primary_document",
+      "publisher": "Stanford Institute for Human-Centered AI (AI Index)",
+      "sourceUrl": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf",
+      "retrievalDate": "2026-12-22",
+      "summary": "Chapter 4 of Stanford HAI’s AI Index Report 2025. It reports that corporate AI investment reached $252.3 billion in 2024, with private AI investment up 44.5%; US private AI investment was $109.1 billion, compared with $9.3 billion in China and $4.5 billion in the UK. It also reports that 78% of surveyed organisations used AI in 2024 (up from 55% in 2023), 71% used generative AI in at least one business function (up from 33%), and most reported cost savings were below 10%.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Corporate AI investment reached $252.3 billion in 2024, with private investment climbing 44.5% and mergers and acquisitions up 12.1% from the previous year.",
+      "verificationNote": "Official chapter PDF downloaded and read on 2026-12-22. Figures are compiled from third-party data providers (Quid, McKinsey and others) and are reported as the AI Index’s findings.",
+      "archiveUrl": "https://hai.stanford.edu/assets/files/hai_ai-index-report-2025_chapter4_final.pdf"
+    },
+    {
+      "id": "EV-900043",
+      "title": "AI Adoption Among Small Businesses: Qualitative Insights from the Small Business Credit Survey",
+      "kind": "primary_document",
+      "publisher": "Federal Reserve Bank of San Francisco",
+      "sourceUrl": "https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Federal Reserve Bank of San Francisco research brief dated July 15, 2026. It reports that nearly 40% of small-business respondents to the 2024 Small Business Credit Survey used or planned to use AI. Reported uses included productivity tasks, marketing, written communications, visual generation, customer service, analytics, sensors and custom tools. Firms cited barriers including cost, staff time and training, implementation knowledge and policy limitations, while some opted out over accuracy, intellectual-property or human-service concerns. The brief is qualitative and descriptive, not a causal estimate of productivity gains.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-07-15",
+      "quote": "Nearly 40% of small business respondents to the 2024 Small Business Credit Survey (SBCS) reported either using or planning to use artificial intelligence (AI).",
+      "verificationNote": "Read directly from frbsf.org on 2026-12-22. The full PDF was not separately reviewed; the summary is based on the published executive summary.",
+      "archiveUrl": "https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/"
+    },
+    {
+      "id": "EV-900044",
+      "title": "AI Will Transform the Global Economy. Let’s Make Sure It Benefits Humanity.",
+      "kind": "primary_document",
+      "publisher": "International Monetary Fund (IMF Blog)",
+      "sourceUrl": "https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "retrievalDate": "2026-12-22",
+      "summary": "IMF Blog post dated January 14, 2024 by Kristalina Georgieva summarising IMF staff analysis. It estimates that almost 40% of global employment is exposed to AI, about 60% of jobs in advanced economies, and that roughly half of exposed jobs may benefit from AI integration while the other half may see reduced labour demand. It says AI could jumpstart productivity, boost global growth and raise incomes, while also replacing jobs and deepening inequality, and calls for social safety nets and retraining. The net effect is described as difficult to foresee.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-01-14",
+      "quote": "almost 40 percent of global employment is exposed to AI",
+      "verificationNote": "Read via the editorial web-fetch service on 2026-12-22; direct automated request was refused. Analysis and projections, not observed outcomes.",
+      "archiveUrl": "https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity"
+    },
+    {
+      "id": "EV-900045",
+      "title": "“Before, I Asked My Mom, Now I Ask ChatGPT”: Visual Privacy Management with Generative AI for Blind and Low-Vision People",
+      "kind": "primary_document",
+      "publisher": "arXiv (Sharma et al.; ASSETS 2025)",
+      "sourceUrl": "https://arxiv.org/abs/2507.00286",
+      "retrievalDate": "2026-12-22",
+      "summary": "Interview study with 21 blind and low-vision participants, submitted to arXiv June 30, 2025 and published at the ACM SIGACCESS Conference on Computers and Accessibility (2025). It reports that generative AI tools can enhance access to visual content and enable greater user independence, while introducing complex visual-privacy risks across self-presentation, spatial, social and professional settings. Participants wanted on-device processing, zero-retention guarantees, redaction and privacy-aware indicators.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2025-06-30",
+      "quote": "While such tools can enhance the accessibility of visual content and so enable greater user independence, they also introduce complex challenges around visual privacy.",
+      "verificationNote": "arXiv abstract read on 2026-12-22; peer-reviewed version DOI 10.1145/3663547.3746335. Qualitative interview study, not a population-prevalence estimate.",
+      "archiveUrl": "https://arxiv.org/abs/2507.00286"
+    },
+    {
+      "id": "EV-900046",
+      "title": "Claude Mythos Preview’s cybersecurity capabilities",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://red.anthropic.com/2026/mythos-preview/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Anthropic Frontier Red Team report dated April 7, 2026 on the cybersecurity capabilities of Claude Mythos Preview. The report says the model identified and exploited zero-day vulnerabilities in every major operating system and web browser when directed, found a 27-year-old OpenBSD bug, and could give non-security engineers working exploits overnight. Anthropic launched Project Glasswing to use the model defensively to secure critical software, withheld details of more than 99% of unpatched findings, and called for coordinated defensive action. These are the company’s own evaluation claims.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-04-07",
+      "quote": "Mythos Preview is capable of identifying and then exploiting zero-day vulnerabilities in every major operating system and every major web browser when directed by a user to do so.",
+      "verificationNote": "Read directly from red.anthropic.com on 2026-12-22. Company technical report, not an independent audit; details of most vulnerabilities withheld under coordinated disclosure.",
+      "archiveUrl": "https://red.anthropic.com/2026/mythos-preview/"
+    },
+    {
+      "id": "EV-900047",
+      "title": "International AI Safety Report 2026",
+      "kind": "primary_document",
+      "publisher": "International AI Safety Report (DSIT 2026/001)",
+      "sourceUrl": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+      "retrievalDate": "2026-12-22",
+      "summary": "Second International AI Safety Report, published February 3, 2026, led by Yoshua Bengio with over 100 experts and advice from over 30 countries and international organisations. It reviews capabilities, emerging risks and risk management. It says some risks are already materialising with documented harms while others remain uncertain; notes real-world evidence of AI-related cyber operations, misuse in fraud and biological concerns, evaluation limits, open-weight benefits alongside inability to recall released models, and largely voluntary safety frameworks. It also says general-purpose AI can deliver significant benefits in healthcare, science and education and explicitly does not make specific policy recommendations.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-02-03",
+      "quote": "Some of these risks are already materialising, with documented harms; others remain more uncertain but could be severe if they materialise.",
+      "verificationNote": "Report publication page and PDF executive summary read on 2026-12-22. The report synthesises research and explicitly makes no specific policy recommendations.",
+      "archiveUrl": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026_1.pdf"
+    },
+    {
+      "id": "EV-900048",
+      "title": "The Operational Risks of AI in Large-Scale Biological Attacks: Results of a Red-Team Study",
+      "kind": "primary_document",
+      "publisher": "RAND Corporation",
+      "sourceUrl": "https://www.rand.org/pubs/research_reports/RRA2977-2.html",
+      "retrievalDate": "2026-12-22",
+      "summary": "RAND research report RR-A2977-2 published January 25, 2024 reporting an expert red-team exercise on biological-weapon planning with and without access to an LLM and the internet. It finds that using the existing generation of large language models did not measurably change the risk of such an attack in the exercise. The finding is limited to the studied models, scenarios and nonstate-actor set-up and is not a finding about future systems.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2024-01-25",
+      "quote": "The findings indicate that using the existing generation of large language models did not measurably change the risk of such an attack.",
+      "verificationNote": "RAND report page and abstract read on 2026-12-22. The full PDF was not separately reviewed.",
+      "archiveUrl": "https://www.rand.org/pubs/research_reports/RRA2977-2.html"
+    },
+    {
+      "id": "EV-900050",
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "kind": "primary_document",
+      "publisher": "Stanford Digital Economy Lab (Brynjolfsson, Chandar and Chen)",
+      "sourceUrl": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/",
+      "retrievalDate": "2026-12-22",
+      "summary": "Working paper revised August 12, 2026 analysing high-frequency ADP payroll data covering millions of US workers through June 2026. It finds no evidence of widespread economy-wide displacement, but finds employment of workers aged 22-25 in AI-exposed occupations 19% below where it would have been had it kept pace with less-exposed peers, with no comparable gap for experienced workers. The gap operates mainly through reduced hiring, is concentrated in occupations where AI substitutes for tasks, and the authors describe the results as early descriptive indicators rather than causal estimates.",
+      "verificationStatus": "verified_primary",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "publicationDate": "2026-08-12",
+      "quote": "employment of young workers (ages 22–25) in AI-exposed occupations now stands 19% below where it would be had it kept pace with that of their less-exposed peers; experienced workers show no comparable gap.",
+      "verificationNote": "Stanford Digital Economy Lab publication page and abstract read on 2026-12-22; revised August 12, 2026. Descriptive working paper, not causal identification.",
+      "archiveUrl": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/"
     }
   ]
 }

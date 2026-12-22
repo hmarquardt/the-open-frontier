@@ -73,6 +73,12 @@ export const NAV: readonly NavItem[] = [
     primary: true,
   },
   {
+    href: '/case-for-acceleration/',
+    label: 'The Case for Acceleration',
+    blurb:
+      'Our affirmative research feature: existing-law enforcement, funding, regulatory proposals, demonstrated benefits and counterarguments.',
+  },
+  {
     href: '/legislation-tracker/',
     label: 'Legislation Tracker',
     blurb: 'Bills we are tracking, with status dates and primary sources.',
