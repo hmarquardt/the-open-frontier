@@ -52,6 +52,50 @@ sectionTitles.set('#regulatory-timeline', 'Regulatory timeline');
 sectionTitles.set('#proposals', 'Corporate policy proposals compared');
 sectionTitles.set('#funding-flows', 'Documented funding and evaluator flows');
 sectionTitles.set('#charts', 'Selected quantitative findings');
+sectionTitles.set('#artwork', 'Companion artwork');
+
+const companionArtwork = [
+  {
+    slug: 'existing-laws',
+    title: 'Existing laws and enforcement',
+    metaphor: 'An ivory key on charcoal: the authorities already on the books.',
+    alt: 'Editorial illustration: a large ivory key with an amber ring on a charcoal field, beside the title Enforce the law we already have.',
+  },
+  {
+    slug: 'effective-altruism-funding',
+    title: 'Effective altruism funding',
+    metaphor:
+      'A source and branching channels: documented money, drawn only where a document supports it.',
+    alt: 'Editorial illustration: an amber coin-like source with three amber streams feeding three charcoal recipients on an ivory field, beside the title Who funds the rules?',
+  },
+  {
+    slug: 'regulatory-capture',
+    title: 'Regulatory capture and competition',
+    metaphor:
+      'A lowered portcullis before an amber tower: barriers and the compliance moat question.',
+    alt: 'Editorial illustration: an ivory portcullis with amber spikes in front of an amber tower on a charcoal field, beside the title Rules can build moats.',
+  },
+  {
+    slug: 'demonstrated-benefits',
+    title: 'Demonstrated benefits',
+    metaphor: 'An open book rising into an amber sun: measured gains, not adjectives.',
+    alt: 'Editorial illustration: a charcoal open book with ivory page lines and an amber sun behind it on an ivory field, beside the title Benefits, measured.',
+  },
+  {
+    slug: 'cost-of-delay',
+    title: 'The opportunity cost of delay',
+    metaphor: 'An hourglass in ivory and amber: time spent is benefit deferred.',
+    alt: 'Editorial illustration: an ivory-framed hourglass with amber sand on a charcoal field, beside the title Delay has a cost.',
+  },
+  {
+    slug: 'principles',
+    title: 'Principles for responsible acceleration',
+    metaphor: 'A compass rose: direction and discipline for an acceleration agenda.',
+    alt: 'Editorial illustration: an amber-and-ivory compass rose inside a charcoal circle on an ivory field, beside the title Accelerate with principles.',
+  },
+];
+const artworkSlug = (slug: string) =>
+  slug === 'principles' ? 'responsible-acceleration-principles' : slug;
 ---
 
 <BaseLayout
@@ -96,6 +140,11 @@ sectionTitles.set('#charts', 'Selected quantitative findings');
         <li>
           <a href="#evidence">
             <span class="feature-nav__num">09</span> Evidence and citation library
+          </a>
+        </li>
+        <li>
+          <a href="#artwork">
+            <span class="feature-nav__num">10</span> Companion artwork
           </a>
         </li>
       </ol>
@@ -612,6 +661,71 @@ sectionTitles.set('#charts', 'Selected quantitative findings');
         <p>
           <a href="#main">Back to top</a>
         </p>
+      </div>
+    </section>
+
+    <section class="feature-section band" id="artwork" aria-labelledby="artwork-title">
+      <div class="feature-section__head">
+        <p class="feature-eyebrow">10 · Companion artwork</p>
+        <h2 id="artwork-title">Shareable editorial graphics</h2>
+        <p class="feature-standfirst">
+          The flagship card carries this page’s Open Graph and X Card metadata. Each companion
+          graphic below is also available as a 1200×630 link preview and a 1080×1080 square for
+          manual sharing. All artwork uses flat charcoal, ivory and amber geometry; no generated
+          imagery and no invented statistics.
+        </p>
+      </div>
+      <div class="artwork-grid">
+        <figure class="artwork-card artwork-card--flagship">
+          <img
+            src="/social/og-case-for-acceleration.png"
+            width="1200"
+            height="630"
+            loading="lazy"
+            alt="Flagship editorial graphic for The Case for Acceleration: an ivory staircase climbs toward an amber sun on a charcoal field."
+          />
+          <figcaption>
+            <strong>Flagship card</strong>
+            <span
+              >An ascending staircase and amber horizon: progress, accountability and open
+              competition together.</span
+            >
+            <span class="artwork-links">
+              <a href="/social/og-case-for-acceleration.png" download>1200×630 PNG</a>
+              <a href="/social/acceleration/case-for-acceleration-square.png" download
+                >Square PNG</a
+              >
+            </span>
+          </figcaption>
+        </figure>
+        {
+          companionArtwork.map((art) => (
+            <figure class="artwork-card">
+              <img
+                src={`/social/acceleration/${artworkSlug(art.slug)}-1200x630.png`}
+                width="1200"
+                height="630"
+                loading="lazy"
+                alt={art.alt}
+              />
+              <figcaption>
+                <strong>{art.title}</strong>
+                <span>{art.metaphor}</span>
+                <span class="artwork-links">
+                  <a
+                    href={`/social/acceleration/${artworkSlug(art.slug)}-1200x630.png`}
+                    download
+                  >
+                    1200×630 PNG
+                  </a>
+                  <a href={`/social/acceleration/${artworkSlug(art.slug)}-square.png`} download>
+                    Square PNG
+                  </a>
+                </span>
+              </figcaption>
+            </figure>
+          ))
+        }
       </div>
     </section>
   </div>

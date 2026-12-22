@@ -20,7 +20,7 @@ A permanent research feature using the existing design system, corpus and episte
 8. `#principles` — principles for responsible acceleration
 9. `#evidence` — complete citation library with filters and deep links
 
-Additional stable anchors: `#legal-matrix`, `#regulatory-timeline`, `#funding-flows`, `#proposals`, `#charts`.
+Additional stable anchors: `#legal-matrix`, `#regulatory-timeline`, `#funding-flows`, `#proposals`, `#charts`, `#artwork`.
 
 Each evidence card has a stable anchor `#EV-####`.
 
@@ -74,7 +74,13 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
   - feature-specific check: no-JS fallback (9 sections, 60 citations, hidden filter controls), filter/search behavior with JS, and `#EV-900001` deep-link auto-open
   - civic checks and draft exclusion passed
 - Screenshots: `artifacts/screenshots/case-for-acceleration-desktop.png` (1440px full page), `artifacts/screenshots/case-for-acceleration-mobile-nojs.png` (390px full page, JavaScript disabled), plus the existing site screenshot matrix in `artifacts/screenshots/`.
-- `npm run social:cards`: authoring step run; only `public/social/og-case-for-acceleration.png` (1200×630) was added. Regeneration altered unrelated existing PNG bytes on this machine, so those unrelated changes were reverted and only the new card was committed.
+- `npm run social:cards`: earlier authoring step run; only the new card path is committed; unrelated regenerated PNG bytes were reverted.
+- `npm run social:artwork`: generates the bespoke editorial illustration suite:
+  - Flagship: `public/social/og-case-for-acceleration.png` (1200×630) and square `public/social/acceleration/case-for-acceleration-square.png` (1080×1080).
+  - Six companions, each as 1200×630 and 1080×1080: existing laws, effective-altruism funding, regulatory capture, demonstrated benefits, cost of delay, principles.
+  - Separate legal-vacuum card: `editorial/research/case-for-acceleration/artwork/ai-not-operating-in-legal-vacuum-1200x630.png` and square, copied to PR #45 candidate `card.png`.
+  - Contact sheet: `editorial/research/case-for-acceleration/contact-sheet.png` (and `artifacts/screenshots/acceleration-contact-sheet.png`).
+- Artwork checks: all canonical/social images are real PNGs at 1200×630 (or 1080×1080 square variants); companion files are individually downloadable from the feature page `#artwork` section.
 - Draft isolation: the candidate JSON lives only in `intake/ai-not-operating-in-legal-vacuum.json` on the candidate branch; not present in `src/content/articles`, `dist/`, RSS, sitemap or social cards. The feature branch is an unmerged implementation PR; the page renders a "Draft for owner review" label.
 
 ## 7. Proposed public URLs and anchors
@@ -84,6 +90,23 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
 - Sub-anchors: `#legal-matrix`, `#regulatory-timeline`, `#funding-flows`, `#proposals`, `#charts`
 - Individual evidence deep links: `https://theopenfrontier.org/case-for-acceleration/#EV-900001` (etc.)
 
-## 8. Distribution copy (for manual posting only)
+## 8. Editorial artwork suite
+
+All artwork is flat vector-raster illustration using the site's charcoal, ivory and amber print palette. No generic AI imagery, no generated imagery, no fabricated numbers. Each companion has a distinct metaphor:
+
+| Asset                                                    | 1200×630                                                                | 1080×1080 square                                                      | Metaphor                                                                |
+| -------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Flagship — The Case for Acceleration                     | `/social/og-case-for-acceleration.png`                                  | `/social/acceleration/case-for-acceleration-square.png`               | Ivory staircase ascending toward an amber horizon/sun                   |
+| AI Is Not Operating in a Legal Vacuum (PR #45 candidate) | `editorial/candidates/.../card.png` / approval artwork copy             | approval artwork copy                                                 | Ivory gavel striking a sound block with amber impact burst              |
+| Existing laws and enforcement                            | `/social/acceleration/existing-laws-1200x630.png`                       | `/social/acceleration/existing-laws-square.png`                       | Oversized ivory key with amber ring                                     |
+| Effective altruism funding                               | `/social/acceleration/effective-altruism-funding-1200x630.png`          | `/social/acceleration/effective-altruism-funding-square.png`          | Source disc branching into documented funding channels                  |
+| Regulatory capture and competition                       | `/social/acceleration/regulatory-capture-1200x630.png`                  | `/social/acceleration/regulatory-capture-square.png`                  | Portcullis and amber incumbent tower; a small outsider at the threshold |
+| Demonstrated benefits                                    | `/social/acceleration/demonstrated-benefits-1200x630.png`               | `/social/acceleration/demonstrated-benefits-square.png`               | Open book rising into an amber sun                                      |
+| Opportunity cost of delay                                | `/social/acceleration/cost-of-delay-1200x630.png`                       | `/social/acceleration/cost-of-delay-square.png`                       | Ivory-and-amber hourglass                                               |
+| Principles for responsible acceleration                  | `/social/acceleration/responsible-acceleration-principles-1200x630.png` | `/social/acceleration/responsible-acceleration-principles-square.png` | Charcoal compass rose with amber north point                            |
+
+**Contact sheet:** `editorial/research/case-for-acceleration/contact-sheet.png`.
+
+## 9. Distribution copy (for manual posting only)
 
 Prepared in the final approval response; no social posting or API calls made.

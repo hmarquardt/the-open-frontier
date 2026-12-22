@@ -470,6 +470,24 @@ const featureOutcomes = [];
   if (secondary < 1 || secondary >= total) {
     featureOutcomes.push(`tier filter yielded ${secondary}/${total}`);
   }
+  const artwork = await jsPage.evaluate(async () => {
+    const images = Array.from(document.querySelectorAll('#artwork img'));
+    for (const image of images) image.setAttribute('loading', 'eager');
+    await Promise.all(images.map((image) => image.decode().catch(() => undefined)));
+    return {
+      count: images.length,
+      loaded: images.every(
+        (image) => image.complete && image.naturalWidth === 1200 && image.naturalHeight === 630,
+      ),
+      downloads: document.querySelectorAll('#artwork a[download]').length,
+    };
+  });
+  if (artwork.count < 7 || !artwork.loaded) {
+    featureOutcomes.push(`artwork images ${JSON.stringify(artwork)}`);
+  }
+  if (artwork.downloads < 14) {
+    featureOutcomes.push(`artwork downloads=${artwork.downloads}`);
+  }
   await jsPage.goto(`${ORIGIN}/case-for-acceleration/#EV-900001`, { waitUntil: 'load' });
   await jsPage.waitForFunction(
     () => document.getElementById('EV-900001')?.querySelector('details')?.open === true,
@@ -480,6 +498,9 @@ const featureOutcomes = [];
   await jsPage.screenshot({
     path: join(SHOT_DIR, 'case-for-acceleration-desktop.png'),
     fullPage: true,
+  });
+  await jsPage.locator('#artwork').screenshot({
+    path: join(SHOT_DIR, 'case-for-acceleration-artwork.png'),
   });
   await jsContext.close();
 }
