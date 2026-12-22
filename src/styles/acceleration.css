@@ -396,10 +396,9 @@
 
 .citation-controls {
   display: grid;
-  grid-template-columns: auto minmax(12rem, 1fr) auto minmax(8rem, auto) auto minmax(
-      8rem,
-      auto
-    ) auto minmax(8rem, auto);
+  grid-template-columns:
+    auto minmax(12rem, 1fr) auto minmax(8rem, auto) auto minmax(8rem, auto)
+    auto minmax(8rem, auto);
   align-items: center;
   gap: var(--space-2xs) var(--space-s);
   padding: var(--space-s);
