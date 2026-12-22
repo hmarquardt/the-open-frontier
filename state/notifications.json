@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:35:48.114Z",
+  "updatedAt": "2026-12-22T19:36:11.137Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -467,6 +467,16 @@
       "kind": "ready_for_owner_review",
       "storyId": "ai-not-operating-in-legal-vacuum",
       "sentAt": "2026-12-22T19:03:46.053Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: AI Is Not Operating in a Legal Vacuum",
+      "summary": "### Editorial Candidate Ready · AI Is Not Operating in a Legal Vacuum\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/45\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/ai-not-operating-in-legal-vacuum/editorial/candidates/ai-not-operating-in-legal-vacuum/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51140722618\n- **Factual Summary:** The White House Super Intelligence Force reportedly circulated a legal memorandum mapping existing federal laws onto AI harms. The primary memorandum has not been publicly released; this verification-queue draft separates the enforcement record from the unverified text.\n- **Evidence Status:** 9 evidence record(s) (7 `verified_primary`), anchor `no"
+    },
+    {
+      "dedupeKey": "ai-not-operating-in-legal-vacuum:ready_for_owner_review:1:ae195a4685718ee8bc8938742250aa7a47dbc650",
+      "kind": "ready_for_owner_review",
+      "storyId": "ai-not-operating-in-legal-vacuum",
+      "sentAt": "2026-12-22T19:35:32.953Z",
       "suppressed": false,
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: AI Is Not Operating in a Legal Vacuum",
