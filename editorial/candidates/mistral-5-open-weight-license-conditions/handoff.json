@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "storyId": "mistral-5-open-weight-license-conditions",
+  "revision": 1,
+  "revisionNote": "Initial dispatch based on reviewed primary sources.",
+  "eventAt": "2026-12-17",
+  "discoveredAt": "2026-12-18T20:49:45.811Z",
+  "category": "open-weight-research",
+  "disposition": "news_dispatch",
+  "headline": "Mistral 5 releases open weights under a conditional commercial license",
+  "slug": "mistral-5-open-weight-license-conditions",
+  "summary": "Mistral’s Nano and Flash previews use a modified MIT license with separate licensing triggers for model-as-a-service businesses and companies above a group revenue threshold, plus defined exclusions.",
+  "epistemicNote": "The two exact-version license files establish their operative terms; model capability and hardware descriptions come from the publisher. Examples of downstream effects are conditional interpretations, not legal advice or independent benchmark results.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Mistral announced Mistral 5 Nano and Flash preview models on December 17. Their version-pinned repositories contain the Mistral 5 Ecosystem Open-Weight License. Both files have been examined independently and specify matching use conditions. This is a modified MIT license, not the standard unrestricted MIT license.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261806", "EV-261807", "EV-261808"]
+    },
+    {
+      "id": "C-002",
+      "text": "Mistral describes Nano as approximately 95 billion total parameters with 7 billion active, and Flash as 422 billion total with 24 billion active. It says the models were developed with NVIDIA and advertises Nano inference on one Hopper GPU. These performance and hardware claims are not independently benchmarked here.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-261808"]
+    },
+    {
+      "id": "C-003",
+      "text": "The licenses generally permit running, modifying, redistributing and further training the weights or derivatives, subject to attribution and other conditions. Section 2 requires a separate commercial agreement if a licensee or affiliate operates a model-as-a-service business, or if combined group revenue surpasses US$1 billion in any consecutive twelve months.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261806", "EV-261807"]
+    },
+    {
+      "id": "C-004",
+      "text": "The definition of model-as-a-service centers on third parties being given access to inference or post-training with meaningful control. It excludes products where the model is embedded only within particular features or harnesses, and merely forwarding requests to a model hosted by another provider.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261806", "EV-261807"]
+    },
+    {
+      "id": "C-005",
+      "text": "Section 3 exempts temporary internal evaluation or benchmarking without third-party access and use through Mistral’s own products. The commercial triggers are alternative conditions; there is no stated revenue floor for the model-as-a-service trigger.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261806", "EV-261807"]
+    },
+    {
+      "id": "C-006",
+      "text": "A small developer adding model capabilities to a specific end-user tool may therefore have different licensing obligations from a startup offering general inference or fine-tuning endpoints. The latter cannot assume the billion-dollar threshold protects it; the hosted model-service condition applies separately. Borderline use cases require interpretation of the exact contract.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-261806", "EV-261807"]
+    },
+    {
+      "id": "C-007",
+      "text": "The release improves access to downloadable models, but technical availability, permission to redistribute weights and the right to run a competing inference business are distinct. Developers choosing a base model for a service should assess license compatibility and hardware expenditure, not merely the active parameter count or benchmark score.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-261806", "EV-261807", "EV-261808"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-261806",
+      "title": "Mistral 5 Nano Preview ecosystem open-weight license, revision 9cd610c",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version-pinned Nano license grants broad use and modification rights, subject to attribution and separate commercial terms for model-as-a-service businesses or aggregate affiliate revenue exceeding US$1 billion in a consecutive twelve-month span; it defines exclusions and exemptions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full license at immutable revision 9cd610c3f4de49ebdaed5ca745acee74757713d6.",
+      "archiveUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261807",
+      "title": "Mistral 5 Flash Preview ecosystem open-weight license, revision 9f04c09",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/9f04c09b0444936bcae65aff4709310582a5650a/LICENSE.md",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version-pinned Flash license contains the same commercial licensing triggers, definitions, applicable exceptions and attribution obligations as the reviewed Nano license.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full license at immutable revision 9f04c09b0444936bcae65aff4709310582a5650a.",
+      "archiveUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/9f04c09b0444936bcae65aff4709310582a5650a/LICENSE.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261808",
+      "title": "Mistral 5 Nano and Flash release announcement",
+      "kind": "corporate_statement",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "Mistral announces two preview mixture-of-experts models, approximately 95B and 422B total parameters, with approximately 7B and 24B active respectively. It describes development in partnership with NVIDIA and advertises availability to self-host.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the dated publisher announcement; capability and efficiency statements remain publisher claims. Canonical release permalink, not a separate archive.",
+      "archiveUrl": "https://mistral.ai/news/mistral-5/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-261806",
+  "recordUpdates": [
+    {
+      "recordType": "corporate_policy",
+      "recordKey": "mistral-5-ecosystem-open-weight-license",
+      "proposedChange": "Record version-pinned Nano and Flash license conditions and exclusions; separate from standard MIT terms and do not infer uniform terms for other Mistral releases.",
+      "evidence": ["EV-261806", "EV-261807"]
+    }
+  ],
+  "relatedStories": ["matilda-quokka-retrofit-open-weights"],
+  "knownLimitations": [
+    "The license analysis is limited to the two preview revisions inspected, not legal advice about particular businesses or future releases.",
+    "Mistral’s announced performance and hardware claims were not reproduced; commercial agreement pricing and terms are not established."
+  ],
+  "unresolvedQuestions": [
+    "How will Mistral interpret meaningful control for hybrid products, BYOAI systems and inference marketplaces?",
+    "Will terms change for general availability or subsequent releases, and what agreement terms will small inference providers be offered?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The dispatch paraphrases public operative license conditions and clearly marks possible downstream interpretations. It makes no allegation of improper conduct or motive."
+  },
+  "socialCard": {
+    "title": "Mistral 5: open weights, conditional terms"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "Both Mistral 5 preview licenses are pinned and checked. The separate model-as-a-service trigger matters for small inference providers, even below the $1B group-revenue threshold."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}

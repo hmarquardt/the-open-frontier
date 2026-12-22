@@ -135,6 +135,45 @@
           "verificationStatus": "verified_primary"
         }
       ]
+    },
+    {
+      "id": "rhode-island-frontier-ai-case-2026-12-16",
+      "jurisdiction": "United States (federal; District of Rhode Island)",
+      "body": "U.S. District Court for the District of Rhode Island",
+      "eventType": "enforcement",
+      "title": "Four-state complaint and preliminary injunction motion filed in federal court; requested relief, not a court order",
+      "date": "2026-12-16",
+      "docketId": "1:26-cv-00944",
+      "status": "pending",
+      "relatedLegislation": [],
+      "evidence": ["EV-261801", "EV-261802"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Recorded the filed complaint and narrower preliminary motion, distinguishing requests for relief from judicial findings (PR #38 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "house-democratic-ai-bill-of-rights-framework",
+      "jurisdiction": "United States (federal)",
+      "body": "House Democratic Commission on AI and the Innovation Economy",
+      "eventType": "legislative_action",
+      "title": "House Democratic Commission announces AI Bill of Rights policy framework and planned resolution; no numbered measure verified",
+      "date": "2026-12-16",
+      "status": "announced",
+      "relatedLegislation": [],
+      "evidence": ["EV-261803", "EV-261804"],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Recorded publication of the policy agenda for the next Congress; not classified as an introduced bill or enacted law (PR #39 rev 1).",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }

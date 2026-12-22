@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-261801",
+      "title": "Rhode Island et al. v. OpenAI Foundation et al., complaint, document 1",
+      "kind": "legal_filing",
+      "publisher": "U.S. District Court for the District of Rhode Island",
+      "sourceUrl": "https://riag.ri.gov/media/9586/download",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The docket-stamped 111-page complaint identifies four plaintiff states, names domestic and foreign defendants, pleads claims and requests declaratory and injunctive relief. Section VII, filed pages 106–108, sets out requested monitoring, disclosures, compute allocations and other remedies.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the docket-stamped caption, claims heading, introduction and prayer for relief. The document-specific official PDF is the source permalink.",
+      "archiveUrl": "https://riag.ri.gov/media/9586/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261802",
+      "title": "Rhode Island et al. v. OpenAI Foundation et al., preliminary injunction motion, document 2",
+      "kind": "legal_filing",
+      "publisher": "U.S. District Court for the District of Rhode Island",
+      "sourceUrl": "https://riag.ri.gov/media/9591/download",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The docket-stamped 77-page motion requests expedited preliminary relief against the five American developer groups. Footnote 10 and section IV.E, filed pages 69–73, describe scope, independent monitoring, safety certification, open-weight tamper-resistance assessment, reporting, security and limits on AI-led development.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the docket-stamped caption, scope clarification and section IV.E governing requested preliminary relief; official document-specific PDF.",
+      "archiveUrl": "https://riag.ri.gov/media/9591/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}

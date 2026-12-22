@@ -244,7 +244,7 @@
           "id": "C-032",
           "text": "Anthropic's December 2026 principles call for mandatory embedded independent evaluators, government authority to seek fines or court orders restricting development, internal use or deployment, and licensing of evaluators. They cover frontier developers passing revenue or spending thresholds and models above 10^25 FLOPs, with requirements phased in as the evaluator field grows.",
           "claimType": "verified_fact",
-          "evidence": ["EV-900026"]
+          "evidence": ["EV-261805"]
         },
         {
           "id": "C-033",
@@ -552,7 +552,7 @@
           "id": "C-074",
           "text": "3. Make evaluation independent and transparent. Independent evaluators should have access, independence and freedom to publish, with conflict-of-interest rules and public reporting; they should not become a self-selecting guild or a barrier to new entrants.",
           "claimType": "editorial_interpretation",
-          "evidence": ["EV-900021", "EV-900025", "EV-900026", "EV-900030"]
+          "evidence": ["EV-900021", "EV-900025", "EV-261805", "EV-900030"]
         },
         {
           "id": "C-075",
@@ -881,7 +881,7 @@
       "date": "2026-12-15",
       "title": "Anthropic publishes embedded-evaluator principles",
       "text": "Anthropic urges mandatory independent evaluators and evaluator licensing.",
-      "evidence": ["EV-900026"]
+      "evidence": ["EV-261805"]
     },
     {
       "date": "2026-12-18",
@@ -899,14 +899,14 @@
   "proposals": [
     {
       "company": "Anthropic",
-      "documents": ["EV-900025", "EV-900026", "EV-900027"],
+      "documents": ["EV-900025", "EV-261805", "EV-900027"],
       "preRelease": "Agency review of risk reports and evaluations can lead to remedies including blocking further deployment or restricting already-deployed models; court-enforcement option. No general pre-clearance permit is proposed in the retrieved text.",
       "independentEvals": "Mandatory independent evaluation by qualified evaluators/IVOs; public risk reports and incident reporting.",
       "embeddedAuditors": "Yes — mandatory embedded evaluators with employee-like access; Anthropic has embedded a METR team.",
       "thresholds": "Models above 10^25 training FLOPs and developers above $500m AI revenue or $1bn annual AI R&D spending.",
       "openWeights": "Framework targets covered developers/models; does not propose a blanket open-weight ban in retrieved text; preemption limited to frontier governance functions.",
       "entryEffects": "Evaluator licensing and phased requirements; company argues lower threshold would hit it harder than peers; no small-developer fee schedule in text.",
-      "evidence": ["EV-900025", "EV-900026", "EV-900027", "EV-0003"]
+      "evidence": ["EV-900025", "EV-261805", "EV-900027", "EV-0003"]
     },
     {
       "company": "OpenAI",

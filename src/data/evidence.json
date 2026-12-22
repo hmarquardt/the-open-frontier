@@ -2002,6 +2002,379 @@
       ]
     },
     {
+      "id": "EV-261801",
+      "title": "Rhode Island et al. v. OpenAI Foundation et al., complaint, document 1",
+      "kind": "legal_filing",
+      "publisher": "U.S. District Court for the District of Rhode Island",
+      "sourceUrl": "https://riag.ri.gov/media/9586/download",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The docket-stamped 111-page complaint identifies four plaintiff states, names domestic and foreign defendants, pleads claims and requests declaratory and injunctive relief. Section VII, filed pages 106–108, sets out requested monitoring, disclosures, compute allocations and other remedies.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the docket-stamped caption, claims heading, introduction and prayer for relief. The document-specific official PDF is the source permalink.",
+      "archiveUrl": "https://riag.ri.gov/media/9586/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261802",
+      "title": "Rhode Island et al. v. OpenAI Foundation et al., preliminary injunction motion, document 2",
+      "kind": "legal_filing",
+      "publisher": "U.S. District Court for the District of Rhode Island",
+      "sourceUrl": "https://riag.ri.gov/media/9591/download",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The docket-stamped 77-page motion requests expedited preliminary relief against the five American developer groups. Footnote 10 and section IV.E, filed pages 69–73, describe scope, independent monitoring, safety certification, open-weight tamper-resistance assessment, reporting, security and limits on AI-led development.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the docket-stamped caption, scope clarification and section IV.E governing requested preliminary relief; official document-specific PDF.",
+      "archiveUrl": "https://riag.ri.gov/media/9591/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261803",
+      "title": "AI Bill of Rights: A Framework for the Future",
+      "kind": "primary_document",
+      "publisher": "House Democratic Commission on AI and the Innovation Economy",
+      "sourceUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The five-page policy framework sets out proposed protections for safety, human agency, data-center impacts, labor, children, privacy, education and shared economic benefits. Sections 1, 7 and 8 specifically address frontier oversight and financing compute and benefits through token fees.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the framework’s introductory purpose and pages 2–4, including sections 1, 3, 7 and 8. The official final-framework PDF is its document permalink.",
+      "archiveUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261804",
+      "title": "Jeffries announces commission’s AI Bill of Rights release",
+      "kind": "public_record",
+      "publisher": "Office of Congressman Hakeem Jeffries",
+      "sourceUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The speaker-designate announces a policy agenda for the 120th Congress and says a House vote on a resolution will occur early in that Congress.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the release at the dated congressional office permalink; no separate archival capture was located.",
+      "archiveUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261809",
+      "title": "Hydra 1 Flash public model release commit 09377a5",
+      "kind": "primary_document",
+      "publisher": "Perplexity",
+      "sourceUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash/commit/09377a56dce44570986d58af58847e72b4a653cc",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The initial public release commit adds weight shards, a license file and the model documentation. The repository identifies the MIT license; the original license was read in the file view.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Verified initial release commit and its license and weight artifacts; immutable commit permalink.",
+      "archiveUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash/commit/09377a56dce44570986d58af58847e72b4a653cc",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261810",
+      "title": "Hydra 1 Flash model card and weight repository, 0932da0",
+      "kind": "primary_document",
+      "publisher": "Perplexity",
+      "sourceUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The card describes a 321B-parameter mixture-of-experts model based on GLM-5.3-Flash, with FP8-GPTQ weights, multi-agent research and self-hosted inference support. The pinned file listing shows a roughly 328 GB repository.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read model card, license and pinned repository file listing; model card revision is preserved by its immutable tree link.",
+      "archiveUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash/tree/0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261811",
+      "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+      "kind": "primary_document",
+      "publisher": "Perplexity Frontier Research",
+      "sourceUrl": "https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The technical report explains the asynchronous research harness, reinforcement learning, shared policy, training resources and reported WANDR and external Vals AI evaluations. Figure 2 reports team-size and reasoning-effort comparisons.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read abstract, introduction and reported scaling findings including Figure 2. The named report PDF is its document permalink.",
+      "archiveUrl": "https://r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261812",
+      "title": "Perplexity Hydra research harness and CLI",
+      "kind": "primary_document",
+      "publisher": "Perplexity",
+      "sourceUrl": "https://github.com/perplexityai/hydra",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The public code repository documents multi-peer research, installation, sandbox recommendations, API costs and an Apache 2.0 license. The latest commit inspected was a428a0e3e7ec1391db21f8d946bb245d5b9bf402.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the README and license designation and verified the Git commit through the repository API.",
+      "archiveUrl": "https://github.com/perplexityai/hydra/tree/a428a0e3e7ec1391db21f8d946bb245d5b9bf402",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261805",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "kind": "corporate_statement",
+      "publisher": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-18",
+      "summary": "Anthropic sets out seven principles for embedded external evaluators, including applicability, risk focus, independent judgment, government remedies, access and security, public reporting, financial independence and expansion of the evaluator field.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read all seven numbered principles and the concluding open questions at the dated canonical document permalink. No independent archival capture was located.",
+      "archiveUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261806",
+      "title": "Mistral 5 Nano Preview ecosystem open-weight license, revision 9cd610c",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version-pinned Nano license grants broad use and modification rights, subject to attribution and separate commercial terms for model-as-a-service businesses or aggregate affiliate revenue exceeding US$1 billion in a consecutive twelve-month span; it defines exclusions and exemptions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full license at immutable revision 9cd610c3f4de49ebdaed5ca745acee74757713d6.",
+      "archiveUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview/blob/9cd610c3f4de49ebdaed5ca745acee74757713d6/LICENSE.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261807",
+      "title": "Mistral 5 Flash Preview ecosystem open-weight license, revision 9f04c09",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/9f04c09b0444936bcae65aff4709310582a5650a/LICENSE.md",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version-pinned Flash license contains the same commercial licensing triggers, definitions, applicable exceptions and attribution obligations as the reviewed Nano license.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full license at immutable revision 9f04c09b0444936bcae65aff4709310582a5650a.",
+      "archiveUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/blob/9f04c09b0444936bcae65aff4709310582a5650a/LICENSE.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261808",
+      "title": "Mistral 5 Nano and Flash release announcement",
+      "kind": "corporate_statement",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://mistral.ai/news/mistral-5/",
+      "publicationDate": "2026-12-17",
+      "retrievalDate": "2026-12-18",
+      "summary": "Mistral announces two preview mixture-of-experts models, approximately 95B and 422B total parameters, with approximately 7B and 24B active respectively. It describes development in partnership with NVIDIA and advertises availability to self-host.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the dated publisher announcement; capability and efficiency statements remain publisher claims. Canonical release permalink, not a separate archive.",
+      "archiveUrl": "https://mistral.ai/news/mistral-5/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261813",
+      "title": "Landsman Bill Would Create Independent Federal AI Agency",
+      "kind": "public_record",
+      "publisher": "Office of Representative Greg Landsman",
+      "sourceUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The sponsor announces the Federal AI Regulator Act, describes its oversight approach and links its proposed legislative text. The linked 16-page PDF was retrieved during the second review.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the dated official release at its canonical permalink. The linked legislative draft has now been separately retrieved and reviewed; no separate archive of the release located.",
+      "archiveUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        },
+        {
+          "revision": 2,
+          "date": "2026-12-18",
+          "summary": "Retrieved the linked sponsor PDF and reconciled the announcement with that draft. Numbered introduced text remains unverified."
+        }
+      ]
+    },
+    {
+      "id": "EV-261814",
+      "title": "House legislative activity listing for H.R. 11497",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "sourceUrl": "https://live.house.gov/?sf125635806=1",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The indexed official legislative activity listing records H.R. 11497, sponsored by Greg Landsman, introduced and referred to Energy and Commerce on December 16. Its official title concerns establishing a federal AI commission and review of general-purpose models presenting systemic risk before public access.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the indexed House listing containing the complete H.R. 11497 entry. The live listing is dynamic and the exact entry did not reappear when reopened; the citation is the official listing URL rather than an archive.",
+      "archiveUrl": "https://live.house.gov/?sf125635806=1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261815",
+      "title": "Federal AI Regulator Act — sponsor-linked legislative draft dated December 7, 2026",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Greg Landsman",
+      "sourceUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "16-page sponsor-linked legislative draft dated December 7, with unfilled bill number and referral blanks. Sections 1–8 establish a commission; registration 30 days before public release; registration amendments for material modifications; systemic-risk review and licensing, revocation and certification; incident reporting; civil penalties and regulatory authority; and definitions including pre-publication research exclusion.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the sponsor-linked PDF and extracted and read all 16 pages, including sections 1–8. SHA-256 eefe07e282d91a2f217e64d7cd6b745b0e542a142de20cefb279c1a2b935e8c5. Text verified as sponsor draft, not separately authenticated as the numbered introduced bill; document-specific sponsor permalink; no independently immutable archive; publication date reflects linking announcement.",
+      "archiveUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and reviewed all sections of the sponsor-published draft."
+        }
+      ]
+    },
+    {
+      "id": "EV-261816",
+      "title": "Mistral Large 4 — Technical Documentation for Downstream Providers, version 2",
+      "kind": "primary_document",
+      "publisher": "Mistral AI",
+      "sourceUrl": "https://legal.mistral.ai/documents/Mistral%20Large%204%20-%20Technical%20Documentation%20For%20Downstream%20Providers%20-%20V.2-2.pdf#page=1",
+      "publicationDate": "2026-10-29",
+      "retrievalDate": "2026-12-18",
+      "summary": "The version 2 provider technical documentation identifies Mistral AI as a company incorporated under French law with registration in Paris. The document is cited here only to establish the provider's organizational identity, not the terms or capabilities of Mistral 5.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the provider identity on page 1 of the version-specific official PDF; no independent corporate registry extract was retrieved.",
+      "archiveUrl": "https://legal.mistral.ai/documents/Mistral%20Large%204%20-%20Technical%20Documentation%20For%20Downstream%20Providers%20-%20V.2-2.pdf#page=1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Recorded the legal provider identity from page 1 of the versioned provider document."
+        }
+      ]
+    },
+    {
       "id": "EV-900001",
       "title": "AP: Trump AI task force says it already has tools to protect Americans",
       "kind": "news_report",
@@ -2619,31 +2992,6 @@
       "quote": "Rather than having the authority to impose remedies directly, the Agency may pursue them only by initiating a lawsuit seeking the appropriate remedies.",
       "verificationNote": "Downloaded and read the official PDF on 2026-12-22. Superscript characters in the PDF are rendered here as 10^25; publication day is stated only as June 2026.",
       "archiveUrl": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf"
-    },
-    {
-      "id": "EV-900026",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "kind": "corporate_statement",
-      "publisher": "Anthropic",
-      "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "retrievalDate": "2026-12-22",
-      "summary": "Anthropic policy post dated December 15, 2026 setting out seven principles for laws requiring embedded independent evaluators (IVOs). It calls for mandatory embedded evaluation focused on defined catastrophic risks, IVO access similar to internal safety staff, government authority to act including fines or court orders to restrict development, internal use or deployment, public reporting, independence and conflict rules, and licensing of IVOs. It says laws should apply to frontier developers meeting revenue or spending thresholds and to models trained with more than 10^25 FLOPs, and urges policymakers to pass such laws in 2027.",
-      "verificationStatus": "verified_primary",
-      "language": "en",
-      "accessRestricted": false,
-      "relatedRecords": [],
-      "revisions": [
-        {
-          "revision": 1,
-          "date": "2026-12-22",
-          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
-          "verificationStatus": "verified_primary"
-        }
-      ],
-      "publicationDate": "2026-12-15",
-      "quote": "We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.",
-      "verificationNote": "Read directly from anthropic.com on 2026-12-22. Company policy advocacy; the referenced METR arrangement is documented separately in EV-900027.",
-      "archiveUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
     },
     {
       "id": "EV-900027",

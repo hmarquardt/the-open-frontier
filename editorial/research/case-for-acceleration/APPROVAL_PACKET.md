@@ -34,12 +34,20 @@ Each evidence card has a stable anchor `#EV-####`.
 
 ## 3. Source audit
 
-- Existing corpus evidence reused: 10 records (`EV-0003`, `EV-0004`, `EV-0019`, `EV-0020`, `EV-0021`, `EV-0022`, `EV-200000`, `EV-200010`, `EV-200011`, `EV-200012`).
-- New evidence records added to `src/data/evidence.json`: 50 records (`EV-900001`–`EV-900050`).
-- Primary/secondary breakdown of new records: 47 primary-tier (`primary_document`, `public_record`, `regulatory_filing`, `corporate_statement`) and 3 secondary-tier (`news_report`: `EV-900001`, `EV-900002`, `EV-900024`).
-- New verification statuses: `EV-900001`, `EV-900002` are `verified_secondary`; `EV-900024` is `attributed`; all other new records are `verified_primary` except where explicitly noted in the record.
-- Feature cites 60 evidence records in total (50 new + 10 reused).
+- Existing corpus evidence reused: 11 records (`EV-0003`, `EV-0004`, `EV-0019`, `EV-0020`, `EV-0021`, `EV-0022`, `EV-200000`, `EV-200010`, `EV-200011`, `EV-200012`, and canonical main record `EV-261805`).
+- New evidence records added to `src/data/evidence.json`: 49 records (`EV-900001`–`EV-900025` and `EV-900027`–`EV-900050`).
+- Primary/secondary breakdown of new records: 46 primary-tier (`primary_document`, `public_record`, `regulatory_filing`, `corporate_statement`) and 3 secondary-tier (`news_report`: `EV-900001`, `EV-900002`, `EV-900024`).
+- New verification statuses: `EV-900001`, `EV-900002` are `verified_secondary`; `EV-900024` is `attributed`; the other 46 new records are `verified_primary`.
+- Feature cites 60 evidence records in total (49 new + 11 reused). The duplicate feature record `EV-900026` was removed in favour of main's canonical `EV-261805` for the same Anthropic source; revisions and citations were preserved without renumbering.
 - Evidence records preserve primary source URLs, publication/retrieval dates, neutral summaries, verification notes and archive URLs where available. Where live FTC/SEC pages returned 404 or refused automated requests during retrieval, archived Wayback snapshots were used and noted in the record.
+
+## 3a. Reconciliation with main (December 22, 2026)
+
+- Merged current `origin/main` (`00a0d577ed2372435915c8865063a07787316d1b`) into `feature/case-for-acceleration`, preserving all six published December 18 dispatches and their associated data.
+- Main added 16 evidence records, one legislation record, and six published articles. None were removed or renumbered.
+- Duplicate Anthropic evaluator-policy source resolved by retaining main's canonical `EV-261805` and removing `EV-900026`; all feature citations now resolve to `EV-261805`.
+- Reconciled corpus totals (computed from the merged corpus, verified by `loadCorpus()`): **141 evidence records**, **134 primary tier**, **7 secondary tier**; 11 legislation records; 4 corporate policies; 9 regulatory events; 29 articles (25 publishable).
+- `README.md`, `tests/corpus.test.ts` and `tests/phase1-1-closure.test.ts` updated to the verified merged totals.
 
 ## 4. Right of reply
 

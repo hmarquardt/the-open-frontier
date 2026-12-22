@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "storyId": "house-democratic-ai-bill-of-rights",
+  "revision": 1,
+  "revisionNote": "Initial dispatch based on reviewed primary sources.",
+  "eventAt": "2026-12-16",
+  "discoveredAt": "2026-12-18T20:47:17.013Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "House Democrats propose predeployment AI reviews and token fees",
+  "slug": "house-democratic-ai-bill-of-rights",
+  "summary": "The House Democratic Commission’s AI Bill of Rights sets out an agenda for the incoming Congress, including frontier-model oversight and fees intended to fund public benefits and research compute.",
+  "epistemicNote": "The commission’s framework and the speaker-designate’s release establish policy preferences, not enacted statutory requirements. The implications for smaller developers are conditional editorial analysis; fee rates, thresholds and implementing text are unspecified.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 16, Speaker-designate Hakeem Jeffries announced the House Democratic Commission’s AI Bill of Rights. The commission’s five-page framework is an agenda for the 120th Congress, not enacted law. Jeffries’ office says an early House vote on a resolution is planned.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261803", "EV-261804"]
+    },
+    {
+      "id": "C-002",
+      "text": "Section 1 advocates a mandatory review with a time limit before frontier-model deployment, external tests and audits, ongoing monitoring and reporting of serious security incidents. It envisages review by government personnel for specified high-risk capabilities, and controls over research that could enable dangerous recursive improvements to AI.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261803"]
+    },
+    {
+      "id": "C-003",
+      "text": "The framework advocates local authority over data-center siting and conditions, disclosure of environmental and utility impacts, and measures shielding communities from associated costs. It also proposes public research computing capacity for regional universities, government laboratories and scientific work.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261803"]
+    },
+    {
+      "id": "C-004",
+      "text": "Sections 7 and 8 call for token-based fees to help finance regional research compute and wider economic benefits, including potential payroll-tax reductions and support for Social Security. The document does not specify a rate, collection mechanism or distinction between hosted and local inference in those sections.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-261803"]
+    },
+    {
+      "id": "C-005",
+      "text": "Jeffries’ office presents the program as a way to protect people from safety, employment and community impacts while promoting economic and scientific gains. The framework also includes protections concerning privacy, children and consequential human decisions.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-261803", "EV-261804"]
+    },
+    {
+      "id": "C-006",
+      "text": "A per-token charge could have different consequences for a company selling hosted inference, a small business paying an API bill and a researcher executing a downloaded model. Whether it would fall on providers, users or both is not yet clear. The proposed public compute investment could broaden access, depending on eligibility and how the fee is implemented.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-261803"]
+    },
+    {
+      "id": "C-007",
+      "text": "For independent developers, the key dividing line is whether mandatory review applies only to original frontier training or also to fine-tuned models, downstream distribution and deployment. The framework is not detailed enough to resolve that question. Bills, definitions, exemptions and cost assessments will matter more than the headline principles.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-261803"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-261803",
+      "title": "AI Bill of Rights: A Framework for the Future",
+      "kind": "primary_document",
+      "publisher": "House Democratic Commission on AI and the Innovation Economy",
+      "sourceUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The five-page policy framework sets out proposed protections for safety, human agency, data-center impacts, labor, children, privacy, education and shared economic benefits. Sections 1, 7 and 8 specifically address frontier oversight and financing compute and benefits through token fees.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Examined the framework’s introductory purpose and pages 2–4, including sections 1, 3, 7 and 8. The official final-framework PDF is its document permalink.",
+      "archiveUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-261804",
+      "title": "Jeffries announces commission’s AI Bill of Rights release",
+      "kind": "public_record",
+      "publisher": "Office of Congressman Hakeem Jeffries",
+      "sourceUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-18",
+      "summary": "The speaker-designate announces a policy agenda for the 120th Congress and says a House vote on a resolution will occur early in that Congress.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the release at the dated congressional office permalink; no separate archival capture was located.",
+      "archiveUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-18",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-261803",
+  "recordUpdates": [
+    {
+      "recordType": "legislation",
+      "recordKey": "house-democratic-ai-bill-of-rights-framework",
+      "proposedChange": "Track December 16 policy framework and anticipated 120th Congress resolution as proposals, not enacted requirements; revisit on publication of operative legislation.",
+      "evidence": ["EV-261803", "EV-261804"]
+    }
+  ],
+  "relatedStories": ["tax-ai-data-centers-act", "from-product-safety-to-research-governance"],
+  "knownLimitations": [
+    "No implementing legislation, numerical token fee, frontier threshold or allocation formula was supplied by the cited framework.",
+    "This dispatch focuses on frontier-model oversight, compute and inference economics, rather than evaluating every policy in the agenda."
+  ],
+  "unresolvedQuestions": [
+    "How would frontier coverage be defined, including fine-tuning and open-weight releases?",
+    "Would token fees reach local inference, open-weight hosting or only commercial API services?",
+    "How would eligibility and subsidies for publicly funded research compute be determined?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "The article describes public proposals, attributes the stated rationale and labels conditional effects. It does not allege improper conduct by any identifiable institution."
+  },
+  "socialCard": {
+    "title": "House Democrats outline AI policy agenda"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "House Democrats’ AI Bill of Rights calls for frontier model reviews and token fees, while promising public research compute. We examined the framework and distinguish proposed policy from law."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
