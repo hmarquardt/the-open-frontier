@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "storyId": "ai-not-operating-in-legal-vacuum",
+  "revision": 1,
+  "revisionNote": "Initial verification-queue submission after the December 22, 2026 White House Super Intelligence Force legal memorandum was reported but not located in primary form.",
+  "eventAt": "2026-12-22",
+  "discoveredAt": "2026-12-22T21:30:00Z",
+  "category": "regulation",
+  "disposition": "verification_queue",
+  "headline": "AI Is Not Operating in a Legal Vacuum",
+  "slug": "ai-not-operating-in-legal-vacuum",
+  "summary": "The White House Super Intelligence Force reportedly circulated a legal memorandum mapping existing federal laws onto AI harms. The primary memorandum has not been publicly released; this verification-queue draft separates the enforcement record from the unverified text.",
+  "epistemicNote": "The enforcement record is verified against FTC, EEOC, FCC and SEC primary documents. The memorandum's existence, description and quotations are attributed to Associated Press and Washington Examiner reporting; no official primary text was located. Its legal conclusions and completeness remain an explicit unknown.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On April 25, 2023, the FTC, DOJ Civil Rights Division, CFPB and EEOC issued a joint statement committing to enforce their existing laws and regulations against harmful uses of automated systems and AI; the FTC chair said there is no AI exemption to the laws on the books.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-900003"]
+    },
+    {
+      "id": "C-002",
+      "text": "On September 25, 2024, the FTC announced Operation AI Comply, five actions under existing consumer-protection authority. The agency described a proposed $193,000 settlement over robot-lawyer claims, ongoing suits against AI-powered business-opportunity schemes, and a proposed order against an AI review generator; some matters remained in court and some orders were proposals rather than final orders.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-900004"]
+    },
+    {
+      "id": "C-003",
+      "text": "The EEOC announced a $365,000 settlement and at least five years of monitoring in an Age Discrimination in Employment Act suit alleging that online tutoring software automatically rejected more than 200 older applicants.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-900006"]
+    },
+    {
+      "id": "C-004",
+      "text": "In February 2024 the FCC ruled that Telephone Consumer Protection Act restrictions on artificial or prerecorded voices cover current AI-generated voices, including voice cloning; in March 2024 the SEC announced $400,000 in total civil penalties to settle AI-washing charges against two investment advisers.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-900007", "EV-900008"]
+    },
+    {
+      "id": "C-005",
+      "text": "The Justice Department announced a Super Intelligence Task Force in November 2026 and issued corporate compliance guidance in December 2026, describing investigation and prosecution of AI misuse under existing law rather than a new AI statute.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-900011", "EV-900012"]
+    },
+    {
+      "id": "C-006",
+      "text": "On December 22, 2026, the Associated Press reported it had obtained a copy of a 19-page White House Super Intelligence Force legal memorandum prepared by FTC Chairman Andrew Ferguson, and that it addresses four risk areas and does not rule out new authorities in a time of transition. Washington Examiner reported the document had not been publicly released as of Tuesday morning.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-900001", "EV-900002"]
+    },
+    {
+      "id": "C-007",
+      "text": "Washington Examiner quoted a White House social-media statement saying the memorandum calls on agencies to monitor AI developments and vigorously enforce their authorities, and quoted Ferguson saying the same laws apply in full force to super intelligence.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-900002"]
+    },
+    {
+      "id": "C-008",
+      "text": "The complete text, legal reasoning, scope and any dissenting views of the White House Super Intelligence Force legal memorandum.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Obtain the official memorandum or a certified copy from the White House; read it in full; compare its authorities and conclusions with AP and Washington Examiner accounts; confirm public-release status."
+    },
+    {
+      "id": "C-009",
+      "text": "Whether existing federal statutes are sufficient to address frontier-model catastrophic risks, as distinct from fraud, deception, discrimination, securities misstatements and cyber misuse.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Review agency legal analyses and court decisions applying existing statutes to frontier model development; track enforcement outcomes and any legislative findings."
+    },
+    {
+      "id": "C-010",
+      "text": "Whether the reported memorandum has been published in an official primary form; no such document was located at retrieval on December 22, 2026.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Monitor White House official releases, presidential actions, agency dockets and web archives; update this candidate if primary text appears."
+    },
+    {
+      "id": "C-011",
+      "text": "The enforcement record shows existing law is active, not a vacuum. It does not by itself establish that current statutes supply adequate ex ante controls for frontier models; that remains the question the unretrieved memorandum and future enforcement will test.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-900003", "EV-900004", "EV-900006", "EV-900007", "EV-900008"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-900001",
+      "title": "AP: Trump AI task force says it already has tools to protect Americans",
+      "kind": "news_report",
+      "publisher": "Associated Press (syndicated by Business Standard)",
+      "sourceUrl": "https://www.business-standard.com/world-news/trump-ai-task-force-says-it-already-has-tools-to-protect-americans-126122201567_1.html",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-22",
+      "quote": "Before its public release, The Associated Press obtained a copy of the White House Super Intelligence Force’s legal memorandum, a 19-page document that acknowledges broad risks posed by the technology yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides.",
+      "summary": "Associated Press report dated 22 December 2026 stating that the AP obtained a copy of the White House Super Intelligence Force legal memorandum before its public release. It describes a 19-page document prepared by FTC Chairman Andrew Ferguson that addresses four risk categories (children and families; fraud and financial crime; cyberattacks and critical infrastructure; national security and US leadership), says the document does not rule out new authorities in a time of transition, and says the memorandum deals with AI models rather than chips.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Secondary reporting, not the memorandum. Retrieved and read on 2026-12-22 via Business Standard syndication. The primary memorandum was not located in a public official repository at retrieval. Corroborated on the same day by Washington Examiner (EV-900002).",
+      "archiveUrl": "https://www.business-standard.com/world-news/trump-ai-task-force-says-it-already-has-tools-to-protect-americans-126122201567_1.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900002",
+      "title": "Washington Examiner: White House rolls out plan to confront AI dangers",
+      "kind": "news_report",
+      "publisher": "Washington Examiner",
+      "sourceUrl": "https://www.washingtonexaminer.com/news/white-house/4842386/white-house-rolls-out-plan-confront-ai-dangers/",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-22",
+      "quote": "The document has not been released publicly as of Tuesday morning.",
+      "summary": "News report dated 22 December 2026 describing the Super Intelligence Force legal memorandum. It states that the document had not been released publicly as of Tuesday morning, quotes a White House social-media statement calling on agencies to monitor and enforce existing authorities, and quotes FTC Chairman Andrew Ferguson saying the memorandum is a call to action and that existing laws apply in full force to super intelligence. It says the memorandum points to the White House Accord and to roles for the Office of National Cyber Defense and CISA.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Secondary reporting, not the memorandum. Retrieved and read on 2026-12-22. Archived copy recorded. The article quotes a White House social-media statement that was not independently retrieved from the original platform.",
+      "archiveUrl": "https://web.archive.org/web/20261222151641/https://www.washingtonexaminer.com/news/white-house/4842386/white-house-rolls-out-plan-confront-ai-dangers/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900003",
+      "title": "FTC, DOJ, CFPB and EEOC joint statement on enforcement against discrimination and bias in automated systems",
+      "kind": "primary_document",
+      "publisher": "Federal Trade Commission (joint statement with DOJ, CFPB and EEOC)",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2023/04/ftc-chair-khan-officials-doj-cfpb-eeoc-release-joint-statement-ai",
+      "publicationDate": "2023-04-25",
+      "retrievalDate": "2026-12-22",
+      "quote": "There is no AI exemption to the laws on the books, and the FTC will vigorously enforce the law to combat unfair or deceptive practices or unfair methods of competition.",
+      "summary": "April 25, 2023 FTC press release announcing a joint statement by FTC Chair Lina Khan and officials from the DOJ Civil Rights Division, CFPB and EEOC committing to enforce their existing laws and regulations against harmful uses of automated systems and AI. The release states that the four agencies will vigorously enforce their collective authorities and monitor automated systems, and quotes Chair Khan that there is no AI exemption to the laws on the books.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Full press-release text read via the editorial web-fetch service on 2026-12-22; direct automated request returned HTTP 404 on the same date. Wayback snapshot recorded. The linked joint-statement PDF was not separately retrieved.",
+      "archiveUrl": "https://web.archive.org/web/20261210153000/https://www.ftc.gov/news-events/news/press-releases/2023/04/ftc-chair-khan-officials-doj-cfpb-eeoc-release-joint-statement-ai",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900004",
+      "title": "FTC Announces Crackdown on Deceptive AI Claims and Schemes (Operation AI Comply)",
+      "kind": "primary_document",
+      "publisher": "Federal Trade Commission",
+      "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-and-schemes",
+      "publicationDate": "2024-09-25",
+      "retrievalDate": "2026-12-22",
+      "quote": "The FTC’s enforcement actions make clear that there is no AI exemption from the laws on the books.",
+      "summary": "FTC press release dated September 25, 2024 announcing Operation AI Comply, five law-enforcement actions against operations using AI hype or selling AI tools for deceptive or unfair conduct. It describes actions against DoNotPay (proposed settlement of $193,000 and conduct restrictions), Ascend Ecom (alleged scheme of at least $25 million; court-ordered temporary halt; case ongoing), Ecommerce Empire Builders (alleged scheme; temporary halt; ongoing), Rytr (proposed order barring sale of review-generation services; 3-2 vote) and FBA Machine (alleged scheme costing more than $15.9 million; temporary halt; ongoing). It also lists earlier AI-related cases including Rite Aid and CRI Genetics.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Archived copy of the FTC press release read in full on 2026-12-22; the live FTC URL returned HTTP 404 to direct automated requests. Archived copy used and recorded. Allegations, proposed orders and ongoing litigation are distinguished in the summary.",
+      "archiveUrl": "https://web.archive.org/web/20241121145637/https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900006",
+      "title": "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit",
+      "kind": "primary_document",
+      "publisher": "U.S. Equal Employment Opportunity Commission",
+      "sourceUrl": "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+      "publicationDate": "2023-09-11",
+      "retrievalDate": "2026-12-22",
+      "quote": "iTutorGroup will pay $365,000 and furnish other relief to settle an employment discrimination lawsuit filed by the U.S. Equal Employment Opportunity Commission (EEOC).",
+      "summary": "EEOC press release dated September 11, 2023 announcing that iTutorGroup and affiliated companies will pay $365,000 and provide non-monetary relief to settle an ADEA lawsuit. The EEOC alleged that the company programmed its tutor application software to automatically reject female applicants aged 55 or older and male applicants aged 60 or older, rejecting more than 200 qualified US-based applicants. The settlement provides for training, a new anti-discrimination policy, injunctions, and at least five years of monitoring. The named case is EEOC v. iTutorGroup, Inc., Civil Action No. 1:22-cv-02565.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read directly from the EEOC website on 2026-12-22. The release reports EEOC allegations and a settlement; it does not quote the consent decree.",
+      "archiveUrl": "https://web.archive.org/web/20261221064754/https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900007",
+      "title": "FCC Declaratory Ruling on AI-generated voices in robocalls (FCC 24-17)",
+      "kind": "regulatory_filing",
+      "publisher": "Federal Communications Commission",
+      "sourceUrl": "https://docs.fcc.gov/public/attachments/FCC-24-17A1_Rcd.pdf",
+      "publicationDate": "2024-02-08",
+      "retrievalDate": "2026-12-22",
+      "quote": "the TCPA’s restrictions on the use of “artificial or prerecorded voice” encompass current AI technologies that generate human voices.",
+      "summary": "FCC declaratory ruling in CG Docket No. 23-362, adopted February 2, 2024 and released February 8, 2024. The Commission confirms that the Telephone Consumer Protection Act’s restrictions on the use of an “artificial or prerecorded voice” encompass current AI technologies that generate human voices, including voice cloning, so calls using such technologies require prior express consent absent an emergency purpose or exemption.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Official FCC PDF retrieved and read on 2026-12-22. Quotation closes a sentence whose opening is in the preceding paragraph; wording is verbatim.",
+      "archiveUrl": "https://docs.fcc.gov/public/attachments/FCC-24-17A1_Rcd.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900008",
+      "title": "SEC Charges Two Investment Advisers with Making False and Misleading Statements About Their Use of Artificial Intelligence",
+      "kind": "primary_document",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2024-36",
+      "publicationDate": "2024-03-18",
+      "retrievalDate": "2026-12-22",
+      "quote": "Investment advisers should not mislead the public by saying they are using an AI model when they are not. Such AI washing hurts investors.",
+      "summary": "SEC press release 2024-36 dated March 18, 2024 announcing settled charges against Delphia (USA) Inc. and Global Predictions Inc. for false and misleading statements about their purported use of AI. The firms agreed to settle and pay $400,000 in total civil penalties. The release states that the orders found false claims about AI capabilities and a Marketing Rule violation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read directly from SEC.gov on 2026-12-22 using a declared research user agent. Archived snapshot recorded.",
+      "archiveUrl": "https://web.archive.org/web/20261214093422/https://www.sec.gov/newsroom/press-releases/2024-36",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900011",
+      "title": "Department of Justice Launches Super Intelligence Task Force",
+      "kind": "primary_document",
+      "publisher": "U.S. Department of Justice",
+      "sourceUrl": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
+      "publicationDate": "2026-11-05",
+      "retrievalDate": "2026-12-22",
+      "quote": "The DOJ-SITF will ensure that America's leadership in SI is not compromised by the misuse of SI by foreign state and state-sponsored actors, transnational criminal organizations, and individual or corporate actors engaged in fraud or other unlawful conduct.",
+      "summary": "DOJ press release dated November 5, 2026 announcing the Department of Justice Super Intelligence Task Force (DOJ-SITF), co-chaired by Associate Attorney General Stanley Woodward and Associate Deputy Attorney General Stephen Weiss. The release says the task force will ensure US leadership in super intelligence is not compromised by misuse by foreign states, criminal organizations, or individuals and companies engaged in fraud or other unlawful conduct. The task force coordinates DOJ criminal and civil enforcement and incorporates the earlier AI Task Force.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read directly from justice.gov on 2026-12-22. A related October 13, 2026 Attorney General memorandum found at a linked URL was also reviewed; it states the task force will coordinate enforcement and advise on legislative and regulatory proposals promoting SI innovation without burdensome regulation.",
+      "archiveUrl": "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-900012",
+      "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+      "kind": "primary_document",
+      "publisher": "U.S. Department of Justice",
+      "sourceUrl": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "publicationDate": "2026-12-03",
+      "retrievalDate": "2026-12-22",
+      "quote": "Today’s guidance is intended to encourage companies to safely adopt Super Intelligence and to provide predictability in how the Department will assess corporate compliance with applicable law so that Americans are not inadvertently victimized through this effort.",
+      "summary": "DOJ press release dated December 3, 2026 announcing guidance prosecutors will use when evaluating corporate compliance programs at companies that develop, deploy or use super intelligence. The release quotes Attorney General Todd Blanche and task-force leaders saying DOJ will investigate and prosecute SI-enabled misconduct while encouraging safe adoption and predictable assessment of compliance with applicable law. A link to the Attorney General memorandum is provided.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read directly from justice.gov on 2026-12-22. The linked memorandum PDF did not yield extractable text in our retrieval; this record relies on the DOJ press release and does not claim to reproduce the memorandum’s text.",
+      "archiveUrl": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-22",
+          "summary": "Initial retrieval, reading and verification for the Case for Acceleration research feature.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": null,
+  "recordUpdates": [],
+  "relatedStories": [
+    "december-2026-ai-governance-timeline",
+    "national-security-presidential-memorandum-nspm-19",
+    "follow-the-money-initial-disclosure-report"
+  ],
+  "knownLimitations": [
+    "The White House legal memorandum was not located in primary form; its contents rest on Associated Press and Washington Examiner reporting.",
+    "This is a verification-queue lead, not a cleared news dispatch; no claim treats the memorandum as verified primary evidence.",
+    "The enforcement record described is illustrative, not a complete census of all AI-related enforcement."
+  ],
+  "unresolvedQuestions": [
+    "Will the White House publish the full memorandum and any accompanying legal analysis?",
+    "Which statutes and agencies does the memorandum rely on for frontier-model risks as distinct from consumer, employment, securities and cyber conduct?",
+    "Does any existing statute impose ex ante catastrophic-risk duties without new legislation?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports official agency actions and attributed White House and news reporting without naming or making adverse claims about a private institution; re-assess if company-specific allegations are added."
+  },
+  "socialCard": {
+    "title": "AI Is Not Operating in a Legal Vacuum"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "The White House Super Intelligence Force reportedly circulated a legal memorandum mapping existing federal laws onto AI harms. No primary text has been released. Our verification-queue draft records the documented enforcement record and the sourcing gap."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
