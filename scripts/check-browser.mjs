@@ -405,18 +405,35 @@ record(
 
 await page.screenshot({ path: join(SHOT_DIR, 'home-keyboard-focus.png'), fullPage: false });
 await page.goto(`${ORIGIN}/ledger/intelligence-belongs-to-everyone/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'article-intelligence.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'article-intelligence.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 await page.goto(`${ORIGIN}/evidence-library/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'evidence-library.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'evidence-library.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 await page.goto(`${ORIGIN}/case-for-acceleration/`, { waitUntil: 'load' });
 await page.screenshot({
   path: join(SHOT_DIR, 'case-for-acceleration-desktop.png'),
   fullPage: true,
+  timeout: 120_000,
 });
 await page.goto(`${ORIGIN}/influence-map/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'influence-map.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'influence-map.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 await page.goto(`${ORIGIN}/funding/`, { waitUntil: 'load' });
-await page.screenshot({ path: join(SHOT_DIR, 'funding.png'), fullPage: true });
+await page.screenshot({
+  path: join(SHOT_DIR, 'funding.png'),
+  fullPage: true,
+  timeout: 120_000,
+});
 
 await context.close();
 
@@ -445,6 +462,7 @@ const featureOutcomes = [];
   await noJsPage.screenshot({
     path: join(SHOT_DIR, 'case-for-acceleration-mobile-nojs.png'),
     fullPage: true,
+    timeout: 120_000,
   });
   await noJsContext.close();
 
@@ -498,6 +516,7 @@ const featureOutcomes = [];
   await jsPage.screenshot({
     path: join(SHOT_DIR, 'case-for-acceleration-desktop.png'),
     fullPage: true,
+    timeout: 120_000,
   });
   await jsPage.locator('#artwork').screenshot({
     path: join(SHOT_DIR, 'case-for-acceleration-artwork.png'),

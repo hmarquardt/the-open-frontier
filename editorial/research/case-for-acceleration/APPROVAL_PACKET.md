@@ -78,6 +78,7 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
   - Astro build: 52 pages built, including `/case-for-acceleration/` and the six December 18 dispatches
   - `check-build`: 18/18 static checks passed (metadata, headings, CSP/no inline script, 52 pages crawled, 211 absolute URLs, 42 sitemap URLs, 25 RSS items, 35 social images verified, secrets)
 - `npm run check:browser`: 10/10 rendered checks passed:
+  - full-page screenshot capture uses a 120 s timeout so the enlarged evidence library (141 records) does not trip Playwright's 30 s default on slower CI runners
   - zero horizontal overflow: 6 widths × 16 routes, both appearances
   - WCAG AA contrast from computed styles (both appearances)
   - zero console errors; 404 status; focus ring; 44px targets
