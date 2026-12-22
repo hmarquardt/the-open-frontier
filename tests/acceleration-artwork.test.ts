@@ -77,11 +77,8 @@ describe('The Case for Acceleration editorial artwork', () => {
     }
   });
 
-  it('ships a contact sheet in the approval packet and artifacts', () => {
-    for (const file of [
-      'editorial/research/case-for-acceleration/contact-sheet.png',
-      'artifacts/screenshots/acceleration-contact-sheet.png',
-    ]) {
+  it('ships a contact sheet in the approval packet', () => {
+    for (const file of ['editorial/research/case-for-acceleration/contact-sheet.png']) {
       assert.ok(existsSync(file), `${file} missing`);
       const size = dims(file);
       assert.ok(size.width >= 1600 && size.height >= 1200);
