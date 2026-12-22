@@ -58,7 +58,7 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
 ## 5. Immediate news candidate (verification queue)
 
 - Candidate: **AI Is Not Operating in a Legal Vacuum**
-- Draft PR: https://github.com/hmarquardt/the-open-frontier/pull/45
+- Draft PR: https://github.com/hmarquardt/the-open-frontier/pull/45 — **closed without merging on 2026-12-22; branch and research history preserved.**
 - Branch: `editorial/ai-not-operating-in-legal-vacuum`
 - Input commit: `1758fbfc1da30ff364918ae029001febc5245bfb`
 - Disposition: `verification_queue` (not a cleared news dispatch) because the December 22 memorandum was not located in primary form. The candidate includes verified primary enforcement facts, attributed reporting and explicit unknown claims for the memorandum text and legal sufficiency question.
@@ -70,13 +70,13 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
 ## 6. Validation evidence
 
 - `npm ci`: completed; 458 packages installed, 8 audit findings reported by npm (not fixed here).
-- `npm run verify:all`: passed after final artwork changes and formatting:
+- `npm run verify:all`: passed after merging `origin/main` and final formatting:
   - Prettier format check passed
   - ESLint passed
   - `astro check`: 0 errors, 0 warnings, 0 hints
   - Node tests: 234 passed, 0 failed (including 10 feature tests and 5 artwork tests)
-  - Astro build: 46 pages built, including `/case-for-acceleration/`
-  - `check-build`: 18/18 static checks passed (metadata, headings, CSP/no inline script, links, sitemap, RSS, 29 social images, secrets)
+  - Astro build: 52 pages built, including `/case-for-acceleration/` and the six December 18 dispatches
+  - `check-build`: 18/18 static checks passed (metadata, headings, CSP/no inline script, 52 pages crawled, 211 absolute URLs, 42 sitemap URLs, 25 RSS items, 35 social images verified, secrets)
 - `npm run check:browser`: 10/10 rendered checks passed:
   - zero horizontal overflow: 6 widths × 16 routes, both appearances
   - WCAG AA contrast from computed styles (both appearances)
@@ -97,7 +97,7 @@ Recipients drafted: Anthropic, OpenAI, Microsoft, Meta and Coefficient Giving. T
 
 - Canonical feature URL: `https://theopenfrontier.org/case-for-acceleration/`
 - Section anchors: `#overview`, `#existing-law`, `#effective-altruism`, `#regulatory-capture`, `#benefits`, `#cost-of-delay`, `#counterarguments`, `#principles`, `#evidence`
-- Sub-anchors: `#legal-matrix`, `#regulatory-timeline`, `#funding-flows`, `#proposals`, `#charts`
+- Sub-anchors: `#legal-matrix`, `#regulatory-timeline`, `#funding-flows`, `#proposals`, `#charts`, `#artwork`
 - Individual evidence deep links: `https://theopenfrontier.org/case-for-acceleration/#EV-900001` (etc.)
 
 ## 8. Editorial artwork suite
