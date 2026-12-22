@@ -1,6 +1,6 @@
-# Open Frontier — Morning Editorial Briefing (2026-12-21, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2026-12-22, America/Chicago)
 
-Generated at 2026-12-21T14:00:21.585Z. Actionable items: 2.
+Generated at 2026-12-22T14:00:23.589Z. Actionable items: 2.
 
 ### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17
