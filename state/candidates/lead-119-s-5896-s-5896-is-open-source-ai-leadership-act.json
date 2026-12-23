@@ -4,9 +4,9 @@
   "slug": "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act",
   "title": "S. 5896 (IS) - Open-Source AI Leadership Act",
   "category": "legislation",
-  "state": "discovered",
+  "state": "preparing_handoff",
   "discoveredAt": "2026-12-23T16:40:28.406Z",
-  "updatedAt": "2026-12-23T16:40:28.406Z",
+  "updatedAt": "2026-12-23T16:41:09.152Z",
   "leadOrigin": "watchlist:govinfo-bills-feed",
   "fingerprints": {
     "billKeys": [
@@ -28,6 +28,46 @@
       "sha256": "28a0de053651df3d54c229d9d56385a65cc1a810eb7bbb185f4c9e0055ab0550",
       "accessStatus": "ok",
       "summary": "GovInfo Congressional Bills RSS item: S. 5896 (IS) - Open-Source AI Leadership Act"
+    },
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml",
+      "title": "A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes. (BILLSTATUS-119s5896.xml)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-23",
+      "httpStatus": 200,
+      "sha256": "5de7bb8932363842cbb0339ef44af66f0fbbd3cb63b20cf9169ad88086207d26",
+      "accessStatus": "ok",
+      "summary": "Official GovInfo BILLSTATUS XML: sponsor Sen. Cotton, Tom [R-AR], introduced 2026-12-10, latest action 2026-12-10 (Read twice and referred to the Committee on Commerce, Science, and Transportation.).",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5896.xml",
+      "excerpt": "{\"title\":\"A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes.\",\"shortTitle\":null,\"introducedDate\":\"2026-12-10\",\"sponsor\":\"Sen. Cotton, Tom [R-AR]\",\"cosponsors\":[\"Sen. Rounds, Mike [R-SD]\"],\"latestActionDate\":\"2026-12-10\",\"latestActionText\":\"Read twice and referred to the Committee on Commerce, Science, and Transportation.\",\"cboItems\":[]}",
+      "metadata": {
+        "title": "A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes.",
+        "shortTitle": null,
+        "introducedDate": "2026-12-10",
+        "updateDate": "2026-12-11T11:56:33Z",
+        "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
+        "latestActionDate": "2026-12-10",
+        "latestActionText": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "sponsorFullName": "Sen. Cotton, Tom [R-AR]",
+        "cosponsors": [
+          "Sen. Rounds, Mike [R-SD]"
+        ],
+        "textVersionUrls": [],
+        "cboItems": [],
+        "actions": [
+          {
+            "actionDate": "2026-12-10",
+            "text": "",
+            "type": ""
+          },
+          {
+            "actionDate": "2026-12-10",
+            "text": "Introduced in Senate",
+            "type": "IntroReferral"
+          }
+        ]
+      }
     }
   ],
   "handoff": null,
@@ -58,6 +98,20 @@
       "at": "2026-12-23T16:40:28.406Z",
       "actor": "editorial-discover",
       "reason": "Discovered GovInfo RSS item 119-s-5896"
+    },
+    {
+      "from": "discovered",
+      "to": "verifying_primary",
+      "at": "2026-12-23T16:41:09.068Z",
+      "actor": "editorial-verify",
+      "reason": "Starting primary-source verification"
+    },
+    {
+      "from": "verifying_primary",
+      "to": "preparing_handoff",
+      "at": "2026-12-23T16:41:09.152Z",
+      "actor": "editorial-verify",
+      "reason": "Verified 2 primary source(s)"
     }
   ]
 }
