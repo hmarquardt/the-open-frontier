@@ -4,9 +4,9 @@
   "slug": "ai-not-operating-in-legal-vacuum",
   "title": "AI Is Not Operating in a Legal Vacuum",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "archived",
   "discoveredAt": "2026-12-22T21:30:00Z",
-  "updatedAt": "2026-12-22T19:35:32.953Z",
+  "updatedAt": "2026-12-23T15:09:38.919Z",
   "leadOrigin": "existing-pr-45",
   "fingerprints": {
     "billKeys": [],
@@ -519,6 +519,13 @@
       "at": "2026-12-22T19:03:46.053Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #45 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "archived",
+      "at": "2026-12-23T15:09:38.919Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed closed PR #45 without merge or published article; archived with research history preserved"
     }
   ]
 }
