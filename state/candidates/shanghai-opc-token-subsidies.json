@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "storyId": "shanghai-opc-token-subsidies",
+  "slug": "shanghai-opc-token-subsidies",
+  "title": "Shanghai offers AI token subsidies of up to 5,000 yuan a month for micro-startups",
+  "category": "regulation",
+  "state": "ready_for_owner_review",
+  "discoveredAt": "2026-12-23T15:35:00Z",
+  "updatedAt": "2026-12-23T15:22:18.884Z",
+  "leadOrigin": "existing-pr-50",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html"
+    ],
+    "normalizedHeadline": "shanghai offers ai token subsidies of up to 5 000 yuan a month for micro startups"
+  },
+  "sources": [
+    {
+      "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+      "title": "Shanghai Implementation Opinions on accelerating an AI-driven innovation and entrepreneurship ecosystem",
+      "kind": "primary_document",
+      "publisher": "General Office of the Shanghai Municipal People's Government",
+      "retrievalDate": "2026-12-23",
+      "publicationDate": "2026-12-23",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official notice Hu Fu Ban [2026] No. 26 publishes the Implementation Opinions on Accelerating the Construction of an AI-Driven Innovation and Entrepreneurship Ecosystem. It defines OPCs as startup micro-enterprises whose business activities are AI-driven, sets out community building, token subsidies delivered through a municipal platform, startup/R&D support, three development paths (tool R&D, service-as-software and content generation), registration facilitation and public-sector demand measures.",
+      "archiveUrl": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html"
+    },
+    {
+      "url": "https://www.sheitc.sh.gov.cn/cyfz/20261223/f35d9aaa7f674dc784cce4730cb74d3a.html",
+      "title": "Shanghai ten supporting measures for AI-driven innovation and entrepreneurship (Hu Jing Xin Qi [2026] No. 770)",
+      "kind": "primary_document",
+      "publisher": "Shanghai Municipal Commission of Economy and Informatization",
+      "retrievalDate": "2026-12-23",
+      "publicationDate": "2026-12-23",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official notice and attached ten measures detail the policy. Measure 3 provides token subsidies through OPC communities (selected communities capped at 5 million yuan in token quota each) on the municipal digital-intelligence cloud community service platform, equivalent to up to 5,000 yuan per month including agent calls and 50,000 yuan total per OPC, with 1:1.5 city-district sharing. Measure 1 provides up to 5 million yuan in rewards to communities based on OPC cultivation results; other measures cover registration, startup/R&D subsidies, cloud resources, events, procurement, investment and talent support.",
+      "archiveUrl": "https://www.sheitc.sh.gov.cn/cmsres/8b/8b514511e5c448d6bb2004361b6da7cd/8a8c5fa491159bac9b2bbc6183256fbf.pdf"
+    },
+    {
+      "url": "https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html",
+      "title": "Official explainer of Shanghai's AI-driven innovation and entrepreneurship implementation opinions",
+      "kind": "primary_document",
+      "publisher": "General Office of the Shanghai Municipal People's Government",
+      "retrievalDate": "2026-12-23",
+      "publicationDate": "2026-12-23",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official policy explainer published December 23, 2026 describes the policy background, OPC community supports, token subsidy mechanics and planned supporting measures. It states the city/district tiers will issue token quotas on the municipal digital-intelligence cloud community service platform, giving each OPC a base quota of up to 5,000 yuan per month and up to 50,000 yuan total, and describes community rewards of up to 5 million yuan annually.",
+      "archiveUrl": "https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "shanghai-opc-token-subsidies",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on Shanghai's published OPC token-subsidy policy package.",
+    "eventAt": "2026-12-23",
+    "discoveredAt": "2026-12-23T15:35:00Z",
+    "category": "regulation",
+    "disposition": "news_dispatch",
+    "headline": "Shanghai offers AI token subsidies of up to 5,000 yuan a month for micro-startups",
+    "slug": "shanghai-opc-token-subsidies",
+    "summary": "Shanghai issued a policy package offering AI token subsidies of up to 5,000 yuan a month and 50,000 yuan per eligible micro-enterprise, delivered through OPC communities and a city service platform.",
+    "epistemicNote": "Shanghai's municipal policy notice, supporting measures and official explainer establish the published subsidy caps, OPC definition and delivery mechanism. Platform launch timing, named model providers and practical uptake are not established; effects on independent developers and competition are conditional editorial analysis.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "On December 23, 2026, Shanghai's General Office of the Municipal People's Government published Implementation Opinions on Accelerating the Construction of an AI-Driven Innovation and Entrepreneurship Ecosystem (Hu Fu Ban [2026] No. 26). It defines OPCs as startup micro-enterprises whose business activities are driven by artificial intelligence and says the city aims to become a preferred global destination for OPC founders.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723000"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The implementation opinions say city and district authorities will issue token subsidy quotas through OPC communities on a municipal digital-intelligence cloud community service platform, using a 'no application, subsidize as used' approach with city and district finances sharing the cost.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "The Shanghai Municipal Commission of Economy and Informatization published ten supporting measures on December 23, 2026 (Hu Jing Xin Qi [2026] No. 770). Measure 3 sets the token subsidy at the equivalent of up to 5,000 yuan per month per OPC, including agent calls, and 50,000 yuan total per OPC; selected communities receive token quotas of no more than 5 million yuan each, with a 1:1.5 city-district cost share.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723001",
+          "EV-723002"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "The official policy explainer states that each OPC receives a base token quota of up to 5,000 yuan per month and up to 50,000 yuan in total. The supporting measures also provide annual rewards of up to 5 million yuan for communities based on their OPC cultivation results.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723001",
+          "EV-723002"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The policy identifies three OPC development paths: tool research and development, service-as-software, and content generation. It encourages government agencies, public institutions and state-owned enterprises to use OPC products, and says districts may provide startup funds, loan interest subsidies and R&D subsidies for core algorithms, model fine-tuning and vertical applications.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "OPCs may register at community workstations through an OPC entity registration section of Shanghai Enterprise Registration Online, with online incorporation completed in one day and bundled seal, tax, social insurance and bank-account services. Simplified deregistration is also offered.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "The implementation opinions say the municipal platform will integrate mainstream large language models and provide policy services, scenario matching, financing matchmaking, training and compliance guidance. The supporting measures add an online skills library for agents and tool components with a usage quota for OPCs.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "The General Office notice is dated December 18, 2026, carries an issuance date of December 21 and was published on December 23; the supporting-measures notice is dated December 3, was printed on December 22 and was published on December 23. Neither notice states an effective date, start date or application deadline.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "For independent developers, a subsidy paid as token consumption including agent calls lowers the marginal cost of validating a product, prototyping and running early customer conversations. At 5,000 yuan a month and 50,000 yuan total, the support is bounded operating-budget relief rather than direct financing for large-scale frontier model training.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-723001",
+          "EV-723002"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "Eligibility is mediated by OPC communities and Shanghai registration: the policy links token subsidies, startup capital, public-sector first customers and workspace support to community membership. That may lower barriers for local micro-teams while leaving foreign, non-Shanghai and informal developers outside the scheme; the documents do not state whether non-resident or foreign-invested founders can qualify.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "The competitive effect will depend on platform design. If the municipal platform and skills library make several competing models, including open-weight options, easy to compare and switch between, the subsidy could broaden developer choice; if the catalogue is narrow or favors a few providers, it mainly shifts demand toward them. The documents pledge integration of mainstream LLMs but do not specify the catalogue.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-723000",
+          "EV-723001"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "Which model providers and agent platforms will be integrated into the municipal digital-intelligence cloud community service platform, and when will that platform launch?",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Monitor Shanghai Municipal Commission of Economy and Informatization notices and the platform's official documentation for provider lists, pricing and launch dates."
+      },
+      {
+        "id": "C-013",
+        "text": "How will districts define and verify 'startup micro-enterprise' and 'AI-driven business operations' for OPC eligibility, and will foreign or non-Shanghai founders qualify?",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Check district implementing rules, OPC community admission criteria and platform registration requirements."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-723000",
+        "title": "Shanghai Implementation Opinions on accelerating an AI-driven innovation and entrepreneurship ecosystem",
+        "kind": "primary_document",
+        "publisher": "General Office of the Shanghai Municipal People's Government",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+        "publicationDate": "2026-12-23",
+        "retrievalDate": "2026-12-23",
+        "quote": "加快培育以人工智能驱动经营活动的初创微型企业（以下简称“OPC”）",
+        "summary": "Official notice Hu Fu Ban [2026] No. 26 publishes the Implementation Opinions on Accelerating the Construction of an AI-Driven Innovation and Entrepreneurship Ecosystem. It defines OPCs as startup micro-enterprises whose business activities are AI-driven, sets out community building, token subsidies delivered through a municipal platform, startup/R&D support, three development paths (tool R&D, service-as-software and content generation), registration facilitation and public-sector demand measures.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the full Chinese notice on shanghai.gov.cn on 2026-12-23. Page metadata lists issuance 2026-12-21 and publication 2026-12-23; the notice body is dated 2026-12-18.",
+        "archiveUrl": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html",
+        "language": "zh-CN",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-23",
+            "summary": "Retrieved and translated the official implementation opinions."
+          }
+        ]
+      },
+      {
+        "id": "EV-723001",
+        "title": "Shanghai ten supporting measures for AI-driven innovation and entrepreneurship (Hu Jing Xin Qi [2026] No. 770)",
+        "kind": "primary_document",
+        "publisher": "Shanghai Municipal Commission of Economy and Informatization",
+        "sourceUrl": "https://www.sheitc.sh.gov.cn/cyfz/20261223/f35d9aaa7f674dc784cce4730cb74d3a.html",
+        "publicationDate": "2026-12-23",
+        "retrievalDate": "2026-12-23",
+        "quote": "以“免申即享、即用即补”方式发放等价每月最高5000元的词元补贴（含智能体调用）额度，每家OPC总计最高5万元（市区1：1.5分担）。",
+        "summary": "Official notice and attached ten measures detail the policy. Measure 3 provides token subsidies through OPC communities (selected communities capped at 5 million yuan in token quota each) on the municipal digital-intelligence cloud community service platform, equivalent to up to 5,000 yuan per month including agent calls and 50,000 yuan total per OPC, with 1:1.5 city-district sharing. Measure 1 provides up to 5 million yuan in rewards to communities based on OPC cultivation results; other measures cover registration, startup/R&D subsidies, cloud resources, events, procurement, investment and talent support.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the notice page and extracted the full attached document (4-page PDF, also posted as .doc) on 2026-12-23. Notice is dated 2026-12-03, published 2026-12-23, and the office imprint says printed 2026-12-22.",
+        "archiveUrl": "https://www.sheitc.sh.gov.cn/cmsres/8b/8b514511e5c448d6bb2004361b6da7cd/8a8c5fa491159bac9b2bbc6183256fbf.pdf",
+        "language": "zh-CN",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-23",
+            "summary": "Retrieved and translated the official ten supporting measures and attachment."
+          }
+        ]
+      },
+      {
+        "id": "EV-723002",
+        "title": "Official explainer of Shanghai's AI-driven innovation and entrepreneurship implementation opinions",
+        "kind": "primary_document",
+        "publisher": "General Office of the Shanghai Municipal People's Government",
+        "sourceUrl": "https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html",
+        "publicationDate": "2026-12-23",
+        "retrievalDate": "2026-12-23",
+        "quote": "每月为OPC提供最高5000元基础额度，每家OPC总计最高5万元。",
+        "summary": "Official policy explainer published December 23, 2026 describes the policy background, OPC community supports, token subsidy mechanics and planned supporting measures. It states the city/district tiers will issue token quotas on the municipal digital-intelligence cloud community service platform, giving each OPC a base quota of up to 5,000 yuan per month and up to 50,000 yuan total, and describes community rewards of up to 5 million yuan annually.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the full Chinese official explainer on shanghai.gov.cn on 2026-12-23; source is the Municipal Government General Office.",
+        "archiveUrl": "https://www.shanghai.gov.cn/wzjd/20261223/341d97cee5394d2fa93bb7235572850a.html",
+        "language": "zh-CN",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-23",
+            "summary": "Retrieved and translated the official policy explainer."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-723000",
+    "recordUpdates": [],
+    "relatedStories": [],
+    "knownLimitations": [
+      "Official documents reviewed are in Chinese; English summaries and translations in this dispatch are our own, and key subsidy wording is quoted in the original Chinese in evidence EV-723001 and EV-723002.",
+      "The notices state signature, issuance, printing and publication dates but no effective date, fund start date or application deadline.",
+      "The documents do not name specific large language model or agent providers, provide the platform URL, or give a launch date for the municipal digital-intelligence cloud community service platform.",
+      "The documents do not give employee, revenue or ownership thresholds for 'startup micro-enterprise' (初创微型企业) or criteria for selecting OPC communities.",
+      "No independent estimate of fiscal take-up, compliance cost or market impact is included, and the application process could not be tested because no platform endpoint was published."
+    ],
+    "unresolvedQuestions": [
+      "When will the municipal digital-intelligence cloud community service platform open, and which model providers, including any open-weight options, will be available through it?",
+      "What thresholds and procedures will districts and communities use to determine OPC eligibility and allocate the 5,000 yuan monthly quota?",
+      "Can foreign-invested, non-Shanghai or remote-first AI micro-enterprises participate through Shanghai OPC communities?",
+      "How will token usage be measured and audited, and what happens when an OPC exhausts its 50,000 yuan cap or leaves a community?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a published municipal subsidy policy and does not make materially adverse factual allegations about an identifiable institution."
+    },
+    "socialCard": {
+      "title": "Shanghai funds AI tokens for micro-startups"
+    },
+    "distributionCopy": [
+      {
+        "channel": "manual",
+        "text": "Shanghai issued a policy package offering eligible AI-driven micro-enterprises token subsidies of up to 5,000 yuan a month and 50,000 yuan total, plus community, registration and first-customer support."
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/shanghai-opc-token-subsidies",
+    "base": "main",
+    "prNumber": 50,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/50",
+    "submittedInputSha": null,
+    "validatedHeadSha": "c656798f4bb1b07f651137eb9d4ea93d8d29ae2f",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/51366402277",
+    "revision": 1,
+    "reviewSummary": "# Owner review\n\nShanghai offers AI token subsidies of up to 5,000 yuan a month for micro-startups\n\nRevision 1 · Initial dispatch on Shanghai&#39;s published OPC token-subsidy policy package.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nShanghai&#39;s municipal policy notice, supporting measures and official explainer establish the published subsidy caps, OPC definition and delivery mechanism. Platform launch timing, named model providers and practical uptake are not established&#59; effects on independent developers and competition are conditional editorial analysis.\n\n- Official documents reviewed are in Chinese&#59; English summaries and translations in this dispatch are our own, and key subsidy wording is quoted in the original Chinese in evidence EV-723001 and EV-723002.\n- The notices state signature, issuance, printing and publication dates but no effective date, fund start date or application deadline.\n- The documents do not name specific large language model or agent providers, provide the platform URL, or give a launch date for the municipal digital-intelligence cloud community service platform.\n- The documents do not give employee, revenue or ownership thresholds for &#39;startup micro-enterprise&#39; &#40;初创微型企业&#41; or criteria for selecting OPC communities.\n- No independent estimate of fiscal take-up, compliance cost or market impact is included, and the application process could not be tested because no platform endpoint was published.\n- When will the municipal digital-intelligence cloud community service platform open, and which model providers, including any open-weight options, will be available through it&#63;\n- What thresholds and procedures will districts and communities use to determine OPC eligibility and allocate the 5,000 yuan monthly quota&#63;\n- Can foreign-invested, non-Shanghai or remote-first AI micro-enterprises participate through Shanghai OPC communities&#63;\n- How will token usage be measured and audited, and what happens when an OPC exhausts its 50,000 yuan cap or leaves a community&#63;\n\n## Right of reply\n\nReports a published municipal subsidy policy and does not make materially adverse factual allegations about an identifiable institution.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nmanual — Shanghai issued a policy package offering eligible AI-driven micro-enterprises token subsidies of up to 5,000 yuan a month and 50,000 yuan total, plus community, registration and first-customer support. https://theopenfrontier.org/ledger/shanghai-opc-token-subsidies/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "ready_for_owner_review",
+      "at": "2026-12-23T15:22:18.884Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #50 into durable editorial state"
+    }
+  ]
+}
