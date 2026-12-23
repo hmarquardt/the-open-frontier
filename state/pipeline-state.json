@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:42:40.085Z",
+  "updatedAt": "2026-12-23T16:43:06.030Z",
   "lastDiscoveryAt": "2026-12-23T16:40:28.406Z",
   "lastBriefingDate": "2026-12-23",
   "discoveryIntervalMinutes": 240,
@@ -282,18 +282,20 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261223162446",
-    "startedAt": "2026-12-23T16:24:46.068Z",
-    "finishedAt": "2026-12-23T16:25:05.488Z",
+    "runId": "run-20261223164028",
+    "startedAt": "2026-12-23T16:40:28.406Z",
+    "finishedAt": "2026-12-23T16:43:06.029Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
     "resumedCount": 0,
-    "discoveredCount": 0,
+    "discoveredCount": 1,
     "submittedCount": 0,
     "validatedCount": 0,
     "escalatedCount": 0,
     "notificationsSent": 0,
     "notificationsSuppressed": 1,
-    "errors": []
+    "errors": [
+      "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act [preparing_handoff]: External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^"
+    ]
   }
 }
