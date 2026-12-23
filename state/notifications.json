@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T15:37:33.467Z",
+  "updatedAt": "2026-12-23T15:37:59.564Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -501,6 +501,26 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-23)",
       "summary": "3 actionable item(s): ai-not-operating-in-legal-vacuum [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
+    },
+    {
+      "dedupeKey": "india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:feda1b800ad94dc0be287952ce9fd7eb59b4a30f",
+      "kind": "ready_for_owner_review",
+      "storyId": "india-whatsapp-ai-agent-complaint",
+      "sentAt": "2026-12-23T15:37:16.777Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: India's CCI examines complaint over WhatsApp restrictions on rival AI agents",
+      "summary": "### Editorial Candidate Ready · India's CCI examines complaint over WhatsApp restrictions on rival AI agents\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/51\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/india-whatsapp-ai-agent-complaint/editorial/candidates/india-whatsapp-ai-agent-complaint/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51366948540\n- **Factual Summary:** India's competition watchdog is reportedly examining a complaint that WhatsApp's policy on general-purpose AI assistants excludes rival agents while Meta promotes its Muse agent. The complaint itself is not public, and no CCI finding has been issued.\n- **Evidence Status:** 8 evidence record(s) (4 `verified_"
+    },
+    {
+      "dedupeKey": "shanghai-opc-token-subsidies:ready_for_owner_review:2:f23dd53aa082c30eb2ab98c145ee0b0540f8623b",
+      "kind": "ready_for_owner_review",
+      "storyId": "shanghai-opc-token-subsidies",
+      "sentAt": "2026-12-23T15:37:16.777Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
+      "summary": "### Editorial Candidate Ready · Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/50\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/shanghai-opc-token-subsidies/editorial/candidates/shanghai-opc-token-subsidies/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51369079299\n- **Factual Summary:** Shanghai published a policy package announcing AI token subsidies of up to 5,000 yuan a month and 50,000 yuan per eligible micro-enterprise, to be delivered through OPC communities and a city platform; launch and disbursement details were not published.\n- **Evidence Status:** 3 evidence record(s) (3 `verified"
     }
   ]
 }
