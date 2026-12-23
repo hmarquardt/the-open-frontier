@@ -1,6 +1,22 @@
-# Open Frontier — Morning Editorial Briefing (2026-12-22, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2026-12-23, America/Chicago)
 
-Generated at 2026-12-22T14:00:23.589Z. Actionable items: 2.
+Generated at 2026-12-23T14:00:19.501Z. Actionable items: 3.
+
+### Editorial Candidate Ready · AI Is Not Operating in a Legal Vacuum
+- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/45
+- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/ai-not-operating-in-legal-vacuum/editorial/candidates/ai-not-operating-in-legal-vacuum/REVIEW.md
+- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51140722618
+- **Factual Summary:** The White House Super Intelligence Force reportedly circulated a legal memorandum mapping existing federal laws onto AI harms. The primary memorandum has not been publicly released; this verification-queue draft separates the enforcement record from the unverified text.
+- **Evidence Status:** 9 evidence record(s) (7 `verified_primary`), anchor `none`, revision 1.
+- **Right of Reply:** `not_required` (not required).
+- **Unresolved Questions & Limitations:**
+  - Will the White House publish the full memorandum and any accompanying legal analysis?
+  - Which statutes and agencies does the memorandum rely on for frontier-model risks as distinct from consumer, employment, securities and cyber conduct?
+  - Does any existing statute impose ex ante catastrophic-risk duties without new legislation?
+  - The White House legal memorandum was not located in primary form; its contents rest on Associated Press and Washington Examiner reporting.
+  - This is a verification-queue lead, not a cleared news dispatch; no claim treats the memorandum as verified primary evidence.
+  - The enforcement record described is illustrative, not a complete census of all AI-related enforcement.
+- **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
 
 ### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17

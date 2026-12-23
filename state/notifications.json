@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:48:46.621Z",
+  "updatedAt": "2026-12-23T14:00:19.772Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -491,6 +491,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Congress passes AI chip export controls, including remote access and model extraction provisions",
       "summary": "### Editorial Candidate Ready · Congress passes AI chip export controls, including remote access and model extraction provisions\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/47\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/export-controls-modernization-act-2026/editorial/candidates/export-controls-modernization-act-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51178948894\n- **Factual Summary:** S. 6088 passed the House 331–0 after Senate passage. The enrolled bill adds chip licensing and remote access rules, export security, and measures targeting unauthorized industrial-scale extraction of closed-source models.\n- **Evidence Status:** 5 evidence record(s) (5 `verified"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-23:ai-not-operating-in-legal-vacuum:ready_for_owner_review:1:0|lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:verifie",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-23T14:00:19.501Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-23)",
+      "summary": "3 actionable item(s): ai-not-operating-in-legal-vacuum [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; trace-act-ai-platform-registration [verified_live]"
     }
   ]
 }
