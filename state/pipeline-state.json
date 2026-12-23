@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:41:09.153Z",
+  "updatedAt": "2026-12-23T16:42:40.085Z",
   "lastDiscoveryAt": "2026-12-23T16:40:28.406Z",
   "lastBriefingDate": "2026-12-23",
   "discoveryIntervalMinutes": 240,
@@ -186,7 +186,7 @@
       "slug": "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act",
       "title": "S. 5896 (IS) - Open-Source AI Leadership Act",
       "state": "preparing_handoff",
-      "updatedAt": "2026-12-23T16:41:09.152Z",
+      "updatedAt": "2026-12-23T16:40:28.406Z",
       "prNumber": null,
       "prUrl": null,
       "revision": 0,
