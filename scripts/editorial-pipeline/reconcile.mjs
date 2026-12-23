@@ -133,6 +133,17 @@ export function reconcileCandidate(
         return { cand, changed };
       }
     }
+    // A closed candidate PR without a publishable article is not an active draft.
+    // Archive it (rather than leaving a stale review-ready queue entry) while
+    // preserving its branch, submission metadata and full research history.
+    cand = applyTransition(
+      bundle,
+      storyId,
+      'archived',
+      `Observed closed PR #${prNumber} without merge or published article; archived with research history preserved`,
+      'editorial-reconcile',
+    );
+    return { cand, changed: true };
   }
 
   // 2. Read-only observation if owner cleared the draft flag on GitHub.

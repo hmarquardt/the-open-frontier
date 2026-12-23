@@ -56,6 +56,7 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'verifying_primary',
     'needs_human_escalation',
     'paused',
+    'archived',
   ],
   duplicate_or_covered: ['archived', 'reconciling'],
   verifying_primary: [
@@ -64,6 +65,7 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'duplicate_or_covered',
     'needs_human_escalation',
     'paused',
+    'archived',
   ],
   blocked_source: [
     'verifying_primary',
@@ -78,6 +80,7 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'duplicate_or_covered',
     'needs_human_escalation',
     'paused',
+    'archived',
   ],
   ready_for_submission: [
     'submitting_draft',
@@ -86,12 +89,14 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'duplicate_or_covered',
     'needs_human_escalation',
     'paused',
+    'archived',
   ],
   submitting_draft: [
     'awaiting_validation',
     'ready_for_submission',
     'needs_human_escalation',
     'paused',
+    'archived',
   ],
   awaiting_validation: [
     'ready_for_owner_review',
@@ -100,6 +105,7 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'owner_approved_pending_release',
     'released',
     'paused',
+    'archived',
   ],
   remediating_validation: [
     'preparing_handoff',
@@ -107,6 +113,7 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'awaiting_validation',
     'needs_human_escalation',
     'paused',
+    'archived',
   ],
   ready_for_owner_review: [
     'preparing_handoff',
@@ -131,6 +138,7 @@ export const ALLOWED_TRANSITIONS: Record<CandidateState, readonly CandidateState
     'verified_live',
     'ready_for_owner_review',
     'paused',
+    'archived',
   ],
   released: ['verified_live', 'needs_human_escalation', 'archived'],
   verified_live: ['archived'],

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, describe, it } from 'node:test';
@@ -30,7 +30,10 @@ import { normalizeDraftPayload } from '../scripts/editorial-pipeline/drafter.mjs
 import { prepareCandidateHandoff } from '../scripts/editorial-pipeline/prepare.mjs';
 import { validate as validateHandoff } from '../scripts/editorial/import.mjs';
 import { Handoff } from '../src/schemas/editorial-handoff.ts';
-import { classifyValidationFailure } from '../scripts/editorial-pipeline/reconcile.mjs';
+import {
+  classifyValidationFailure,
+  reconcileCandidate,
+} from '../scripts/editorial-pipeline/reconcile.mjs';
 import { executeTick, seedCandidateFromHandoff } from '../scripts/editorial-pipeline/run.mjs';
 import {
   createStateStore,
@@ -430,6 +433,93 @@ describe('validation failure retries, escalation, and notifications', () => {
     });
     assert.equal(c.state, 'needs_human_escalation');
     assert.equal(c.retries.count, 3);
+  });
+
+  it('archives a closed unmerged candidate PR without a published article and preserves research history', () => {
+    const dir = makeTempDir();
+    const store = createStateStore({ stateDir: dir, actor: 'test' });
+    const bundle = store.load();
+    const storyId = 'closed-unpublished-candidate';
+    const handoff = {
+      ...sampleHandoff(),
+      storyId,
+      slug: storyId,
+      headline: 'Closed candidate with no published article',
+    };
+    bundle.candidates.set(
+      storyId,
+      makeCandidate({
+        storyId,
+        slug: storyId,
+        state: 'ready_for_owner_review',
+        handoff,
+        submission: {
+          branch: `editorial/${storyId}`,
+          base: 'main',
+          prNumber: 45,
+          prUrl: 'https://github.com/hmarquardt/the-open-frontier/pull/45',
+          submittedInputSha: 'a'.repeat(40),
+          validatedHeadSha: 'b'.repeat(40),
+          validationRunUrl: 'https://github.com/hmarquardt/the-open-frontier/actions/runs/1',
+          revision: 1,
+          reviewSummary: '# Owner review',
+        },
+      }),
+    );
+
+    const fakeGh = join(dir, 'gh');
+    writeFileSync(
+      fakeGh,
+      `#!/usr/bin/env node
+const endpoint = process.argv[3] ?? '';
+if (endpoint === 'repos/test/repo/pulls/45') {
+  console.log(JSON.stringify({
+    state: 'closed',
+    merged_at: null,
+    merge_commit_sha: null,
+    closed_at: '2026-12-22T19:37:56Z',
+    draft: true,
+    head: { sha: '${'b'.repeat(40)}' },
+  }));
+} else {
+  process.exit(1);
+}
+`,
+    );
+    chmodSync(fakeGh, 0o755);
+
+    const previousPath = process.env.PATH ?? '';
+    process.env.PATH = `${dir}:${previousPath}`;
+    try {
+      const repoRoot = join(dir, 'repo');
+      const res = reconcileCandidate(bundle, storyId, {
+        repo: 'test/repo',
+        repoRoot,
+        now: '2026-12-23T15:00:00.000Z',
+      });
+      assert.equal(res.changed, true);
+      assert.equal(res.cand.state, 'archived');
+      const last = res.cand.history.at(-1)!;
+      assert.equal(last.from, 'ready_for_owner_review');
+      assert.equal(last.to, 'archived');
+      assert.match(last.reason, /Observed closed PR #45 without merge or published article/);
+      // Submission metadata and research handoff survive the terminal disposition.
+      assert.equal(res.cand.submission.prNumber, 45);
+      assert.equal(res.cand.submission.validatedHeadSha, 'b'.repeat(40));
+      assert.equal(res.cand.handoff?.storyId, storyId);
+      assert.equal(res.cand.handoff?.body.length, handoff.body.length);
+
+      // Subsequent pipeline reconciliations are idempotent no-ops.
+      const again = reconcileCandidate(bundle, storyId, {
+        repo: 'test/repo',
+        repoRoot,
+        now: '2026-12-23T15:15:00.000Z',
+      });
+      assert.equal(again.changed, false);
+      assert.equal(again.cand.state, 'archived');
+    } finally {
+      process.env.PATH = previousPath;
+    }
   });
 
   it('suppresses empty morning briefings and deduplicates actionable notifications', () => {
