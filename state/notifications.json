@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:33:20.766Z",
+  "updatedAt": "2026-12-23T17:33:44.543Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -521,6 +521,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
       "summary": "### Editorial Candidate Ready · Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/50\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/shanghai-opc-token-subsidies/editorial/candidates/shanghai-opc-token-subsidies/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51369079299\n- **Factual Summary:** Shanghai published a policy package announcing AI token subsidies of up to 5,000 yuan a month and 50,000 yuan per eligible micro-enterprise, to be delivered through OPC communities and a city platform; launch and disbursement details were not published.\n- **Evidence Status:** 3 evidence record(s) (3 `verified"
+    },
+    {
+      "dedupeKey": "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act:needs_human_escalation:retry-3",
+      "kind": "needs_human_escalation",
+      "storyId": "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act",
+      "sentAt": "2026-12-23T17:31:54.189Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Action required: S. 5896 (IS) - Open-Source AI Leadership Act",
+      "summary": "### Escalation · S. 5896 (IS) - Open-Source AI Leadership Act\n- **PR / Branch:** (PR pending) (`lead-119-s-5896-s-5896-is-open-source-ai-leadership-act`)\n- **Validation Run:** n/a\n- **Failed Stage:** `preparing_handoff`\n- **Failure Kind:** `schema_or_content` (3/3 attempts)\n- **Diagnostics:** External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^\n\nZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"recordUpdates\",\n      0,"
     }
   ]
 }
