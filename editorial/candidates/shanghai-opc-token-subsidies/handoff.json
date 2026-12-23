@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "storyId": "shanghai-opc-token-subsidies",
-  "revision": 1,
-  "revisionNote": "Initial dispatch on Shanghai's published OPC token-subsidy policy package.",
+  "revision": 2,
+  "revisionNote": "Editorial revision emphasizing the verified subsidy mechanism, small-scale AI entrepreneurs, and the distinction between announced policy and implemented benefits.",
   "eventAt": "2026-12-23",
   "discoveredAt": "2026-12-23T15:35:00Z",
   "category": "regulation",
   "disposition": "news_dispatch",
-  "headline": "Shanghai offers AI token subsidies of up to 5,000 yuan a month for micro-startups",
+  "headline": "Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
   "slug": "shanghai-opc-token-subsidies",
-  "summary": "Shanghai issued a policy package offering AI token subsidies of up to 5,000 yuan a month and 50,000 yuan per eligible micro-enterprise, delivered through OPC communities and a city service platform.",
-  "epistemicNote": "Shanghai's municipal policy notice, supporting measures and official explainer establish the published subsidy caps, OPC definition and delivery mechanism. Platform launch timing, named model providers and practical uptake are not established; effects on independent developers and competition are conditional editorial analysis.",
+  "summary": "Shanghai published a policy package announcing AI token subsidies of up to 5,000 yuan a month and 50,000 yuan per eligible micro-enterprise, to be delivered through OPC communities and a city platform; launch and disbursement details were not published.",
+  "epistemicNote": "Shanghai's municipal policy notice, supporting measures and official explainer establish the announced subsidy caps, OPC definition and delivery mechanism. No platform launch date, named model providers, disbursement records or uptake data were published; benefits for small-scale AI entrepreneurs and effects on competition remain prospective and interpretive.",
   "body": [
     {
       "id": "C-001",
@@ -62,7 +62,7 @@
     },
     {
       "id": "C-009",
-      "text": "For independent developers, a subsidy paid as token consumption including agent calls lowers the marginal cost of validating a product, prototyping and running early customer conversations. At 5,000 yuan a month and 50,000 yuan total, the support is bounded operating-budget relief rather than direct financing for large-scale frontier model training.",
+      "text": "For small-scale AI entrepreneurs, the delivery mechanism matters as much as the cap: a use-based credit covering tokens and agent calls lowers the cash needed to test prototypes and talk to early users without an upfront grant application. The announced ceiling of 5,000 yuan a month and 50,000 yuan total is bounded operating-budget relief, not financing for frontier-model training.",
       "claimType": "editorial_interpretation",
       "evidence": ["EV-723001", "EV-723002"]
     },
@@ -91,6 +91,19 @@
       "claimType": "unknown",
       "evidence": [],
       "testNote": "Check district implementing rules, OPC community admission criteria and platform registration requirements."
+    },
+    {
+      "id": "C-014",
+      "text": "The documents announce a policy framework, not demonstrated outcomes. No platform endpoint, provider catalogue, quota awards, token disbursements or participant data were published, so cost savings, higher startup formation or competitive benefits have not yet been observed and remain claims to test after launch.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-723000", "EV-723001", "EV-723002"]
+    },
+    {
+      "id": "C-015",
+      "text": "Whether any OPC has received token credits, when the platform will launch, and how much subsidy has been awarded, disbursed or used.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Monitor official platform launch notices, OPC community quota allocations and municipal budget or disclosure records; request platform usage data when available."
     }
   ],
   "evidence": [
@@ -175,13 +188,15 @@
     "The notices state signature, issuance, printing and publication dates but no effective date, fund start date or application deadline.",
     "The documents do not name specific large language model or agent providers, provide the platform URL, or give a launch date for the municipal digital-intelligence cloud community service platform.",
     "The documents do not give employee, revenue or ownership thresholds for 'startup micro-enterprise' (初创微型企业) or criteria for selecting OPC communities.",
-    "No independent estimate of fiscal take-up, compliance cost or market impact is included, and the application process could not be tested because no platform endpoint was published."
+    "No independent estimate of fiscal take-up, compliance cost or market impact is included, and the application process could not be tested because no platform endpoint was published.",
+    "The package is an announced policy framework: no platform launch date or URL, quota awards, token credit disbursements, participant data or outcome evaluation had been published at retrieval, so benefits for small-scale AI entrepreneurs remain prospective."
   ],
   "unresolvedQuestions": [
     "When will the municipal digital-intelligence cloud community service platform open, and which model providers, including any open-weight options, will be available through it?",
     "What thresholds and procedures will districts and communities use to determine OPC eligibility and allocate the 5,000 yuan monthly quota?",
     "Can foreign-invested, non-Shanghai or remote-first AI micro-enterprises participate through Shanghai OPC communities?",
-    "How will token usage be measured and audited, and what happens when an OPC exhausts its 50,000 yuan cap or leaves a community?"
+    "How will token usage be measured and audited, and what happens when an OPC exhausts its 50,000 yuan cap or leaves a community?",
+    "Has any token quota been awarded or credit issued, and what share has been used by small-scale AI entrepreneurs?"
   ],
   "adverseClaims": [],
   "rightOfReply": {
@@ -191,12 +206,12 @@
     "note": "Reports a published municipal subsidy policy and does not make materially adverse factual allegations about an identifiable institution."
   },
   "socialCard": {
-    "title": "Shanghai funds AI tokens for micro-startups"
+    "title": "Shanghai plans AI token subsidies for micro-startups"
   },
   "distributionCopy": [
     {
       "channel": "manual",
-      "text": "Shanghai issued a policy package offering eligible AI-driven micro-enterprises token subsidies of up to 5,000 yuan a month and 50,000 yuan total, plus community, registration and first-customer support."
+      "text": "Shanghai published a policy package announcing token subsidies of up to 5,000 yuan a month and 50,000 yuan total for eligible AI-driven micro-enterprises, to be delivered through OPC communities and a city platform. Launch and disbursement details are not yet public."
     }
   ],
   "publicDisclosureConfirmed": true
