@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T15:22:20.930Z",
+  "updatedAt": "2026-12-23T15:37:33.467Z",
   "lastDiscoveryAt": "2026-12-23T12:25:49.610Z",
   "lastBriefingDate": "2026-12-23",
   "discoveryIntervalMinutes": 240,
@@ -239,12 +239,12 @@
     "shanghai-opc-token-subsidies": {
       "storyId": "shanghai-opc-token-subsidies",
       "slug": "shanghai-opc-token-subsidies",
-      "title": "Shanghai offers AI token subsidies of up to 5,000 yuan a month for micro-startups",
+      "title": "Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
       "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-23T15:22:18.884Z",
+      "updatedAt": "2026-12-23T15:37:16.777Z",
       "prNumber": 50,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/50",
-      "revision": 1,
+      "revision": 2,
       "actionableNoteCount": 0
     },
     "tax-ai-data-centers-act": {
