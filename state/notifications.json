@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:57:25.862Z",
+  "updatedAt": "2026-12-24T14:00:20.193Z",
   "entries": [
     {
       "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:1:665726632ea744a23efa5755dfedfa339e7898e6",
@@ -531,6 +531,16 @@
       "channel": "macos-notification",
       "title": "Action required: S. 5896 (IS) - Open-Source AI Leadership Act",
       "summary": "### Escalation · S. 5896 (IS) - Open-Source AI Leadership Act\n- **PR / Branch:** (PR pending) (`lead-119-s-5896-s-5896-is-open-source-ai-leadership-act`)\n- **Validation Run:** n/a\n- **Failed Stage:** `preparing_handoff`\n- **Failure Kind:** `schema_or_content` (3/3 attempts)\n- **Diagnostics:** External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^\n\nZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"recordUpdates\",\n      0,"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-24:india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:0|lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:verifi",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-24T14:00:19.902Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-24)",
+      "summary": "4 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]; lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi [verified_live]; lead-119-s-5896-s-5896-is-open-source-ai-leadership-act [needs_human_escalation]; trace-act-ai-platform-registration [verified_live]"
     }
   ]
 }
