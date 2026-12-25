@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:49:53.328Z",
+  "updatedAt": "2026-12-25T14:00:19.103Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
-  "lastBriefingDate": null,
+  "lastBriefingDate": "2026-12-25",
   "discoveryIntervalMinutes": 240,
   "candidates": {
     "ai-not-operating-in-legal-vacuum": {
