@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:51:01.726Z",
+  "updatedAt": "2026-12-25T11:51:25.320Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -75,8 +75,8 @@
       "storyId": "export-controls-modernization-act-2026",
       "slug": "export-controls-modernization-act-2026",
       "title": "Congress passes AI chip export controls, including remote access and model extraction provisions",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-25T10:30:53.954Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-25T11:51:25.318Z",
       "prNumber": 47,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/47",
       "revision": 1,
