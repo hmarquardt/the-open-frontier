@@ -4,10 +4,10 @@
   "slug": "california-executive-order-n-16-26-ai-readiness",
   "title": "California EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks",
   "category": "regulation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-14T23:51:21Z",
-  "updatedAt": "2026-12-15T00:25:29.462Z",
-  "leadOrigin": "seeded-handoff",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "leadOrigin": "existing-pr-18",
   "fingerprints": {
     "billKeys": [],
     "anchorUrls": [
@@ -334,9 +334,9 @@
     "base": "main",
     "prNumber": 18,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/18",
-    "submittedInputSha": "ad6e74e6766b85434f69f001f2df120767ef3219",
-    "validatedHeadSha": "98bd2549ced27c330ec23907f2c0f9d16be4baca",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49423676281",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nCalifornia EO N-16-26 Orders 72-Hour State Encryption Upgrades and Prepares AI Shutoff and RSI Frameworks\n\nRevision 1 · Initial draft prepared from the signed Executive Order N-16-26 PDF and December 11, 2026 Governor press release.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nDirectives and legal scope are verified against the signed text of Executive Order N-16-26 and the Governor’s December 11 announcement&#59; administration rationale is attributed to Governor Newsom, and ecosystem implications for open-weight models and pending state bills are separated as editorial analysis.\n\n- Executive Order N-16-26 binds California executive agencies only and creates no enforceable private rights or private-sector mandates without authorizing legislation.\n- The California Department of Technology’s 72-hour encryption directive and GovOps’s draft automated-R&#38;D metrics are not yet published.\n- The signed order does not include a separate link or statutory bill numbers inside its operative text, though recitals track recently introduced measures such as AB 1 and SB 27.\n- What specific weak encryption protocols will California’s CISO direct agencies to retire first, and on what migration deadline&#63;\n- How will GovOps define automated AI R&#38;D and recursive self-improvement metrics in its draft framework, and will Cal OES distinguish centralized hosted APIs from open-weight releases in shutdown guidance&#63;\n- Will the California Legislature adopt or narrow the preparatory shutdown and RSI proposals during 2027 committee hearings&#63;\n\n## Right of reply\n\nReports a signed state executive order and official state announcement without making adverse factual allegations against private entities.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-162600, EV-162601, EV-10008\n\n## Proposed record changes\n\n- regulatory_event / california-eo-n-16-26-ai-readiness — Add regulatory&#95;event record for signed Executive Order N-16-26 linking state cryptographic readiness and preparatory RSI&#47;shutdown guidance to ab-1-assure-act and sb-27-keeping-human-control. (EV-162600, EV-162601)\n\n## Draft distribution copy\n\nx — California EO N-16-26 &#40;signed Dec 11&#41;: 72-hour order to retire weak encryption across state systems, plus agency prep on RSI metrics &#38; emergency AI shutoff protocols — which still require legislative authorization before binding private labs. https://theopenfrontier.org/ledger/california-executive-order-n-16-26-ai-readiness/\nnewsletter — Gov. Newsom’s Executive Order N-16-26 separates immediate state-agency encryption upgrades from preparatory governance work on recursive self-improvement caps and model shutoffs awaiting legislative action. https://theopenfrontier.org/ledger/california-executive-order-n-16-26-ai-readiness/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -352,59 +352,10 @@
   "history": [
     {
       "from": null,
-      "to": "preparing_handoff",
-      "at": "2026-12-14T23:51:53.591Z",
-      "actor": "local-editorial-pipeline",
-      "reason": "Seeded verified handoff for california-executive-order-n-16-26-ai-readiness revision 1"
-    },
-    {
-      "from": "preparing_handoff",
-      "to": "ready_for_submission",
-      "at": "2026-12-14T23:52:31.912Z",
-      "actor": "editorial-prepare",
-      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
-    },
-    {
-      "from": "ready_for_submission",
-      "to": "submitting_draft",
-      "at": "2026-12-14T23:52:31.913Z",
-      "actor": "editorial-submit",
-      "reason": "Submitting intake revision 1 to editorial/california-executive-order-n-16-26-ai-readiness"
-    },
-    {
-      "from": "submitting_draft",
       "to": "awaiting_validation",
-      "at": "2026-12-14T23:52:38.479Z",
-      "actor": "editorial-submit",
-      "reason": "Draft PR #18 awaiting Editorial intake validation"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-14T23:56:23.676Z",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #18 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "owner_approved_pending_release",
-      "at": "2026-12-15T00:25:29.459Z",
-      "actor": "owner-approval",
-      "reason": "Owner approved PR #18 rev 1 (98bd2549ced27c330ec23907f2c0f9d16be4baca, intake run 49423676281); right-of-reply: not_required; separate production release authorized."
-    },
-    {
-      "from": "owner_approved_pending_release",
-      "to": "released",
-      "at": "2026-12-15T00:25:29.460Z",
-      "actor": "owner-release",
-      "reason": "Promoted via coordinated Release PR #20 (https://github.com/hmarquardt/the-open-frontier/pull/20) merged to main at fa69d03788e7aa2b031dfcdffac588af7a5bf5fb."
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-15T00:25:29.462Z",
-      "actor": "live-verification",
-      "reason": "Deploy production succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49428348631); independent Playwright/HTTP verification confirmed https://theopenfrontier.org/ledger/california-executive-order-n-16-26-ai-readiness/, commit fa69d03788e7aa2b031dfcdffac588af7a5bf5fb, 1200x630 ?v=2 card, RSS, sitemap, analytics, and zero draft leakage at 2026-12-15T00:25:23.387Z (note: editorial-live run 49428450364 hit pre-existing verify-live.mjs:47 ?v=2 mismatch)."
+      "reason": "Imported existing PR #18 into durable editorial state"
     }
   ]
 }

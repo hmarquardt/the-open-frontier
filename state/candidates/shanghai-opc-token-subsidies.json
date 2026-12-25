@@ -4,16 +4,16 @@
   "slug": "shanghai-opc-token-subsidies",
   "title": "Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
   "category": "regulation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-23T15:35:00Z",
-  "updatedAt": "2026-12-23T16:06:46.784Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-50",
   "fingerprints": {
     "billKeys": [],
     "anchorUrls": [
       "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html"
     ],
-    "normalizedHeadline": "shanghai offers ai token subsidies of up to 5 000 yuan a month for micro startups"
+    "normalizedHeadline": "shanghai announces ai token subsidies of up to 5 000 yuan a month for micro startups"
   },
   "sources": [
     {
@@ -313,8 +313,8 @@
     "prNumber": 50,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/50",
     "submittedInputSha": null,
-    "validatedHeadSha": "f23dd53aa082c30eb2ab98c145ee0b0540f8623b",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/51369079299",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nShanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups\n\nRevision 2 · Editorial revision emphasizing the verified subsidy mechanism, small-scale AI entrepreneurs, and the distinction between announced policy and implemented benefits.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nShanghai&#39;s municipal policy notice, supporting measures and official explainer establish the announced subsidy caps, OPC definition and delivery mechanism. No platform launch date, named model providers, disbursement records or uptake data were published&#59; benefits for small-scale AI entrepreneurs and effects on competition remain prospective and interpretive.\n\n- Official documents reviewed are in Chinese&#59; English summaries and translations in this dispatch are our own, and key subsidy wording is quoted in the original Chinese in evidence EV-723001 and EV-723002.\n- The notices state signature, issuance, printing and publication dates but no effective date, fund start date or application deadline.\n- The documents do not name specific large language model or agent providers, provide the platform URL, or give a launch date for the municipal digital-intelligence cloud community service platform.\n- The documents do not give employee, revenue or ownership thresholds for &#39;startup micro-enterprise&#39; &#40;初创微型企业&#41; or criteria for selecting OPC communities.\n- No independent estimate of fiscal take-up, compliance cost or market impact is included, and the application process could not be tested because no platform endpoint was published.\n- The package is an announced policy framework: no platform launch date or URL, quota awards, token credit disbursements, participant data or outcome evaluation had been published at retrieval, so benefits for small-scale AI entrepreneurs remain prospective.\n- When will the municipal digital-intelligence cloud community service platform open, and which model providers, including any open-weight options, will be available through it&#63;\n- What thresholds and procedures will districts and communities use to determine OPC eligibility and allocate the 5,000 yuan monthly quota&#63;\n- Can foreign-invested, non-Shanghai or remote-first AI micro-enterprises participate through Shanghai OPC communities&#63;\n- How will token usage be measured and audited, and what happens when an OPC exhausts its 50,000 yuan cap or leaves a community&#63;\n- Has any token quota been awarded or credit issued, and what share has been used by small-scale AI entrepreneurs&#63;\n\n## Right of reply\n\nReports a published municipal subsidy policy and does not make materially adverse factual allegations about an identifiable institution.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nmanual — Shanghai published a policy package announcing token subsidies of up to 5,000 yuan a month and 50,000 yuan total for eligible AI-driven micro-enterprises, to be delivered through OPC communities and a city platform. Launch and disbursement details are not yet public. https://theopenfrontier.org/ledger/shanghai-opc-token-subsidies/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -330,24 +330,10 @@
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-23T15:22:18.884Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #50 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-23T16:06:46.031Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #50 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-23T16:06:46.784Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }

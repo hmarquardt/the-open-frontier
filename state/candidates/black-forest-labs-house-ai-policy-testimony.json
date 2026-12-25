@@ -4,9 +4,9 @@
   "slug": "black-forest-labs-house-ai-policy-testimony",
   "title": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
   "category": "legislation",
-  "state": "verified_live",
-  "discoveredAt": "2026-12-10T19:46:00Z",
-  "updatedAt": "2026-12-16T21:25:00.397Z",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-4",
   "fingerprints": {
     "billKeys": [],
@@ -169,8 +169,8 @@
     "prNumber": 4,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
     "submittedInputSha": null,
-    "validatedHeadSha": "19fd0fa853898d0120cd9f2bebd96e4d53bcf316",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49847032524",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nBlack Forest Labs outlines open-model regulatory proposals in House testimony\n\nRevision 2 · Editorial quality pass: record exact House Judiciary subcommittee hearing title, detail page 2-4 open-model recommendations, add editorial interpretation and regulatory&#95;event update.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe official House repository establishes the written testimony. Its recommendations are the witness’s policy positions, not congressional findings, enacted requirements or independently measured regulatory effects.\n\n- This dispatch concerns written testimony, not a verified transcript of oral remarks.\n- Other witnesses’ positions and any subsequent congressional action are outside this dispatch.\n- How do other witnesses address pre-release evaluation, downstream liability and open-model distribution&#63;\n- Will these recommendations appear in any introduced legislative text&#63;\n\n## Right of reply\n\nThe dispatch attributes policy recommendations to the witness and makes no materially adverse claim about any party.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / house-judiciary-ai-policy-hearing-dec-2026 — Record the December 10, 2026 House Judiciary subcommittee hearing &#34;Agents of Change: The Current State of AI Policy&#34; and Black Forest Labs written submission. (EV-119635)\n\n## Draft distribution copy\n\nmanual — New written testimony from Black Forest Labs addresses pre-release risk assessment, downstream control and the allocation of AI compliance duties. The recommendations are not law. https://theopenfrontier.org/ledger/black-forest-labs-house-ai-policy-testimony/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -186,24 +186,10 @@
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-14T16:43:15.580Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #4 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-16T21:24:59.569Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #4 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-16T21:25:00.397Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
     }
   ]
 }

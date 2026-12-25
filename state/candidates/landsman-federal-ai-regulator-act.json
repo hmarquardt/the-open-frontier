@@ -4,9 +4,9 @@
   "slug": "landsman-federal-ai-regulator-act",
   "title": "Landsman’s published AI bill draft calls for registration and systemic-risk licensing",
   "category": "legislation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-18T20:50:47.664Z",
-  "updatedAt": "2026-12-22T19:35:32.953Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-43",
   "fingerprints": {
     "billKeys": [
@@ -15,7 +15,7 @@
     "anchorUrls": [
       "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
     ],
-    "normalizedHeadline": "landsman introduces bill proposing an independent federal ai commission"
+    "normalizedHeadline": "landsman s published ai bill draft calls for registration and systemic risk licensing"
   },
   "sources": [
     {
@@ -27,7 +27,7 @@
       "publicationDate": "2026-12-16",
       "httpStatus": 200,
       "accessStatus": "ok",
-      "summary": "The sponsor announces the Federal AI Regulator Act and describes an independent commission with presidentially appointed commissioners, model registration, reviews and licensing, safety standards, incident investigations and penalties. The release links a bill-text PDF that could not be read in this review.",
+      "summary": "The sponsor announces the Federal AI Regulator Act, describes its oversight approach and links its proposed legislative text. The linked 16-page PDF was retrieved during the second review.",
       "archiveUrl": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
     },
     {
@@ -41,6 +41,18 @@
       "accessStatus": "ok",
       "summary": "The indexed official legislative activity listing records H.R. 11497, sponsored by Greg Landsman, introduced and referred to Energy and Commerce on December 16. Its official title concerns establishing a federal AI commission and review of general-purpose models presenting systemic risk before public access.",
       "archiveUrl": "https://live.house.gov/?sf125635806=1"
+    },
+    {
+      "url": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf",
+      "title": "Federal AI Regulator Act — sponsor-linked legislative draft dated December 7, 2026",
+      "kind": "primary_document",
+      "publisher": "Office of Representative Greg Landsman",
+      "retrievalDate": "2026-12-18",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "16-page sponsor-linked legislative draft dated December 7, with unfilled bill number and referral blanks. Sections 1–8 establish a commission; registration 30 days before public release; registration amendments for material modifications; systemic-risk review and licensing, revocation and certification; incident reporting; civil penalties and regulatory authority; and definitions including pre-publication research exclusion.",
+      "archiveUrl": "https://landsman.house.gov/sites/evo-subsites/landsman.house.gov/files/evo-media-document/federal-ai-regulator-act-text.pdf"
     }
   ],
   "handoff": {
@@ -254,8 +266,8 @@
     "prNumber": 43,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/43",
     "submittedInputSha": null,
-    "validatedHeadSha": "824c4914fe94c8d2aaa5912e4c7c9a299020a937",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/50387444542",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nLandsman’s published AI bill draft calls for registration and systemic-risk licensing\n\nRevision 2 · Sponsor-linked 16-page legislative draft retrieved and reviewed in full. Replace the access limitation with section-specific analysis while distinguishing this unnumbered draft from the introduced bill&#39;s authoritative text.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe official House listing establishes introduction and referral of H.R. 11497. The sponsor-linked 16-page legislative draft dated December 7 is accessible and was read in full&#59; its bill-number and committee blanks remain unfilled. Specific provisions below describe that published draft, not a separately verified numbered introduced version or enacted law.\n\n- The retrieved sponsor-published PDF is dated December 7 and has blanks for the bill number and committee. GovInfo and Congress.gov introduced-text endpoints remained inaccessible&#59; equivalence to the numbered H.R. 11497 introduced text is not established.\n- The House listing entry was available in indexed official text rather than a pinned snapshot&#59; verify against a fixed official record when accessible.\n- The draft contains apparent internal cross-reference and drafting anomalies. This dispatch does not resolve those ambiguities, interpret constitutionality or predict implementation.\n- This is proposed legislation, not an enacted law or presently binding requirement. No implementation burden or effect was independently estimated.\n- Is the numbered introduced version substantively identical to the December 7 sponsor draft&#63;\n- How would the commission define developer roles for downstream fine-tuning, redistribution, or open-weight models, and classify borderline capabilities&#63;\n- How will the registration and licensing timelines interact, including the review provision’s cross-reference to section 3&#40;a&#41;&#63;\n- Will the measure be reintroduced or amended in the incoming Congress&#63;\n\n## Right of reply\n\nNeutral reporting of the public legislative proposal and its text, with limitations&#59; no adverse allegation of misconduct.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- legislation / us-119-hr-11497 — Record the December 16 introduction and referral, and distinguish verified sponsor-draft registration, licensing, incident-reporting and penalty provisions from the still-unreconciled numbered introduced text. (EV-261813, EV-261814, EV-261815)\n\n## Draft distribution copy\n\nmanual — Landsman’s published AI bill draft would require 30-day advance registration for general-purpose models and licensing for models classified with systemic risk. The sponsor’s draft is verified, but the numbered introduced text remains to be reconciled. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;landsman-federal-ai-regulator-act&#47; https://theopenfrontier.org/ledger/landsman-federal-ai-regulator-act/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -271,24 +283,10 @@
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-18T20:58:07.796Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #43 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-19T16:21:45.486Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #43 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-19T16:21:46.034Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/50389339810)"
     }
   ]
 }

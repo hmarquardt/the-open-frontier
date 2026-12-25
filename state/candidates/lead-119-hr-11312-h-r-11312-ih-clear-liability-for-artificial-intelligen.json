@@ -4,18 +4,19 @@
   "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
   "title": "House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal",
   "category": "legislation",
-  "state": "verified_live",
-  "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T21:25:05.189Z",
-  "leadOrigin": "watchlist:govinfo-bills-feed",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "leadOrigin": "existing-pr-32",
   "fingerprints": {
     "billKeys": [
-      "119-hr-11312"
+      "119-hr-11312",
+      "119-s-5886"
     ],
     "anchorUrls": [
       "https://www.govinfo.gov/app/details/BILLS-119hr11312ih"
     ],
-    "normalizedHeadline": "h r 11312 ih clear liability for artificial intelligence misconduct act"
+    "normalizedHeadline": "house claim act h r 11312 mirrors senate ai nonuser liability proposal"
   },
   "sources": [
     {
@@ -24,55 +25,57 @@
       "kind": "public_record",
       "publisher": "U.S. Government Publishing Office",
       "retrievalDate": "2026-12-16",
+      "publicationDate": "2026-12-09",
       "httpStatus": 200,
-      "sha256": "834a0e214b6aa1e271ab0699422e0f3c18ff82122123b709d3c5b282bef328a3",
       "accessStatus": "ok",
-      "summary": "GovInfo Congressional Bills RSS item: H.R. 11312 (IH) - Clear Liability for Artificial Intelligence Misconduct Act"
+      "summary": "GovInfo Congressional Bills package listing identifying H.R. 11312 (CLAIM Act) as Introduced in House on December 9, 2026.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119hr11312ih"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm",
+      "title": "Official GPO text of H.R. 11312 (BILLS-119hr11312ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-16",
+      "publicationDate": "2026-12-09",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Full Introduced in House text of H.R. 11312 setting out nonuser strict liability (Sec. 3), open-weight modification liability transfer (Sec. 2(3)(B)), mental-state presumption (Sec. 4), private suits (Secs. 6-7), and 5-year sunset (Sec. 10).",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm"
     },
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
-      "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes. (BILLSTATUS-119hr11312.xml)",
+      "title": "H.R. 11312, 119th Congress, GovInfo BILLSTATUS XML",
       "kind": "public_record",
       "publisher": "Library of Congress / U.S. Government Publishing Office",
       "retrievalDate": "2026-12-16",
+      "publicationDate": "2026-12-10",
       "httpStatus": 200,
-      "sha256": "8307199fea21b2053d2502dbb2f1939e55b209939db61f1e582d881b221f0c00",
       "accessStatus": "ok",
-      "summary": "Official GovInfo BILLSTATUS XML: sponsor Rep. Trahan, Lori [D-MA-3], introduced 2026-12-09, latest action 2026-12-09 (Referred to the House Committee on the Judiciary.).",
-      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml",
-      "excerpt": "{\"title\":\"To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.\",\"shortTitle\":null,\"introducedDate\":\"2026-12-09\",\"sponsor\":\"Rep. Trahan, Lori [D-MA-3]\",\"cosponsors\":[\"Rep. Balint, Becca [D-VT-At Large]\"],\"latestActionDate\":\"2026-12-09\",\"latestActionText\":\"Referred to the House Committee on the Judiciary.\",\"cboItems\":[]}",
-      "metadata": {
-        "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
-        "shortTitle": null,
-        "introducedDate": "2026-12-09",
-        "updateDate": "2026-12-10T09:06:40Z",
-        "legislationUrl": "https://www.congress.gov/bill/119th-congress/house-bill/11312",
-        "latestActionDate": "2026-12-09",
-        "latestActionText": "Referred to the House Committee on the Judiciary.",
-        "sponsorFullName": "Rep. Trahan, Lori [D-MA-3]",
-        "cosponsors": [
-          "Rep. Balint, Becca [D-VT-At Large]"
-        ],
-        "textVersionUrls": [],
-        "cboItems": [],
-        "actions": [
-          {
-            "actionDate": "2026-12-09",
-            "text": "Referred to the House Committee on the Judiciary.",
-            "type": "IntroReferral"
-          },
-          {
-            "actionDate": "2026-12-09",
-            "text": "Introduced in House",
-            "type": "IntroReferral"
-          },
-          {
-            "actionDate": "2026-12-09",
-            "text": "Introduced in House",
-            "type": "IntroReferral"
-          }
-        ]
-      }
+      "summary": "Official XML record confirming introduction on December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referral to House Committee on the Judiciary.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11312.xml"
+    },
+    {
+      "url": "https://www.house.gov/representatives/find-your-representative",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative"
+    },
+    {
+      "url": "https://www.senate.gov/senators/senators-contact.htm",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm"
     }
   ],
   "handoff": {
@@ -380,69 +383,27 @@
     "prNumber": 32,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/32",
     "submittedInputSha": null,
-    "validatedHeadSha": "d49c277461ba79b9af062c6666e7d805d6b7deae",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49848400234",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nHouse CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal\n\nRevision 1 · Initial dispatch on House CLAIM Act H.R. 11312 introduction, operative text, open-weight modifier shift, and Senate S. 5886 companion parity.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nGovInfo BILLSTATUS XML and official GPO Introduced in House text &#40;BILLS-119hr11312ih&#41; establish House introduction, referral, and identical operative provisions to S. 5886. H.R. 11312 is referred legislation, not enacted law, and open-weight developer impacts are editorial interpretation.\n\n- The dispatch reflects the introduced bill and the December 9 referral recorded in BILLSTATUS XML as of December 16.\n- Like S. 5886, the introduced text does not specify how courts should measure whether a weight modification substantially changes a capability or behavior.\n- Will the House Judiciary Committee schedule hearings or amendments on H.R. 11312&#63;\n- How would courts establish causation and substantial capability changes across chained open-weight fine-tunes&#63;\n\n## Right of reply\n\nThe dispatch reports official congressional filings and introduced bill text without making materially adverse claims about private parties.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-113120, EV-113121, EV-113122, EV-101526, EV-101527\n\n## Proposed record changes\n\n- legislation / us-119-hr-11312 — Add H.R. 11312 &#40;CLAIM Act&#41;, introduced December 9, 2026 by Rep. Lori Trahan with original cosponsor Rep. Becca Balint and referred to the House Committee on the Judiciary. (EV-113120, EV-113121, EV-113122)\n\n## Draft distribution copy\n\nmanual — House bill H.R. 11312 &#40;CLAIM Act&#41; mirrors Senate S. 5886 verbatim, establishing strict nonuser liability rules for AI model developers and shifting liability to open-weight modifiers whose changes substantially alter capabilities. https://theopenfrontier.org/ledger/lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
-    "count": 3,
+    "count": 0,
     "maxAttempts": 3,
-    "lastError": "External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39\n                const error = new ZodError(ctx.common.issues);\n                              ^\n\nZodError: [\n  {\n    \"validation\": \"regex\",\n    \"code\": \"invalid_string\",\n    \"message\": \"Invalid\",\n    \"path\": [\n      \"recordUpdates\",\n      0,\n      \"recordKey\"\n    ]\n  }\n]\n    at get error (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39:31)\n    at ZodObject.parse (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:114:22)\n    at runCli (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:331:31)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:340:3 {\n  issues: [\n    {\n      validation: 'regex',\n      code: 'invalid_string',\n      message: 'Invali",
-    "lastFailureKind": "schema_or_content",
-    "lastFailedStage": "preparing_handoff",
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
     "nextRetryAfter": null
   },
   "actionableNotes": [],
   "history": [
     {
       "from": null,
-      "to": "discovered",
-      "at": "2026-12-16T08:43:52.574Z",
-      "actor": "editorial-discover",
-      "reason": "Discovered GovInfo RSS item 119-hr-11312"
-    },
-    {
-      "from": "discovered",
-      "to": "verifying_primary",
-      "at": "2026-12-16T08:45:55.400Z",
-      "actor": "editorial-verify",
-      "reason": "Starting primary-source verification"
-    },
-    {
-      "from": "verifying_primary",
-      "to": "preparing_handoff",
-      "at": "2026-12-16T08:45:55.587Z",
-      "actor": "editorial-verify",
-      "reason": "Verified 2 primary source(s)"
-    },
-    {
-      "from": "preparing_handoff",
-      "to": "needs_human_escalation",
-      "at": "2026-12-16T09:36:48.522Z",
-      "actor": "editorial-prepare",
-      "reason": "Escalated (schema_or_content) [stage: preparing_handoff]: External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs\nfile:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39"
-    },
-    {
-      "from": "needs_human_escalation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-16T16:43:37.175Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #32 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-16T21:25:04.555Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #32 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-16T21:25:05.189Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
+      "reason": "Imported existing PR #32 into durable editorial state"
     }
   ]
 }

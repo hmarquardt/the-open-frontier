@@ -4,9 +4,9 @@
   "slug": "trace-act-ai-platform-registration",
   "title": "TRACE Act text details user ID rules, derived models and safe harbor",
   "category": "legislation",
-  "state": "verified_live",
-  "discoveredAt": "2026-12-10T14:47:09Z",
-  "updatedAt": "2026-12-16T21:25:07.602Z",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-3",
   "fingerprints": {
     "billKeys": [
@@ -15,7 +15,7 @@
     "anchorUrls": [
       "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
     ],
-    "normalizedHeadline": "house bill proposes registration for transfers of certain ai models"
+    "normalizedHeadline": "trace act text details user id rules derived models and safe harbor"
   },
   "sources": [
     {
@@ -72,6 +72,52 @@
       "accessStatus": "ok",
       "summary": "The House floor actions system records referral to Energy and Commerce, and the Library of Congress lists introduction on December 9, 2026.",
       "archiveUrl": "https://github.com/hmarquardt/the-open-frontier/blob/ae250a61d9381b8c0922c6f014eeae849b0f3bf9/editorial/examples/trace-sources/actions.json"
+    },
+    {
+      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
+      "title": "H.R. 11301, 119th Congress, GovInfo BILLSTATUS XML (updated 2026-12-12)",
+      "kind": "public_record",
+      "publisher": "Library of Congress / U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-14",
+      "publicationDate": "2026-12-12",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Updated official XML record confirming introduction by Rep. Josh Gottheimer and cosponsor Rep. John Moolenaar on December 9, referral to House Energy and Commerce, and publication of the Introduced in House text version.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+      "title": "H.R. 11301 as Introduced in House (BILLS-119hr11301ih)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-14",
+      "publicationDate": "2026-12-12",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official GPO Introduced in House bill text for the TRACE Act setting out platform registration duties for downloaders and uploaders, covered-model definitions (including derived models), ICTS parameter thresholds, 2-year retention, safe harbor, and $50,000/$10,000 penalties.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm"
+    },
+    {
+      "url": "https://www.house.gov/representatives/find-your-representative",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative"
+    },
+    {
+      "url": "https://www.senate.gov/senators/senators-contact.htm",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm"
     }
   ],
   "handoff": {
@@ -469,8 +515,8 @@
     "prNumber": 3,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
     "submittedInputSha": null,
-    "validatedHeadSha": "1e43992de3435189269f04b2cdec0dd77263f9a3",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49846579896",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 4,
     "reviewSummary": "# Owner review\n\nTRACE Act text details user ID rules, derived models and safe harbor\n\nRevision 4 · Add verified federal civicResponse metadata &#40;H.R. 11301&#41; using existing House&#47;Senate contact records and confirm no new legislative actions as of December 16.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nGovInfo BILLSTATUS XML and official GPO Introduced in House text establish introduction, sponsorship, and operative statutory text. H.R. 11301 is a referred bill, not enacted law, and numeric parameter thresholds await Commerce rulemaking.\n\n- Numeric parameter thresholds for covered foundation models are delegated to a Commerce rulemaking within one year of enactment and are not specified in the statutory text.\n- No committee hearing, markup, or CBO cost estimate is recorded for H.R. 11301 as of 2026-12-14.\n- What total parameter floor will the Office of Information and Communications Technology and Services adopt if enacted&#63;\n- How would covered platforms verify non-U.S. individual government IDs and foreign beneficial ownership across command-line or API downloads&#63;\n\n## Right of reply\n\nThe article reports public legislative actions and attributes the proposed scope. It makes no materially adverse claim about a platform.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-113015, EV-113016, EV-101526, EV-101527\n\n## Proposed record changes\n\n- legislation / us-119-hr-11301 — Add H.R. 11301 &#40;TRACE Act&#41; introduction dated December 9, Energy and Commerce referral, and statutory summary from published Introduced in House text &#40;EV-113016&#41;. (EV-113011, EV-113014, EV-113015, EV-113016)\n\n## Draft distribution copy\n\nmanual — The official GPO text for H.R. 11301 &#40;TRACE Act&#41; is now published. Our updated dispatch covers downloader&#47;uploader ID mandates, derived-model scope, two-year deletion limits, and the 10-day platform safe harbor. https://theopenfrontier.org/ledger/trace-act-ai-platform-registration/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -482,36 +528,14 @@
     "lastFailedStage": null,
     "nextRetryAfter": null
   },
-  "actionableNotes": [
-    {
-      "id": "text-available-119-hr-11301-v1",
-      "createdAt": "2026-12-14T16:47:14.870Z",
-      "message": "GovInfo BILLSTATUS for H.R. 11301 now lists 1 bill text version(s) (updated 2026-12-12). Review whether to file revision 3 on PR #3 after checking the text.",
-      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11301.xml",
-      "resolved": false
-    }
-  ],
+  "actionableNotes": [],
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-14T16:43:15.580Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #3 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-16T21:25:06.934Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #3 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-16T21:25:07.602Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
     }
   ]
 }

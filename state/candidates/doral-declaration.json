@@ -4,16 +4,16 @@
   "slug": "doral-declaration",
   "title": "G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
   "category": "regulation",
-  "state": "verified_live",
-  "discoveredAt": "2026-12-15T20:18:33.944Z",
-  "updatedAt": "2026-12-16T21:25:01.633Z",
-  "leadOrigin": "watchlist:whitehouse-presidential-actions",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "leadOrigin": "existing-pr-28",
   "fingerprints": {
     "billKeys": [],
     "anchorUrls": [
       "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
     ],
-    "normalizedHeadline": "doral declaration"
+    "normalizedHeadline": "g20 doral declaration backs risk based technology deployment and stronger ip protection"
   },
   "sources": [
     {
@@ -24,11 +24,9 @@
       "retrievalDate": "2026-12-15",
       "publicationDate": "2026-12-15",
       "httpStatus": 200,
-      "sha256": "d4c71422026bed554e7ac9e1ebb1a06bced253a1caabb6fb1cf9eeddfa123842",
       "accessStatus": "ok",
-      "summary": "White House Presidential Actions RSS item: Doral Declaration",
-      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
-      "excerpt": "Presidential Actions\n\t\t\t\t\tDORAL DECLARATION\t\t\t\t\nProclamations\nDecember 15, 2026\nWe, Leaders of the G20 who assembled in Miami, Florida, for a historic summit hosted by President Donald J. Trump in the 250th year of the United States’ independence, discussed ways to promote prosperity and development through regulatory modernization, energy abundance, innovation, and trade.\nWe welcome the back-to-basics approach of the U.S. G20 host year and applaud its positive contribution to making the G20 great again by facilitating meaningful dialogue and concrete action, while ensuring it remains fit-for-purpose and responsive. We reaffirm the G20’s role as the premier, leader-led, consensus-based forum for international economic cooperation. The G20 was founded to advance durable economic growth, financial stability, and prosperity for all.\nPromoting Global Economic Growth\nAdvancing stronger and more durable economic growth is a key priority across our economies. Pro-growth economic policies raise living standards, enhance productivity, and create greater prosperity. We affirm the private sector’s critical role in driving broad-based economic growth, high-quality job creation, and innovation, as well as the importance of effective public-private collaboration. We will address impediments to robust growth, including by simplifying and reducing red tape and regulations that are overly burdensome, boosting labor force participation, reducing labor market frictions, enhancing human capital, encouraging quality investment and reducing high costs of capital, promoting tax systems that support growth, and embracing innovation to support stronger, more durable, and balanced growth. Our fiscal policies will safeguard fiscal sustainability and rebuild buffers, promote growth, and catalyze productivity-enhancing investment. We reaffirm the April 2021 exchange rate commitment made by our Finance Ministers and Central Bank Governors.\nThe global economy has remained resilient in the face of multiple shocks, including ongoing wars and conflicts. Ensuring the efficient and smooth functioning of key value chains, such as energy, food, fertilizer, and critical minerals, is essential to supporting global growth. We are concerned about continued disruptions to energy and agriculture trade, and we stress that free, safe, and predictable navigation, including through the Strait of Hormuz, the Bab al-Mandab Strait, and in the Black Sea, and the resolution of ongoing wars and conflicts are essential to sustaining durable growth.\nWe urge countries to avoid unnecessary export restrictions to ensure global supply chains continue to function normally, and we welcome the Multilateral Development Bank (MDB) joint statement affirming their efforts to strengthen fertilizer supply chains. We recognize that a stable and predictable macroeconomic environment plays an important role in supporting growth and jobs, particularly for developing countries.\nMicro, small, and medium-sized enterprises (MSMEs) are vital drivers of growth and employment. We commit to policy actions that encourage their development and prosperity, including improved access to finance, markets, and digital tools, and their integration into global value chains. Our respective efforts to simplify and reduce overly burdensome regulations and red tape will give particular attention to removing impediments to business formation, investment, and expansion.\nBoosting labor force participation enhances economic growth. We embrace policies that drive upskilling, reskilling, and lifelong learning, reduce labor market frictions, and expand opportunities to participate in the workforce and access high-quality jobs. We recognize that advancing the empowerment and economic participation of our people is a key driver of economic growth and development. We recognize the importance of addressing global irregular migration flows through cooperation and comprehensive approaches.\nFinancial literacy is foundational to fina"
+      "summary": "Complete White House publication of the G20 leaders’ Doral Declaration from the Miami summit, including the full Innovation section, Footnote 1 clarifying Super Intelligence (SI) vs. Artificial Intelligence (AI), Carolina Principles endorsement, national sovereignty language, Trade, Ebola, and Future Presidencies (2027–2030).",
+      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
     }
   ],
   "handoff": {
@@ -200,9 +198,9 @@
     "base": "main",
     "prNumber": 28,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/28",
-    "submittedInputSha": "86efc915b8099e6f6b9a7764bbb8ce8966822b9f",
-    "validatedHeadSha": "20f3fef034c7ed5992ed981074b849ce739e9524",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49848809056",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nG20 Doral Declaration backs risk-based technology deployment and stronger IP protection\n\nRevision 2 · Incorporate complete White House Doral Declaration text including footnote 1 on Super Intelligence, Carolina Principles endorsement, national sovereignty language, and endorsing nations.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe complete White House publication establishes the G20 leaders’ stated commitments, Footnote 1 terminology note, and endorsing countries. Statements of intent and policy principles are attributed to the declaration&#59; implications for open-weight developers and independent researchers are editorial interpretation.\n\n- The Doral Declaration is a non-binding international summit statement&#59; domestic legal effects depend on subsequent national legislation or agency rulemaking.\n- The declaration contains no explicit treatment of open-weight AI models, model-weight distribution, or independent third-party evaluation rights.\n- The text references the Carolina Principles for Emerging Technologies from the G20 Innovation Ministerial without attaching the ministerial text.\n- Which G20 members will translate the declaration’s sector-specific risk-based principles and Carolina Principles into domestic legislation or binding regulatory rules&#63;\n- Will future G20 interoperability standards and IP frameworks under the 2027 UK presidency address independent research access and open-weight model distribution&#63;\n\n## Right of reply\n\nThe dispatch reports publicly stated G20 policy positions and identifies conditional ecosystem implications. It makes no materially adverse factual claims about private individuals or organizations.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- regulatory_event / doral-declaration — Record the December 15, 2026 G20 leaders’ declaration as an international policy event covering regulatory modernization, emerging technology deployment, intellectual property, interoperability and infrastructure. Track domestic implementation separately. The reviewed text establishes no specific binding AI compliance requirement or implementation deadline. (EV-200004)\n\n## Draft distribution copy\n\nmanual — G20 leaders backed sector-specific, risk-based approaches to emerging technologies in the Doral Declaration, alongside stronger intellectual property protection and technical interoperability. The reviewed text sets no AI compliance deadline. How these priorities will affect independent researchers and open-weight developers depends on subsequent policy decisions. https://theopenfrontier.org/ledger/doral-declaration/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -218,66 +216,10 @@
   "history": [
     {
       "from": null,
-      "to": "discovered",
-      "at": "2026-12-15T20:18:33.944Z",
-      "actor": "editorial-discover",
-      "reason": "Discovered White House presidential action doral-declaration"
-    },
-    {
-      "from": "discovered",
-      "to": "verifying_primary",
-      "at": "2026-12-15T20:18:58.739Z",
-      "actor": "editorial-verify",
-      "reason": "Starting primary-source verification"
-    },
-    {
-      "from": "verifying_primary",
-      "to": "preparing_handoff",
-      "at": "2026-12-15T20:18:58.803Z",
-      "actor": "editorial-verify",
-      "reason": "Verified 1 primary source(s)"
-    },
-    {
-      "from": "preparing_handoff",
-      "to": "ready_for_submission",
-      "at": "2026-12-15T20:19:58.989Z",
-      "actor": "editorial-prepare",
-      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
-    },
-    {
-      "from": "ready_for_submission",
-      "to": "submitting_draft",
-      "at": "2026-12-15T20:20:11.268Z",
-      "actor": "editorial-submit",
-      "reason": "Submitting intake revision 1 to editorial/doral-declaration"
-    },
-    {
-      "from": "submitting_draft",
       "to": "awaiting_validation",
-      "at": "2026-12-15T20:20:18.788Z",
-      "actor": "editorial-submit",
-      "reason": "Draft PR #28 awaiting Editorial intake validation"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-15T20:25:07.289Z",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #28 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-16T21:25:00.918Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #28 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-16T21:25:01.633Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
+      "reason": "Imported existing PR #28 into durable editorial state"
     }
   ]
 }

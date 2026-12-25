@@ -4,16 +4,16 @@
   "slug": "national-security-presidential-memorandum-nspm-19",
   "title": "NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
   "category": "regulation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-15T16:17:57.516Z",
-  "updatedAt": "2026-12-15T17:13:47.543Z",
-  "leadOrigin": "watchlist:whitehouse-presidential-actions",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "leadOrigin": "existing-pr-24",
   "fingerprints": {
     "billKeys": [],
     "anchorUrls": [
       "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
     ],
-    "normalizedHeadline": "national security presidential memorandum nspm 19 strengthening american cybersecurity in the era of super intelligence"
+    "normalizedHeadline": "nspm 19 mandates federal ai cyber assessments and conditional enforcement discretion for security research"
   },
   "sources": [
     {
@@ -24,11 +24,44 @@
       "retrievalDate": "2026-12-15",
       "publicationDate": "2026-12-11",
       "httpStatus": 200,
-      "sha256": "32a5f964605a03b7da814970175b611a796eb2739eceb82d974ada71c7703493",
       "accessStatus": "ok",
-      "summary": "White House Presidential Actions RSS item: National Security Presidential Memorandum/NSPM-19: Strengthening American Cybersecurity in the Era of Super Intelligence",
-      "archiveUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-      "excerpt": "Presidential Actions\n\t\t\t\t\tNATIONAL SECURITY PRESIDENTIAL MEMORANDUM/NSPM-19\t\t\t\t\nPresidential Memoranda\nDecember 11, 2026\nMEMORANDUM FOR THE VICE PRESIDENT\nTHE HEADS OF EXECUTIVE DEPARTMENTS AND AGENCIES\nTHE ASSISTANT TO THE PRESIDENT AND CHIEF OF STAFF\nTHE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS\nTHE ASSISTANT TO THE PRESIDENT AND HOMELAND SECURITY ADVISOR\nTHE ASSISTANT TO THE PRESIDENT AND DEPUTY CHIEF OF STAFF FOR POLICY\nTHE ASSISTANT TO THE PRESIDENT FOR SCIENCE AND TECHNOLOGY\nSUBJECT:&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Strengthening American Cybersecurity in the Era of Super Intelligence\nBy the authority vested in me as President by the Constitution and the laws of the United States of America, I hereby direct the following:\nSection\n1\n.  \nPurpose and Policy\n.\n  Super Intelligence (SI) is a transformative technology invented by the United States and is driving unprecedented gains in productivity, competitiveness, and growth.  As with any transformative digital technology, the tremendous innovations brought about by SI can also create cybersecurity risks when Federal Government entities and the private sector fail to efficiently adapt their systems.  Because digital systems have become ubiquitous across our critical infrastructure, cybersecurity risks are present across many aspects of our society.  Many of these digital systems are aging and increasingly vulnerable to cyberattack.\nIn Executive Order 14409 of June 2, 2026 (Promoting Advanced Artificial Intelligence Innovation and Security), I directed the Secretary of Homeland Security, through the Director of the Cybersecurity and Infrastructure Security Agency (CISA), to establish cybersecurity services that enhance SI-enabled defensive tools and to accelerate the use of advanced SI models and SI-enabled tools for cyber defense.  In that order, I also directed the establishment of an SI cybersecurity clearinghouse, in collaboration with the SI industry and operators of critical infrastructure, to coordinate the discovery, validation, and remediation of software vulnerabilities. \nContinued investment in America&#8217;s SI capabilities is vital to strengthening our defenses.  SI can significantly enhance the speed and sophistication with which we confront and defend against cyber threats.  At the same time, our adversaries seek to steal and use our SI innovations against our country.  It remains the policy of my Administration to advance America&#8217;s leadership in SI while harnessing its capabilities to secure Federal Government systems and the critical infrastructure and services upon which our Nation relies.\nSec\n. \n2\n.  \nStrengthening Federal Cybersecurity with SI\n.\n  (a)  To reduce the Federal Government&#8217;s exposure to cyber threats and to harden the security of Federal Government systems, each Federal civilian agency, as defined in section 7(a) of this memorandum, shall take the following actions, using SI models and SI-enabled tools as authorized, appropriate, and effective:\n(i)&nbsp; &nbsp;&nbsp;&nbsp;within 30 days of the date of this memorandum, identify and create a dynamically maintained inventory of internet-facing information technology (IT) (technology used to acquire, store, process, or transmit information) and operational technology (OT) (programmable systems or devices that interact with the physical environment) systems, using automated discovery methods where appropriate;\n(ii)&nbsp; &nbsp;&nbsp;within 90 days of the date of this memorandum, conduct a comprehensive risk assessment of each system identified through subsection (a)(i) of this section, and, on a risk-prioritized timeline:\n(A)&nbsp; where operationally feasible, remediate any vulnerabilities identified through this subsection;\n(B)&nbsp; where timely remediation is not operationally feasible, implement and document appropriate controls; and\n(C)&nbsp; remove any internet exposure that is not operationally necessary;\n(iii)&nbsp; &nbsp;establish a prioritized roadmap to ensure th"
+      "summary": "Signed December 11, 2026 presidential memorandum (Sections 1-8) directing federal civilian agencies to inventory and assess internet-facing IT/OT systems using Super Intelligence tools, advancing CISA/SRMA critical-infrastructure test environments and funding conditions, reviewing PPD-41 and cyber incident playbooks, and directing agencies to exercise enforcement discretion and establish conditional civil-penalty relief policies for good-faith disclosure and security research.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/documents/national-security-presidential-memorandum-strengthening-american-cybersecurity-the-era"
+    },
+    {
+      "url": "https://www.presidency.ucsb.edu/documents/national-security-presidential-memorandum-strengthening-american-cybersecurity-the-era",
+      "title": "The American Presidency Project: National Security Presidential Memorandum on Strengthening American Cybersecurity in the Era of Super Intelligence",
+      "kind": "public_record",
+      "publisher": "UC Santa Barbara (The American Presidency Project)",
+      "retrievalDate": "2026-12-15",
+      "publicationDate": "2026-12-11",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Independent academic archive copy of NSPM-19 dated December 11, 2026, matching the operative text of Sections 1 through 8 published by the White House.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/node/397365"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security",
+      "title": "Executive Order 14409: Promoting Advanced Artificial Intelligence Innovation and Security",
+      "kind": "regulatory_filing",
+      "publisher": "Office of the Federal Register",
+      "retrievalDate": "2026-12-15",
+      "publicationDate": "2026-06-05",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Signed June 2, 2026 (published June 5, 2026, Document 2026-11415). Section 2(c)-(d) directs CISA defensive AI services and a Treasury/NSA/CISA/NCD AI cybersecurity clearinghouse referenced in NSPM-19 Sections 1 and 3(a).",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf"
+    },
+    {
+      "url": "https://www.whitehouse.gov/contact/",
+      "title": "The White House official contact portal",
+      "kind": "public_record",
+      "publisher": "The White House",
+      "retrievalDate": "2026-12-15",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official White House public contact endpoint verified HTTP 200 on December 15, 2026.",
+      "archiveUrl": "https://www.whitehouse.gov/contact/"
     }
   ],
   "handoff": {
@@ -368,14 +401,14 @@
     "base": "main",
     "prNumber": 24,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/24",
-    "submittedInputSha": "5579cc51229381376968b83ca6f56a867c368046",
-    "validatedHeadSha": "6689d533501a1802894cb4ae01009cffcb4e7847",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49591910493",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nNSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research\n\nRevision 2 · Full-text verification of NSPM-19 Sections 1-8 against whitehouse.gov and UC Santa Barbara archival corroboration, plus EO 14409 Federal Register cross-reference, security-researcher discretion analysis, funding conditions, and generalized civic-response metadata.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nOperative directives, deadlines, and statutory definitions are verified directly from the full text of NSPM-19 &#40;Sections 1-8&#41; on whitehouse.gov and corroborated verbatim by UC Santa Barbara&#59; EO 14409 context is verified via the Federal Register. Administration policy rationales are attributed to the White House, while open-weight developer impacts and legal-scope limits are separated as editorial interpretation.\n\n- NSPM-19 has not yet appeared in the Federal Register API as of December 15, 2026&#59; text is verified against whitehouse.gov and UC Santa Barbara’s American Presidency Project.\n- The memorandum does not define Super Intelligence &#40;SI&#41; technically, leaving model capability and vendor eligibility thresholds to agency implementation.\n- National Security Presidential Memorandum 12 &#40;June 12, 2026&#41;, cited in Section 8&#40;b&#41;, and the internal agencies’ 15- to 90-day implementation plans are not yet retrieved or published.\n- Section 5&#40;a&#41;-&#40;b&#41; establishes executive enforcement discretion and conditional penalty relief without amending statutory liability, creating private-party defenses, or conferring enforceable rights under Section 8&#40;c&#41;.\n- Which agencies and DOJ components will publish concrete Section 5&#40;b&#41; eligibility criteria, verification procedures, and fixed remediation windows within 60 days, and how will they treat independent security researchers outside formal vendor programs&#63;\n- Will Section 3&#40;a&#41;-&#40;b&#41; clearinghouse partnerships and secure SI test environments include open-weight and independent AI security tool developers alongside large frontier vendors&#63;\n- Which federal preparedness, resilience, and critical-infrastructure grant programs will attach mandatory minimum cybersecurity conditions under Section 3&#40;c&#41;&#63;\n- What legislative proposals and reprogramming requests will emerge from the 90-day Zero Trust replacement plan under Section 3&#40;d&#41;&#63;\n\n## Right of reply\n\nReports a signed presidential memorandum and related public federal records without making materially adverse factual allegations against private individuals or organizations.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-200000, EV-200001, EV-200003\n\n## Proposed record changes\n\n- regulatory_event / us-nspm-19-cybersecurity-super-intelligence — Add federal regulatory&#95;event record for signed NSPM-19 &#40;December 11, 2026&#41;, tracking agency SI assessment deadlines, critical-infrastructure test environments, conditional funding reviews, and 60-day Section 5&#40;b&#41; conditional penalty-relief policies. (EV-200000, EV-200001)\n\n## Draft distribution copy\n\nx — NSPM-19 &#40;Dec 11&#41; sets 15-day to 12-month federal cyber deadlines using Super Intelligence tools, pushes critical-infrastructure SI testbeds &#38; grant conditions, and directs conditional enforcement discretion for good-faith disclosure—without creating blanket immunity. https://theopenfrontier.org/ledger/national-security-presidential-memorandum-nspm-19/\nnewsletter — President Trump’s December 11 NSPM-19 pairs aggressive federal civilian IT&#47;OT inventory and Zero Trust planning with conditional enforcement discretion and civil-penalty relief policies—leaving open how open-weight developers and independent security researchers will qualify. https://theopenfrontier.org/ledger/national-security-presidential-memorandum-nspm-19/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
-    "count": 1,
+    "count": 0,
     "maxAttempts": 3,
     "lastError": null,
     "lastFailureKind": null,
@@ -386,80 +419,10 @@
   "history": [
     {
       "from": null,
-      "to": "discovered",
-      "at": "2026-12-15T16:17:57.516Z",
-      "actor": "editorial-discover",
-      "reason": "Discovered White House presidential action national-security-presidential-memorandum-nspm-19"
-    },
-    {
-      "from": "discovered",
-      "to": "verifying_primary",
-      "at": "2026-12-15T16:18:20.287Z",
-      "actor": "editorial-verify",
-      "reason": "Starting primary-source verification"
-    },
-    {
-      "from": "verifying_primary",
-      "to": "preparing_handoff",
-      "at": "2026-12-15T16:18:20.355Z",
-      "actor": "editorial-verify",
-      "reason": "Verified 1 primary source(s)"
-    },
-    {
-      "from": "preparing_handoff",
-      "to": "ready_for_submission",
-      "at": "2026-12-15T16:34:27.380Z",
-      "actor": "editorial-prepare",
-      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
-    },
-    {
-      "from": "ready_for_submission",
-      "to": "submitting_draft",
-      "at": "2026-12-15T16:34:39.335Z",
-      "actor": "editorial-submit",
-      "reason": "Submitting intake revision 1 to editorial/national-security-presidential-memorandum-nspm-19"
-    },
-    {
-      "from": "submitting_draft",
       "to": "awaiting_validation",
-      "at": "2026-12-15T16:34:47.209Z",
-      "actor": "editorial-submit",
-      "reason": "Draft PR #24 awaiting Editorial intake validation"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-15T16:36:40.271Z",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #24 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "awaiting_validation",
-      "at": "2026-12-15T16:38:45.232Z",
-      "actor": "owner-revision-submit",
-      "reason": "Submitted revision 2 with full Sections 1-8 verification, UCSB archival corroboration, EO 14409 cross-reference, and civic-response metadata"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-15T16:40:28.833Z",
-      "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #24 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-15T17:13:46.753Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #24 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-15T17:13:47.543Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49599411227)"
+      "reason": "Imported existing PR #24 into durable editorial state"
     }
   ]
 }

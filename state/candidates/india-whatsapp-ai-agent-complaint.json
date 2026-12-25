@@ -6,7 +6,7 @@
   "category": "regulation",
   "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-23T15:40:00Z",
-  "updatedAt": "2026-12-23T15:22:18.884Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-51",
   "fingerprints": {
     "billKeys": [],
@@ -493,7 +493,7 @@
     {
       "from": null,
       "to": "ready_for_owner_review",
-      "at": "2026-12-23T15:22:18.884Z",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #51 into durable editorial state"
     }

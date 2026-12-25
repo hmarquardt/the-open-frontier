@@ -4,10 +4,10 @@
   "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
   "title": "Senate bill would make AI model developers liable for certain injuries to nonusers",
   "category": "legislation",
-  "state": "verified_live",
-  "discoveredAt": "2026-12-14T16:47:14.870Z",
-  "updatedAt": "2026-12-16T21:25:06.480Z",
-  "leadOrigin": "watchlist:govinfo-bills-feed",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "leadOrigin": "existing-pr-17",
   "fingerprints": {
     "billKeys": [
       "119-s-5886"
@@ -15,7 +15,7 @@
     "anchorUrls": [
       "https://www.govinfo.gov/app/details/BILLS-119s5886is"
     ],
-    "normalizedHeadline": "s 5886 is clear liability for artificial intelligence misconduct act"
+    "normalizedHeadline": "senate bill would make ai model developers liable for certain injuries to nonusers"
   },
   "sources": [
     {
@@ -25,9 +25,20 @@
       "publisher": "U.S. Government Publishing Office",
       "retrievalDate": "2026-12-14",
       "httpStatus": 200,
-      "sha256": "090082c8c048aacdbf379722fd8c5055bdb3e46992d56bb41224e1e119cc3c4c",
       "accessStatus": "ok",
-      "summary": "GovInfo Congressional Bills RSS item: S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act"
+      "summary": "GovInfo’s Congressional Bills listing identifies S. 5886 and its title in the version introduced in the Senate.",
+      "archiveUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm",
+      "title": "Official GPO text (BILLS-119s5886is)",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "The introduced text sets out the proposed definitions, including the treatment of modified open-weight models, and the provisions governing developer liability, the mental-state presumption, private suits, preservation of state law, applicability, and sunset.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/html/BILLS-119s5886is.htm"
     },
     {
       "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
@@ -36,40 +47,31 @@
       "publisher": "Library of Congress / U.S. Government Publishing Office",
       "retrievalDate": "2026-12-14",
       "httpStatus": 200,
-      "sha256": "0080cfc67905260944d9ce837e079ed9096ba0b16a1d17c85bb8c0759cdcce7e",
       "accessStatus": "ok",
-      "summary": "Official GovInfo BILLSTATUS XML: sponsor Sen. Blumenthal, Richard [D-CT], introduced 2026-12-09, latest action 2026-12-09 (Read twice and referred to the Committee on the Judiciary.).",
-      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml",
-      "excerpt": "{\"title\":\"CLAIM Act\",\"shortTitle\":\"CLAIM Act\",\"introducedDate\":\"2026-12-09\",\"sponsor\":\"Sen. Blumenthal, Richard [D-CT]\",\"cosponsors\":[\"Sen. Schiff, Adam B. [D-CA]\"],\"latestActionDate\":\"2026-12-09\",\"latestActionText\":\"Read twice and referred to the Committee on the Judiciary.\",\"cboItems\":[]}",
-      "metadata": {
-        "title": "CLAIM Act",
-        "shortTitle": "CLAIM Act",
-        "introducedDate": "2026-12-09",
-        "updateDate": "2026-12-12T05:53:26Z",
-        "legislationUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
-        "latestActionDate": "2026-12-09",
-        "latestActionText": "Read twice and referred to the Committee on the Judiciary.",
-        "sponsorFullName": "Sen. Blumenthal, Richard [D-CT]",
-        "cosponsors": [
-          "Sen. Schiff, Adam B. [D-CA]"
-        ],
-        "textVersionUrls": [
-          "https://www.govinfo.gov/content/pkg/BILLS-119s5886is/xml/BILLS-119s5886is.xml"
-        ],
-        "cboItems": [],
-        "actions": [
-          {
-            "actionDate": "2026-12-09",
-            "text": "",
-            "type": ""
-          },
-          {
-            "actionDate": "2026-12-09",
-            "text": "Introduced in Senate",
-            "type": "IntroReferral"
-          }
-        ]
-      }
+      "summary": "The bill status record identifies Richard Blumenthal as sponsor and Adam Schiff as cosponsor. It lists the December 9, 2026, second reading and referral to the Senate Judiciary Committee as the latest action.",
+      "archiveUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5886.xml"
+    },
+    {
+      "url": "https://www.house.gov/representatives/find-your-representative",
+      "title": "U.S. House of Representatives — Find Your Representative official lookup",
+      "kind": "public_record",
+      "publisher": "U.S. House of Representatives",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. House constituent lookup tool for identifying and contacting a reader's House representative.",
+      "archiveUrl": "https://www.house.gov/representatives/find-your-representative"
+    },
+    {
+      "url": "https://www.senate.gov/senators/senators-contact.htm",
+      "title": "U.S. Senate — Official Senators Contact Directory",
+      "kind": "public_record",
+      "publisher": "U.S. Senate",
+      "retrievalDate": "2026-12-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official U.S. Senate constituent directory providing direct contact links for all senators.",
+      "archiveUrl": "https://www.senate.gov/senators/senators-contact.htm"
     }
   ],
   "handoff": {
@@ -368,9 +370,9 @@
     "base": "main",
     "prNumber": 17,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
-    "submittedInputSha": "ac4df9c0c5ba6b99fd54d4eb849452eda8c76261",
-    "validatedHeadSha": "3c25796eaddc372f2f7560dc48835c5ddb0aa89b",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49847889692",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nSenate bill would make AI model developers liable for certain injuries to nonusers\n\nRevision 2 · Add verified federal civicResponse metadata &#40;S. 5886&#41; using existing House&#47;Senate contact records and confirm legislative status as of December 16.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe supplied bill status record lists introduction and referral as the latest action. S. 5886 is an introduced bill, and the provisions described here are proposals. The assessment of what the bill could mean for open-weight developers is labeled editorial&#95;interpretation.\n\n- The dispatch reflects the introduced version and the latest action shown in the supplied bill status record.\n- The introduced text does not specify how to measure whether a change to model weights substantially changes a capability or behavior.\n- Will the Senate Judiciary Committee consider or amend the bill&#63;\n- If enacted as introduced, what evidence would courts use to determine whether a weight modification substantially changed a capability or behavior that gave rise to an injury&#63;\n\n## Right of reply\n\nThe dispatch describes a public legislative proposal and its potential effects without alleging misconduct by any private person or organization.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-588600, EV-588601, EV-588602, EV-101526, EV-101527\n\n## Proposed record changes\n\n- legislation / us-119-s-5886 — Add S. 5886, the CLAIM Act, as introduced on December 9, 2026, by Sen. Richard Blumenthal with Sen. Adam Schiff as cosponsor. Record the two readings and referral to the Senate Judiciary Committee as the latest documented action and link the introduced text. (EV-588600, EV-588601, EV-588602)\n\n## Draft distribution copy\n\nmanual — The Senate referred the CLAIM Act &#40;S. 5886&#41; to the Judiciary Committee on December 9. The bill would let people injured by AI systems they did not use sue model developers in specified circumstances. It also sets out when someone who modifies an open-weight model would be treated as its developer for an injury linked to the change. https://theopenfrontier.org/ledger/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -382,78 +384,14 @@
     "lastFailedStage": null,
     "nextRetryAfter": null
   },
-  "actionableNotes": [
-    {
-      "id": "needs-editorial-draft-lead-119-s-5886-s-5886-is-clear-liability-for-artificial-i",
-      "createdAt": "2026-12-14T16:47:14.870Z",
-      "message": "Verified primary lead \"S. 5886 (IS) - Clear Liability for Artificial Intelligence Misconduct Act\" is awaiting authored editorial handoff prose (seed via `run.mjs seed` or enable `EDITORIAL_DRAFTER_CMD`).",
-      "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119s5886is",
-      "resolved": false
-    }
-  ],
+  "actionableNotes": [],
   "history": [
     {
       "from": null,
-      "to": "discovered",
-      "at": "2026-12-14T16:47:14.870Z",
-      "actor": "editorial-discover",
-      "reason": "Discovered GovInfo RSS item 119-s-5886"
-    },
-    {
-      "from": "discovered",
-      "to": "verifying_primary",
-      "at": "2026-12-14T16:47:31.741Z",
-      "actor": "editorial-verify",
-      "reason": "Starting primary-source verification"
-    },
-    {
-      "from": "verifying_primary",
-      "to": "preparing_handoff",
-      "at": "2026-12-14T16:47:31.820Z",
-      "actor": "editorial-verify",
-      "reason": "Verified 2 primary source(s)"
-    },
-    {
-      "from": "preparing_handoff",
-      "to": "ready_for_submission",
-      "at": "2026-12-14T17:16:46.681Z",
-      "actor": "editorial-prepare",
-      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
-    },
-    {
-      "from": "ready_for_submission",
-      "to": "submitting_draft",
-      "at": "2026-12-14T17:16:46.681Z",
-      "actor": "editorial-submit",
-      "reason": "Submitting intake revision 1 to editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi"
-    },
-    {
-      "from": "submitting_draft",
       "to": "awaiting_validation",
-      "at": "2026-12-14T17:16:53.738Z",
-      "actor": "editorial-submit",
-      "reason": "Draft PR #17 awaiting Editorial intake validation"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-14T17:19:14.207Z",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #17 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-16T21:25:05.722Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #17 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-16T21:25:06.480Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
+      "reason": "Imported existing PR #17 into durable editorial state"
     }
   ]
 }

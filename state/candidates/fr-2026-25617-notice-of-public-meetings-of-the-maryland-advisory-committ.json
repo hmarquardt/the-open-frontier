@@ -4,16 +4,16 @@
   "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
   "title": "USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
   "category": "regulation",
-  "state": "verified_live",
-  "discoveredAt": "2026-12-16T08:43:52.574Z",
-  "updatedAt": "2026-12-16T21:25:02.864Z",
-  "leadOrigin": "watchlist:federal-register-ai-governance",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-16T16:30:00Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "leadOrigin": "existing-pr-29",
   "fingerprints": {
     "billKeys": [],
     "anchorUrls": [
       "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights"
     ],
-    "normalizedHeadline": "notice of public meetings of the maryland advisory committee to the u s commission on civil rights"
+    "normalizedHeadline": "usccr maryland committee schedules 2027 public meetings on ai in voting administration"
   },
   "sources": [
     {
@@ -24,16 +24,21 @@
       "retrievalDate": "2026-12-16",
       "publicationDate": "2026-12-16",
       "httpStatus": 200,
-      "sha256": "f2bd08d95bac35ba4beb0ab22188d9e5a28a8727b3c37d04d169abcf2a2185b8",
       "accessStatus": "ok",
-      "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
-      "metadata": {
-        "documentNumber": "2026-25617",
-        "agencies": [
-          "Civil Rights Commission"
-        ],
-        "type": "Notice"
-      }
+      "summary": "Official Federal Register notice page (FR Doc. 2026-25617) published December 16, 2026; full notice text subsequently verified via the Federal Register API full-text endpoint (2026-25617.json / full_text/html) and corroborated by the official GovInfo PDF.",
+      "archiveUrl": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf",
+      "title": "Federal Register FR Doc. 2026-25617 official GovInfo PDF",
+      "kind": "primary_document",
+      "publisher": "U.S. Government Publishing Office (Federal Register)",
+      "retrievalDate": "2026-12-16",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Federal Register notice establishing January 14 and February 10, 2027 public Zoom meetings of the USCCR Maryland Advisory Committee on artificial intelligence and its application in voting administration, ZoomGov links, toll-free dial-in, and 30-day written comment email (ebohor@usccr.gov).",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25617.pdf"
     }
   ],
   "handoff": {
@@ -293,9 +298,9 @@
     "base": "main",
     "prNumber": 29,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/29",
-    "submittedInputSha": "b7e64faa66d858aad8ab52af9d3eb6624e87b801",
-    "validatedHeadSha": "86c09b82d575167cf33b9f7954ac29ec030eb25b",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49849246359",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 2,
     "reviewSummary": "# Owner review\n\nUSCCR Maryland committee schedules 2027 public meetings on AI in voting administration\n\nRevision 2 · Incorporate complete Federal Register notice &#40;FR Doc. 2026-25617&#41; via Federal Register API and official GovInfo PDF, verifying AI-in-voting-administration topic, 2027 meeting dates, and public comment channels.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe Federal Register API full-text notice and official GovInfo PDF establish the meeting dates, AI-in-voting topic, registration details, and comment windows. Federal Advisory Committee Act proceedings are advisory only, and open-research implications are editorial interpretation.\n\n- Final meeting agendas are not yet published&#59; the notice states they will be posted to the listed Box folder prior to the meeting dates.\n- The DATES field lists 12:00 p.m. without explicitly stating the time zone in the printed notice text.\n- State advisory committee hearings and reports are advisory under FACA and do not create binding rules.\n- Which experts and institutions will testify at the January 14 and February 10, 2027 sessions&#63;\n- Will the committee examine open-source or proprietary AI tools in voter registration, ballot administration, or election communications&#63;\n\n## Right of reply\n\nThis dispatch reports public agency document metadata and an official website access message. It makes no materially adverse claims about private individuals or organizations.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-200005, EV-200006\n\n## Proposed record changes\n\n- regulatory_event / fr-2026-25617 — Record USCCR Maryland Advisory Committee public meetings &#40;Jan 14 and Feb 10, 2027&#41; and 30-day written comment windows examining AI and its application in voting administration. (EV-200005, EV-200006)\n\n## Draft distribution copy\n\nmanual — The U.S. Commission on Civil Rights Maryland Advisory Committee scheduled Jan. 14 and Feb. 10, 2027 public Zoom meetings to hear expert testimony on AI in voting administration, with open public comment periods and 30-day written comment windows. https://theopenfrontier.org/ledger/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -311,66 +316,10 @@
   "history": [
     {
       "from": null,
-      "to": "discovered",
-      "at": "2026-12-16T08:43:52.574Z",
-      "actor": "editorial-discover",
-      "reason": "Discovered Federal Register document 2026-25617"
-    },
-    {
-      "from": "discovered",
-      "to": "verifying_primary",
-      "at": "2026-12-16T08:44:21.384Z",
-      "actor": "editorial-verify",
-      "reason": "Starting primary-source verification"
-    },
-    {
-      "from": "verifying_primary",
-      "to": "preparing_handoff",
-      "at": "2026-12-16T08:44:21.386Z",
-      "actor": "editorial-verify",
-      "reason": "Verified 1 primary source(s)"
-    },
-    {
-      "from": "preparing_handoff",
-      "to": "ready_for_submission",
-      "at": "2026-12-16T08:45:21.647Z",
-      "actor": "editorial-prepare",
-      "reason": "Pre-flight schema, evidence, and card generation passed (revision 1)"
-    },
-    {
-      "from": "ready_for_submission",
-      "to": "submitting_draft",
-      "at": "2026-12-16T08:45:34.717Z",
-      "actor": "editorial-submit",
-      "reason": "Submitting intake revision 1 to editorial/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ"
-    },
-    {
-      "from": "submitting_draft",
       "to": "awaiting_validation",
-      "at": "2026-12-16T08:45:42.304Z",
-      "actor": "editorial-submit",
-      "reason": "Draft PR #29 awaiting Editorial intake validation"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-16T09:02:45.043Z",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #29 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-16T21:25:02.235Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #29 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-16T21:25:02.864Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/49854293878)"
+      "reason": "Imported existing PR #29 into durable editorial state"
     }
   ]
 }

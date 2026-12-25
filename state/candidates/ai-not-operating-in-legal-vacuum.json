@@ -4,9 +4,9 @@
   "slug": "ai-not-operating-in-legal-vacuum",
   "title": "AI Is Not Operating in a Legal Vacuum",
   "category": "regulation",
-  "state": "archived",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-22T21:30:00Z",
-  "updatedAt": "2026-12-23T15:09:38.919Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-45",
   "fingerprints": {
     "billKeys": [],
@@ -498,8 +498,8 @@
     "prNumber": 45,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/45",
     "submittedInputSha": null,
-    "validatedHeadSha": "ae195a4685718ee8bc8938742250aa7a47dbc650",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/51140722618",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nAI Is Not Operating in a Legal Vacuum\n\nRevision 1 · Initial verification-queue submission after the December 22, 2026 White House Super Intelligence Force legal memorandum was reported but not located in primary form.\n\nDisposition: verification_queue. Editorial status: pending_verification. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe enforcement record is verified against FTC, EEOC, FCC and SEC primary documents. The memorandum&#39;s existence, description and quotations are attributed to Associated Press and Washington Examiner reporting&#59; no official primary text was located. Its legal conclusions and completeness remain an explicit unknown.\n\n- The White House legal memorandum was not located in primary form&#59; its contents rest on Associated Press and Washington Examiner reporting.\n- This is a verification-queue lead, not a cleared news dispatch&#59; no claim treats the memorandum as verified primary evidence.\n- The enforcement record described is illustrative, not a complete census of all AI-related enforcement.\n- Will the White House publish the full memorandum and any accompanying legal analysis&#63;\n- Which statutes and agencies does the memorandum rely on for frontier-model risks as distinct from consumer, employment, securities and cyber conduct&#63;\n- Does any existing statute impose ex ante catastrophic-risk duties without new legislation&#63;\n\n## Right of reply\n\nReports official agency actions and attributed White House and news reporting without naming or making adverse claims about a private institution&#59; re-assess if company-specific allegations are added.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nmanual — The White House Super Intelligence Force reportedly circulated a legal memorandum mapping existing federal laws onto AI harms. No primary text has been released. Our verification-queue draft records the documented enforcement record and the sourcing gap. https://theopenfrontier.org/ledger/ai-not-operating-in-legal-vacuum/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -515,17 +515,10 @@
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-22T19:03:46.053Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #45 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "archived",
-      "at": "2026-12-23T15:09:38.919Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed closed PR #45 without merge or published article; archived with research history preserved"
     }
   ]
 }

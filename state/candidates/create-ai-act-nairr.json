@@ -4,9 +4,9 @@
   "slug": "create-ai-act-nairr",
   "title": "House passes CREATE AI Act, but research compute access has eligibility limits",
   "category": "legislation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-17T12:38:15.810Z",
-  "updatedAt": "2026-12-17T13:10:50.494Z",
+  "updatedAt": "2026-12-25T10:30:53.954Z",
   "leadOrigin": "existing-pr-34",
   "fingerprints": {
     "billKeys": [
@@ -234,8 +234,8 @@
     "prNumber": 34,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/34",
     "submittedInputSha": null,
-    "validatedHeadSha": "64cd5ce56e3af68d7faa2bebb010e8f4b79bc979",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/50054756192",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nHouse passes CREATE AI Act, but research compute access has eligibility limits\n\nRevision 1 · Initial dispatch on House passage and operative access, fee and open-source provisions.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThis dispatch reads the House-engrossed bill and official floor record. The provisions are proposed, not enacted obligations. Discussion of effects on unaffiliated developers and small firms is editorial interpretation&#59; actual allocation, funding and costs remain unknown.\n\n- Verified House passage&#59; subsequent Senate referral was not independently established from an accessible official record.\n- The bill authorizes a framework, not a promised hardware allocation, price, universal entitlement or enacted appropriation.\n- Pilot results and the floor statements about its success have not been independently evaluated.\n- What categories of unaffiliated researchers or small companies, if any, would NSF and OSTP add&#63;\n- What funding, allocation criteria, supported workloads, license terms and capacity would an implemented service offer&#63;\n- Will the Senate consider or modify the passed version&#63;\n\n## Right of reply\n\nReports the official legislative text and floor proceedings, with explicitly labelled interpretation&#59; no materially adverse factual claim about a third party.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\n- legislation / us-119-hr-2385 — Add H.R. 2385 as House-passed proposed legislation dated December 14, 2026. Record conditional NAIRR establishment, access eligibility, open-source&#47;interoperability guidance and fee schedule. Verify Senate action before updating status beyond House passage. (EV-238500, EV-238501)\n\n## Draft distribution copy\n\nmanual — The House passed H.R. 2385 on Dec. 14. The CREATE AI Act would expand research compute access and support a conditional free tier, but independent developers and unfunded startups do not automatically qualify. Read the proposed eligibility and fee rules. https://theopenfrontier.org/ledger/create-ai-act-nairr/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -251,24 +251,10 @@
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-17T12:52:09.580Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #34 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-17T13:10:49.680Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #34 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-17T13:10:50.494Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/50060391761)"
     }
   ]
 }
