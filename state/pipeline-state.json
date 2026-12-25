@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:27:01.518Z",
+  "updatedAt": "2026-12-25T12:27:15.812Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -163,8 +163,8 @@
       "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
       "slug": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
       "title": "House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal",
-      "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-25T12:15:03.247Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-25T12:27:15.811Z",
       "prNumber": 32,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/32",
       "revision": 1,
