@@ -4,9 +4,9 @@
   "slug": "black-forest-labs-house-ai-policy-testimony",
   "title": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-16T16:30:00Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:25:09.792Z",
   "leadOrigin": "existing-pr-4",
   "fingerprints": {
     "billKeys": [],
@@ -197,6 +197,20 @@
       "at": "2026-12-25T11:58:46.163Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head 19fd0fa"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:25:09.385Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #4 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:25:09.792Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
