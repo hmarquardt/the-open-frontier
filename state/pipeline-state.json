@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:26:47.331Z",
+  "updatedAt": "2026-12-25T12:27:01.518Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -152,8 +152,8 @@
       "storyId": "landsman-federal-ai-regulator-act",
       "slug": "landsman-federal-ai-regulator-act",
       "title": "Landsman’s published AI bill draft calls for registration and systemic-risk licensing",
-      "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-25T12:15:03.247Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-25T12:27:01.517Z",
       "prNumber": 43,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/43",
       "revision": 2,
