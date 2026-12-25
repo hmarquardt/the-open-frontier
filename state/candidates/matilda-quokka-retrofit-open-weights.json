@@ -4,9 +4,9 @@
   "slug": "matilda-quokka-retrofit-open-weights",
   "title": "Matilda Quokka 1 releases 40B open weights by reusing trained layers",
   "category": "open-weight-research",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-17T12:42:22.800Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:27:45.231Z",
   "leadOrigin": "existing-pr-36",
   "fingerprints": {
     "billKeys": [],
@@ -269,6 +269,20 @@
       "at": "2026-12-25T11:54:04.697Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head 0cd18fc"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:27:44.771Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #36 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:27:45.231Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
