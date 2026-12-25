@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:27:59.341Z",
+  "updatedAt": "2026-12-25T12:28:13.577Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -229,8 +229,8 @@
       "storyId": "open-source-ai-leadership-act-senate-companion",
       "slug": "open-source-ai-leadership-act-senate-companion",
       "title": "Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy",
-      "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-25T12:15:03.247Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-25T12:28:13.576Z",
       "prNumber": 15,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
       "revision": 2,
