@@ -4,9 +4,9 @@
   "slug": "frontier-model-visibility-act-banks-kim",
   "title": "Bipartisan Senate Bill Proposes Commerce Oversight, Emergency Orders and an Undefined Open-Weight Carve-Out",
   "category": "legislation",
-  "state": "awaiting_validation",
+  "state": "verified_live",
   "discoveredAt": "2026-12-14T23:51:21Z",
-  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "updatedAt": "2026-12-25T11:56:53.679Z",
   "leadOrigin": "existing-pr-19",
   "fingerprints": {
     "billKeys": [],
@@ -412,6 +412,20 @@
       "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #19 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "released",
+      "at": "2026-12-25T11:56:52.925Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #19 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T11:56:53.679Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
