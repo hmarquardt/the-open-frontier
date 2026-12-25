@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:56:09.491Z",
+  "updatedAt": "2026-12-25T11:56:31.574Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -207,8 +207,8 @@
       "storyId": "national-security-presidential-memorandum-nspm-19",
       "slug": "national-security-presidential-memorandum-nspm-19",
       "title": "NSPM-19 Mandates Federal AI Cyber Assessments and Conditional Enforcement Discretion for Security Research",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-25T10:30:53.954Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-25T11:56:31.570Z",
       "prNumber": 24,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/24",
       "revision": 2,
