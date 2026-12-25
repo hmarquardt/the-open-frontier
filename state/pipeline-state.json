@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:28:56.924Z",
+  "updatedAt": "2026-12-25T12:29:10.730Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -273,8 +273,8 @@
       "storyId": "trace-act-ai-platform-registration",
       "slug": "trace-act-ai-platform-registration",
       "title": "TRACE Act text details user ID rules, derived models and safe harbor",
-      "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-25T12:15:03.247Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-25T12:29:10.728Z",
       "prNumber": 3,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
       "revision": 4,

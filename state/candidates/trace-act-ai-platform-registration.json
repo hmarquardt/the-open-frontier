@@ -4,9 +4,9 @@
   "slug": "trace-act-ai-platform-registration",
   "title": "TRACE Act text details user ID rules, derived models and safe harbor",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-16T16:30:00Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:29:10.728Z",
   "leadOrigin": "existing-pr-3",
   "fingerprints": {
     "billKeys": [
@@ -543,6 +543,20 @@
       "at": "2026-12-25T11:59:08.749Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head 1e43992"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:29:10.307Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #3 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:29:10.728Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
