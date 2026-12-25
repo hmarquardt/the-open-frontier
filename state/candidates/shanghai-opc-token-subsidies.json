@@ -4,9 +4,9 @@
   "slug": "shanghai-opc-token-subsidies",
   "title": "Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-23T15:35:00Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:28:42.860Z",
   "leadOrigin": "existing-pr-50",
   "fingerprints": {
     "billKeys": [],
@@ -341,6 +341,20 @@
       "at": "2026-12-25T11:51:01.723Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head f23dd53"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:28:42.452Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #50 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:28:42.860Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
