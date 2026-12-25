@@ -4,9 +4,9 @@
   "slug": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
   "title": "USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-16T16:30:00Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:26:18.979Z",
   "leadOrigin": "existing-pr-29",
   "fingerprints": {
     "billKeys": [],
@@ -327,6 +327,20 @@
       "at": "2026-12-25T11:55:47.096Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head 86c09b8"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:26:18.535Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #29 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:26:18.979Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
