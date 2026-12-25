@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:58:24.259Z",
+  "updatedAt": "2026-12-25T11:58:46.164Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -31,8 +31,8 @@
       "storyId": "black-forest-labs-house-ai-policy-testimony",
       "slug": "black-forest-labs-house-ai-policy-testimony",
       "title": "Black Forest Labs outlines open-model regulatory proposals in House testimony",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-25T10:30:53.954Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-25T11:58:46.163Z",
       "prNumber": 4,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
       "revision": 2,
