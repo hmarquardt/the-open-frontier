@@ -1,5 +1,206 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:59:08.752Z",
-  "entries": []
+  "updatedAt": "2026-12-25T11:59:42.554Z",
+  "entries": [
+    {
+      "dedupeKey": "india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:feda1b800ad94dc0be287952ce9fd7eb59b4a30f",
+      "kind": "ready_for_owner_review",
+      "storyId": "india-whatsapp-ai-agent-complaint",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: India's CCI examines complaint over WhatsApp restrictions on rival AI agents",
+      "summary": "### Editorial Candidate Ready · India's CCI examines complaint over WhatsApp restrictions on rival AI agents\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/51\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/india-whatsapp-ai-agent-complaint/editorial/candidates/india-whatsapp-ai-agent-complaint/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51366948540\n- **Factual Summary:** India's competition watchdog is reportedly examining a complaint that WhatsApp's policy on general-purpose AI assistants excludes rival agents while Meta promotes its Muse agent. The complaint itself is not public, and no CCI finding has been issued.\n- **Evidence Status:** 8 evidence record(s) (4 `verified_"
+    },
+    {
+      "dedupeKey": "shanghai-opc-token-subsidies:ready_for_owner_review:2:f23dd53aa082c30eb2ab98c145ee0b0540f8623b",
+      "kind": "ready_for_owner_review",
+      "storyId": "shanghai-opc-token-subsidies",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups",
+      "summary": "### Editorial Candidate Ready · Shanghai announces AI token subsidies of up to 5,000 yuan a month for micro-startups\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/50\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/shanghai-opc-token-subsidies/editorial/candidates/shanghai-opc-token-subsidies/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51369079299\n- **Factual Summary:** Shanghai published a policy package announcing AI token subsidies of up to 5,000 yuan a month and 50,000 yuan per eligible micro-enterprise, to be delivered through OPC communities and a city platform; launch and disbursement details were not published.\n- **Evidence Status:** 3 evidence record(s) (3 `verified"
+    },
+    {
+      "dedupeKey": "export-controls-modernization-act-2026:ready_for_owner_review:1:09b73cba3ff2972e5a547152476cd5028d80b51b",
+      "kind": "ready_for_owner_review",
+      "storyId": "export-controls-modernization-act-2026",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Congress passes AI chip export controls, including remote access and model extraction provisions",
+      "summary": "### Editorial Candidate Ready · Congress passes AI chip export controls, including remote access and model extraction provisions\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/47\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/export-controls-modernization-act-2026/editorial/candidates/export-controls-modernization-act-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51178948894\n- **Factual Summary:** S. 6088 passed the House 331–0 after Senate passage. The enrolled bill adds chip licensing and remote access rules, export security, and measures targeting unauthorized industrial-scale extraction of closed-source models.\n- **Evidence Status:** 5 evidence record(s) (5 `verified"
+    },
+    {
+      "dedupeKey": "landsman-federal-ai-regulator-act:ready_for_owner_review:2:824c4914fe94c8d2aaa5912e4c7c9a299020a937",
+      "kind": "ready_for_owner_review",
+      "storyId": "landsman-federal-ai-regulator-act",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Landsman’s published AI bill draft calls for registration and systemic-risk licensing",
+      "summary": "### Editorial Candidate Ready · Landsman’s published AI bill draft calls for registration and systemic-risk licensing\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/43\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/landsman-federal-ai-regulator-act/editorial/candidates/landsman-federal-ai-regulator-act/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50387444542\n- **Factual Summary:** The sponsor’s published draft proposes 30-day advance registration for general-purpose models, a separate licensing regime for systemic-risk models, and incident reporting. The official House record identifies H.R. 11497; its numbered introduced text still needs reconciliation.\n- **Evidence Status:"
+    },
+    {
+      "dedupeKey": "mistral-5-open-weight-license-conditions:ready_for_owner_review:1:ab440d824b20328ec1f724fe46a7bd0dc9078f3e",
+      "kind": "ready_for_owner_review",
+      "storyId": "mistral-5-open-weight-license-conditions",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Mistral 5 releases open weights under a conditional commercial license",
+      "summary": "### Editorial Candidate Ready · Mistral 5 releases open weights under a conditional commercial license\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/42\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/mistral-5-open-weight-license-conditions/editorial/candidates/mistral-5-open-weight-license-conditions/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385609525\n- **Factual Summary:** Mistral’s Nano and Flash previews use a modified MIT license with separate licensing triggers for model-as-a-service businesses and companies above a group revenue threshold, plus defined exclusions.\n- **Evidence Status:** 3 evidence record(s) (3 `verified_primary`), anchor `EV-261806`, revision 1."
+    },
+    {
+      "dedupeKey": "anthropic-embedded-evaluator-policy-principles:ready_for_owner_review:1:309438c12ba29db4fc39c77b889c523916623da0",
+      "kind": "ready_for_owner_review",
+      "storyId": "anthropic-embedded-evaluator-policy-principles",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Anthropic proposes embedded evaluator laws for frontier AI developers",
+      "summary": "### Editorial Candidate Ready · Anthropic proposes embedded evaluator laws for frontier AI developers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/41\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/anthropic-embedded-evaluator-policy-principles/editorial/candidates/anthropic-embedded-evaluator-policy-principles/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385606639\n- **Factual Summary:** Anthropic’s seven principles call for continuous independent review inside selected frontier labs, while proposing government intervention, safeguards for sensitive material and phased evaluator capacity.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-26180"
+    },
+    {
+      "dedupeKey": "perplexity-hydra-open-weight-research-agents:ready_for_owner_review:1:b00af4efa523334adc49c932dc349634e7eed4be",
+      "kind": "ready_for_owner_review",
+      "storyId": "perplexity-hydra-open-weight-research-agents",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Perplexity releases downloadable Hydra research model and agent harness",
+      "summary": "### Editorial Candidate Ready · Perplexity releases downloadable Hydra research model and agent harness\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/40\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/perplexity-hydra-open-weight-research-agents/editorial/candidates/perplexity-hydra-open-weight-research-agents/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385597192\n- **Factual Summary:** Hydra 1 Flash pairs MIT-licensed model weights with an Apache-licensed research harness. Its 321-billion-parameter architecture makes the distinction between legal access and affordable self-hosting important.\n- **Evidence Status:** 4 evidence record(s) (4 `verified_primary`), anchor `EV-26"
+    },
+    {
+      "dedupeKey": "house-democratic-ai-bill-of-rights:ready_for_owner_review:1:ad90d0f3588476c869733a2653930cadbdc30763",
+      "kind": "ready_for_owner_review",
+      "storyId": "house-democratic-ai-bill-of-rights",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: House Democrats propose predeployment AI reviews and token fees",
+      "summary": "### Editorial Candidate Ready · House Democrats propose predeployment AI reviews and token fees\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/39\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/house-democratic-ai-bill-of-rights/editorial/candidates/house-democratic-ai-bill-of-rights/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385196565\n- **Factual Summary:** The House Democratic Commission’s AI Bill of Rights sets out an agenda for the incoming Congress, including frontier-model oversight and fees intended to fund public benefits and research compute.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-261803`, revision 1.\n- **Right of Reply:**"
+    },
+    {
+      "dedupeKey": "four-state-frontier-ai-injunction:ready_for_owner_review:1:526bccc94b8679dec2112160b4343de1c33b78a1",
+      "kind": "ready_for_owner_review",
+      "storyId": "four-state-frontier-ai-injunction",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Four states ask a federal court to oversee high-risk AI development",
+      "summary": "### Editorial Candidate Ready · Four states ask a federal court to oversee high-risk AI development\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/38\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/four-state-frontier-ai-injunction/editorial/candidates/four-state-frontier-ai-injunction/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50385019150\n- **Factual Summary:** A Rhode Island federal complaint and narrower preliminary injunction motion seek outside oversight of frontier research and releases. The complaint also proposes computing-resource limits. Neither filing is a court order.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-261801`, revisio"
+    },
+    {
+      "dedupeKey": "matilda-quokka-retrofit-open-weights:ready_for_owner_review:1:0cd18fcffb278d80d10d640c77f2725f25f2be51",
+      "kind": "ready_for_owner_review",
+      "storyId": "matilda-quokka-retrofit-open-weights",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Matilda Quokka 1 releases 40B open weights by reusing trained layers",
+      "summary": "### Editorial Candidate Ready · Matilda Quokka 1 releases 40B open weights by reusing trained layers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/36\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/matilda-quokka-retrofit-open-weights/editorial/candidates/matilda-quokka-retrofit-open-weights/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50055453820\n- **Factual Summary:** Maincode's public model release uses pretrained Qwen layers and reports 8,800 GPU-hours for base-model training. Its estimated compute savings exclude post-training and the cost of the upstream models.\n- **Evidence Status:** 3 evidence record(s) (3 `verified_primary`), anchor `EV-200010`, revision 1.\n- **Righ"
+    },
+    {
+      "dedupeKey": "tax-ai-data-centers-act:ready_for_owner_review:1:e1a563d680da5876a0fbb2e9a71c7684faab94d7",
+      "kind": "ready_for_owner_review",
+      "storyId": "tax-ai-data-centers-act",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh",
+      "summary": "### Editorial Candidate Ready · Congressional proposals would tax large AI data centers at 10 or 20 cents per kWh\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/35\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/tax-ai-data-centers-act/editorial/candidates/tax-ai-data-centers-act/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50055071049\n- **Factual Summary:** S. 5962 and H.R. 11462 were introduced December 15. The sponsors' published draft taxes electricity at AI facilities with at least 20 MW peak demand, with research and government exceptions.\n- **Evidence Status:** 5 evidence record(s) (5 `verified_primary`), anchor `EV-596200`, revision 1.\n- **Right of Reply:** `not_requi"
+    },
+    {
+      "dedupeKey": "create-ai-act-nairr:ready_for_owner_review:1:64cd5ce56e3af68d7faa2bebb010e8f4b79bc979",
+      "kind": "ready_for_owner_review",
+      "storyId": "create-ai-act-nairr",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: House passes CREATE AI Act, but research compute access has eligibility limits",
+      "summary": "### Editorial Candidate Ready · House passes CREATE AI Act, but research compute access has eligibility limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/34\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/create-ai-act-nairr/editorial/candidates/create-ai-act-nairr/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/50054756192\n- **Factual Summary:** H.R. 2385 passed the House December 14. It would formalize a national AI research resource with conditional free-tier access, eligibility criteria and open-source interoperability guidelines.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `EV-238500`, revision 1.\n- **Right of Reply:** `not_required` (not"
+    },
+    {
+      "dedupeKey": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen:ready_for_owner_review:1:d49c277461ba79b9af062c6666e7d805d6b7deae",
+      "kind": "ready_for_owner_review",
+      "storyId": "lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal",
+      "summary": "### Editorial Candidate Ready · House CLAIM Act H.R. 11312 mirrors Senate AI nonuser liability proposal\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/32\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen/editorial/candidates/lead-119-hr-11312-h-r-11312-ih-clear-liability-for-artificial-intelligen/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49848400234\n- **Factual Summary:** House bill H.R. 11312 would let nonusers sue AI model developers under strict liability rules matching S. 5886. Rep. Lori Trahan introduced the bill on December 9 and the House referred it to the Judiciary Committee.\n- **Evidence Statu"
+    },
+    {
+      "dedupeKey": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ:ready_for_owner_review:2:86c09b82d575167cf33b9f7954ac29ec030eb25b",
+      "kind": "ready_for_owner_review",
+      "storyId": "fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: USCCR Maryland committee schedules 2027 public meetings on AI in voting administration",
+      "summary": "### Editorial Candidate Ready · USCCR Maryland committee schedules 2027 public meetings on AI in voting administration\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/29\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/editorial/candidates/fr-2026-25617-notice-of-public-meetings-of-the-maryland-advisory-committ/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49849246359\n- **Factual Summary:** A December 16 Federal Register notice sets January 14 and February 10, 2027 public Zoom meetings for the Maryland Advisory Committee to hear expert testimony on AI in voting administration and accept written comments.\n-"
+    },
+    {
+      "dedupeKey": "doral-declaration:ready_for_owner_review:2:20f3fef034c7ed5992ed981074b849ce739e9524",
+      "kind": "ready_for_owner_review",
+      "storyId": "doral-declaration",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: G20 Doral Declaration backs risk-based technology deployment and stronger IP protection",
+      "summary": "### Editorial Candidate Ready · G20 Doral Declaration backs risk-based technology deployment and stronger IP protection\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/28\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/doral-declaration/editorial/candidates/doral-declaration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49848809056\n- **Factual Summary:** G20 leaders endorsed sector-specific, risk-based approaches to emerging technologies, including Super Intelligence, alongside intellectual property protection, technical interoperability and regulatory modernization.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-200004`, revision 2.\n- **Right of"
+    },
+    {
+      "dedupeKey": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi:ready_for_owner_review:2:3c25796eaddc372f2f7560dc48835c5ddb0aa89b",
+      "kind": "ready_for_owner_review",
+      "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Senate bill would make AI model developers liable for certain injuries to nonusers",
+      "summary": "### Editorial Candidate Ready · Senate bill would make AI model developers liable for certain injuries to nonusers\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/17\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/editorial/candidates/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847889692\n- **Factual Summary:** The CLAIM Act would let people injured by AI systems they did not use sue model developers under specified conditions. The Senate read S. 5886 twice and referred it to the Judiciary Committee on December 9.\n- **Evidence Stat"
+    },
+    {
+      "dedupeKey": "open-source-ai-leadership-act-senate-companion:ready_for_owner_review:2:eebe84b402022dcf95019ce7131759492e857128",
+      "kind": "ready_for_owner_review",
+      "storyId": "open-source-ai-leadership-act-senate-companion",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy",
+      "summary": "### Editorial Candidate Ready · Senate S. 5896 and House H.R. 10152 propose federal open-AI model policy\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/15\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/open-source-ai-leadership-act-senate-companion/editorial/candidates/open-source-ai-leadership-act-senate-companion/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49344286771\n- **Factual Summary:** Senator Tom Cotton introduced S. 5896 on December 10 as a companion to H.R. 10152, ordered reported 26-21 by House Energy and Commerce. Neither bill is enacted law; both direct Commerce open-model coordination and deny ban authority under this Act.\n- **Evidence Status:** 8 evidence rec"
+    },
+    {
+      "dedupeKey": "house-cyber-defense-authorized-ai-testing:ready_for_owner_review:2:9360aa4623f996e6e0dd3de6a67ccaef1e806079",
+      "kind": "ready_for_owner_review",
+      "storyId": "house-cyber-defense-authorized-ai-testing",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: House hearing submissions debate AI defense and legal protections for security testing",
+      "summary": "### Editorial Candidate Ready · House hearing submissions debate AI defense and legal protections for security testing\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/6\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/house-cyber-defense-authorized-ai-testing/editorial/candidates/house-cyber-defense-authorized-ai-testing/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847443952\n- **Factual Summary:** Armadin's policy chief urged Congress to protect authorized security testing while regulating harmful behavior. AI Now's written testimony stressed basic cybersecurity investment and questioned reliance on defensive AI tools.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_"
+    },
+    {
+      "dedupeKey": "black-forest-labs-house-ai-policy-testimony:ready_for_owner_review:2:19fd0fa853898d0120cd9f2bebd96e4d53bcf316",
+      "kind": "ready_for_owner_review",
+      "storyId": "black-forest-labs-house-ai-policy-testimony",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Black Forest Labs outlines open-model regulatory proposals in House testimony",
+      "summary": "### Editorial Candidate Ready · Black Forest Labs outlines open-model regulatory proposals in House testimony\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/4\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/black-forest-labs-house-ai-policy-testimony/editorial/candidates/black-forest-labs-house-ai-policy-testimony/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49847032524\n- **Factual Summary:** Written testimony submitted to the House Judiciary subcommittee on December 10 calls for pre-release risk evaluation and rules that account for the limits of developer control over distributed models.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anchor `EV-119635`,"
+    },
+    {
+      "dedupeKey": "trace-act-ai-platform-registration:ready_for_owner_review:4:1e43992de3435189269f04b2cdec0dd77263f9a3",
+      "kind": "ready_for_owner_review",
+      "storyId": "trace-act-ai-platform-registration",
+      "sentAt": "2026-12-25T10:30:53.954Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: TRACE Act text details user ID rules, derived models and safe harbor",
+      "summary": "### Editorial Candidate Ready · TRACE Act text details user ID rules, derived models and safe harbor\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/3\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/trace-act-ai-platform-registration/editorial/candidates/trace-act-ai-platform-registration/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/49846579896\n- **Factual Summary:** Official GPO text for H.R. 11301 (TRACE Act) shows covered platforms must verify downloader contact details and uploader government IDs or beneficial owners for covered foreign-entity models and derivatives, subject to Commerce parameter thresholds.\n- **Evidence Status:** 9 evidence record(s) (9 `verified_primary`"
+    }
+  ]
 }
