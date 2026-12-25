@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:57:15.095Z",
+  "updatedAt": "2026-12-25T11:57:38.071Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -174,8 +174,8 @@
       "storyId": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
       "title": "Senate bill would make AI model developers liable for certain injuries to nonusers",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-25T10:30:53.954Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-25T11:57:38.069Z",
       "prNumber": 17,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
       "revision": 2,

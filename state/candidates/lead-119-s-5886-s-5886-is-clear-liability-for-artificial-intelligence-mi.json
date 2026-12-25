@@ -4,9 +4,9 @@
   "slug": "lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi",
   "title": "Senate bill would make AI model developers liable for certain injuries to nonusers",
   "category": "legislation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-16T16:30:00Z",
-  "updatedAt": "2026-12-25T10:30:53.954Z",
+  "updatedAt": "2026-12-25T11:57:38.069Z",
   "leadOrigin": "existing-pr-17",
   "fingerprints": {
     "billKeys": [
@@ -371,10 +371,10 @@
     "prNumber": 17,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/17",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "3c25796eaddc372f2f7560dc48835c5ddb0aa89b",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/49847889692",
     "revision": 2,
-    "reviewSummary": "# Owner review\n\nSenate bill would make AI model developers liable for certain injuries to nonusers\n\nRevision 2 · Add verified federal civicResponse metadata &#40;S. 5886&#41; using existing House&#47;Senate contact records and confirm legislative status as of December 16.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe supplied bill status record lists introduction and referral as the latest action. S. 5886 is an introduced bill, and the provisions described here are proposals. The assessment of what the bill could mean for open-weight developers is labeled editorial&#95;interpretation.\n\n- The dispatch reflects the introduced version and the latest action shown in the supplied bill status record.\n- The introduced text does not specify how to measure whether a change to model weights substantially changes a capability or behavior.\n- Will the Senate Judiciary Committee consider or amend the bill&#63;\n- If enacted as introduced, what evidence would courts use to determine whether a weight modification substantially changed a capability or behavior that gave rise to an injury&#63;\n\n## Right of reply\n\nThe dispatch describes a public legislative proposal and its potential effects without alleging misconduct by any private person or organization.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-588600, EV-588601, EV-588602, EV-101526, EV-101527\n\n## Proposed record changes\n\n- legislation / us-119-s-5886 — Add S. 5886, the CLAIM Act, as introduced on December 9, 2026, by Sen. Richard Blumenthal with Sen. Adam Schiff as cosponsor. Record the two readings and referral to the Senate Judiciary Committee as the latest documented action and link the introduced text. (EV-588600, EV-588601, EV-588602)\n\n## Draft distribution copy\n\nmanual — The Senate referred the CLAIM Act &#40;S. 5886&#41; to the Judiciary Committee on December 9. The bill would let people injured by AI systems they did not use sue model developers in specified circumstances. It also sets out when someone who modifies an open-weight model would be treated as its developer for an injury linked to the change. https://theopenfrontier.org/ledger/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
+    "reviewSummary": "# Owner review\n\nSenate bill would make AI model developers liable for certain injuries to nonusers\n\nRevision 2 · Add verified federal civicResponse metadata &#40;S. 5886&#41; using existing House&#47;Senate contact records and confirm legislative status as of December 16.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe supplied bill status record lists introduction and referral as the latest action. S. 5886 is an introduced bill, and the provisions described here are proposals. The assessment of what the bill could mean for open-weight developers is labeled editorial&#95;interpretation.\n\n- The dispatch reflects the introduced version and the latest action shown in the supplied bill status record.\n- The introduced text does not specify how to measure whether a change to model weights substantially changes a capability or behavior.\n- Will the Senate Judiciary Committee consider or amend the bill&#63;\n- If enacted as introduced, what evidence would courts use to determine whether a weight modification substantially changed a capability or behavior that gave rise to an injury&#63;\n\n## Right of reply\n\nThe dispatch describes a public legislative proposal and its potential effects without alleging misconduct by any private person or organization.\n\nStatus: not_required. Recipients: none.\n\n## Civic response\n\nReview the policy status, cited provisions, office channels, deadlines and verification dates in the draft frontmatter.\nCivic evidence: EV-588600, EV-588601, EV-588602, EV-101526, EV-101527\n\n## Proposed record changes\n\n- legislation / us-119-s-5886 — Add S. 5886, the CLAIM Act, as introduced on December 9, 2026, by Sen. Richard Blumenthal with Sen. Adam Schiff as cosponsor. Record the two readings and referral to the Senate Judiciary Committee as the latest documented action and link the introduced text. (EV-588600, EV-588601, EV-588602)\n\n## Draft distribution copy\n\nmanual — The Senate referred the CLAIM Act &#40;S. 5886&#41; to the Judiciary Committee on December 9. The bill would let people injured by AI systems they did not use sue model developers in specified circumstances. It also sets out when someone who modifies an open-weight model would be treated as its developer for an injury linked to the change. https://theopenfrontier.org/ledger/lead-119-s-5886-s-5886-is-clear-liability-for-artificial-intelligence-mi/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,
@@ -392,6 +392,13 @@
       "at": "2026-12-25T10:30:53.954Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #17 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-25T11:57:38.069Z",
+      "actor": "editorial-reconcile",
+      "reason": "Editorial intake validated head 3c25796"
     }
   ]
 }
