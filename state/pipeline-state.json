@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:58:01.106Z",
+  "updatedAt": "2026-12-25T11:58:24.259Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -119,8 +119,8 @@
       "storyId": "house-cyber-defense-authorized-ai-testing",
       "slug": "house-cyber-defense-authorized-ai-testing",
       "title": "House hearing submissions debate AI defense and legal protections for security testing",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-25T10:30:53.954Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-25T11:58:24.258Z",
       "prNumber": 6,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/6",
       "revision": 2,
