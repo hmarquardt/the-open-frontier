@@ -4,9 +4,9 @@
   "slug": "anthropic-embedded-evaluator-policy-principles",
   "title": "Anthropic proposes embedded evaluator laws for frontier AI developers",
   "category": "institutional",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-18T20:49:45.811Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:24:55.953Z",
   "leadOrigin": "existing-pr-41",
   "fingerprints": {
     "billKeys": [],
@@ -208,6 +208,20 @@
       "at": "2026-12-25T11:52:35.465Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head 309438c"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:24:55.488Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #41 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:24:55.953Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
