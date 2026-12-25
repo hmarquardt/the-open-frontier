@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:26:33.496Z",
+  "updatedAt": "2026-12-25T12:26:47.331Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -130,8 +130,8 @@
       "storyId": "house-democratic-ai-bill-of-rights",
       "slug": "house-democratic-ai-bill-of-rights",
       "title": "House Democrats propose predeployment AI reviews and token fees",
-      "state": "ready_for_owner_review",
-      "updatedAt": "2026-12-25T12:15:03.247Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-25T12:26:47.330Z",
       "prNumber": 39,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/39",
       "revision": 1,

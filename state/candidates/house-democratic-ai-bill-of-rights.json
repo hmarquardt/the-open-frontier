@@ -4,9 +4,9 @@
   "slug": "house-democratic-ai-bill-of-rights",
   "title": "House Democrats propose predeployment AI reviews and token fees",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-18T20:47:17.013Z",
-  "updatedAt": "2026-12-25T12:15:03.247Z",
+  "updatedAt": "2026-12-25T12:26:47.330Z",
   "leadOrigin": "existing-pr-39",
   "fingerprints": {
     "billKeys": [],
@@ -239,6 +239,20 @@
       "at": "2026-12-25T11:53:20.666Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head ad90d0f"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-25T12:26:46.867Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #39 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-25T12:26:47.330Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/51376694372)"
     }
   ]
 }
