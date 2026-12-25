@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:15:55.732Z",
+  "updatedAt": "2026-12-25T12:24:42.326Z",
   "lastDiscoveryAt": "2026-12-25T10:30:53.954Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -9,8 +9,8 @@
       "storyId": "ai-not-operating-in-legal-vacuum",
       "slug": "ai-not-operating-in-legal-vacuum",
       "title": "AI Is Not Operating in a Legal Vacuum",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-25T10:30:53.954Z",
+      "state": "archived",
+      "updatedAt": "2026-12-25T12:24:42.323Z",
       "prNumber": 45,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/45",
       "revision": 1,
