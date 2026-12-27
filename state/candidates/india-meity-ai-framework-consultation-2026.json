@@ -4,9 +4,9 @@
   "slug": "india-meity-ai-framework-consultation-2026",
   "title": "India opens consultation on a future AI law, with questions on agents and open weights",
   "category": "regulation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-27T18:05:00Z",
-  "updatedAt": "2026-12-27T18:03:08.201Z",
+  "updatedAt": "2026-12-27T18:19:51.426Z",
   "leadOrigin": "existing-pr-60",
   "fingerprints": {
     "billKeys": [],
@@ -220,10 +220,10 @@
     "prNumber": 60,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/60",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "1c433255b1c5efc00c9ea790d74655ad60af3803",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52148021263",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nIndia opens consultation on a future AI law, with questions on agents and open weights\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe MeitY PDF is a primary consultation document dated December 24, 2026. It is explicitly a draft for stakeholder consultation and states that it does not represent a final government decision. The paper poses 26 questions and enacts no obligations&#59; interpretations about effects on developers and open-weight releases are ours.\n\n- The consultation paper is not a draft statute and states expressly that it does not represent a final government decision.\n- The exact MyGov consultation URL is not printed in the PDF&#59; submission instructions name the email address and MyGov Portal.\n- No official summary of comments or timeline for a draft law was published at retrieval.\n- No independent estimate of compliance costs or effects on competition was performed&#59; the analysis is not legal advice.\n- Which legislative path will MeitY recommend, and when would a draft AI bill appear&#63;\n- What thresholds or criteria would trigger mandatory pre-release evaluations, and would open-weight releases be covered&#63;\n- How would India regulate autonomous agents that act through DPI and consent architectures, and who bears liability for unauthorized acts&#63;\n- How would an India AI Safety Institute’s powers be defined and coordinated with sector regulators&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — India’s MeitY is asking whether the country needs a dedicated AI law and how to assign duties for autonomous agents and open-weight models. Comments close Jan 15, 2027. https://theopenfrontier.org/ledger/india-meity-ai-framework-consultation-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -241,6 +241,13 @@
       "at": "2026-12-27T18:03:08.201Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #60 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-27T18:19:51.426Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #60 (ready_for_owner_review)"
     }
   ]
 }
