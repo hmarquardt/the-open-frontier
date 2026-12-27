@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731100",
+      "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India",
+      "kind": "primary_document",
+      "publisher": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "sourceUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2026-12-27",
+      "quote": "This document is a consultation draft and does not represent a final decision of the Government of India. ... Comments may identify the relevant question or section of the Consultation Paper and be submitted by 15.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+      "summary": "Twenty-page MeitY consultation paper dated December 24, 2026, seeking views on India’s AI regulatory framework. It reviews existing laws and harms, proposes guiding principles, presents options including existing-law enforcement, targeted amendments, sector measures, framework legislation or a comprehensive AI law, and poses 26 questions on risks, accountability across AI value chains, autonomous and agentic systems, open-weight models, data and copyright, high-impact decisions, an India AI Safety Institute, funding and implementation. Comments are due January 15, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 20-page PDF from meity.gov.in and reviewed all 26 questions and Part 6 submission instructions.",
+      "archiveUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
