@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731500",
+      "title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议",
+      "kind": "public_record",
+      "publisher": "National People’s Congress of the People’s Republic of China (page sources Xinhua)",
+      "sourceUrl": "https://web.archive.org/web/20261227175026/http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-27",
+      "quote": "审议国务院关于提请审议价格法修正草案的议案、关于提请审议教师法修订草案的议案、关于提请审议人工智能法草案的议案、关于提请审议公路法修正草案的议案；",
+      "summary": "Official NPC website page dated December 21, 2026 reporting the 77th meeting of the Council of Chairpersons of the 14th NPC Standing Committee. The meeting decided the 26th Standing Committee session will meet December 28-31, 2026 and proposed an agenda including State Council bills on the price law, teachers law, artificial intelligence law and highway law. The page attributes the report to Xinhua.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official NPC page via its original HTTP URL on December 27, 2026 and preserved a Wayback Machine snapshot because the NPC site does not serve HTTPS; the page attributes the report to Xinhua.",
+      "archiveUrl": "https://web.archive.org/web/20261227175026/http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731501",
+      "title": "China’s top legislature to consider AI law proposal at year-end session",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-27",
+      "quote": "during which lawmakers are set to deliberate on a proposal on a draft artificial intelligence (AI) law, among other legislative items.",
+      "summary": "Xinhua English report dated December 21, 2026 on the NPC Council of Chairpersons decision. It says the NPC Standing Committee will meet December 28-31 and deliberate a proposal on a draft AI law among other items; describes the draft AI law as a significant step toward specialized AI legislation and cites China’s 2023 interim generative AI measures and 2025 AI-generated content labeling rules.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua English report; it corroborates the NPC agenda but is state media and not the operative text.",
+      "archiveUrl": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
