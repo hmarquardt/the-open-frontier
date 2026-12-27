@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T18:20:18.660Z",
+  "updatedAt": "2026-12-27T18:20:57.550Z",
   "entries": [
     {
       "dedupeKey": "india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:feda1b800ad94dc0be287952ce9fd7eb59b4a30f",
@@ -281,6 +281,56 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Altman proposes a federal AI agency with a dual mandate and eventual capability limits",
       "summary": "### Editorial Candidate Ready · Altman proposes a federal AI agency with a dual mandate and eventual capability limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/altman-federal-ai-agency-proposal-2026/editorial/candidates/altman-federal-ai-agency-proposal-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147962703\n- **Factual Summary:** OpenAI CEO Sam Altman published a proposal for a federal agency focused on frontier AI companies, saying it should set capability limits and safety-case requirements and eventually limit how smart AI can be relative to people. No bill text was released.\n- **Evidence Status:** 1 evidence"
+    },
+    {
+      "dedupeKey": "colorado-ai-rules-admt-chatbot-2027:ready_for_owner_review:1:592b3269145d7cb2d2225c9c3c3319a17fd717bd",
+      "kind": "ready_for_owner_review",
+      "storyId": "colorado-ai-rules-admt-chatbot-2027",
+      "sentAt": "2026-12-27T18:19:51.426Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Colorado finalizes AI decision and chatbot rules with three-month ADMT enforcement deferral",
+      "summary": "### Editorial Candidate Ready · Colorado finalizes AI decision and chatbot rules with three-month ADMT enforcement deferral\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/57\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/colorado-ai-rules-admt-chatbot-2027/editorial/candidates/colorado-ai-rules-admt-chatbot-2027/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147993929\n- **Factual Summary:** Colorado’s Attorney General filed final ADMT and chatbot rules on December 9 and said he will not enforce the ADMT Act for the first three months after the rules take effect on January 14, 2027. The letter asks lawmakers to clarify statutory ambiguities.\n- **Evidence Status:** 5 evidence"
+    },
+    {
+      "dedupeKey": "difc-ai-data-protection-regulations-2026:ready_for_owner_review:1:12392d59432062c5a235136a5abaa6521d088581",
+      "kind": "ready_for_owner_review",
+      "storyId": "difc-ai-data-protection-regulations-2026",
+      "sentAt": "2026-12-27T18:19:51.426Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: DIFC updates data protection rules with AI certification framework and 2028 compliance date",
+      "summary": "### Editorial Candidate Ready · DIFC updates data protection rules with AI certification framework and 2028 compliance date\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/58\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/difc-ai-data-protection-regulations-2026/editorial/candidates/difc-ai-data-protection-regulations-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52148004495\n- **Factual Summary:** DIFC enacted updated Data Protection Regulations on December 22, 2026, revising Regulation 10 for inferential processing and adding Regulation 11 on accreditation and certification. The official announcement sets a January 1, 2028 compliance deadline.\n- **Evidence Status:** 2 ev"
+    },
+    {
+      "dedupeKey": "epoch-ai-laptop-open-weight-gap:ready_for_owner_review:1:0495d3693f03e5b31ce664fc6f1b2c22667b5b17",
+      "kind": "ready_for_owner_review",
+      "storyId": "epoch-ai-laptop-open-weight-gap",
+      "sentAt": "2026-12-27T18:19:51.426Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Epoch AI: laptop-sized open models trail frontier capabilities by about 11 months",
+      "summary": "### Editorial Candidate Ready · Epoch AI: laptop-sized open models trail frontier capabilities by about 11 months\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/59\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/epoch-ai-laptop-open-weight-gap/editorial/candidates/epoch-ai-laptop-open-weight-gap/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52148013197\n- **Factual Summary:** Epoch AI estimates open-weight models under 40 billion parameters that fit a 48GB laptop match frontier ECI performance 11.2 months later on average, while lagging about 28 months on offline factual recall. The gap has widened since 2024.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`),"
+    },
+    {
+      "dedupeKey": "india-meity-ai-framework-consultation-2026:ready_for_owner_review:1:1c433255b1c5efc00c9ea790d74655ad60af3803",
+      "kind": "ready_for_owner_review",
+      "storyId": "india-meity-ai-framework-consultation-2026",
+      "sentAt": "2026-12-27T18:19:51.426Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: India opens consultation on a future AI law, with questions on agents and open weights",
+      "summary": "### Editorial Candidate Ready · India opens consultation on a future AI law, with questions on agents and open weights\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/60\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/india-meity-ai-framework-consultation-2026/editorial/candidates/india-meity-ai-framework-consultation-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52148021263\n- **Factual Summary:** MeitY published a 20-page consultation paper on December 24 asking whether India needs an AI-specific law and how to allocate duties across developers, deployers and users. Comments are due January 15, 2027.\n- **Evidence Status:** 1 evidence record(s) (1 `verified_primary`), anch"
+    },
+    {
+      "dedupeKey": "white-house-accord-fmf-assessors-2026:ready_for_owner_review:1:40e06689fcad19d5aaaa765f622776bf7a288a71",
+      "kind": "ready_for_owner_review",
+      "storyId": "white-house-accord-fmf-assessors-2026",
+      "sentAt": "2026-12-27T18:19:51.426Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: White House AI accord signatories confirm outside assessors by December 31, 2026",
+      "summary": "### Editorial Candidate Ready · White House AI accord signatories confirm outside assessors by December 31, 2026\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/61\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/white-house-accord-fmf-assessors-2026/editorial/candidates/white-house-accord-fmf-assessors-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52148029758\n- **Factual Summary:** The Frontier Model Forum said all eight White House accord signatories confirmed they will have internal assurance teams and independent external assessors lined up by December 31, 2026, with minimum internal standards and board committee reviews due January 31, 2027.\n- **Evidence Status:** 3 ev"
     }
   ]
 }
