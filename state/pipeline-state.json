@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:47:42.188Z",
+  "updatedAt": "2026-12-27T22:48:10.780Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -108,8 +108,8 @@
       "storyId": "create-ai-act-nairr",
       "slug": "create-ai-act-nairr",
       "title": "House passes CREATE AI Act, but research compute access has eligibility limits",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-27T22:36:05.619Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-27T22:48:10.775Z",
       "prNumber": 34,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/34",
       "revision": 1,
