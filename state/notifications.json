@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T18:03:39.620Z",
+  "updatedAt": "2026-12-27T18:04:23.267Z",
   "entries": [
     {
       "dedupeKey": "india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:feda1b800ad94dc0be287952ce9fd7eb59b4a30f",
@@ -241,6 +241,46 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-27)",
       "summary": "2 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]; lead-119-s-5896-s-5896-is-open-source-ai-leadership-act [needs_human_escalation]"
+    },
+    {
+      "dedupeKey": "china-npc-draft-ai-law-agenda-2026:ready_for_owner_review:1:0f20e1cbe46debd282c76bb1d645e1a263d60d30",
+      "kind": "ready_for_owner_review",
+      "storyId": "china-npc-draft-ai-law-agenda-2026",
+      "sentAt": "2026-12-27T18:03:08.201Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: China’s NPC Standing Committee to review a draft AI law at December 28-31 session",
+      "summary": "### Editorial Candidate Ready · China’s NPC Standing Committee to review a draft AI law at December 28-31 session\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/56\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/china-npc-draft-ai-law-agenda-2026/editorial/candidates/china-npc-draft-ai-law-agenda-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147986737\n- **Factual Summary:** The Council of Chairpersons of China’s NPC Standing Committee placed a draft artificial intelligence law on the proposed agenda for its December 28-31 session. No draft text was published with the official agenda notice.\n- **Evidence Status:** 2 evidence record(s) (1 `verified_primary`), anchor `EV-7"
+    },
+    {
+      "dedupeKey": "china-ai-data-rules-consultation-2026:ready_for_owner_review:1:137d47af66d38d98a956dc50fd721b402eaf4d4e",
+      "kind": "ready_for_owner_review",
+      "storyId": "china-ai-data-rules-consultation-2026",
+      "sentAt": "2026-12-27T18:03:08.201Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: China data agency reports 564 comments on draft AI data rules and plans 2027 policy push",
+      "summary": "### Editorial Candidate Ready · China data agency reports 564 comments on draft AI data rules and plans 2027 policy push\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/55\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/china-ai-data-rules-consultation-2026/editorial/candidates/china-ai-data-rules-consultation-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147977679\n- **Factual Summary:** China’s National Data Administration said it received 564 comments on draft rules for data supporting AI and that its 2027 work plan includes accelerating a policy to support lawfully obtained data for AI training and inference. The draft text was not attached to the notice.\n- **Evidence"
+    },
+    {
+      "dedupeKey": "cambodia-national-ai-strategy-2026-2030:ready_for_owner_review:1:aa3fa89d5d70318f2802484550a557e8849a7dab",
+      "kind": "ready_for_owner_review",
+      "storyId": "cambodia-national-ai-strategy-2026-2030",
+      "sentAt": "2026-12-27T18:03:08.201Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Cambodia approves 2026-2030 national AI strategy, prioritizing adoption and local adaptation",
+      "summary": "### Editorial Candidate Ready · Cambodia approves 2026-2030 national AI strategy, prioritizing adoption and local adaptation\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/54\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/cambodia-national-ai-strategy-2026-2030/editorial/candidates/cambodia-national-ai-strategy-2026-2030/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147970699\n- **Factual Summary:** Cambodia’s Cabinet approved a National AI Strategy for 2026-2030 on December 25, citing five goals and six strategies, including adapting foundation models for Cambodian needs and managing AI risks. The full final strategy text was not published with the announcement.\n- **Evidenc"
+    },
+    {
+      "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
+      "kind": "ready_for_owner_review",
+      "storyId": "altman-federal-ai-agency-proposal-2026",
+      "sentAt": "2026-12-27T18:03:08.201Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Altman proposes a federal AI agency with a dual mandate and eventual capability limits",
+      "summary": "### Editorial Candidate Ready · Altman proposes a federal AI agency with a dual mandate and eventual capability limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/altman-federal-ai-agency-proposal-2026/editorial/candidates/altman-federal-ai-agency-proposal-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147962703\n- **Factual Summary:** OpenAI CEO Sam Altman published a proposal for a federal agency focused on frontier AI companies, saying it should set capability limits and safety-case requirements and eventually limit how smart AI can be relative to people. No bill text was released.\n- **Evidence Status:** 1 evidence"
     }
   ]
 }
