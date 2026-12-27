@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:53:48.963Z",
+  "updatedAt": "2026-12-27T23:25:41.233Z",
   "lastDiscoveryAt": "2026-12-27T22:36:05.619Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -269,6 +269,17 @@
       "revision": 2,
       "actionableNoteCount": 0
     },
+    "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act": {
+      "storyId": "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act",
+      "slug": "lead-119-s-5896-s-5896-is-open-source-ai-leadership-act",
+      "title": "S. 5896 (IS) - Open-Source AI Leadership Act",
+      "state": "archived",
+      "updatedAt": "2026-12-27T17:27:19.328Z",
+      "prNumber": null,
+      "prUrl": null,
+      "revision": 0,
+      "actionableNoteCount": 0
+    },
     "matilda-quokka-retrofit-open-weights": {
       "storyId": "matilda-quokka-retrofit-open-weights",
       "slug": "matilda-quokka-retrofit-open-weights",
@@ -370,18 +381,18 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261227223605",
-    "startedAt": "2026-12-27T22:36:05.619Z",
-    "finishedAt": "2026-12-27T22:53:48.963Z",
+    "runId": "run-20261227232518",
+    "startedAt": "2026-12-27T23:25:18.281Z",
+    "finishedAt": "2026-12-27T23:25:41.232Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
-    "resumedCount": 64,
+    "resumedCount": 0,
     "discoveredCount": 0,
     "submittedCount": 0,
-    "validatedCount": 2,
+    "validatedCount": 0,
     "escalatedCount": 0,
-    "notificationsSent": 2,
-    "notificationsSuppressed": 0,
+    "notificationsSent": 0,
+    "notificationsSuppressed": 2,
     "errors": []
   }
 }
