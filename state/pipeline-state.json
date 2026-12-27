@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:40:53.753Z",
+  "updatedAt": "2026-12-27T22:41:27.751Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -75,8 +75,8 @@
       "storyId": "china-ai-data-rules-consultation-2026",
       "slug": "china-ai-data-rules-consultation-2026",
       "title": "China data agency reports 564 comments on draft AI data rules and plans 2027 policy push",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-27T22:36:05.619Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-27T22:41:27.749Z",
       "prNumber": 55,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/55",
       "revision": 1,
