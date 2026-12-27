@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:52:11.309Z",
+  "updatedAt": "2026-12-27T14:00:20.270Z",
   "entries": [
     {
       "dedupeKey": "india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:feda1b800ad94dc0be287952ce9fd7eb59b4a30f",
@@ -230,6 +230,16 @@
       "suppressed": false,
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-26)",
+      "summary": "2 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]; lead-119-s-5896-s-5896-is-open-source-ai-leadership-act [needs_human_escalation]"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-27:india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:0|lead-119-s-5896-s-5896-is-open-source-ai-leadership-act:needs_human_escalation:",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-27T14:00:19.729Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-27)",
       "summary": "2 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]; lead-119-s-5896-s-5896-is-open-source-ai-leadership-act [needs_human_escalation]"
     }
   ]
