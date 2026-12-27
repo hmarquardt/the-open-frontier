@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:41:27.751Z",
+  "updatedAt": "2026-12-27T22:42:02.032Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -64,8 +64,8 @@
       "storyId": "cambodia-national-ai-strategy-2026-2030",
       "slug": "cambodia-national-ai-strategy-2026-2030",
       "title": "Cambodia approves 2026-2030 national AI strategy, prioritizing adoption and local adaptation",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-27T22:36:05.619Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-27T22:42:02.031Z",
       "prNumber": 54,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/54",
       "revision": 1,
