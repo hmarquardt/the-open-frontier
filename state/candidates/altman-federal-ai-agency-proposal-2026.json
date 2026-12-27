@@ -6,7 +6,7 @@
   "category": "institutional",
   "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-27T18:35:00Z",
-  "updatedAt": "2026-12-27T18:19:51.426Z",
+  "updatedAt": "2026-12-27T22:36:05.619Z",
   "leadOrigin": "existing-pr-53",
   "fingerprints": {
     "billKeys": [],
@@ -206,7 +206,7 @@
     {
       "from": null,
       "to": "ready_for_owner_review",
-      "at": "2026-12-27T18:03:08.201Z",
+      "at": "2026-12-27T22:36:05.619Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #53 into durable editorial state"
     }

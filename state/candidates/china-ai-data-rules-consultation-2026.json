@@ -4,9 +4,9 @@
   "slug": "china-ai-data-rules-consultation-2026",
   "title": "China data agency reports 564 comments on draft AI data rules and plans 2027 policy push",
   "category": "regulation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-27T18:30:00Z",
-  "updatedAt": "2026-12-27T18:41:30.541Z",
+  "updatedAt": "2026-12-27T22:36:05.619Z",
   "leadOrigin": "existing-pr-55",
   "fingerprints": {
     "billKeys": [],
@@ -266,8 +266,8 @@
     "prNumber": 55,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/55",
     "submittedInputSha": null,
-    "validatedHeadSha": "137d47af66d38d98a956dc50fd721b402eaf4d4e",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52147977679",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nChina data agency reports 564 comments on draft AI data rules and plans 2027 policy push\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe National Data Administration’s December 8 notice and December 25 work-conference readout are official primary records. A CCTV News report republished by the NDA on December 26 attributes the &#8220;lawfully obtained data&#8221; formulation to the agency at the work conference. The draft opinions were not published on the notice page&#59; scope, definitions and safeguards remain unverified.\n\n- The draft opinions on data rules for AI were not attached to the NDA notice&#59; their detailed scope, definitions and safeguards cannot be verified.\n- The &#8220;lawfully obtained data&#8221; formulation comes from a CCTV News report republished by the NDA, not from the official work-conference readout itself.\n- The primary documents are in Chinese&#59; English translations and summaries are ours.\n- No final policy, effective date, penalty, implementing agency or disposition of the 564 comments was published at retrieval.\n- The work-conference readout is a summary of planned 2027 tasks and does not establish enacted obligations.\n- What definitions, provenance, consent, copyright and licensing rules will the final AI data policy contain&#63;\n- When will the policy be issued, and how did the 564 comments change the draft&#63;\n- Will the policy cover cross-border data flows, foreign providers and open-weight model training&#63;\n- How will the National Data Administration coordinate with CAC, copyright and sector regulators&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — China’s National Data Administration reported 564 comments on draft AI data rules and says 2027 priorities include a policy supporting lawfully obtained data for AI training and inference. The draft text is not public. https://theopenfrontier.org/ledger/china-ai-data-rules-consultation-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -283,24 +283,10 @@
   "history": [
     {
       "from": null,
-      "to": "ready_for_owner_review",
-      "at": "2026-12-27T18:03:08.201Z",
+      "to": "awaiting_validation",
+      "at": "2026-12-27T22:36:05.619Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #55 into durable editorial state"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-27T18:41:29.890Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #55 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-27T18:41:30.541Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }

@@ -4,9 +4,9 @@
   "slug": "difc-ai-data-protection-regulations-2026",
   "title": "DIFC updates data protection rules with AI certification framework and 2028 compliance date",
   "category": "regulation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-27T18:15:00Z",
-  "updatedAt": "2026-12-27T18:41:34.230Z",
+  "updatedAt": "2026-12-27T22:36:05.619Z",
   "leadOrigin": "existing-pr-58",
   "fingerprints": {
     "billKeys": [],
@@ -242,8 +242,8 @@
     "prNumber": 58,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/58",
     "submittedInputSha": null,
-    "validatedHeadSha": "12392d59432062c5a235136a5abaa6521d088581",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52148004495",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nDIFC updates data protection rules with AI certification framework and 2028 compliance date\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe consolidated Data Protection Regulations and DIFC’s press release are official primary records&#59; the regulations say &#8220;in force on 22 December 2026&#8221; and cover Regulations 10 and 11. The January 1, 2028 deadline appears in the press release, not in the consolidated PDF text&#59; future Commissioner certification requirements and guidance are not yet published. Implications for providers and open-weight models are interpretive.\n\n- The January 1, 2028 compliance date is stated in DIFC’s announcement&#59; the consolidated regulation PDF reviewed does not itself contain that date and contemplates future Commissioner requirements.\n- No list of recognized certification frameworks or bodies, fee schedule for new certifications, or final guidance was published at retrieval.\n- The regulation PDF is marked confidential in page headers but is publicly posted on DIFC’s legal database and was reviewed as a public copy.\n- No DIFC enforcement decisions or penalty data under Regulation 10 were located&#59; the analysis is not legal advice.\n- Which certification frameworks and bodies will the Commissioner recognize, and what fees and timelines apply&#63;\n- How will DIFC treat open-weight model providers and fine-tuners outside the centre whose systems are deployed by DIFC entities&#63;\n- What evidence will satisfy the Autonomous Systems Officer and downstream provider&#47;deployer responsibility allocation&#63;\n- How will the regime interact with DFSA AI guidance and other UAE data protection rules&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — DIFC enacted updated data protection rules on Dec 22, 2026. Systems doing &#8220;inferential processing&#8221; on personal data face audit, certification and an Autonomous Systems Officer under DIFC’s announcement, with a Jan 1, 2028 compliance date. https://theopenfrontier.org/ledger/difc-ai-data-protection-regulations-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -260,30 +260,9 @@
     {
       "from": null,
       "to": "awaiting_validation",
-      "at": "2026-12-27T18:03:08.201Z",
+      "at": "2026-12-27T22:36:05.619Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #58 into durable editorial state"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-27T18:19:51.426Z",
-      "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #58 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-27T18:41:33.519Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #58 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-27T18:41:34.230Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }

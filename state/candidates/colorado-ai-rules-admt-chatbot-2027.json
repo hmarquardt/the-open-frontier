@@ -4,9 +4,9 @@
   "slug": "colorado-ai-rules-admt-chatbot-2027",
   "title": "Colorado finalizes AI decision and chatbot rules with three-month ADMT enforcement deferral",
   "category": "regulation",
-  "state": "verified_live",
+  "state": "awaiting_validation",
   "discoveredAt": "2026-12-27T18:00:00Z",
-  "updatedAt": "2026-12-27T18:41:32.951Z",
+  "updatedAt": "2026-12-27T22:36:05.619Z",
   "leadOrigin": "existing-pr-57",
   "fingerprints": {
     "billKeys": [],
@@ -371,8 +371,8 @@
     "prNumber": 57,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/57",
     "submittedInputSha": null,
-    "validatedHeadSha": "592b3269145d7cb2d2225c9c3c3319a17fd717bd",
-    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52147993929",
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
     "revision": 1,
     "reviewSummary": "# Owner review\n\nColorado finalizes AI decision and chatbot rules with three-month ADMT enforcement deferral\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe adopted rules, Attorney General opinion and December 11 cover letter are official primary documents&#59; the session laws establish statutory dates and duties. The letter states the January 14, 2027 effective date and a three-month ADMT Act enforcement deferral, which does not expressly mention the Chatbot Safety Act. Effects on developers, deployers and open-weight models are interpretive.\n\n- The rules PDF is final, but the Secretary of State CCR publication carrying the January 14, 2027 effective date was not separately retrieved&#59; that date is stated in the Attorney General cover letter.\n- The Attorney General letter describes issues for legislative review&#59; no 2027 bill addressing them was located at retrieval.\n- No enforcement actions, complaint records or compliance-cost studies exist yet&#59; effects are prospective and this analysis is not legal advice.\n- Chatbot annual reporting begins July 1, 2027 and no reports had been published at retrieval.\n- We did not test age-estimation methods or any commercial AI system for compliance.\n- Will the General Assembly clarify whether public schools, government agencies and Colorado Privacy Act exemptions are covered&#63;\n- How will the Attorney General enforce Chatbot Safety Act duties during the ADMT Act deferral period&#63;\n- How will the Attorney General treat open-weight model providers and downstream fine-tuners under the developer and deployer definitions&#63;\n- What compliance cost will age estimation and disclosure duties impose on small conversational AI providers&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Colorado filed final ADMT and chatbot rules and set a Jan 14, 2027 effective date. The Attorney General says it will not enforce the ADMT Act for the first three months&#59; the Chatbot Safety Act is not mentioned in that deferral. https://theopenfrontier.org/ledger/colorado-ai-rules-admt-chatbot-2027/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
@@ -389,30 +389,9 @@
     {
       "from": null,
       "to": "awaiting_validation",
-      "at": "2026-12-27T18:03:08.201Z",
+      "at": "2026-12-27T22:36:05.619Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #57 into durable editorial state"
-    },
-    {
-      "from": "awaiting_validation",
-      "to": "ready_for_owner_review",
-      "at": "2026-12-27T18:19:51.426Z",
-      "actor": "inventory-reconciler",
-      "reason": "Reconciled existing PR #57 (ready_for_owner_review)"
-    },
-    {
-      "from": "ready_for_owner_review",
-      "to": "released",
-      "at": "2026-12-27T18:41:32.323Z",
-      "actor": "editorial-reconcile",
-      "reason": "Observed published article on main after PR #57 closure"
-    },
-    {
-      "from": "released",
-      "to": "verified_live",
-      "at": "2026-12-27T18:41:32.951Z",
-      "actor": "editorial-reconcile",
-      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }
