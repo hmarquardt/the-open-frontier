@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:44:18.557Z",
+  "updatedAt": "2026-12-27T22:44:53.064Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -284,8 +284,8 @@
       "storyId": "mistral-5-open-weight-license-conditions",
       "slug": "mistral-5-open-weight-license-conditions",
       "title": "Mistral 5 releases open weights under a conditional commercial license",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-27T22:36:05.619Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-27T22:44:53.062Z",
       "prNumber": 42,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/42",
       "revision": 1,
