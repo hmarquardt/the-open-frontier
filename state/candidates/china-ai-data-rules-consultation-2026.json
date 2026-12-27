@@ -4,9 +4,9 @@
   "slug": "china-ai-data-rules-consultation-2026",
   "title": "China data agency reports 564 comments on draft AI data rules and plans 2027 policy push",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-27T18:30:00Z",
-  "updatedAt": "2026-12-27T18:19:51.426Z",
+  "updatedAt": "2026-12-27T18:41:30.541Z",
   "leadOrigin": "existing-pr-55",
   "fingerprints": {
     "billKeys": [],
@@ -287,6 +287,20 @@
       "at": "2026-12-27T18:03:08.201Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #55 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-27T18:41:29.890Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #55 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-27T18:41:30.541Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }

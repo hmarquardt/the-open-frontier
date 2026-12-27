@@ -4,9 +4,9 @@
   "slug": "china-npc-draft-ai-law-agenda-2026",
   "title": "China’s NPC Standing Committee to review a draft AI law at December 28-31 session",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-27T18:25:00Z",
-  "updatedAt": "2026-12-27T18:19:51.426Z",
+  "updatedAt": "2026-12-27T18:41:31.767Z",
   "leadOrigin": "existing-pr-56",
   "fingerprints": {
     "billKeys": [],
@@ -239,6 +239,20 @@
       "at": "2026-12-27T18:03:08.201Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #56 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-27T18:41:31.075Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #56 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-27T18:41:31.767Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }

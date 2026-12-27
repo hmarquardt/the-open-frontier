@@ -4,9 +4,9 @@
   "slug": "epoch-ai-laptop-open-weight-gap",
   "title": "Epoch AI: laptop-sized open models trail frontier capabilities by about 11 months",
   "category": "open-weight-research",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-27T18:10:00Z",
-  "updatedAt": "2026-12-27T18:19:51.426Z",
+  "updatedAt": "2026-12-27T18:41:35.566Z",
   "leadOrigin": "existing-pr-59",
   "fingerprints": {
     "billKeys": [],
@@ -263,6 +263,20 @@
       "at": "2026-12-27T18:19:51.426Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #59 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-27T18:41:34.755Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #59 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-27T18:41:35.566Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }

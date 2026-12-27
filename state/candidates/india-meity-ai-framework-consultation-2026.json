@@ -4,9 +4,9 @@
   "slug": "india-meity-ai-framework-consultation-2026",
   "title": "India opens consultation on a future AI law, with questions on agents and open weights",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-27T18:05:00Z",
-  "updatedAt": "2026-12-27T18:19:51.426Z",
+  "updatedAt": "2026-12-27T18:41:36.791Z",
   "leadOrigin": "existing-pr-60",
   "fingerprints": {
     "billKeys": [],
@@ -248,6 +248,20 @@
       "at": "2026-12-27T18:19:51.426Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #60 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-27T18:41:36.130Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #60 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-27T18:41:36.791Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }
