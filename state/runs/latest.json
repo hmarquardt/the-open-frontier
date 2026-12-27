@@ -1,9 +1,9 @@
 {
-  "runId": "run-20261227202035",
-  "startedAt": "2026-12-27T20:20:35.276Z",
-  "finishedAt": "2026-12-27T20:20:51.327Z",
+  "runId": "run-20261227202823",
+  "startedAt": "2026-12-27T20:28:23.028Z",
+  "finishedAt": "2026-12-27T20:28:45.575Z",
   "mode": "tick",
-  "actor": "hmarquardt",
+  "actor": "local-editorial-pipeline",
   "resumedCount": 0,
   "discoveredCount": 0,
   "submittedCount": 0,
