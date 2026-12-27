@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:39:45.634Z",
+  "updatedAt": "2026-12-27T22:40:19.952Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -97,8 +97,8 @@
       "storyId": "colorado-ai-rules-admt-chatbot-2027",
       "slug": "colorado-ai-rules-admt-chatbot-2027",
       "title": "Colorado finalizes AI decision and chatbot rules with three-month ADMT enforcement deferral",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-27T22:36:05.619Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-27T22:40:19.950Z",
       "prNumber": 57,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/57",
       "revision": 1,
