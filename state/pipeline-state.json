@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:46:18.371Z",
+  "updatedAt": "2026-12-27T22:46:46.625Z",
   "lastDiscoveryAt": null,
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -163,8 +163,8 @@
       "storyId": "four-state-frontier-ai-injunction",
       "slug": "four-state-frontier-ai-injunction",
       "title": "Four states ask a federal court to oversee high-risk AI development",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-27T22:36:05.619Z",
+      "state": "verified_live",
+      "updatedAt": "2026-12-27T22:46:46.623Z",
       "prNumber": 38,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/38",
       "revision": 1,
