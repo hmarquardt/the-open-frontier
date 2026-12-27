@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731700",
+      "title": "Sam Altman post proposing a federal AI agency",
+      "kind": "social_media_post",
+      "publisher": "Sam Altman",
+      "sourceUrl": "https://x.com/sama/status/2135841878721589325",
+      "publicationDate": "2026-12-23",
+      "retrievalDate": "2026-12-27",
+      "quote": "That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.",
+      "summary": "X post by OpenAI CEO Sam Altman dated December 23, 2026. It says models are smarter than people in some important ways, claims OpenAI has substantially slowed capability improvement to focus on safety, and proposes a federal agency focused exclusively on a handful of companies developing the most advanced AI systems and systems reasonably capable of catastrophic harm. It proposes common capability limits, safety-case requirements, company inspection with evaluator safeguards, eventual limits on how smart AI can be relative to people, a national framework over state-by-state rules, and an eventual international standards role.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the full post text through X oEmbed and direct post metadata on December 27, 2026; a social-media post documents what was said, not proof of its factual assertions.",
+      "archiveUrl": "https://x.com/sama/status/2135841878721589325",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
