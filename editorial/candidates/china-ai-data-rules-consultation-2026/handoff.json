@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "storyId": "china-ai-data-rules-consultation-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-25",
+  "discoveredAt": "2026-12-27T18:30:00Z",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "China data agency reports 564 comments on draft AI data rules and plans 2027 policy push",
+  "slug": "china-ai-data-rules-consultation-2026",
+  "summary": "China’s National Data Administration said it received 564 comments on draft rules for data supporting AI and that its 2027 work plan includes accelerating a policy to support lawfully obtained data for AI training and inference. The draft text was not attached to the notice.",
+  "epistemicNote": "The National Data Administration’s December 8 notice and December 25 work-conference readout are official primary records. A CCTV News report republished by the NDA on December 26 attributes the “lawfully obtained data” formulation to the agency at the work conference. The draft opinions were not published on the notice page; scope, definitions and safeguards remain unverified.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "The National Data Administration’s notice dated December 8, 2026 says it sought public comments from November 26 to December 6, 2026 through its WeChat public account on draft Several Opinions on Improving Data Rules to Empower Artificial Intelligence Innovation and Development. The agency reports receiving 564 comments and says it will study them for revision.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731600"]
+    },
+    {
+      "id": "C-002",
+      "text": "The NDA notice page published on December 8 contains only the consultation summary and does not attach the draft opinions, an explanatory note or commenter information.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731600"]
+    },
+    {
+      "id": "C-003",
+      "text": "The NDA’s December 25 readout of the 2027 national data work conference says the agency will deepen the national integrated data market with tasks on rule of law, implementation and adapting to AI development, and will deepen data-element support for AI through industry high-quality datasets, data-labeling pilots and the national integrated computing network.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731601"]
+    },
+    {
+      "id": "C-004",
+      "text": "A CCTV News report republished by the NDA on December 26 quotes the NDA head at the work conference saying China will accelerate introduction of the policy on improving data rules to empower AI innovation and development and support lawfully obtained data for AI training and inference.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-731602"]
+    },
+    {
+      "id": "C-005",
+      "text": "The same CCTV report attributes to the NDA head additional measures to study policies promoting token production and supply, expand token service consumption and develop token circulation markets while holding a safety and compliance bottom line; it also says the agency will support smaller firms and research institutions in using data infrastructure and the national computing network to lower AI development barriers.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-731602"]
+    },
+    {
+      "id": "C-006",
+      "text": "The official work-conference readout is a summary of 2027 priorities; neither the notice nor the readout publishes final rules, legal definitions, effective dates, penalties or a timetable for issuing the policy.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731600", "EV-731601"]
+    },
+    {
+      "id": "C-007",
+      "text": "For AI developers in China, the emphasis on lawfully obtained data could provide clearer ground for training and inference if provenance, permissions and data handling are documented. Because the draft text is not public, it is not yet possible to tell whether the policy broadens lawful access or adds compliance duties on scraping, personal data, copyright or licensing.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-731600", "EV-731602"]
+    },
+    {
+      "id": "C-008",
+      "text": "The 2027 work plan links data rules with high-quality datasets, labeling and compute infrastructure. If those measures lower data and compute costs, smaller developers and research institutions could benefit; if implementation concentrates data and infrastructure in a few state-linked platforms, access may remain uneven.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-731601", "EV-731602"]
+    },
+    {
+      "id": "C-009",
+      "text": "Foreign and open-weight developers should not assume exemption: the announced policy concerns data used for AI training and inference in China, and cross-border data flows or Chinese-sourced data could be affected. No operative rule or enforcement mechanism is established yet, so the practical implications depend on the final text.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-731600", "EV-731601", "EV-731602"]
+    },
+    {
+      "id": "C-010",
+      "text": "What the final policy says about lawful data, consent, copyright, provenance, cross-border access and obligations for open-weight or foreign providers, when it will be issued, and how the 564 comments will change the draft.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Monitor NDA and State Council releases for the final opinions, drafting notes and implementing guidance."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-731600",
+      "title": "国家数据局综合司关于《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况的通告",
+      "kind": "public_record",
+      "publisher": "National Data Administration of the People’s Republic of China",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+      "publicationDate": "2026-12-08",
+      "retrievalDate": "2026-12-27",
+      "quote": "2026年11月26日至2026年12月6日，我们在国家数据局微信公众号就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》向社会公开征求意见。征求意见期间共收集到564条意见，我们将认真研究，在修改完善时予以充分考虑。",
+      "summary": "Official NDA notice dated December 8, 2026. It states that from November 26 to December 6, 2026 the agency sought public comments through its WeChat public account on draft Several Opinions on Improving Data Rules to Empower Artificial Intelligence Innovation and Development, received 564 comments, and will study them for revisions. No draft text is attached to the notice page.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Fetched the NDA notice page on December 27, 2026 and read the full Chinese text; no attachment links were present.",
+      "archiveUrl": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731601",
+      "title": "奋力推动数字中国建设再上新台阶——2027年全国数据工作会议在京召开",
+      "kind": "public_record",
+      "publisher": "National Data Administration of the People’s Republic of China",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-27",
+      "quote": "五是深化数据要素赋能人工智能创新发展。大力推进行业高质量数据集建设，扎实推进数据标注先行先试，深入推进全国一体化算力网建设。",
+      "summary": "Official NDA readout dated December 25, 2026 of the 2027 national data work conference in Beijing. It names 2027 the year of digital-intelligence-driven release of data-element value and lists nine priority areas, including deepening the national integrated data market with rule-of-law, implementation and AI-adaptation tasks; empowering AI innovation through industry high-quality datasets, data-labeling pilots and the national integrated computing network; and improving data technology, standards, talent, international cooperation and investment.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Fetched and read the official NDA work-conference readout on December 27, 2026.",
+      "archiveUrl": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731602",
+      "title": "央视新闻：国家数据局：2027年将深化全国一体化数据市场建设",
+      "kind": "news_report",
+      "publisher": "CCTV News (republished by National Data Administration)",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html",
+      "publicationDate": "2026-12-26",
+      "retrievalDate": "2026-12-27",
+      "quote": "加快出台关于完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理；",
+      "summary": "CCTV News report dated December 26, 2026, republished on the NDA website. It reports from the December 25 national data work conference that the NDA head said China will accelerate introduction of a policy on improving data rules to empower AI innovation and development and support lawfully obtained data for AI training and inference; it also lists measures on public data use, enterprise data asset accounting, a national data infrastructure action plan and computing-network access for smaller firms and research institutions.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the NDA republished CCTV News report on December 27, 2026; it cites the NDA head at the work conference but is a news report, not the official work-conference readout.",
+      "archiveUrl": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-731600",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The draft opinions on data rules for AI were not attached to the NDA notice; their detailed scope, definitions and safeguards cannot be verified.",
+    "The “lawfully obtained data” formulation comes from a CCTV News report republished by the NDA, not from the official work-conference readout itself.",
+    "The primary documents are in Chinese; English translations and summaries are ours.",
+    "No final policy, effective date, penalty, implementing agency or disposition of the 564 comments was published at retrieval.",
+    "The work-conference readout is a summary of planned 2027 tasks and does not establish enacted obligations."
+  ],
+  "unresolvedQuestions": [
+    "What definitions, provenance, consent, copyright and licensing rules will the final AI data policy contain?",
+    "When will the policy be issued, and how did the 564 comments change the draft?",
+    "Will the policy cover cross-border data flows, foreign providers and open-weight model training?",
+    "How will the National Data Administration coordinate with CAC, copyright and sector regulators?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "China data agency plans AI data rules"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "China’s National Data Administration reported 564 comments on draft AI data rules and says 2027 priorities include a policy supporting lawfully obtained data for AI training and inference. The draft text is not public."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}

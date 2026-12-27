@@ -3729,6 +3729,486 @@
           "summary": "Retrieved and translated the official policy explainer."
         }
       ]
+    },
+    {
+      "id": "EV-731000",
+      "title": "Colorado ADMT and Conversational AI Service Rules, 4 CCR 904-6",
+      "kind": "primary_document",
+      "publisher": "Colorado Department of Law, Office of the Attorney General",
+      "sourceUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-27",
+      "quote": "Rule 1 General Applicability ... 1.3 Effective Date These rules shall become effective by the effective date published by the Secretary of State in the Colorado Code of Regulations.",
+      "summary": "Official 76-page adopted rules implementing SB26-189, the Automated Decision-Making Technology Act, and HB26-1263, the Chatbot Safety Act. The rules address definitions, consumer communications, multiparty arrangements, developer documentation, material influence and de minimis factors, adverse-outcome disclosures, consumer access and correction rights, meaningful human review, chatbot exclusions, age estimation, minor protections, false professional representations and annual reporting.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official PDF from coag.gov and reviewed the operative rule text; the PDF was also preserved locally.",
+      "archiveUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731001",
+      "title": "Colorado Attorney General opinion on 4 CCR 904-6",
+      "kind": "public_record",
+      "publisher": "Colorado Secretary of State, Office of the Attorney General",
+      "sourceUrl": "https://www.coloradosos.gov/CCR/Opinion.do?forview=true&trackingNum=2026-00360",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-27",
+      "quote": "This office has reviewed them and finds no apparent constitutional or legal deficiency in their form or substance.",
+      "summary": "Attorney General opinion dated December 9, 2026 for rules adopted November 19, 2026 by the Attorney General-Consumer Protection Section: 4 CCR 904-6, Automated Decision-Making Technology and Conversational Artificial Intelligence Service Rules. The rules were submitted November 20, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official Colorado Secretary of State CCR opinion page on December 27, 2026.",
+      "archiveUrl": "https://www.coloradosos.gov/CCR/Opinion.do?forview=true&trackingNum=2026-00360",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731002",
+      "title": "Colorado Attorney General cover letter on ADMT and Chatbot Safety Act rules",
+      "kind": "primary_document",
+      "publisher": "Colorado Department of Law, Office of the Attorney General",
+      "sourceUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-27",
+      "quote": "The ADMT Act rules take effect on January 14, 2027. Given the complexity of the Act and the time entities will need to come into compliance now that these rules are final, our office will not take enforcement action under the ADMT Act for the first three months after the effective date.",
+      "summary": "December 11, 2026 letter from Attorney General Phil Weiser transmitting final rules adopted November 19 and filed December 9 after more than 300 written comments. It states the rules take effect January 14, 2027; commits not to enforce the ADMT Act for the first three months; says notice and cure under C.R.S. 6-1-1706 will apply afterward except for knowing or repeated violations; and asks the General Assembly to clarify application to government entities and schools and Colorado Privacy Act exceptions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official three-page PDF from coag.gov and reviewed the full text.",
+      "archiveUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731003",
+      "title": "Colorado Senate Bill 26-189, Chapter 131, Session Laws of Colorado 2026",
+      "kind": "primary_document",
+      "publisher": "Colorado General Assembly",
+      "sourceUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+      "publicationDate": "2026-05-14",
+      "retrievalDate": "2026-12-27",
+      "quote": "this act takes effect January 1, 2027 ... This act applies to consequential decisions made on or after January 1, 2027.",
+      "summary": "Signed Act of SB26-189, the Automated Decision-Making Technology Act, approved May 14, 2026 as Chapter 131. It repeals and reenacts part 17 of article 1 of title 6, C.R.S., effective January 1, 2027 except specified provisions effective upon passage, and covers consequential decisions in education, employment, housing, financial or lending services, insurance, health care and essential government services and public benefits.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official session-law PDF from leg.colorado.gov and reviewed the definitions, duties and effective-date section.",
+      "archiveUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731004",
+      "title": "Colorado House Bill 26-1263, Chapter 208, Session Laws of Colorado 2026",
+      "kind": "primary_document",
+      "publisher": "Colorado General Assembly",
+      "sourceUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+      "publicationDate": "2026-05-29",
+      "retrievalDate": "2026-12-27",
+      "quote": "ON AND AFTER JANUARY 1, 2027, AN OPERATOR SHALL CLEARLY AND CONSPICUOUSLY DISCLOSE TO A USER THAT A CONVERSATIONAL ARTIFICIAL INTELLIGENCE SERVICE IS ARTIFICIAL INTELLIGENCE.",
+      "summary": "Signed Act of HB26-1263, the Conversational AI Service Operator Requirements Act, approved May 29, 2026 as Chapter 208. It defines conversational AI services and exclusions, requires age estimation and minor protections, disclosures, crisis-referral and self-harm protocols, limits on false professional representations, and annual reporting beginning July 1, 2027. Operative duties apply on and after January 1, 2027; the act itself took effect August 12, 2026 subject to referendum.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official seven-page session-law PDF from leg.colorado.gov and reviewed the operative sections.",
+      "archiveUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731100",
+      "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India",
+      "kind": "primary_document",
+      "publisher": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "sourceUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2026-12-27",
+      "quote": "This document is a consultation draft and does not represent a final decision of the Government of India. ... Comments may identify the relevant question or section of the Consultation Paper and be submitted by 15.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+      "summary": "Twenty-page MeitY consultation paper dated December 24, 2026, seeking views on India’s AI regulatory framework. It reviews existing laws and harms, proposes guiding principles, presents options including existing-law enforcement, targeted amendments, sector measures, framework legislation or a comprehensive AI law, and poses 26 questions on risks, accountability across AI value chains, autonomous and agentic systems, open-weight models, data and copyright, high-impact decisions, an India AI Safety Institute, funding and implementation. Comments are due January 15, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 20-page PDF from meity.gov.in and reviewed all 26 questions and Part 6 submission instructions.",
+      "archiveUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731200",
+      "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+      "kind": "primary_document",
+      "publisher": "Epoch AI",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-27",
+      "quote": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI).",
+      "summary": "Data insight published December 22, 2026 by Avery Yen. It estimates that record-setting open-weight models under 40 billion parameters reach frontier ECI levels 11.2 months later on average (90% confidence interval 9.8 to 12.2 months). It reports the gap widened from 6.3 months in January 2024 to 16.2 months in December 2026; benchmark lags of roughly 5 to 7 months on coding and STEM tasks but about 28 months on offline factual recall; Muse Glimmer 1.5 setting an under-40B record at ECI 156.3; and a projection that laptop-sized models could match Claude Fable 5 around mid-2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full Epoch data insight and methodology section; checked figures against the published ECI trend data as of the December 21, 2026 refit.",
+      "archiveUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731201",
+      "title": "Epoch AI record-setting open-weight models under 40 billion parameters, ECI data",
+      "kind": "dataset",
+      "publisher": "Epoch AI",
+      "sourceUrl": "https://epoch.ai/data/charts/laptop-open-models-eci-gap/eci_open_weight_under_40b.csv",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-27",
+      "quote": "Model,Organization,Release date,Parameters (billions),ECI score",
+      "summary": "CSV dataset underlying the Epoch AI chart listing record-setting open-weight models under 40 billion parameters from phi-3-small in April 2024 through Muse Glimmer 1.5 on December 18, 2026, with release dates, parameter counts and ECI scores.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the CSV from epoch.ai on December 27, 2026; rows match the table in the data insight.",
+      "archiveUrl": "https://epoch.ai/data/charts/laptop-open-models-eci-gap/eci_open_weight_under_40b.csv",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731300",
+      "title": "DIFC Data Protection Regulations, Consolidated Version No. 3",
+      "kind": "primary_document",
+      "publisher": "Dubai International Financial Centre Authority",
+      "sourceUrl": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-27",
+      "quote": "DATA PROTECTION REGULATIONS Consolidated Version No. 3 In force on 22 December 2026 ... Inferential Processing means Processing of Personal Data by a System that derives, predicts, estimates, generates, profiles, classifies, recommends, assesses, scores, or otherwise infers information, characteristics, behaviours, attributes, risks, preferences, or outcomes relating to an individual from Personal Data.",
+      "summary": "Consolidated Version No. 3 of the DIFC Data Protection Regulations, in force December 22, 2026. Regulation 10 defines Systems, Deployers, Operators, Providers and Inferential Processing; sets design, testing, governance and certification duties; requires an Autonomous Systems Officer for certain inferential processing; deems Deployers controllers and Operators processors; and Regulation 11 authorizes the Commissioner of Data Protection to recognize accreditation and certification frameworks, bodies and certifications.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 23-page PDF from DIFC’s assets domain and reviewed Regulations 10 and 11 and the definitions.",
+      "archiveUrl": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731301",
+      "title": "DIFC announces enactment of updated data protection regulations",
+      "kind": "primary_document",
+      "publisher": "Dubai International Financial Centre Authority",
+      "sourceUrl": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-27",
+      "quote": "Organisations subject to the new certification requirements for Systems performing inferential processing will be required to comply as of 1 January 2028.",
+      "summary": "DIFC press release dated December 22, 2026 announcing enactment of updated Data Protection Regulations. It says the changes update Regulation 10 and add Regulation 11 on accreditation and certification; define responsibilities of Providers, Deployers and Operators; introduce inferential processing with enhanced governance, audit and certification requirements; clarify the Autonomous Systems Officer role; set January 1, 2028 compliance for the new certification requirements; allow the Commissioner to recognize international frameworks and bodies; and follow a public consultation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official DIFC news page text on December 27, 2026; the page was intermittently rate-limited but its complete text was retrieved.",
+      "archiveUrl": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731400",
+      "title": "Progress Update: FMF Technical Committee Advances Implementation of White House Accord Commitments",
+      "kind": "primary_document",
+      "publisher": "Frontier Model Forum",
+      "sourceUrl": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+      "publicationDate": "2026-12-23",
+      "retrievalDate": "2026-12-27",
+      "quote": "As part of their assurance commitments under the Accord, signatories have all confirmed that by December 31, 2026, they will have designated internal assurance teams in place and partnered with an independent external firm or firms to carry out assessments of whether internal controls are operating as intended.",
+      "summary": "Frontier Model Forum progress update dated December 23, 2026. It says the technical committee convened Amazon, Anthropic, Google, Meta, Microsoft, NVIDIA, OpenAI and SpaceXSI; welcomes Amazon and Microsoft as latest signatories; describes four layers of controls; says all signatories will have internal assurance teams and independent external firms by December 31, 2026; that minimum internal standards will be in place by January 31, 2027; that board committees will meet by January 31, 2027; and that FMF will publish best practices in January and late January 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the complete FMF update on December 27, 2026.",
+      "archiveUrl": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731401",
+      "title": "White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities",
+      "kind": "public_record",
+      "publisher": "American Presidency Project (reproducing White House Office of Communication document)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+      "publicationDate": "2026-09-29",
+      "retrievalDate": "2026-12-27",
+      "quote": "Each company should implement the following four layers of controls and audits: (1) Implement robust internal controls to monitor the capabilities and alignment of its models during training and deployment around areas like cybersecurity, biosecurity, and chemical threats, and to ensure that its models do not hack or access technical systems in unintended ways.",
+      "summary": "Text of the September 29, 2026 White House Accord on Super Intelligence. It sets four voluntary layers: robust internal controls; an empowered internal assurance team; an independent external auditor or evaluator; and an independent board committee. It says participating companies will meet regularly to establish standards and best practices and that over time it may make sense to codify the steps in law. The American Presidency Project notes the text reproduces a White House Office of Communication PDF distributed September 29, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the reproduced White House document on December 27, 2026; no whitehouse.gov URL for the text was located.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731402",
+      "title": "Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments",
+      "kind": "primary_document",
+      "publisher": "Frontier Model Forum",
+      "sourceUrl": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
+      "publicationDate": "2026-12-04",
+      "retrievalDate": "2026-12-27",
+      "quote": "With participation from Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI, the Committee will advance best practices and standards for implementing the Accord commitments.",
+      "summary": "Frontier Model Forum announcement dated December 4, 2026 establishing a technical committee for White House Accord signatories, with participation from Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI. It says working groups will develop standards and best practices for internal controls, internal assurance, external assessments and board oversight, and that an independent board committee of each signatory will meet by January 31, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the complete FMF announcement on December 27, 2026.",
+      "archiveUrl": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731500",
+      "title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议",
+      "kind": "public_record",
+      "publisher": "National People’s Congress of the People’s Republic of China (page sources Xinhua)",
+      "sourceUrl": "https://web.archive.org/web/20261227175026/http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-27",
+      "quote": "审议国务院关于提请审议价格法修正草案的议案、关于提请审议教师法修订草案的议案、关于提请审议人工智能法草案的议案、关于提请审议公路法修正草案的议案；",
+      "summary": "Official NPC website page dated December 21, 2026 reporting the 77th meeting of the Council of Chairpersons of the 14th NPC Standing Committee. The meeting decided the 26th Standing Committee session will meet December 28-31, 2026 and proposed an agenda including State Council bills on the price law, teachers law, artificial intelligence law and highway law. The page attributes the report to Xinhua.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official NPC page via its original HTTP URL on December 27, 2026 and preserved a Wayback Machine snapshot because the NPC site does not serve HTTPS; the page attributes the report to Xinhua.",
+      "archiveUrl": "https://web.archive.org/web/20261227175026/http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731501",
+      "title": "China’s top legislature to consider AI law proposal at year-end session",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2026-12-27",
+      "quote": "during which lawmakers are set to deliberate on a proposal on a draft artificial intelligence (AI) law, among other legislative items.",
+      "summary": "Xinhua English report dated December 21, 2026 on the NPC Council of Chairpersons decision. It says the NPC Standing Committee will meet December 28-31 and deliberate a proposal on a draft AI law among other items; describes the draft AI law as a significant step toward specialized AI legislation and cites China’s 2023 interim generative AI measures and 2025 AI-generated content labeling rules.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua English report; it corroborates the NPC agenda but is state media and not the operative text.",
+      "archiveUrl": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731600",
+      "title": "国家数据局综合司关于《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况的通告",
+      "kind": "public_record",
+      "publisher": "National Data Administration of the People’s Republic of China",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+      "publicationDate": "2026-12-08",
+      "retrievalDate": "2026-12-27",
+      "quote": "2026年11月26日至2026年12月6日，我们在国家数据局微信公众号就《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》向社会公开征求意见。征求意见期间共收集到564条意见，我们将认真研究，在修改完善时予以充分考虑。",
+      "summary": "Official NDA notice dated December 8, 2026. It states that from November 26 to December 6, 2026 the agency sought public comments through its WeChat public account on draft Several Opinions on Improving Data Rules to Empower Artificial Intelligence Innovation and Development, received 564 comments, and will study them for revisions. No draft text is attached to the notice page.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Fetched the NDA notice page on December 27, 2026 and read the full Chinese text; no attachment links were present.",
+      "archiveUrl": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731601",
+      "title": "奋力推动数字中国建设再上新台阶——2027年全国数据工作会议在京召开",
+      "kind": "public_record",
+      "publisher": "National Data Administration of the People’s Republic of China",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-27",
+      "quote": "五是深化数据要素赋能人工智能创新发展。大力推进行业高质量数据集建设，扎实推进数据标注先行先试，深入推进全国一体化算力网建设。",
+      "summary": "Official NDA readout dated December 25, 2026 of the 2027 national data work conference in Beijing. It names 2027 the year of digital-intelligence-driven release of data-element value and lists nine priority areas, including deepening the national integrated data market with rule-of-law, implementation and AI-adaptation tasks; empowering AI innovation through industry high-quality datasets, data-labeling pilots and the national integrated computing network; and improving data technology, standards, talent, international cooperation and investment.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Fetched and read the official NDA work-conference readout on December 27, 2026.",
+      "archiveUrl": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731602",
+      "title": "央视新闻：国家数据局：2027年将深化全国一体化数据市场建设",
+      "kind": "news_report",
+      "publisher": "CCTV News (republished by National Data Administration)",
+      "sourceUrl": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html",
+      "publicationDate": "2026-12-26",
+      "retrievalDate": "2026-12-27",
+      "quote": "加快出台关于完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理；",
+      "summary": "CCTV News report dated December 26, 2026, republished on the NDA website. It reports from the December 25 national data work conference that the NDA head said China will accelerate introduction of a policy on improving data rules to empower AI innovation and development and support lawfully obtained data for AI training and inference; it also lists measures on public data use, enterprise data asset accounting, a national data infrastructure action plan and computing-network access for smaller firms and research institutions.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the NDA republished CCTV News report on December 27, 2026; it cites the NDA head at the work conference but is a news report, not the official work-conference readout.",
+      "archiveUrl": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731800",
+      "title": "សេចក្តីព្រាងយុទ្ធសាស្ត្រជាតិ ស្តីពី បញ្ញាសិប្បនិម្មិត ២០២៦-២០៣០ បានឆ្លងផុតកិច្ចប្រជុំពេញអង្គគណៈរដ្ឋមន្ត្រីនៅថ្ងៃសុក្រនេះ",
+      "kind": "primary_document",
+      "publisher": "Press and Quick Reaction Unit, Office of the Council of Ministers, Kingdom of Cambodia",
+      "sourceUrl": "https://pressocm.gov.kh/archives/129718",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-27",
+      "quote": "សេចក្តីព្រាងយុទ្ធសាស្ត្រជាតិ ស្តីពី បញ្ញាសិប្បនិម្មិត ឆ្នាំ២០២៦-២០៣០ មានគោលបំណងដើម្បីលើកស្ទួយ ការចាប់យកនិងការអភិវឌ្ឍបញ្ញាសិប្បនិម្មិត ដើម្បីបង្កើនផលិតភាពនិងប្រសិទ្ធភាព និងបង្កើតតម្លៃបន្ថែម",
+      "summary": "Khmer-language press release dated December 25, 2026 from Cambodia’s Cabinet Press and Quick Reaction Unit. It states that the draft National AI Strategy 2026-2030 passed the plenary Cabinet meeting that Friday, lists five goals (AI literacy and skills; digital government; productivity, competitiveness and economic resilience; ecosystem investment; and risk management through social, technical and regulatory measures), and six strategies (human resources; data, infrastructure and key technologies; AI for digital government; ethics and responsibility; research, development and innovation; and sectoral adoption). It says development is not only large foundation models but adapting models for Cambodian contexts and packaging them into systems, summarized as “learn to use to know how to develop.”",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the full official Khmer press release on pressocm.gov.kh; English translations in this dispatch are ours.",
+      "archiveUrl": "https://pressocm.gov.kh/en/archives/129718",
+      "language": "km",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731801",
+      "title": "Cambodia approves 2026-2030 national AI strategy to boost economy",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://english.news.cn/20261225/90856bc652d74f83affef43866ea625a/c.html",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-27",
+      "quote": "The Cambodian government on Friday approved the National Strategy on Artificial Intelligence (AI) 2026-2030 as the Southeast Asian nation is gearing up for an AI transformation.",
+      "summary": "Xinhua English report dated December 25, 2026 confirming that Cambodia’s Cabinet approved the National AI Strategy 2026-2030 at its weekly meeting and citing the Cabinet press release summary on productivity, public services, economic growth and social, technical and regulatory risk guardrails.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua English report as corroboration; the official Khmer Cabinet press release is the primary source for the strategy summary.",
+      "archiveUrl": "https://english.news.cn/20261225/90856bc652d74f83affef43866ea625a/c.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
     }
   ]
 }
