@@ -1,5 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:53:19.377Z",
-  "entries": []
+  "updatedAt": "2026-12-27T22:53:48.963Z",
+  "entries": [
+    {
+      "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
+      "kind": "ready_for_owner_review",
+      "storyId": "altman-federal-ai-agency-proposal-2026",
+      "sentAt": "2026-12-27T22:36:05.619Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: Altman proposes a federal AI agency with a dual mandate and eventual capability limits",
+      "summary": "### Editorial Candidate Ready · Altman proposes a federal AI agency with a dual mandate and eventual capability limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/altman-federal-ai-agency-proposal-2026/editorial/candidates/altman-federal-ai-agency-proposal-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147962703\n- **Factual Summary:** OpenAI CEO Sam Altman published a proposal for a federal agency focused on frontier AI companies, saying it should set capability limits and safety-case requirements and eventually limit how smart AI can be relative to people. No bill text was released.\n- **Evidence Status:** 1 evidence"
+    },
+    {
+      "dedupeKey": "india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:feda1b800ad94dc0be287952ce9fd7eb59b4a30f",
+      "kind": "ready_for_owner_review",
+      "storyId": "india-whatsapp-ai-agent-complaint",
+      "sentAt": "2026-12-27T22:36:05.619Z",
+      "suppressed": false,
+      "channel": "macos-notification",
+      "title": "Ready for editorial review: India's CCI examines complaint over WhatsApp restrictions on rival AI agents",
+      "summary": "### Editorial Candidate Ready · India's CCI examines complaint over WhatsApp restrictions on rival AI agents\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/51\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/india-whatsapp-ai-agent-complaint/editorial/candidates/india-whatsapp-ai-agent-complaint/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/51366948540\n- **Factual Summary:** India's competition watchdog is reportedly examining a complaint that WhatsApp's policy on general-purpose AI assistants excludes rival agents while Meta promotes its Muse agent. The complaint itself is not public, and no CCI finding has been issued.\n- **Evidence Status:** 8 evidence record(s) (4 `verified_"
+    }
+  ]
 }
