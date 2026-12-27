@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "storyId": "china-npc-draft-ai-law-agenda-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-21",
+  "discoveredAt": "2026-12-27T18:25:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "China’s NPC Standing Committee to review a draft AI law at December 28-31 session",
+  "slug": "china-npc-draft-ai-law-agenda-2026",
+  "summary": "The Council of Chairpersons of China’s NPC Standing Committee placed a draft artificial intelligence law on the proposed agenda for its December 28-31 session. No draft text was published with the official agenda notice.",
+  "epistemicNote": "The NPC website published the Council of Chairpersons readout on December 21 stating that the proposed agenda includes a State Council bill on a draft AI law. Xinhua’s English report corroborates the agenda. No draft text, explanatory notes or committee report was published; the scope and obligations of any proposed law are unknown until text appears.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "China’s 77th meeting of the Council of Chairpersons of the 14th NPC Standing Committee, chaired by Zhao Leji, decided that the 26th Standing Committee session will meet in Beijing from December 28 to 31, 2026.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731500"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The proposed agenda published on the NPC website includes a State Council motion for deliberation of a draft artificial intelligence law, alongside bills on the price law, teachers law, highway law, state-owned assets, criminal procedure, banking supervision, the People’s Bank of China and several other matters.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731500"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Xinhua’s English report described the draft AI law as a significant step toward specialized AI legislation, citing China’s 2023 interim measures for generative AI services and 2025 labeling rules for AI-generated content as earlier targeted rules.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-731501"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Neither the NPC readout nor the Xinhua report published draft text, explanatory notes, definitions, penalties or a timetable for passage. The agenda item establishes that a draft law is listed for deliberation, not that any law has been enacted.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731500",
+        "EV-731501"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "The NPC readout lists the AI law proposal as one of several bills and decisions before the session and does not state whether the session will adopt the draft, defer it or consider only a first reading.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731500"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "For developers and researchers working with Chinese partners or users, a comprehensive AI statute could consolidate or overlay China’s existing targeted rules on algorithms, generative AI and synthetic content. Until a text appears, the operative obligations and definition of covered systems remain unchanged and cannot be assessed.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-731500",
+        "EV-731501"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "China’s current approach relies on targeted administrative measures rather than a single AI statute. Moving to framework legislation could give higher-level legal authority and penalties, but could also broaden registration, evaluation, data or content duties; the agenda alone does not indicate which direction the draft takes.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-731501"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "Open-weight developers should watch definitions of general-purpose and foundation models, thresholds for safety evaluations, duties on fine-tuning and redistribution, and any rules for open-source releases; none of these details can be determined from the agenda.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-731500"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "What the draft AI law says, whether its text is released during the December 28-31 session, which agency would enforce it, and whether it is passed at this session or sent for further review.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Track NPC Standing Committee session releases, draft text publications, committee explanations and subsequent readings."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-731500",
+      "title": "赵乐际主持召开十四届全国人大常委会第七十七次委员长会议",
+      "kind": "public_record",
+      "publisher": "National People’s Congress of the People’s Republic of China (page sources Xinhua)",
+      "sourceUrl": "https://web.archive.org/web/20261227175026/http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+      "retrievalDate": "2026-12-27",
+      "summary": "Official NPC website page dated December 21, 2026 reporting the 77th meeting of the Council of Chairpersons of the 14th NPC Standing Committee. The meeting decided the 26th Standing Committee session will meet December 28-31, 2026 and proposed an agenda including State Council bills on the price law, teachers law, artificial intelligence law and highway law. The page attributes the report to Xinhua.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official NPC page via its original HTTP URL on December 27, 2026 and preserved a Wayback Machine snapshot because the NPC site does not serve HTTPS; the page attributes the report to Xinhua.",
+      "archiveUrl": "https://web.archive.org/web/20261227175026/http://www.npc.gov.cn/c2/kgfb/202612/t20261221_459263.html",
+      "language": "en",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "publicationDate": "2026-12-21",
+      "quote": "审议国务院关于提请审议价格法修正草案的议案、关于提请审议教师法修订草案的议案、关于提请审议人工智能法草案的议案、关于提请审议公路法修正草案的议案；"
+    },
+    {
+      "id": "EV-731501",
+      "title": "China’s top legislature to consider AI law proposal at year-end session",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "retrievalDate": "2026-12-27",
+      "summary": "Xinhua English report dated December 21, 2026 on the NPC Council of Chairpersons decision. It says the NPC Standing Committee will meet December 28-31 and deliberate a proposal on a draft AI law among other items; describes the draft AI law as a significant step toward specialized AI legislation and cites China’s 2023 interim generative AI measures and 2025 AI-generated content labeling rules.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua English report; it corroborates the NPC agenda but is state media and not the operative text.",
+      "archiveUrl": "https://english.news.cn/20261221/acb438e2c88c4518bd8dfa6bb9ae1e1a/c.html",
+      "language": "en",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "publicationDate": "2026-12-21",
+      "quote": "during which lawmakers are set to deliberate on a proposal on a draft artificial intelligence (AI) law, among other legislative items."
+    }
+  ],
+  "anchorEvidence": "EV-731500",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "No draft AI law text was published on the NPC website or by Xinhua at retrieval.",
+    "The NPC readout lists a State Council bill for deliberation; the full legislative plan, explanatory memorandum and committee report were not located.",
+    "The English Xinhua report is a secondary state-media account; the Chinese NPC website readout is the source for the agenda.",
+    "The session was scheduled to begin December 28, after this dispatch; no outcome or vote was available."
+  ],
+  "unresolvedQuestions": [
+    "Will the draft AI law text be released during or after the December 28-31 session?",
+    "Does the draft cover foundation models, open-weight releases, agents and generated content, and what penalties or agency powers does it propose?",
+    "Will the Standing Committee pass the draft, defer it for further review or issue a first-reading report?",
+    "How would a comprehensive law interact with existing algorithm, generative AI and labeling rules?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "China NPC to review draft AI law"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "China’s NPC Standing Committee is set to review a draft AI law when it meets Dec 28-31. No draft text has been published, so scope, definitions and obligations remain unknown."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
