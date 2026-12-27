@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731300",
+      "title": "DIFC Data Protection Regulations, Consolidated Version No. 3",
+      "kind": "primary_document",
+      "publisher": "Dubai International Financial Centre Authority",
+      "sourceUrl": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-27",
+      "quote": "DATA PROTECTION REGULATIONS Consolidated Version No. 3 In force on 22 December 2026 ... Inferential Processing means Processing of Personal Data by a System that derives, predicts, estimates, generates, profiles, classifies, recommends, assesses, scores, or otherwise infers information, characteristics, behaviours, attributes, risks, preferences, or outcomes relating to an individual from Personal Data.",
+      "summary": "Consolidated Version No. 3 of the DIFC Data Protection Regulations, in force December 22, 2026. Regulation 10 defines Systems, Deployers, Operators, Providers and Inferential Processing; sets design, testing, governance and certification duties; requires an Autonomous Systems Officer for certain inferential processing; deems Deployers controllers and Operators processors; and Regulation 11 authorizes the Commissioner of Data Protection to recognize accreditation and certification frameworks, bodies and certifications.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 23-page PDF from DIFC’s assets domain and reviewed Regulations 10 and 11 and the definitions.",
+      "archiveUrl": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/data-protection-regulation.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731301",
+      "title": "DIFC announces enactment of updated data protection regulations",
+      "kind": "primary_document",
+      "publisher": "Dubai International Financial Centre Authority",
+      "sourceUrl": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-27",
+      "quote": "Organisations subject to the new certification requirements for Systems performing inferential processing will be required to comply as of 1 January 2028.",
+      "summary": "DIFC press release dated December 22, 2026 announcing enactment of updated Data Protection Regulations. It says the changes update Regulation 10 and add Regulation 11 on accreditation and certification; define responsibilities of Providers, Deployers and Operators; introduce inferential processing with enhanced governance, audit and certification requirements; clarify the Autonomous Systems Officer role; set January 1, 2028 compliance for the new certification requirements; allow the Commissioner to recognize international frameworks and bodies; and follow a public consultation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official DIFC news page text on December 27, 2026; the page was intermittently rate-limited but its complete text was retrieved.",
+      "archiveUrl": "https://www.difc.com/whats-on/news/updated-data-protection-regulations-2026",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731000",
+      "title": "Colorado ADMT and Conversational AI Service Rules, 4 CCR 904-6",
+      "kind": "primary_document",
+      "publisher": "Colorado Department of Law, Office of the Attorney General",
+      "sourceUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-27",
+      "quote": "Rule 1 General Applicability ... 1.3 Effective Date These rules shall become effective by the effective date published by the Secretary of State in the Colorado Code of Regulations.",
+      "summary": "Official 76-page adopted rules implementing SB26-189, the Automated Decision-Making Technology Act, and HB26-1263, the Chatbot Safety Act. The rules address definitions, consumer communications, multiparty arrangements, developer documentation, material influence and de minimis factors, adverse-outcome disclosures, consumer access and correction rights, meaningful human review, chatbot exclusions, age estimation, minor protections, false professional representations and annual reporting.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official PDF from coag.gov and reviewed the operative rule text; the PDF was also preserved locally.",
+      "archiveUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731001",
+      "title": "Colorado Attorney General opinion on 4 CCR 904-6",
+      "kind": "public_record",
+      "publisher": "Colorado Secretary of State, Office of the Attorney General",
+      "sourceUrl": "https://www.coloradosos.gov/CCR/Opinion.do?forview=true&trackingNum=2026-00360",
+      "publicationDate": "2026-12-09",
+      "retrievalDate": "2026-12-27",
+      "quote": "This office has reviewed them and finds no apparent constitutional or legal deficiency in their form or substance.",
+      "summary": "Attorney General opinion dated December 9, 2026 for rules adopted November 19, 2026 by the Attorney General-Consumer Protection Section: 4 CCR 904-6, Automated Decision-Making Technology and Conversational Artificial Intelligence Service Rules. The rules were submitted November 20, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official Colorado Secretary of State CCR opinion page on December 27, 2026.",
+      "archiveUrl": "https://www.coloradosos.gov/CCR/Opinion.do?forview=true&trackingNum=2026-00360",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731002",
+      "title": "Colorado Attorney General cover letter on ADMT and Chatbot Safety Act rules",
+      "kind": "primary_document",
+      "publisher": "Colorado Department of Law, Office of the Attorney General",
+      "sourceUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+      "publicationDate": "2026-12-11",
+      "retrievalDate": "2026-12-27",
+      "quote": "The ADMT Act rules take effect on January 14, 2027. Given the complexity of the Act and the time entities will need to come into compliance now that these rules are final, our office will not take enforcement action under the ADMT Act for the first three months after the effective date.",
+      "summary": "December 11, 2026 letter from Attorney General Phil Weiser transmitting final rules adopted November 19 and filed December 9 after more than 300 written comments. It states the rules take effect January 14, 2027; commits not to enforce the ADMT Act for the first three months; says notice and cure under C.R.S. 6-1-1706 will apply afterward except for knowing or repeated violations; and asks the General Assembly to clarify application to government entities and schools and Colorado Privacy Act exceptions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official three-page PDF from coag.gov and reviewed the full text.",
+      "archiveUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731003",
+      "title": "Colorado Senate Bill 26-189, Chapter 131, Session Laws of Colorado 2026",
+      "kind": "primary_document",
+      "publisher": "Colorado General Assembly",
+      "sourceUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+      "publicationDate": "2026-05-14",
+      "retrievalDate": "2026-12-27",
+      "quote": "this act takes effect January 1, 2027 ... This act applies to consequential decisions made on or after January 1, 2027.",
+      "summary": "Signed Act of SB26-189, the Automated Decision-Making Technology Act, approved May 14, 2026 as Chapter 131. It repeals and reenacts part 17 of article 1 of title 6, C.R.S., effective January 1, 2027 except specified provisions effective upon passage, and covers consequential decisions in education, employment, housing, financial or lending services, insurance, health care and essential government services and public benefits.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official session-law PDF from leg.colorado.gov and reviewed the definitions, duties and effective-date section.",
+      "archiveUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731004",
+      "title": "Colorado House Bill 26-1263, Chapter 208, Session Laws of Colorado 2026",
+      "kind": "primary_document",
+      "publisher": "Colorado General Assembly",
+      "sourceUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+      "publicationDate": "2026-05-29",
+      "retrievalDate": "2026-12-27",
+      "quote": "ON AND AFTER JANUARY 1, 2027, AN OPERATOR SHALL CLEARLY AND CONSPICUOUSLY DISCLOSE TO A USER THAT A CONVERSATIONAL ARTIFICIAL INTELLIGENCE SERVICE IS ARTIFICIAL INTELLIGENCE.",
+      "summary": "Signed Act of HB26-1263, the Conversational AI Service Operator Requirements Act, approved May 29, 2026 as Chapter 208. It defines conversational AI services and exclusions, requires age estimation and minor protections, disclosures, crisis-referral and self-harm protocols, limits on false professional representations, and annual reporting beginning July 1, 2027. Operative duties apply on and after January 1, 2027; the act itself took effect August 12, 2026 subject to referendum.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official seven-page session-law PDF from leg.colorado.gov and reviewed the operative sections.",
+      "archiveUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}

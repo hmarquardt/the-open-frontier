@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "storyId": "india-meity-ai-framework-consultation-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-24",
+  "discoveredAt": "2026-12-27T18:05:00Z",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "India opens consultation on a future AI law, with questions on agents and open weights",
+  "slug": "india-meity-ai-framework-consultation-2026",
+  "summary": "MeitY published a 20-page consultation paper on December 24 asking whether India needs an AI-specific law and how to allocate duties across developers, deployers and users. Comments are due January 15, 2027.",
+  "epistemicNote": "The MeitY PDF is a primary consultation document dated December 24, 2026. It is explicitly a draft for stakeholder consultation and states that it does not represent a final government decision. The paper poses 26 questions and enacts no obligations; interpretations about effects on developers and open-weight releases are ours.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "MeitY published its twenty-page consultation paper on a regulatory framework for artificial intelligence in India on December 24, 2026. The document says it is a consultation draft and does not represent a final decision of the Government of India.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-002",
+      "text": "The paper asks whether existing laws and institutions are adequate and whether India should rely on enforcement of existing law, targeted amendments, sector-specific measures, framework legislation, a comprehensive AI-specific law or a combination.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-003",
+      "text": "Comments are due by January 15, 2027 and may be submitted by email to ai.regulation@meity.gov.in or through the MyGov Portal. The paper says submissions will ordinarily be treated as confidential and explains limited circumstances for publishing extracts.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-004",
+      "text": "The paper reviews existing instruments including the Information Technology Act, Bharatiya Nyaya Sanhita, Digital Personal Data Protection Act, POCSO Act, Consumer Protection Act, Copyright Act and the 2021 IT Rules, and asks stakeholders to identify gaps in them.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-005",
+      "text": "For autonomous and agentic AI, the paper floats safeguards including verifiable identity and authentication, scoped and revocable permissions, action logs, human confirmation for specified consequential actions, suspension or disablement, and says legal responsibility must remain traceable to the person or entity granting or exercising authority.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-006",
+      "text": "Question 9 asks how responsibility should be allocated for AI agents that initiate actions, access digital public infrastructure or other systems, share data, execute transactions or provide consent.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-007",
+      "text": "Question 13 asks whether general-purpose or frontier models should face capability, scale, compute or reach-based thresholds and mandatory safety or security evaluations before release or deployment in India, and how duties should divide between original developers and entities that modify, fine-tune, adapt or redistribute models, including open-weight models.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-008",
+      "text": "Question 15 asks whether access to cyber-capable AI models should be mandated for critical information infrastructure and digital public infrastructure operators, and what obligations should apply to openly released model weights.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-009",
+      "text": "The paper describes the proposed India AI Safety Institute as potentially a technical and advisory body and asks whether it should receive binding evaluation or conformity-assessment functions. It says any power to approve deployments, investigate or enforce must rest on express legal authority, defined scope, due process, independence, transparency, accountability and review.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-010",
+      "text": "The possible architecture includes baseline obligations for relevant actors, harm-specific provisions, enhanced obligations for high-risk uses, lifecycle and incident management, rights and remedies, AI Safety Institute functions, and enabling measures such as an AI Safety Fund and sandboxes.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-011",
+      "text": "The paper says regulatory intervention should follow the India AI Governance Guidelines principle of Innovation over Restraint, be risk-based and proportionate, avoid unnecessary or undifferentiated compliance burdens, and support start-ups, MSMEs and academia. It also asks how to promote plurality of models, interoperability and competition.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-012",
+      "text": "For independent and open-weight developers, the consultation puts thresholds and value-chain duties on the table: if obligations attach to capability, compute or reach, providers and downstream redistributors could face pre-release evaluation, documentation and incident-reporting costs. The paper sets no thresholds and does not decide whether open-weight releases would be exempt, so the effect depends on future legislation and rules.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-013",
+      "text": "The agentic questions address a practical accountability gap: tool-using agents can act through accounts and digital public infrastructure without a human confirming each step. Identity, scoped permissions, logs and human approval could make delegation auditable, but the paper does not resolve how local open-weight agents or third-party plug-ins would be monitored without creating broad surveillance or licensing burdens.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-731100"]
+    },
+    {
+      "id": "C-014",
+      "text": "Which regulatory path India adopts, whether an AI-specific statute is introduced, what capability or compute thresholds and liability rules apply, whether overseas providers must appoint an Indian representative, and how open-weight and fine-tuned models are treated.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Track MeitY follow-up papers, a possible draft bill, and official summaries of comments submitted by the January 15, 2027 deadline."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-731100",
+      "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India",
+      "kind": "primary_document",
+      "publisher": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "sourceUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2026-12-27",
+      "quote": "This document is a consultation draft and does not represent a final decision of the Government of India. ... Comments may identify the relevant question or section of the Consultation Paper and be submitted by 15.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+      "summary": "Twenty-page MeitY consultation paper dated December 24, 2026, seeking views on India’s AI regulatory framework. It reviews existing laws and harms, proposes guiding principles, presents options including existing-law enforcement, targeted amendments, sector measures, framework legislation or a comprehensive AI law, and poses 26 questions on risks, accountability across AI value chains, autonomous and agentic systems, open-weight models, data and copyright, high-impact decisions, an India AI Safety Institute, funding and implementation. Comments are due January 15, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 20-page PDF from meity.gov.in and reviewed all 26 questions and Part 6 submission instructions.",
+      "archiveUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-731100",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The consultation paper is not a draft statute and states expressly that it does not represent a final government decision.",
+    "The exact MyGov consultation URL is not printed in the PDF; submission instructions name the email address and MyGov Portal.",
+    "No official summary of comments or timeline for a draft law was published at retrieval.",
+    "No independent estimate of compliance costs or effects on competition was performed; the analysis is not legal advice."
+  ],
+  "unresolvedQuestions": [
+    "Which legislative path will MeitY recommend, and when would a draft AI bill appear?",
+    "What thresholds or criteria would trigger mandatory pre-release evaluations, and would open-weight releases be covered?",
+    "How would India regulate autonomous agents that act through DPI and consent architectures, and who bears liability for unauthorized acts?",
+    "How would an India AI Safety Institute’s powers be defined and coordinated with sector regulators?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "India opens AI law consultation"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "India’s MeitY is asking whether the country needs a dedicated AI law and how to assign duties for autonomous agents and open-weight models. Comments close Jan 15, 2027."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}

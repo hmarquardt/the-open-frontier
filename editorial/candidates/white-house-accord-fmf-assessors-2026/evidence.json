@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731400",
+      "title": "Progress Update: FMF Technical Committee Advances Implementation of White House Accord Commitments",
+      "kind": "primary_document",
+      "publisher": "Frontier Model Forum",
+      "sourceUrl": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+      "publicationDate": "2026-12-23",
+      "retrievalDate": "2026-12-27",
+      "quote": "As part of their assurance commitments under the Accord, signatories have all confirmed that by December 31, 2026, they will have designated internal assurance teams in place and partnered with an independent external firm or firms to carry out assessments of whether internal controls are operating as intended.",
+      "summary": "Frontier Model Forum progress update dated December 23, 2026. It says the technical committee convened Amazon, Anthropic, Google, Meta, Microsoft, NVIDIA, OpenAI and SpaceXSI; welcomes Amazon and Microsoft as latest signatories; describes four layers of controls; says all signatories will have internal assurance teams and independent external firms by December 31, 2026; that minimum internal standards will be in place by January 31, 2027; that board committees will meet by January 31, 2027; and that FMF will publish best practices in January and late January 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the complete FMF update on December 27, 2026.",
+      "archiveUrl": "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731401",
+      "title": "White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities",
+      "kind": "public_record",
+      "publisher": "American Presidency Project (reproducing White House Office of Communication document)",
+      "sourceUrl": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+      "publicationDate": "2026-09-29",
+      "retrievalDate": "2026-12-27",
+      "quote": "Each company should implement the following four layers of controls and audits: (1) Implement robust internal controls to monitor the capabilities and alignment of its models during training and deployment around areas like cybersecurity, biosecurity, and chemical threats, and to ensure that its models do not hack or access technical systems in unintended ways.",
+      "summary": "Text of the September 29, 2026 White House Accord on Super Intelligence. It sets four voluntary layers: robust internal controls; an empowered internal assurance team; an independent external auditor or evaluator; and an independent board committee. It says participating companies will meet regularly to establish standards and best practices and that over time it may make sense to codify the steps in law. The American Presidency Project notes the text reproduces a White House Office of Communication PDF distributed September 29, 2026.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the reproduced White House document on December 27, 2026; no whitehouse.gov URL for the text was located.",
+      "archiveUrl": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731402",
+      "title": "Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments",
+      "kind": "primary_document",
+      "publisher": "Frontier Model Forum",
+      "sourceUrl": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
+      "publicationDate": "2026-12-04",
+      "retrievalDate": "2026-12-27",
+      "quote": "With participation from Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI, the Committee will advance best practices and standards for implementing the Accord commitments.",
+      "summary": "Frontier Model Forum announcement dated December 4, 2026 establishing a technical committee for White House Accord signatories, with participation from Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI. It says working groups will develop standards and best practices for internal controls, internal assurance, external assessments and board oversight, and that an independent board committee of each signatory will meet by January 31, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the complete FMF announcement on December 27, 2026.",
+      "archiveUrl": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}

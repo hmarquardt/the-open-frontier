@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-731800",
+      "title": "សេចក្តីព្រាងយុទ្ធសាស្ត្រជាតិ ស្តីពី បញ្ញាសិប្បនិម្មិត ២០២៦-២០៣០ បានឆ្លងផុតកិច្ចប្រជុំពេញអង្គគណៈរដ្ឋមន្ត្រីនៅថ្ងៃសុក្រនេះ",
+      "kind": "primary_document",
+      "publisher": "Press and Quick Reaction Unit, Office of the Council of Ministers, Kingdom of Cambodia",
+      "sourceUrl": "https://pressocm.gov.kh/archives/129718",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-27",
+      "quote": "សេចក្តីព្រាងយុទ្ធសាស្ត្រជាតិ ស្តីពី បញ្ញាសិប្បនិម្មិត ឆ្នាំ២០២៦-២០៣០ មានគោលបំណងដើម្បីលើកស្ទួយ ការចាប់យកនិងការអភិវឌ្ឍបញ្ញាសិប្បនិម្មិត ដើម្បីបង្កើនផលិតភាពនិងប្រសិទ្ធភាព និងបង្កើតតម្លៃបន្ថែម",
+      "summary": "Khmer-language press release dated December 25, 2026 from Cambodia’s Cabinet Press and Quick Reaction Unit. It states that the draft National AI Strategy 2026-2030 passed the plenary Cabinet meeting that Friday, lists five goals (AI literacy and skills; digital government; productivity, competitiveness and economic resilience; ecosystem investment; and risk management through social, technical and regulatory measures), and six strategies (human resources; data, infrastructure and key technologies; AI for digital government; ethics and responsibility; research, development and innovation; and sectoral adoption). It says development is not only large foundation models but adapting models for Cambodian contexts and packaging them into systems, summarized as “learn to use to know how to develop.”",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the full official Khmer press release on pressocm.gov.kh; English translations in this dispatch are ours.",
+      "archiveUrl": "https://pressocm.gov.kh/en/archives/129718",
+      "language": "km",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-731801",
+      "title": "Cambodia approves 2026-2030 national AI strategy to boost economy",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://english.news.cn/20261225/90856bc652d74f83affef43866ea625a/c.html",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-27",
+      "quote": "The Cambodian government on Friday approved the National Strategy on Artificial Intelligence (AI) 2026-2030 as the Southeast Asian nation is gearing up for an AI transformation.",
+      "summary": "Xinhua English report dated December 25, 2026 confirming that Cambodia’s Cabinet approved the National AI Strategy 2026-2030 at its weekly meeting and citing the Cabinet press release summary on productivity, public services, economic growth and social, technical and regulatory risk guardrails.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua English report as corroboration; the official Khmer Cabinet press release is the primary source for the strategy summary.",
+      "archiveUrl": "https://english.news.cn/20261225/90856bc652d74f83affef43866ea625a/c.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
