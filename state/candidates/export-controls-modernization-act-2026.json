@@ -4,9 +4,9 @@
   "slug": "export-controls-modernization-act-2026",
   "title": "Congress passes AI chip export controls, including remote access and model extraction provisions",
   "category": "legislation",
-  "state": "awaiting_validation",
+  "state": "verified_live",
   "discoveredAt": "2026-12-22T21:50:14.662Z",
-  "updatedAt": "2026-12-27T22:36:05.619Z",
+  "updatedAt": "2026-12-27T22:43:11.887Z",
   "leadOrigin": "existing-pr-47",
   "fingerprints": {
     "billKeys": [
@@ -370,6 +370,20 @@
       "at": "2026-12-27T22:36:05.619Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #47 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "released",
+      "at": "2026-12-27T22:43:11.141Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #47 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-27T22:43:11.887Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52153724578)"
     }
   ]
 }
