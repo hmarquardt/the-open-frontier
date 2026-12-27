@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "storyId": "epoch-ai-laptop-open-weight-gap",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-22",
+  "discoveredAt": "2026-12-27T18:10:00Z",
+  "category": "open-weight-research",
+  "disposition": "news_dispatch",
+  "headline": "Epoch AI: laptop-sized open models trail frontier capabilities by about 11 months",
+  "slug": "epoch-ai-laptop-open-weight-gap",
+  "summary": "Epoch AI estimates open-weight models under 40 billion parameters that fit a 48GB laptop match frontier ECI performance 11.2 months later on average, while lagging about 28 months on offline factual recall. The gap has widened since 2024.",
+  "epistemicNote": "Epoch AI’s December 22 data insight and published ECI table/CSV establish its scores, trend estimates and stated limitations. ECI is a composite index; its estimates depend on sampled models, benchmarks and a December 21 refit. Specific benchmark lags use Epoch’s last-crossing convention and some frontier scores are missing. The mid-2027 projection is a forecast, not an observed outcome.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Epoch AI published a data insight on December 22, 2026 finding that the most capable open-weight models small enough to fit on a 48GB MacBook Pro matched frontier capability on its Epoch Capabilities Index 11.2 months later on average since January 2024, with a 90% confidence interval of 9.8 to 12.2 months.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Epoch reports that the average gap widened from 6.3 months in January 2024 to 16.2 months in December 2026. It attributes this to an annual ECI improvement rate of about 13.5 points for under-40-billion open-weight models versus 17.2 points for the frontier, based on a December 21, 2026 refit.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Meta’s Muse Glimmer 1.5, a 30-billion-parameter model released December 18, 2026, set the under-40-billion ECI record at 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026. Since January 2026, only Google Gemma, Alibaba Qwen, Thinking Machines Inkling Mini and Meta Muse Glimmer topped that category on the ECI.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200",
+        "EV-731201"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The capability gap varies sharply by benchmark: Epoch estimates small open models are roughly five to seven months behind on agentic coding and STEM reasoning, with lags of 6.4 months on Terminal-Bench 4.1, 5.0 months on FrontierCode 2.0 and 6.7 months on CritPt v2, but about 28.5 months behind on offline factual recall measured by SimpleQA Verified.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Epoch reports that the best small open model on SimpleQA Verified, Qwen4 35B-A3B, scored 12.9%, just above Claude 3 Opus’s February 2024 frontier score of 12.6% and below GPT-4o’s August 2024 score of 26.0%. It says parameter count explains much of the factual-recall variance, whereas release date has little explanatory power.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "Epoch also tested the three top-scoring under-40-billion models in a coding-agent task on a 48GB MacBook Pro with room for a 256,000-token context window, and projected that if current trends hold a laptop-sized model could match Claude Fable 5 around mid-2027 (90% confidence interval May to November 2027).",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "Epoch says its comparison excludes privately hosted variants such as Qwen Flash and includes limited-access frontier models such as GPT-Ada; excluding GPT-Ada changes the average gap from 11.2 to 11.1 months. Only four model families topped the under-40-billion category in 2026, which Epoch notes makes the under-40-billion trend less certain.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "For developers choosing local models, the practical split is task-dependent: coding and technical reasoning workflows are closer to frontier performance than offline world knowledge, so local models may be usable for agents and code while remaining unreliable for knowledge-recall tasks without retrieval or external tools. Hardware, quantization and context configuration can change results relative to Epoch’s single laptop test.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "For the open-weight ecosystem, record progress is concentrated among a small number of organizations and model families. That concentration could limit model diversity even as weights and local inference spread; licensing, quantization support and memory requirements will shape whether laptop-class releases actually broaden independent development.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-731200",
+        "EV-731201"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "A widening frontier gap does not mean laptop models are stagnant: absolute scores rose and Epoch estimates about 13.5 ECI points of annual improvement for the under-40-billion class. Policy claims that local models are catching up depend on which benchmark is used; on factual recall the lag is especially large.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-731200"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "Whether the linear ECI trend continues to mid-2027, whether new architectures or training methods narrow the factual-recall gap, and whether Epoch’s laptop coding-agent results replicate on other hardware, operating systems and quantization settings.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Re-run the ECI analysis after new under-40-billion releases and benchmark leaderboard updates; replicate the laptop coding-agent task on independent hardware."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-731200",
+      "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+      "kind": "primary_document",
+      "publisher": "Epoch AI",
+      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "retrievalDate": "2026-12-27",
+      "summary": "Data insight published December 22, 2026 by Avery Yen. It estimates that record-setting open-weight models under 40 billion parameters reach frontier ECI levels 11.2 months later on average (90% confidence interval 9.8 to 12.2 months). It reports the gap widened from 6.3 months in January 2024 to 16.2 months in December 2026; benchmark lags of roughly 5 to 7 months on coding and STEM tasks but about 28 months on offline factual recall; Muse Glimmer 1.5 setting an under-40B record at ECI 156.3; and a projection that laptop-sized models could match Claude Fable 5 around mid-2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full Epoch data insight and methodology section; checked figures against the published ECI trend data as of the December 21, 2026 refit.",
+      "archiveUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "language": "en",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "publicationDate": "2026-12-22",
+      "quote": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI)."
+    },
+    {
+      "id": "EV-731201",
+      "title": "Epoch AI record-setting open-weight models under 40 billion parameters, ECI data",
+      "kind": "dataset",
+      "publisher": "Epoch AI",
+      "sourceUrl": "https://epoch.ai/data/charts/laptop-open-models-eci-gap/eci_open_weight_under_40b.csv",
+      "retrievalDate": "2026-12-27",
+      "summary": "CSV dataset underlying the Epoch AI chart listing record-setting open-weight models under 40 billion parameters from phi-3-small in April 2024 through Muse Glimmer 1.5 on December 18, 2026, with release dates, parameter counts and ECI scores.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the CSV from epoch.ai on December 27, 2026; rows match the table in the data insight.",
+      "archiveUrl": "https://epoch.ai/data/charts/laptop-open-models-eci-gap/eci_open_weight_under_40b.csv",
+      "language": "en",
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "publicationDate": "2026-12-22",
+      "quote": "Model,Organization,Release date,Parameters (billions),ECI score"
+    }
+  ],
+  "anchorEvidence": "EV-731200",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "Epoch’s ECI is a composite index whose weighting choices shape the headline 11.2-month estimate; other benchmarks diverge sharply.",
+    "The analysis includes limited-access frontier models such as GPT-Ada and excludes privately hosted open-weight variants such as Qwen Flash.",
+    "Only a small number of under-40-billion record-setting models exist, so Epoch reports a wide confidence interval on the annual trend rate (10.9 to 14.9 ECI points).",
+    "The coding-agent verification used one 48GB MacBook Pro configuration and three top-scoring models; latency, quantization and usability on other devices were not tested.",
+    "The mid-2027 projection is conditional on the fitted trend continuing and is not an observed release date."
+  ],
+  "unresolvedQuestions": [
+    "How quickly will small open models improve on offline factual recall, where lag is much larger than on coding or STEM tasks?",
+    "Which model families and licenses will dominate the under-40-billion category in 2027?",
+    "Can Epoch’s laptop coding-agent result be replicated on lower-memory or non-Apple hardware and with standard open-weight distributions?",
+    "How does the ECI trend compare with benchmark measures of safety-critical capabilities such as cyber or biological reasoning?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "Laptop open models trail frontier by 11 months"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Epoch AI estimates open-weight models under 40B parameters reach frontier-level ECI scores about 11.2 months later, but trail by roughly 28 months on factual recall. Coding and STEM tasks are closer."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
