@@ -1,6 +1,24 @@
-# Open Frontier — Morning Editorial Briefing (2026-12-27, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2026-12-28, America/Chicago)
 
-Generated at 2026-12-27T14:00:19.729Z. Actionable items: 2.
+Generated at 2026-12-28T14:00:30.817Z. Actionable items: 2.
+
+### Editorial Candidate Ready · Altman proposes a federal AI agency with a dual mandate and eventual capability limits
+- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53
+- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/altman-federal-ai-agency-proposal-2026/editorial/candidates/altman-federal-ai-agency-proposal-2026/REVIEW.md
+- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147962703
+- **Factual Summary:** OpenAI CEO Sam Altman published a proposal for a federal agency focused on frontier AI companies, saying it should set capability limits and safety-case requirements and eventually limit how smart AI can be relative to people. No bill text was released.
+- **Evidence Status:** 1 evidence record(s) (0 `verified_primary`), anchor `EV-731700`, revision 1.
+- **Right of Reply:** `not_required` (not required).
+- **Unresolved Questions & Limitations:**
+  - Will Congress or the White House introduce legislation implementing a federal AI agency?
+  - What capabilities, thresholds and safety cases would trigger the proposed limits, and how would they be measured?
+  - Would open-weight models, fine-tuners and smaller developers be excluded or covered?
+  - Can OpenAI’s claims about model capability and slowed capability improvement be independently verified?
+  - The primary document is a social-media post; it documents what Altman said, not the truth of his capability and slowdown claims.
+  - No accompanying technical report, legislative text or formal OpenAI policy filing was located.
+  - Altman’s claims about model capability and a capability-improvement slowdown are self-reported and have not been independently tested.
+  - The five principles in the post omit definitions of “most advanced,” catastrophic-harm thresholds, open-weight treatment, agency structure, funding, due process and civil-liberties safeguards.
+- **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
 
 ### Editorial Candidate Ready · India's CCI examines complaint over WhatsApp restrictions on rival AI agents
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/51
@@ -20,37 +38,3 @@ Generated at 2026-12-27T14:00:19.729Z. Actionable items: 2.
   - Meta's published AI Providers exception list does not name India; that records the document's content, not a legal conclusion about WhatsApp's obligations under Indian law.
   - We did not test technical access to WhatsApp or Muse in India and have no independent data on effects on Indian AI developers or consumers.
 - **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
-
-### Escalation · S. 5896 (IS) - Open-Source AI Leadership Act
-- **PR / Branch:** (PR pending) (`lead-119-s-5896-s-5896-is-open-source-ai-leadership-act`)
-- **Validation Run:** n/a
-- **Failed Stage:** `preparing_handoff`
-- **Failure Kind:** `schema_or_content` (3/3 attempts)
-- **Diagnostics:** External drafter failed: Command failed: /opt/homebrew/bin/node /Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs
-file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39
-                const error = new ZodError(ctx.common.issues);
-                              ^
-
-ZodError: [
-  {
-    "validation": "regex",
-    "code": "invalid_string",
-    "message": "Invalid",
-    "path": [
-      "recordUpdates",
-      0,
-      "recordKey"
-    ]
-  }
-]
-    at get error (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:39:31)
-    at ZodObject.parse (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/node_modules/zod/v3/types.js:114:22)
-    at runCli (file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:331:31)
-    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-    at async file:///Users/hmarquardt/.local/state/the-open-frontier/runtime/scripts/editorial-pipeline/drafter.mjs:340:3 {
-  issues: [
-    {
-      validation: 'regex',
-      code: 'invalid_string',
-      message: 'Invali
-- **Exact decision required:** Resolve the blocker above and run `node scripts/editorial-pipeline/run.mjs retry lead-119-s-5896-s-5896-is-open-source-ai-leadership-act` (or close/reconcile).
