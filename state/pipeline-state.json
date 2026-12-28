@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T23:57:22.343Z",
+  "updatedAt": "2026-12-28T00:13:15.117Z",
   "lastDiscoveryAt": "2026-12-27T22:36:05.619Z",
   "lastBriefingDate": null,
   "discoveryIntervalMinutes": 240,
@@ -381,9 +381,9 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261227235659",
-    "startedAt": "2026-12-27T23:56:59.974Z",
-    "finishedAt": "2026-12-27T23:57:22.342Z",
+    "runId": "run-20261228001250",
+    "startedAt": "2026-12-28T00:12:50.006Z",
+    "finishedAt": "2026-12-28T00:13:15.117Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
     "resumedCount": 0,
