@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "storyId": "house-energy-commerce-ai-ceos-hearing-2027",
+  "slug": "house-energy-commerce-ai-ceos-hearing-2027",
+  "title": "Pallone announces February 9 hearing with five frontier AI CEOs",
+  "category": "institutional",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-29T21:44:00Z",
+  "updatedAt": "2026-12-29T21:40:29.270Z",
+  "leadOrigin": "existing-pr-65",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    ],
+    "normalizedHeadline": "pallone announces february 9 hearing with five frontier ai ceos"
+  },
+  "sources": [
+    {
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "kind": "primary_document",
+      "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+      "retrievalDate": "2026-12-29",
+      "publicationDate": "2026-12-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official committee press release dated December 29, 2026 announcing a February 9, 2027 hearing with frontier AI CEOs. It quotes Pallone saying Americans want Congress to establish rules of the road and that the committee will hear directly from the leaders of America’s frontier AI companies. It lists five witnesses: Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), and Elon Musk (SpaceX).",
+      "archiveUrl": "https://web.archive.org/web/20261229181230/https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    {
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+      "title": "Pallone Announces AI CEOs Hearing",
+      "kind": "primary_document",
+      "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+      "retrievalDate": "2026-12-29",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Earlier official committee press release dated December 16, 2026 announcing that incoming Chairman Frank Pallone Jr. would hold a hearing with frontier AI CEOs when Democrats take control of Congress. It says the days of Big Tech policing itself are over and describes strong, enforceable AI legislation as a priority in the new Congress.",
+      "archiveUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "house-energy-commerce-ai-ceos-hearing-2027",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the verified primary record.",
+    "eventAt": "2026-12-29",
+    "discoveredAt": "2026-12-29T21:44:00Z",
+    "category": "institutional",
+    "disposition": "news_dispatch",
+    "headline": "Pallone announces February 9 hearing with five frontier AI CEOs",
+    "slug": "house-energy-commerce-ai-ceos-hearing-2027",
+    "summary": "Incoming Energy and Commerce Chairman Frank Pallone Jr. announced a February 9, 2027 hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX, saying Congress must set enforceable AI rules. The release lists witnesses but does not say whether they accepted.",
+    "epistemicNote": "The House Energy and Commerce Committee Democrats’ December 29 release and earlier December 16 release are official primary records. They establish the announced date and witness list but not attendance, testimony, hearing scope or the likelihood of legislation. “Incoming chairman” is the committee’s description for the new Congress; quotations are from the release.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "Incoming Energy and Commerce Committee Chairman Frank Pallone Jr. announced on December 29, 2026 that the committee will hold a hearing with CEOs of leading frontier AI companies on February 9, 2027.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732200"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The release lists five witnesses: Dario Amodei, CEO of Anthropic; Sundar Pichai, CEO of Google and Alphabet; Mark Zuckerberg, CEO of Meta; Sam Altman, CEO of OpenAI; and Elon Musk, CEO of SpaceX.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732200"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Pallone said the American people want Congress to establish rules of the road for AI and that the committee is ready to deliver strong, enforceable guardrails. He said Congress has a responsibility to establish governing rules and hoped the companies would be a productive part of the process.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732200"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "A December 16, 2026 release had announced a hearing with frontier AI CEOs when Democrats take control of Congress, saying the days of Big Tech policing itself were over.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732201"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The December 29 release did not give a hearing title, subcommittee, scope, staff memorandum or witness statements, and it did not state whether each listed CEO had accepted the invitation.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732200"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "The witness list consists solely of CEOs of large technology companies; no independent developer, open-weight project, academic or civil-society witness was listed. If the hearing focuses on frontier model governance or mandatory safety standards, that composition could give large firms the principal voice in framing rules, though the actual scope and any bills are not yet visible.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732200"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "For independent and open-weight developers, the hearing is an early signal of the 120th Congress’s direction but creates no obligations. Proposals for registration, pre-release evaluations or licensing could raise fixed compliance costs if they emerge; conversely, a hearing focused on frontier labs could leave open-weight and small developers outside new rules. Pallone’s “enforceable guardrails” language points toward binding rules, not only voluntary commitments.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732200",
+          "EV-732201"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "The hearing’s safety rationale is to examine harm and get commitments directly from frontier leaders, but Democratic committee control and a Republican administration raise questions about whether legislation can pass and what form it takes. Without a scope or bill, the hearing should be treated as an agenda-setting event rather than evidence of a legislative deal.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732200",
+          "EV-732201"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "What the hearing’s title, scope and any legislation will be; whether all five executives will appear and what they will say; whether other witnesses or viewpoints will be added; and whether the committee will pursue binding safety standards or preemption of state AI laws.",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Track the committee’s hearing calendar, witness list updates, hearing memorandum, testimony and any follow-up bill or markup in the 120th Congress."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-732200",
+        "title": "Pallone Announces February 9 Hearing with AI CEOs",
+        "kind": "primary_document",
+        "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+        "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "publicationDate": "2026-12-29",
+        "retrievalDate": "2026-12-29",
+        "quote": "Incoming Energy and Commerce Committee Chairman Frank Pallone, Jr. (D-NJ) today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027.",
+        "summary": "Official committee press release dated December 29, 2026 announcing a February 9, 2027 hearing with frontier AI CEOs. It quotes Pallone saying Americans want Congress to establish rules of the road and that the committee will hear directly from the leaders of America’s frontier AI companies. It lists five witnesses: Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), and Elon Musk (SpaceX).",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the official committee press release on December 29, 2026; an archived snapshot was also preserved. The release does not state whether witnesses accepted or give a hearing title.",
+        "archiveUrl": "https://web.archive.org/web/20261229181230/https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-29",
+            "summary": "Retrieved and reviewed the official record."
+          }
+        ]
+      },
+      {
+        "id": "EV-732201",
+        "title": "Pallone Announces AI CEOs Hearing",
+        "kind": "primary_document",
+        "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+        "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+        "publicationDate": "2026-12-16",
+        "retrievalDate": "2026-12-29",
+        "quote": "The American people are demanding action to address the threats posed by artificial intelligence and that starts with asking questions directly of the leaders of frontier AI companies early next year.",
+        "summary": "Earlier official committee press release dated December 16, 2026 announcing that incoming Chairman Frank Pallone Jr. would hold a hearing with frontier AI CEOs when Democrats take control of Congress. It says the days of Big Tech policing itself are over and describes strong, enforceable AI legislation as a priority in the new Congress.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the official committee press release on December 29, 2026.",
+        "archiveUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-29",
+            "summary": "Retrieved and reviewed the official record."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-732200",
+    "recordUpdates": [],
+    "relatedStories": [],
+    "knownLimitations": [
+      "The December 29 release lists witnesses but does not say whether all five have accepted or will appear voluntarily.",
+      "No hearing title, subcommittee assignment, scope memorandum, witness testimony or legislation was published with the announcement.",
+      "The committee’s public hearings page reviewed December 29 did not yet list the February 9 hearing.",
+      "Pallone is described as incoming chairman; control of the committee changes with the new Congress in January 2027.",
+      "The release lists Elon Musk as CEO of SpaceX rather than xAI; it does not explain the company designation.",
+      "The hearing date is more than a month after the announcement and could change."
+    ],
+    "unresolvedQuestions": [
+      "Which committee or subcommittee will hold the hearing, and what is its formal scope?",
+      "Have all five CEOs accepted, and will other witnesses or perspectives be included?",
+      "Will the hearing lead to draft legislation on frontier safety, evaluation, licensing or state-law preemption?",
+      "How will Republicans and the Trump administration respond to a Democratic-led AI hearing?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+    },
+    "socialCard": {
+      "title": "Pallone announces AI CEO hearing"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "Incoming Energy and Commerce Chairman Frank Pallone Jr. announced a Feb. 9, 2027 hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX, saying Congress must set enforceable AI rules. The release lists witnesses but does not say they accepted."
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/house-energy-commerce-ai-ceos-hearing-2027",
+    "base": "main",
+    "prNumber": 65,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/65",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2026-12-29T21:40:29.270Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #65 into durable editorial state"
+    }
+  ]
+}
