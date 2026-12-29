@@ -1,6 +1,6 @@
-# Open Frontier — Morning Editorial Briefing (2026-12-28, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2026-12-29, America/Chicago)
 
-Generated at 2026-12-28T14:00:30.817Z. Actionable items: 2.
+Generated at 2026-12-29T14:00:26.626Z. Actionable items: 2.
 
 ### Editorial Candidate Ready · Altman proposes a federal AI agency with a dual mandate and eventual capability limits
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53

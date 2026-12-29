@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:53:09.057Z",
+  "updatedAt": "2026-12-29T14:00:26.861Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -30,6 +30,16 @@
       "suppressed": false,
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-28)",
+      "summary": "2 actionable item(s): altman-federal-ai-agency-proposal-2026 [ready_for_owner_review]; india-whatsapp-ai-agent-complaint [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-29:altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0|india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:0",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-29T14:00:26.626Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-29)",
       "summary": "2 actionable item(s): altman-federal-ai-agency-proposal-2026 [ready_for_owner_review]; india-whatsapp-ai-agent-complaint [ready_for_owner_review]"
     }
   ]
