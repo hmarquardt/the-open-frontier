@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-732200",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "kind": "primary_document",
+      "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-29",
+      "quote": "Incoming Energy and Commerce Committee Chairman Frank Pallone, Jr. (D-NJ) today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027.",
+      "summary": "Official committee press release dated December 29, 2026 announcing a February 9, 2027 hearing with frontier AI CEOs. It quotes Pallone saying Americans want Congress to establish rules of the road and that the committee will hear directly from the leaders of America’s frontier AI companies. It lists five witnesses: Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), and Elon Musk (SpaceX).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee press release on December 29, 2026; an archived snapshot was also preserved. The release does not state whether witnesses accepted or give a hearing title.",
+      "archiveUrl": "https://web.archive.org/web/20261229181230/https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732201",
+      "title": "Pallone Announces AI CEOs Hearing",
+      "kind": "primary_document",
+      "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-29",
+      "quote": "The American people are demanding action to address the threats posed by artificial intelligence and that starts with asking questions directly of the leaders of frontier AI companies early next year.",
+      "summary": "Earlier official committee press release dated December 16, 2026 announcing that incoming Chairman Frank Pallone Jr. would hold a hearing with frontier AI CEOs when Democrats take control of Congress. It says the days of Big Tech policing itself are over and describes strong, enforceable AI legislation as a priority in the new Congress.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee press release on December 29, 2026.",
+      "archiveUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
