@@ -2,6 +2,30 @@
   "schema_version": 1,
   "records": [
     {
+      "id": "EV-732400",
+      "title": "Advancing at the Pace of Human Control",
+      "kind": "corporate_statement",
+      "publisher": "OpenAI Global Affairs",
+      "sourceUrl": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-29",
+      "quote": "We believe the United States would benefit from a new federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere can benefit from the technology.",
+      "summary": "OpenAI Global Affairs publication “The Prompt” dated December 15, 2026. It says Sam Altman and Greg Brockman were in Washington to discuss a new AI governance proposal with Congress and the Trump administration; proposes a new federal AI agency focused on the most powerful systems with a dual mandate, capability limits, safety checkpoints, inspection authority and authority to require developers to resolve risks before proceeding; calls for a companion international body; says OpenAI is not pursuing full recursive self-improvement; and says it will work with California and other states while seeking clear direction from the federal government.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official OpenAI Global Affairs publication through its Substack API and webpage on December 29, 2026; treated as an official company policy statement, attributed rather than adopted as fact.",
+      "archiveUrl": "https://web.archive.org/web/20261219112814/https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
       "id": "EV-731700",
       "title": "Sam Altman post proposing a federal AI agency",
       "kind": "social_media_post",

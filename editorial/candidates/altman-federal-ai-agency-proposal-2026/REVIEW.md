@@ -1,29 +1,32 @@
 # Owner review
 
-Altman proposes a federal AI agency with a dual mandate and eventual capability limits
+OpenAI proposes federal AI agency with capability limits and safety checkpoints
 
-Revision 1 · Initial dispatch on the verified primary record.
+Revision 2 · Adds OpenAI Global Affairs’ December 15 policy post and the earlier Washington meetings, corrects the prior statement that no formal policy document was located, changes the disposition to news dispatch, and keeps the December 23 X post as supplementary evidence.
 
-Disposition: verification_queue. Editorial status: pending_verification. Release authorization: pending.
+Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
 [Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)
 
 ## Evidence and open questions
 
-The proposal is documented by Altman’s December 23 X post, a primary statement classified here as a social-media record and attributed rather than treated as verified fact. Altman’s assertions that models are &#8220;smarter than people&#8221; in some ways and that OpenAI has slowed capability improvement are self-reported and not independently verified. No legislative text or formal OpenAI policy filing was located.
+OpenAI Global Affairs’ December 15 post and Altman’s December 23 X post are primary company statements, not legislation or independent findings. The later post adds details absent from the earlier post, including safety-case language and eventual limits on AI intelligence relative to people&#59; Altman’s claims about model capability and a slowdown are self-reported. No draft bill was released.
 
-- The primary document is a social-media post&#59; it documents what Altman said, not the truth of his capability and slowdown claims.
-- No accompanying technical report, legislative text or formal OpenAI policy filing was located.
-- Altman’s claims about model capability and a capability-improvement slowdown are self-reported and have not been independently tested.
-- The five principles in the post omit definitions of &#8220;most advanced,&#8221; catastrophic-harm thresholds, open-weight treatment, agency structure, funding, due process and civil-liberties safeguards.
-- Will Congress or the White House introduce legislation implementing a federal AI agency&#63;
-- What capabilities, thresholds and safety cases would trigger the proposed limits, and how would they be measured&#63;
+- The December 15 OpenAI Global Affairs post and December 23 Altman X post are company statements&#59; they document proposals, not enacted law or independently verified safety claims.
+- The December 23 post adds safety-case language, eventual limits on intelligence relative to people and a handful-of-companies focus not stated in the December 15 post.
+- Altman’s claims that models are smarter than people in important ways and that OpenAI slowed capability improvement are self-reported and untested.
+- No draft bill, legislative sponsor, agency design, funding estimate, threshold, open-weight carve-out or enforcement mechanism was located.
+- No introduced implementing bill or official administration endorsement was located at retrieval.
+- The OpenAI Global Affairs Substack post is an official company publication&#59; we did not independently verify its account of meetings with Congress or the administration.
+- Will Congress or the Trump administration introduce or endorse legislation creating a federal AI agency&#63;
+- What capabilities, thresholds and safety-case requirements would trigger limits, and who would evaluate compliance&#63;
 - Would open-weight models, fine-tuners and smaller developers be excluded or covered&#63;
 - Can OpenAI’s claims about model capability and slowed capability improvement be independently verified&#63;
+- What limits and safeguards would apply to agency inspection, evaluator independence and eventual relative-intelligence caps&#63;
 
 ## Right of reply
 
-Reports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.
+Reports primary company proposals and public statements and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.
 
 Status: not_required. Recipients: none.
 
@@ -33,7 +36,7 @@ No record changes proposed.
 
 ## Draft distribution copy
 
-x — Sam Altman proposed a federal agency focused on frontier AI firms, with capability limits and safety-case requirements, and said it should eventually limit how smart AI can be relative to people. No bill text yet. https://theopenfrontier.org/ledger/altman-federal-ai-agency-proposal-2026/
+x — OpenAI formally proposed a federal AI agency to set capability limits, inspect frontier developers and require safety fixes, with a companion international body. Altman’s Dec 23 post added safety cases and eventual relative-intelligence limits. No bill text yet. https://theopenfrontier.org/ledger/altman-federal-ai-agency-proposal-2026/
 
 ## Decision
 
