@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-732100",
+      "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게",
+      "kind": "primary_document",
+      "publisher": "Personal Information Protection Commission (PIPC), Republic of Korea",
+      "sourceUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "개인정보보호위원회(위원장 송경희, 이하 ‘개인정보위’)는 12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다.",
+      "summary": "Official PIPC press release page for the agentic AI privacy guide and revised AI privacy risk management model, distributed December 28, 2026 (page metadata shows posting December 24). It says the guide drew on the AI privacy public-private policy council, interviews with 16 domestic and foreign companies and institutions developing or deploying AI agents, research and global materials; it summarizes controller responsibility, task-minimal processing, legal bases, memory controls, prior confirmation for high-impact or hard-to-reverse actions, and indirect prompt injection risks.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official Korean press release page and downloaded its attached PDFs on December 29, 2026; English translations are ours. Page metadata says written December 24 while the release is dated for distribution December 28.",
+      "archiveUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732101",
+      "title": "에이전틱 AI 개인정보 처리 안내서",
+      "kind": "primary_document",
+      "publisher": "Personal Information Protection Commission (PIPC), Republic of Korea",
+      "sourceUrl": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "본 안내서는 현행 「개인정보 보호법」 및 관련 고시·안내서를 에이전틱 AI 환경에 적용하기 위한 해석과 실무 기준을 제시하는 것으로, 새로운 의무를 부과하는 것은 아님",
+      "summary": "Seventy-one-page PIPC guide dated December 2026 (publication history: December 28, 2026). It covers scope and legal character, six participant roles, agent access and use limits, external model/tool/service transfers, memory and data-subject rights, and autonomous execution and automated decisions. It states it interprets the existing Personal Information Protection Act and related guidance without imposing new duties, uses “해야 함” for legal duties and “바람직함” or “할 수 있음” for recommendations or examples, and repeatedly refers to controller responsibility, minimum necessary permissions, execution logs, legal bases under Articles 15(1)(4), 17(4) and 28-8, and Article 37-2 automated decisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 71-page PDF via PIPC's FileDown endpoint and reviewed the PDF text, including the scope and character section, issue chapters and checklist. English translations are ours.",
+      "archiveUrl": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
