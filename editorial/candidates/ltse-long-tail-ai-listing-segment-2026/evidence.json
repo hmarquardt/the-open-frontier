@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-732000",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "kind": "regulatory_filing",
+      "publisher": "Securities and Exchange Commission / Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "publicationDate": "2026-12-07",
+      "retrievalDate": "2026-12-29",
+      "quote": "All submissions should refer to File Number SR-LTSE-2026-33 and should be submitted on or before December 28, 2026.",
+      "summary": "Federal Register notice published December 7, 2026 (91 FR 80009; Release No. 34-107036; File No. SR-LTSE-2026-33). It gives notice of LTSE's November 19, 2026 proposed rule change to adopt Rule 14.430, the Long-Term AI Leaders (“Long TAIL”) Segment, and solicits comments due December 28, 2026. It describes the eight segment policies, annual independent examination, board committee, incident notices, publication and withdrawal provisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the Federal Register HTML text and verified the notice against the SEC release PDF; the notice states the filing date, release number, rule text availability and December 28 comment deadline.",
+      "archiveUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732001",
+      "title": "Rule Filings",
+      "kind": "public_record",
+      "publisher": "Long-Term Stock Exchange",
+      "sourceUrl": "https://ltse.com/regulation/rule-filings",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-29",
+      "quote": "Pending Adopting LTSE Rule 14.430, a voluntary listing segment with standards applicable to operating companies that build or rely upon Artificial Intelligence systems LTSE-2026-33 Nov 19, 2026",
+      "summary": "LTSE rule-filings page retrieved December 29, 2026. It lists SR-LTSE-2026-33, adopting Rule 14.430, as pending, with a November 19, 2026 filing date and a link to the Form 19b-4 filing. No Exchange notice of approval or effectiveness for this filing appeared on the page.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the LTSE rule-filings page on December 29, 2026; the page is dynamic and its “pending” label is the exchange's own status listing.",
+      "archiveUrl": "https://ltse.com/regulation/rule-filings",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732002",
+      "title": "SR-LTSE-2026-33 (AI Listing Standard) Form 19b-4 and Exhibit 5",
+      "kind": "regulatory_filing",
+      "publisher": "Long-Term Stock Exchange, Inc.",
+      "sourceUrl": "https://ltse.com/documents/rule-filings/SR-LTSE-2026-33%20%28AI%20Listing%20Standard%29%20WEBSITE.pdf",
+      "publicationDate": "2026-11-19",
+      "retrievalDate": "2026-12-29",
+      "quote": "The Long TAIL Segment is a voluntary listing tier for securities issued by Segment Companies (defined below). For its securities to qualify for listing on the Long TAIL Segment, a Segment Company and its securities must satisfy all other applicable listing requirements in Chapter 14.",
+      "summary": "153-page Form 19b-4 filing signed November 19, 2026, including the proposed Rule 14.430 text in Exhibit 5. Rule 14.430 would define Covered AI System by company designation, require eight publicly disclosed segment policies, an annual independent Evaluator examination and public Examination Report, a Covered AI Risk Committee of at least three independent directors, incident notification and public disclosure, a Segment Register and an annual Covered AI Report, with withdrawal and delisting-from-segment provisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and reviewed the full Form 19b-4 PDF including Exhibit 5 proposed rule text; the filing is a proposal to the SEC, not an effective rule.",
+      "archiveUrl": "https://ltse.com/documents/rule-filings/SR-LTSE-2026-33%20%28AI%20Listing%20Standard%29%20WEBSITE.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732003",
+      "title": "Long-Term Stock Exchange Files Proposed AI Safety Standards With The SEC",
+      "kind": "corporate_statement",
+      "publisher": "Long-Term Stock Exchange",
+      "sourceUrl": "https://ltse.com/news/long-term-stock-exchange-files-proposed-ai-safety-standards-with-sec",
+      "publicationDate": "2026-11-19",
+      "retrievalDate": "2026-12-29",
+      "quote": "Companies that join the proposed Long-Term AI Leaders Segment would be required to publish their policies for managing frontier AI risks, back up their safety claims with evidence, publicly disclose significant AI incidents, and have an independent evaluator examine their safeguards annually and report the results publicly.",
+      "summary": "LTSE press release dated November 19, 2026 announcing the Form 19b-4 filing. It describes the proposed Long-Tail/“Long TAIL” segment as a voluntary listing tier with annual independent examination and public reporting, lists the eight policy areas, and quotes founder Eric Ries and CEO Maliz Beams. It calls the proposal “the first stock exchange listing standards for AI safety,” a company characterization.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the LTSE press release on December 29, 2026; the quoted “first” description is the exchange's own claim, not an independent finding.",
+      "archiveUrl": "https://ltse.com/news/long-term-stock-exchange-files-proposed-ai-safety-standards-with-sec",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
