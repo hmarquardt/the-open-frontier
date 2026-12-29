@@ -4209,6 +4209,294 @@
           "summary": "Retrieved and reviewed the official record."
         }
       ]
+    },
+    {
+      "id": "EV-731700",
+      "title": "Sam Altman post proposing a federal AI agency",
+      "kind": "social_media_post",
+      "publisher": "Sam Altman",
+      "sourceUrl": "https://x.com/sama/status/2135841878721589325",
+      "publicationDate": "2026-12-23",
+      "retrievalDate": "2026-12-27",
+      "quote": "That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.",
+      "summary": "X post by OpenAI CEO Sam Altman dated December 23, 2026. It says models are smarter than people in some important ways, claims OpenAI has substantially slowed capability improvement to focus on safety, and proposes a federal agency focused exclusively on a handful of companies developing the most advanced AI systems and systems reasonably capable of catastrophic harm. It proposes common capability limits, safety-case requirements, company inspection with evaluator safeguards, eventual limits on how smart AI can be relative to people, a national framework over state-by-state rules, and an eventual international standards role.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the full post text through X oEmbed and direct post metadata on December 27, 2026; a social-media post documents what was said, not proof of its factual assertions.",
+      "archiveUrl": "https://x.com/sama/status/2135841878721589325",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732000",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "kind": "regulatory_filing",
+      "publisher": "Securities and Exchange Commission / Federal Register",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "publicationDate": "2026-12-07",
+      "retrievalDate": "2026-12-29",
+      "quote": "All submissions should refer to File Number SR-LTSE-2026-33 and should be submitted on or before December 28, 2026.",
+      "summary": "Federal Register notice published December 7, 2026 (91 FR 80009; Release No. 34-107036; File No. SR-LTSE-2026-33). It gives notice of LTSE's November 19, 2026 proposed rule change to adopt Rule 14.430, the Long-Term AI Leaders (“Long TAIL”) Segment, and solicits comments due December 28, 2026. It describes the eight segment policies, annual independent examination, board committee, incident notices, publication and withdrawal provisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the Federal Register HTML text and verified the notice against the SEC release PDF; the notice states the filing date, release number, rule text availability and December 28 comment deadline.",
+      "archiveUrl": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732001",
+      "title": "Rule Filings",
+      "kind": "public_record",
+      "publisher": "Long-Term Stock Exchange",
+      "sourceUrl": "https://ltse.com/regulation/rule-filings",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-29",
+      "quote": "Pending Adopting LTSE Rule 14.430, a voluntary listing segment with standards applicable to operating companies that build or rely upon Artificial Intelligence systems LTSE-2026-33 Nov 19, 2026",
+      "summary": "LTSE rule-filings page retrieved December 29, 2026. It lists SR-LTSE-2026-33, adopting Rule 14.430, as pending, with a November 19, 2026 filing date and a link to the Form 19b-4 filing. No Exchange notice of approval or effectiveness for this filing appeared on the page.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the LTSE rule-filings page on December 29, 2026; the page is dynamic and its “pending” label is the exchange's own status listing.",
+      "archiveUrl": "https://ltse.com/regulation/rule-filings",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732002",
+      "title": "SR-LTSE-2026-33 (AI Listing Standard) Form 19b-4 and Exhibit 5",
+      "kind": "regulatory_filing",
+      "publisher": "Long-Term Stock Exchange, Inc.",
+      "sourceUrl": "https://ltse.com/documents/rule-filings/SR-LTSE-2026-33%20%28AI%20Listing%20Standard%29%20WEBSITE.pdf",
+      "publicationDate": "2026-11-19",
+      "retrievalDate": "2026-12-29",
+      "quote": "The Long TAIL Segment is a voluntary listing tier for securities issued by Segment Companies (defined below). For its securities to qualify for listing on the Long TAIL Segment, a Segment Company and its securities must satisfy all other applicable listing requirements in Chapter 14.",
+      "summary": "153-page Form 19b-4 filing signed November 19, 2026, including the proposed Rule 14.430 text in Exhibit 5. Rule 14.430 would define Covered AI System by company designation, require eight publicly disclosed segment policies, an annual independent Evaluator examination and public Examination Report, a Covered AI Risk Committee of at least three independent directors, incident notification and public disclosure, a Segment Register and an annual Covered AI Report, with withdrawal and delisting-from-segment provisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and reviewed the full Form 19b-4 PDF including Exhibit 5 proposed rule text; the filing is a proposal to the SEC, not an effective rule.",
+      "archiveUrl": "https://ltse.com/documents/rule-filings/SR-LTSE-2026-33%20%28AI%20Listing%20Standard%29%20WEBSITE.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732003",
+      "title": "Long-Term Stock Exchange Files Proposed AI Safety Standards With The SEC",
+      "kind": "corporate_statement",
+      "publisher": "Long-Term Stock Exchange",
+      "sourceUrl": "https://ltse.com/news/long-term-stock-exchange-files-proposed-ai-safety-standards-with-sec",
+      "publicationDate": "2026-11-19",
+      "retrievalDate": "2026-12-29",
+      "quote": "Companies that join the proposed Long-Term AI Leaders Segment would be required to publish their policies for managing frontier AI risks, back up their safety claims with evidence, publicly disclose significant AI incidents, and have an independent evaluator examine their safeguards annually and report the results publicly.",
+      "summary": "LTSE press release dated November 19, 2026 announcing the Form 19b-4 filing. It describes the proposed Long-Tail/“Long TAIL” segment as a voluntary listing tier with annual independent examination and public reporting, lists the eight policy areas, and quotes founder Eric Ries and CEO Maliz Beams. It calls the proposal “the first stock exchange listing standards for AI safety,” a company characterization.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the LTSE press release on December 29, 2026; the quoted “first” description is the exchange's own claim, not an independent finding.",
+      "archiveUrl": "https://ltse.com/news/long-term-stock-exchange-files-proposed-ai-safety-standards-with-sec",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732100",
+      "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게",
+      "kind": "primary_document",
+      "publisher": "Personal Information Protection Commission (PIPC), Republic of Korea",
+      "sourceUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "개인정보보호위원회(위원장 송경희, 이하 ‘개인정보위’)는 12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다.",
+      "summary": "Official PIPC press release page for the agentic AI privacy guide and revised AI privacy risk management model, distributed December 28, 2026 (page metadata shows posting December 24). It says the guide drew on the AI privacy public-private policy council, interviews with 16 domestic and foreign companies and institutions developing or deploying AI agents, research and global materials; it summarizes controller responsibility, task-minimal processing, legal bases, memory controls, prior confirmation for high-impact or hard-to-reverse actions, and indirect prompt injection risks.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official Korean press release page and downloaded its attached PDFs on December 29, 2026; English translations are ours. Page metadata says written December 24 while the release is dated for distribution December 28.",
+      "archiveUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732101",
+      "title": "에이전틱 AI 개인정보 처리 안내서",
+      "kind": "primary_document",
+      "publisher": "Personal Information Protection Commission (PIPC), Republic of Korea",
+      "sourceUrl": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "본 안내서는 현행 「개인정보 보호법」 및 관련 고시·안내서를 에이전틱 AI 환경에 적용하기 위한 해석과 실무 기준을 제시하는 것으로, 새로운 의무를 부과하는 것은 아님",
+      "summary": "Seventy-one-page PIPC guide dated December 2026 (publication history: December 28, 2026). It covers scope and legal character, six participant roles, agent access and use limits, external model/tool/service transfers, memory and data-subject rights, and autonomous execution and automated decisions. It states it interprets the existing Personal Information Protection Act and related guidance without imposing new duties, uses “해야 함” for legal duties and “바람직함” or “할 수 있음” for recommendations or examples, and repeatedly refers to controller responsibility, minimum necessary permissions, execution logs, legal bases under Articles 15(1)(4), 17(4) and 28-8, and Article 37-2 automated decisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 71-page PDF via PIPC's FileDown endpoint and reviewed the PDF text, including the scope and character section, issue chapters and checklist. English translations are ours.",
+      "archiveUrl": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732200",
+      "title": "Pallone Announces February 9 Hearing with AI CEOs",
+      "kind": "primary_document",
+      "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-29",
+      "quote": "Incoming Energy and Commerce Committee Chairman Frank Pallone, Jr. (D-NJ) today announced that the Committee will hold a hearing with the CEOs of leading frontier AI companies on February 9, 2027.",
+      "summary": "Official committee press release dated December 29, 2026 announcing a February 9, 2027 hearing with frontier AI CEOs. It quotes Pallone saying Americans want Congress to establish rules of the road and that the committee will hear directly from the leaders of America’s frontier AI companies. It lists five witnesses: Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI), and Elon Musk (SpaceX).",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee press release on December 29, 2026; an archived snapshot was also preserved. The release does not state whether witnesses accepted or give a hearing title.",
+      "archiveUrl": "https://web.archive.org/web/20261229181230/https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732201",
+      "title": "Pallone Announces AI CEOs Hearing",
+      "kind": "primary_document",
+      "publisher": "Democrats, Energy and Commerce Committee, U.S. House of Representatives",
+      "sourceUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+      "publicationDate": "2026-12-16",
+      "retrievalDate": "2026-12-29",
+      "quote": "The American people are demanding action to address the threats posed by artificial intelligence and that starts with asking questions directly of the leaders of frontier AI companies early next year.",
+      "summary": "Earlier official committee press release dated December 16, 2026 announcing that incoming Chairman Frank Pallone Jr. would hold a hearing with frontier AI CEOs when Democrats take control of Congress. It says the days of Big Tech policing itself are over and describes strong, enforceable AI legislation as a priority in the new Congress.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official committee press release on December 29, 2026.",
+      "archiveUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732300",
+      "title": "十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持",
+      "kind": "public_record",
+      "publisher": "National People’s Congress of the People’s Republic of China (page sources Xinhua)",
+      "sourceUrl": "https://web.archive.org/web/20261229213412/http://www.npc.gov.cn/c2/kgfb/202612/t20261228_459587.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "为完善人工智能治理，统筹发展和安全，充分释放人工智能发展活力，有效防范人工智能安全风险，国务院提出了关于提请审议人工智能法草案的议案。受国务院委托，贺荣作了说明。",
+      "summary": "Official NPC website page dated December 28, 2026 reporting the first plenary meeting of the 26th NPC Standing Committee session. It states that the State Council submitted a draft artificial intelligence law for deliberation and that Justice Minister He Rong explained it; the page attributes the report to Xinhua. The page lists other bills and does not publish the AI draft text.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official NPC page via its original HTTP URL on December 29, 2026 and preserved a Wayback Machine snapshot because the NPC site did not serve HTTPS; the page attributes the report to Xinhua. Archived URL used for citation.",
+      "archiveUrl": "https://web.archive.org/web/20261229213412/http://www.npc.gov.cn/c2/kgfb/202612/t20261228_459587.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732301",
+      "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。",
+      "summary": "Xinhua report dated December 28, 2026 on the first reading of the draft Artificial Intelligence Law. It says the draft is China’s foundational and comprehensive AI legislation, covers development, governance and international cooperation, reserves institutional space for sectoral applications, has six chapters and 81 articles, and summarizes provisions on overall requirements, development, governance including tiered/classified rules and special rules for key AI, international cooperation and legal liability.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua report; it is official state media and a secondary summary, not the operative draft text.",
+      "archiveUrl": "https://web.archive.org/web/20261228045425/http://www3.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732400",
+      "title": "Advancing at the Pace of Human Control",
+      "kind": "corporate_statement",
+      "publisher": "OpenAI Global Affairs",
+      "sourceUrl": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-29",
+      "quote": "We believe the United States would benefit from a new federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere can benefit from the technology.",
+      "summary": "OpenAI Global Affairs publication “The Prompt” dated December 15, 2026. It says Sam Altman and Greg Brockman were in Washington to discuss a new AI governance proposal with Congress and the Trump administration; proposes a new federal AI agency focused on the most powerful systems with a dual mandate, capability limits, safety checkpoints, inspection authority and authority to require developers to resolve risks before proceeding; calls for a companion international body; says OpenAI is not pursuing full recursive self-improvement; and says it will work with California and other states while seeking clear direction from the federal government.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official OpenAI Global Affairs publication through its Substack API and webpage on December 29, 2026; treated as an official company policy statement, attributed rather than adopted as fact.",
+      "archiveUrl": "https://web.archive.org/web/20261219112814/https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
     }
   ]
 }
