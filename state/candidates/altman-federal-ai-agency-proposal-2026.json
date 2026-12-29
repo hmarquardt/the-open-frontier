@@ -4,9 +4,9 @@
   "slug": "altman-federal-ai-agency-proposal-2026",
   "title": "OpenAI proposes federal AI agency with capability limits and safety checkpoints",
   "category": "institutional",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-27T18:35:00Z",
-  "updatedAt": "2026-12-29T22:02:59.588Z",
+  "updatedAt": "2026-12-29T22:32:34.525Z",
   "leadOrigin": "existing-pr-53",
   "fingerprints": {
     "billKeys": [],
@@ -256,6 +256,20 @@
       "at": "2026-12-27T22:36:05.619Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #53 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-29T22:32:33.600Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #53 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-29T22:32:34.525Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52627785397)"
     }
   ]
 }
