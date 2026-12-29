@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "storyId": "china-npc-draft-ai-law-first-reading-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-28",
+  "discoveredAt": "2026-12-29T21:46:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "China’s NPC Standing Committee begins first reading of a draft AI law",
+  "slug": "china-npc-draft-ai-law-first-reading-2026",
+  "summary": "China’s NPC Standing Committee began first reading of a State Council draft artificial intelligence law on December 28. An official readout cites balanced development and security; Xinhua reports six chapters and 81 articles, but no draft text was published.",
+  "epistemicNote": "The NPC readout confirms the first reading and the State Council’s stated aims; Xinhua provides the chapter/article count and summary of contents. Neither is the operative draft text, which was not located. English translations are ours. Interpretations about open-weight models, thresholds and enforcement are conditional on unpublished text.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "At its first plenary meeting on December 28, 2026, China’s 14th NPC Standing Committee heard the State Council’s draft Artificial Intelligence Law, explained by Justice Minister He Rong, according to the official NPC readout.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732300"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The NPC readout says the State Council submitted the draft to improve AI governance, balance development and security, fully unleash AI development vitality, and effectively prevent AI security risks.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732300"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Xinhua reported that the draft is China’s foundational and comprehensive AI legislation, covering AI development, governance and international cooperation while leaving institutional space for sectoral applications.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Xinhua said the draft has six chapters and 81 articles and sets out overall requirements including a national AI coordination mechanism and a security-risk prevention system covering the full AI lifecycle.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Xinhua said the draft promotes whole-chain innovation and ecosystem development, establishes tiered and classified governance plus a dynamic regulatory system, sets general ethics and safety rules, and makes special provisions for “key AI.”",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "Xinhua said the draft also addresses international cooperation and rules, and specifies legal liability for failing safety obligations, causing safety risks or serious consequences, or harming the safety of AI systems themselves.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "Neither the NPC readout nor the Xinhua report published the draft’s article-by-article text, definitions, penalties, agency responsibilities or implementation timetable.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732300",
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "For developers and open-weight projects, the key unknown is the scope of “key AI” and tiered governance. The summary could support stricter duties for the most capable or highest-risk systems while leaving lower-risk applications lighter, but without definitions or thresholds it is impossible to tell whether open-weight releases, fine-tuning or distribution are covered.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "The stated safety rationale is to pair AI development with full-lifecycle risk prevention and legal liability. A framework law could consolidate and raise the authority of China’s existing algorithm, generative-AI and labeling rules; it could also add registration, evaluation or incident duties whose compliance cost falls hardest on smaller developers. The summary does not specify any of these mechanisms.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732300",
+        "EV-732301"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "The first reading is an early step in a multistage NPC process, not enactment. China’s NPC often seeks public comment after first reading, but no active public-comment draft was listed on the NPC draft portal as of December 29, so the pace and whether the text will be released for comment remain open.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732300"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "What the draft actually says about covered systems, open-weight models, training data, licensing, evaluations, penalties, enforcement agencies and effective dates; whether it will be published for public comment; when it will return for a second reading or be adopted.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Track NPC Standing Committee session releases, the official draft text and public-comment portal, second-reading reports and implementing rules."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-732300",
+      "title": "十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持",
+      "kind": "public_record",
+      "publisher": "National People’s Congress of the People’s Republic of China (page sources Xinhua)",
+      "sourceUrl": "https://web.archive.org/web/20261229213412/http://www.npc.gov.cn/c2/kgfb/202612/t20261228_459587.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "summary": "Official NPC website page dated December 28, 2026 reporting the first plenary meeting of the 26th NPC Standing Committee session. It states that the State Council submitted a draft artificial intelligence law for deliberation and that Justice Minister He Rong explained it; the page attributes the report to Xinhua. The page lists other bills and does not publish the AI draft text.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official NPC page via its original HTTP URL on December 29, 2026 and preserved a Wayback Machine snapshot because the NPC site did not serve HTTPS; the page attributes the report to Xinhua. Archived URL used for citation.",
+      "archiveUrl": "https://web.archive.org/web/20261229213412/http://www.npc.gov.cn/c2/kgfb/202612/t20261228_459587.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "quote": "为完善人工智能治理，统筹发展和安全，充分释放人工智能发展活力，有效防范人工智能安全风险，国务院提出了关于提请审议人工智能法草案的议案。受国务院委托，贺荣作了说明。"
+    },
+    {
+      "id": "EV-732301",
+      "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "summary": "Xinhua report dated December 28, 2026 on the first reading of the draft Artificial Intelligence Law. It says the draft is China’s foundational and comprehensive AI legislation, covers development, governance and international cooperation, reserves institutional space for sectoral applications, has six chapters and 81 articles, and summarizes provisions on overall requirements, development, governance including tiered/classified rules and special rules for key AI, international cooperation and legal liability.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua report; it is official state media and a secondary summary, not the operative draft text.",
+      "archiveUrl": "https://web.archive.org/web/20261228045425/http://www3.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。"
+    }
+  ],
+  "anchorEvidence": "EV-732300",
+  "recordUpdates": [],
+  "relatedStories": [
+    "china-npc-draft-ai-law-agenda-2026"
+  ],
+  "knownLimitations": [
+    "The full draft AI law text was not published on the NPC site or in the Xinhua report reviewed; details such as six chapters and 81 articles come from Xinhua’s summary.",
+    "The NPC readout attributes the draft’s introduction to a State Council bill and an explanation by Justice Minister He Rong; no explanatory memorandum or article text was located.",
+    "English translations from Chinese are ours; legal terms such as “key AI” may have specific meanings once the text appears.",
+    "Xinhua is official state media, not the operative legal text, and its summary may omit exceptions, definitions and enforcement details.",
+    "Our check of the NPC draft consultation portal on December 29 returned no active items; the portal is dynamic and may change.",
+    "No independent analysis of the bill’s effects on open-weight developers or competition is possible from the summary alone."
+  ],
+  "unresolvedQuestions": [
+    "When will the full draft text and explanatory materials be published?",
+    "Does the draft cover open-weight releases, fine-tuning, compute thresholds and foreign developers?",
+    "What agency or coordination mechanism would enforce the law, and what penalties and procedural safeguards apply?",
+    "Will the draft be released for public comment, and how many more readings are expected before adoption?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "China begins first reading of AI law draft"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "China’s NPC Standing Committee began first reading of a draft AI law on Dec 28. Xinhua says it has 6 chapters and 81 articles and covers development, tiered governance and liability; the full text is not yet public."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
