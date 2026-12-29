@@ -4,9 +4,9 @@
   "slug": "ltse-long-tail-ai-listing-segment-2026",
   "title": "LTSE proposes voluntary AI listing segment with annual independent exams",
   "category": "regulation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-29T21:42:00Z",
-  "updatedAt": "2026-12-29T21:40:29.270Z",
+  "updatedAt": "2026-12-29T22:02:59.588Z",
   "leadOrigin": "existing-pr-64",
   "fingerprints": {
     "billKeys": [],
@@ -329,10 +329,10 @@
     "prNumber": 64,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/64",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "ecb438226fbc1fa8a2a618885ab37352a916f4be",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52619317810",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nLTSE proposes voluntary AI listing segment with annual independent exams\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe SEC&#47;Federal Register notice, LTSE’s Form 19b-4 and proposed rule text, and LTSE’s rule-filings page are primary records. The filing is a proposal pending SEC action, not an effective listing standard. Interpretations about private developers, open-weight suppliers and regulatory capture are editorial&#59; the exchange’s &#8220;first&#8221; claim is its own.\n\n- The proposal is pending SEC review&#59; no approval order was located and LTSE’s rule-filings page listed it as pending on December 29.\n- The Federal Register comment deadline was December 28, 2026&#59; comments and any SEC extension were not published on the pages reviewed.\n- The rule text was reviewed from LTSE’s Form 19b-4 and Exhibit 5 and the SEC&#47;Federal Register notice&#59; no admission applications, evaluator engagements or implementation experience exist.\n- Covered AI System scope is company-designated, so the segment’s practical coverage cannot be known in advance.\n- We did not submit comments or independently assess the rule’s economic impact.\n- The LTSE announcement describes the proposal as the first exchange listing standards for AI safety&#59; that is the exchange’s characterization, not an independently established fact.\n- Will the SEC approve the rule, require changes, or extend the comment period, and when&#63;\n- How many companies would join a voluntary segment, and would investors treat it as a meaningful signal&#63;\n- What independence, methodology and liability standards will qualify evaluators under the Examination Policy&#63;\n- Would supplier-policy duties or the derivative-system definition reach open-weight models used by listed companies&#63;\n- Could a company exclude its most capable or sensitive systems while remaining in the segment, and how would investors evaluate that&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — The Long-Term Stock Exchange asked the SEC to approve a voluntary &#8220;Long TAIL&#8221; segment requiring public AI risk policies, incident disclosure and annual independent evaluations. Comments closed Dec 28&#59; no SEC order yet. https://theopenfrontier.org/ledger/ltse-long-tail-ai-listing-segment-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -350,6 +350,13 @@
       "at": "2026-12-29T21:40:29.270Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #64 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-29T22:02:59.588Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #64 (ready_for_owner_review)"
     }
   ]
 }

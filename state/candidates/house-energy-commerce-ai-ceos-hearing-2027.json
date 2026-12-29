@@ -4,9 +4,9 @@
   "slug": "house-energy-commerce-ai-ceos-hearing-2027",
   "title": "Pallone announces February 9 hearing with five frontier AI CEOs",
   "category": "institutional",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-29T21:44:00Z",
-  "updatedAt": "2026-12-29T21:40:29.270Z",
+  "updatedAt": "2026-12-29T22:02:59.588Z",
   "leadOrigin": "existing-pr-65",
   "fingerprints": {
     "billKeys": [],
@@ -220,10 +220,10 @@
     "prNumber": 65,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/65",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "384ad279b5791788fe0d7a09bb686a52c3e26f5f",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52619323939",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nPallone announces February 9 hearing with five frontier AI CEOs\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe House Energy and Commerce Committee Democrats’ December 29 release and earlier December 16 release are official primary records. They establish the announced date and witness list but not attendance, testimony, hearing scope or the likelihood of legislation. &#8220;Incoming chairman&#8221; is the committee’s description for the new Congress&#59; quotations are from the release.\n\n- The December 29 release lists witnesses but does not say whether all five have accepted or will appear voluntarily.\n- No hearing title, subcommittee assignment, scope memorandum, witness testimony or legislation was published with the announcement.\n- The committee’s public hearings page reviewed December 29 did not yet list the February 9 hearing.\n- Pallone is described as incoming chairman&#59; control of the committee changes with the new Congress in January 2027.\n- The release lists Elon Musk as CEO of SpaceX rather than xAI&#59; it does not explain the company designation.\n- The hearing date is more than a month after the announcement and could change.\n- Which committee or subcommittee will hold the hearing, and what is its formal scope&#63;\n- Have all five CEOs accepted, and will other witnesses or perspectives be included&#63;\n- Will the hearing lead to draft legislation on frontier safety, evaluation, licensing or state-law preemption&#63;\n- How will Republicans and the Trump administration respond to a Democratic-led AI hearing&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Incoming Energy and Commerce Chairman Frank Pallone Jr. announced a Feb. 9, 2027 hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX, saying Congress must set enforceable AI rules. The release lists witnesses but does not say they accepted. https://theopenfrontier.org/ledger/house-energy-commerce-ai-ceos-hearing-2027/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -241,6 +241,13 @@
       "at": "2026-12-29T21:40:29.270Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #65 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-29T22:02:59.588Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #65 (ready_for_owner_review)"
     }
   ]
 }
