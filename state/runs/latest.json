@@ -1,7 +1,7 @@
 {
-  "runId": "run-20261229221749",
-  "startedAt": "2026-12-29T22:17:49.042Z",
-  "finishedAt": "2026-12-29T22:18:24.703Z",
+  "runId": "run-20261229223354",
+  "startedAt": "2026-12-29T22:33:54.907Z",
+  "finishedAt": "2026-12-29T22:34:20.085Z",
   "mode": "tick",
   "actor": "local-editorial-pipeline",
   "resumedCount": 0,
@@ -9,7 +9,7 @@
   "submittedCount": 0,
   "validatedCount": 0,
   "escalatedCount": 0,
-  "notificationsSent": 4,
-  "notificationsSuppressed": 2,
+  "notificationsSent": 0,
+  "notificationsSuppressed": 1,
   "errors": []
 }

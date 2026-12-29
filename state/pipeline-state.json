@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:32:39.889Z",
+  "updatedAt": "2026-12-29T22:34:20.086Z",
   "lastDiscoveryAt": "2026-12-29T20:21:30.162Z",
   "lastBriefingDate": "2026-12-29",
   "discoveryIntervalMinutes": 240,
@@ -425,9 +425,9 @@
     }
   },
   "lastRunSummary": {
-    "runId": "run-20261229221749",
-    "startedAt": "2026-12-29T22:17:49.042Z",
-    "finishedAt": "2026-12-29T22:18:24.703Z",
+    "runId": "run-20261229223354",
+    "startedAt": "2026-12-29T22:33:54.907Z",
+    "finishedAt": "2026-12-29T22:34:20.085Z",
     "mode": "tick",
     "actor": "local-editorial-pipeline",
     "resumedCount": 0,
@@ -435,8 +435,8 @@
     "submittedCount": 0,
     "validatedCount": 0,
     "escalatedCount": 0,
-    "notificationsSent": 4,
-    "notificationsSuppressed": 2,
+    "notificationsSent": 0,
+    "notificationsSuppressed": 1,
     "errors": []
   }
 }
