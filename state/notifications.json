@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T21:41:43.479Z",
+  "updatedAt": "2026-12-29T21:42:22.964Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -41,6 +41,16 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2026-12-29)",
       "summary": "2 actionable item(s): altman-federal-ai-agency-proposal-2026 [ready_for_owner_review]; india-whatsapp-ai-agent-complaint [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:2:8612dc6f6bd6a4ccf670be7d507f8419deea2ee8",
+      "kind": "ready_for_owner_review",
+      "storyId": "altman-federal-ai-agency-proposal-2026",
+      "sentAt": "2026-12-29T21:40:29.270Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: OpenAI proposes federal AI agency with capability limits and safety checkpoints",
+      "summary": "### Editorial Candidate Ready · OpenAI proposes federal AI agency with capability limits and safety checkpoints\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/altman-federal-ai-agency-proposal-2026/editorial/candidates/altman-federal-ai-agency-proposal-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52619304594\n- **Factual Summary:** OpenAI’s Global Affairs publication proposed a federal AI agency to set capability limits, inspect frontier developers and require them to fix safety shortfalls, with a companion international body. Sam Altman’s December 23 post added safety cases and eventual relative-intelligence limits.\n- **"
     }
   ]
 }
