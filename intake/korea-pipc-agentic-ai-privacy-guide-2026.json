@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "storyId": "korea-pipc-agentic-ai-privacy-guide-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-28",
+  "discoveredAt": "2026-12-29T21:40:00Z",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "Korea’s PIPC publishes agentic AI privacy guide without new legal duties",
+  "slug": "korea-pipc-agentic-ai-privacy-guide-2026",
+  "summary": "Korea’s Personal Information Protection Commission published a guide applying existing privacy law to autonomous AI agents, covering controller responsibility, minimum permissions, external transfers, memory and automated decisions. PIPC says it imposes no new obligations.",
+  "epistemicNote": "The PIPC press release and 71-page guide are official primary records; the guide states it interprets existing law and adds no new duties, so its legal-duty wording restates PIPA obligations while recommended controls are not binding. English renderings are ours. We did not independently test compliance or locate enforcement actions; open-weight and foreign-provider questions remain partly unresolved.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Korea’s Personal Information Protection Commission published its agentic AI personal information processing guide on December 28, 2026, and revised its AI privacy risk management model for agentic AI. The release says the work drew on an AI privacy public-private policy council and interviews with 16 domestic and foreign companies and institutions.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732100",
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The guide says it targets businesses and public institutions that process personal information while developing, providing, adopting or using agentic AI, including foundation-model providers, agent platform and service providers, and organizations deploying agents.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "PIPC states that the guide applies existing Personal Information Protection Act rules and related notices to agentic AI and does not impose new obligations. It defines “해야 함” as a legal duty and “바람직함” or “할 수 있음” as a recommendation or example.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The guide treats an AI agent as a technical means rather than an independent legal person. It says the entity that ultimately determines the purpose, content, method and procedure of processing is the personal information controller, and that operators adopting an external agent or model can be controllers when they determine the purpose and scope.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "The guide says task-necessary collection and use can rely on contract performance under Article 15(1)(4), and third-party provision can be assessed under Article 17(4); where additional provision is repeated, the criteria must be disclosed in the privacy policy and the privacy officer must monitor compliance. It also says overseas processing or access triggers Article 28-8 transfer requirements.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "The guide recommends limiting agent permissions and data to the minimum necessary for the task and recommends retaining execution records to check compliance; its checklist labels these access and logging steps as recommendations rather than statutory duties.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "The guide says controllers must honor access, correction, deletion and processing-stop rights for data held in memory; it recommends explaining stored information and providing controls such as memory on/off and review or deletion. It also says switching memory off does not by itself satisfy a deletion request.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The guide says automated-decision duties under Article 37-2 apply only to certain fully automated decisions, not every autonomous agent act, and that human review must be substantive; where Article 37-2 applies, controllers must disclose criteria and procedures and handle refusal and explanation requests, with a right to refuse subject to statutory exceptions.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "The press release says PIPC will consider legal amendments and institutional improvements for issues that existing law cannot address.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732100"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "For foreign providers and independent developers, the guide creates no new standalone duty and does not mention open-weight model releases. A foreign model or tool provider acting on a Korean controller’s instructions can be a processor; if it uses the data for its own training or purposes, the Korean controller must assess a separate legal basis and overseas-transfer compliance.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "For Korean controllers and enterprises deploying agents, the practical compliance burden lies in mapping participants, defining contracts, limiting task permissions, supporting memory rights and documenting automated decisions. The guide’s recommendations on logs, confirmation screens and memory controls may become de facto procurement expectations even where they are not statutory duties.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "The guide’s safety rationale is to prevent responsibility gaps and excessive data gathering while reducing repeated consent and legal uncertainty. Its flexibility is also a limitation: controller-set risk assessments, company examples and nonbinding recommendations leave room for inconsistent implementation, and the agency retains a path to future regulation. It does not prescribe a licensing or model-release approval regime.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732100",
+        "EV-732101"
+      ]
+    },
+    {
+      "id": "C-013",
+      "text": "Whether PIPC will treat the guide’s recommendations as enforcement expectations, adopt binding rules, or require foreign providers to appoint local representatives; how it will define high-impact or hard-to-reverse actions and reconcile the guide with the AI Framework Act and other laws; and how open-weight agents that process Korean users’ data would be handled.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Monitor PIPC notices, enforcement actions, FAQ updates, the guide’s three-year review and any amendment to the Personal Information Protection Act or AI Framework Act."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-732100",
+      "title": "에이전트에 일 맡겨도 내 개인정보는 안전하게",
+      "kind": "primary_document",
+      "publisher": "Personal Information Protection Commission (PIPC), Republic of Korea",
+      "sourceUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "summary": "Official PIPC press release page for the agentic AI privacy guide and revised AI privacy risk management model, distributed December 28, 2026 (page metadata shows posting December 24). It says the guide drew on the AI privacy public-private policy council, interviews with 16 domestic and foreign companies and institutions developing or deploying AI agents, research and global materials; it summarizes controller responsibility, task-minimal processing, legal bases, memory controls, prior confirmation for high-impact or hard-to-reverse actions, and indirect prompt injection risks.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official Korean press release page and downloaded its attached PDFs on December 29, 2026; English translations are ours. Page metadata says written December 24 while the release is dated for distribution December 28.",
+      "archiveUrl": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "quote": "개인정보보호위원회(위원장 송경희, 이하 ‘개인정보위’)는 12월 28일(월) 「에이전틱 AI 개인정보 처리 안내서」(이하 ‘에이전틱 AI 안내서’, 붙임1)를 새롭게 발간하고, 「AI 프라이버시 리스크 관리모델」(이하 ‘리스크 관리모델’, 붙임2)을 에이전틱 AI 환경에 맞춰 개정했다."
+    },
+    {
+      "id": "EV-732101",
+      "title": "에이전틱 AI 개인정보 처리 안내서",
+      "kind": "primary_document",
+      "publisher": "Personal Information Protection Commission (PIPC), Republic of Korea",
+      "sourceUrl": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "summary": "Seventy-one-page PIPC guide dated December 2026 (publication history: December 28, 2026). It covers scope and legal character, six participant roles, agent access and use limits, external model/tool/service transfers, memory and data-subject rights, and autonomous execution and automated decisions. It states it interprets the existing Personal Information Protection Act and related guidance without imposing new duties, uses “해야 함” for legal duties and “바람직함” or “할 수 있음” for recommendations or examples, and repeatedly refers to controller responsibility, minimum necessary permissions, execution logs, legal bases under Articles 15(1)(4), 17(4) and 28-8, and Article 37-2 automated decisions.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 71-page PDF via PIPC's FileDown endpoint and reviewed the PDF text, including the scope and character section, issue chapters and checklist. English translations are ours.",
+      "archiveUrl": "https://pipc.go.kr/np/cmm/fms/FileDown.do?atchFileId=FILE_000000000561874&fileSn=1&fileExtsn=pdf",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ],
+      "quote": "본 안내서는 현행 「개인정보 보호법」 및 관련 고시·안내서를 에이전틱 AI 환경에 적용하기 위한 해석과 실무 기준을 제시하는 것으로, 새로운 의무를 부과하는 것은 아님"
+    }
+  ],
+  "anchorEvidence": "EV-732101",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The guide is an interpretive guidance document that states it imposes no new duties; recommendations and examples are not statutory obligations.",
+    "The attached PDFs are in Korean; English paraphrases and quotations are ours and may lose nuance in statutory terms.",
+    "The press release page metadata says written December 24, 2026, while the release and guide state issuance on December 28.",
+    "PIPC says the guide does not cover other laws such as the AI Framework Act, network law or copyright law; separate rules may apply.",
+    "The guide does not specifically address open-weight model releases, foreign-agent enforcement or local-representative requirements; no enforcement data or independent compliance-cost assessment exists yet.",
+    "We did not test any commercial agent product against the guide."
+  ],
+  "unresolvedQuestions": [
+    "Will PIPC enforce the guide’s recommended controls as expectations, and will any of them become binding rules?",
+    "How will PIPC define high-impact or hard-to-reverse agent actions, and what counts as substantive human review in practice?",
+    "Will foreign model and agent providers face Korean representative, registration or audit requirements beyond existing PIPA duties?",
+    "How will the guide interact with the new AI Framework Act and sectoral rules, and will open-weight agent releases be addressed?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "Korea issues agentic AI privacy guide"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Korea’s PIPC published an agentic AI privacy guide that keeps responsibility with personal-information controllers and maps existing rules on access limits, external transfers, memory and automated decisions. PIPC says it creates no new duties."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
