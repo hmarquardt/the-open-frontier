@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-732300",
+      "title": "十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持",
+      "kind": "public_record",
+      "publisher": "National People’s Congress of the People’s Republic of China (page sources Xinhua)",
+      "sourceUrl": "https://web.archive.org/web/20261229213412/http://www.npc.gov.cn/c2/kgfb/202612/t20261228_459587.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "为完善人工智能治理，统筹发展和安全，充分释放人工智能发展活力，有效防范人工智能安全风险，国务院提出了关于提请审议人工智能法草案的议案。受国务院委托，贺荣作了说明。",
+      "summary": "Official NPC website page dated December 28, 2026 reporting the first plenary meeting of the 26th NPC Standing Committee session. It states that the State Council submitted a draft artificial intelligence law for deliberation and that Justice Minister He Rong explained it; the page attributes the report to Xinhua. The page lists other bills and does not publish the AI draft text.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official NPC page via its original HTTP URL on December 29, 2026 and preserved a Wayback Machine snapshot because the NPC site did not serve HTTPS; the page attributes the report to Xinhua. Archived URL used for citation.",
+      "archiveUrl": "https://web.archive.org/web/20261229213412/http://www.npc.gov.cn/c2/kgfb/202612/t20261228_459587.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    },
+    {
+      "id": "EV-732301",
+      "title": "人大常委会丨人工智能法草案提请全国人大常委会会议初次审议",
+      "kind": "news_report",
+      "publisher": "Xinhua News Agency",
+      "sourceUrl": "https://www.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-29",
+      "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。",
+      "summary": "Xinhua report dated December 28, 2026 on the first reading of the draft Artificial Intelligence Law. It says the draft is China’s foundational and comprehensive AI legislation, covers development, governance and international cooperation, reserves institutional space for sectoral applications, has six chapters and 81 articles, and summarizes provisions on overall requirements, development, governance including tiered/classified rules and special rules for key AI, international cooperation and legal liability.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Xinhua report; it is official state media and a secondary summary, not the operative draft text.",
+      "archiveUrl": "https://web.archive.org/web/20261228045425/http://www3.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "language": "zh-CN",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-29",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ]
+}
