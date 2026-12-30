@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "storyId": "kalanick-ai-bill-of-rights-proposal-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-28",
+  "discoveredAt": "2026-12-30T20:18:00Z",
+  "category": "institutional",
+  "disposition": "news_dispatch",
+  "headline": "Travis Kalanick proposes 12-point AI Bill of Rights for users",
+  "slug": "kalanick-ai-bill-of-rights-proposal-2026",
+  "summary": "Uber co-founder Travis Kalanick published a 12-point AI Bill of Rights on X, proposing logging, truthfulness, human approval, limits on blocking, pricing transparency, privacy and whistleblower protections. It is an advocacy proposal, not legislation.",
+  "epistemicNote": "The X post, linked X Article and a Business Insider reproduction establish the proposal’s text and date. It is an advocacy document from one individual, not legislation or an official rule; “must” language describes proposed obligations with no enforcement mechanism. Interpretations about enforcement, open-weight models and effects on smaller developers are ours.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Travis Kalanick posted on X on December 28, 2026 at 16:57 UTC linking to an X Article titled “An AI Bill of Rights.” The article has 12 bulleted commitments under six headings: Truth and Transparency, Human responsibility, Law enforcement triggers, Access and Pricing, Privacy, and Critic and whistleblower protections.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-732800",
+        "EV-732801",
+        "EV-732802"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Kalanick wrote that major AI labs are blurring AI-safety legislation with regulatory capture, that protections for users are absent from their initiatives, and that his proposal is “primarily designed to protect us against major AI labs with substantive market share.” He named Anthropic and said he expects labs to fight elements of the proposal.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732801",
+        "EV-732802"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Under Truth and Transparency, the proposal says AI must log and disclose all actions it takes on a user’s behalf; publish and disclose criteria for blocking actions or responses or reducing their quality; and never knowingly tell a user something it believes likely to be untrue or deceptive.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Under Human responsibility, the proposal says AI must obtain its human user’s approval if it believes an action could be unethical or could be illegal or create civil liability.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Under Law enforcement triggers, the proposal says AI must not take an action—and must send an immediate regulatory notice—for a requested action, whether user-initiated or internal to the AI company, that it believes would likely fall under a set of Serious Crimes such as hacking, bio-warfare, fraud or theft.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "Under Access and Pricing, the proposal says AI must serve all legal requests regardless of a user’s attitude, personality, race, religion, political belief or sexual orientation; may block users only for lack of payment, fraudulent or deceptive use, illegal unauthorized use or tampering, or court orders; must not intentionally provide lower quality to groups or individuals; and must publish pricing without different prices for the same capabilities, volume tier or bundle.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "Under Privacy, the proposal says AI must offer a private mode that prevents training on retained user data or interactions and allow users to reset their profile’s retained data at any time. Under Critic and whistleblower protections, it says AI and AI companies must never retaliate against critics or whistleblowers.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The document is advocacy, not law. It supplies no regulator, enforcement procedure, penalties, definitions of “Serious Crimes” or “major AI labs,” audit mechanism, or timetable; its duties are addressed broadly to “AI” and “AI companies.” Its “must” statements therefore express Kalanick’s proposed rules and should not be described as legal rights that users currently hold.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "Kalanick himself asks whether a thriving open source/open weights ecosystem could make most protections unnecessary and how to enforce rights without killing innovation. Local weights can give users inspectability, independent hosting and no provider-side training or pricing gate, but they also lack a single operator to log actions, give approval prompts, send notices or guarantee access; applying the duties to every local model would be harder than applying them to large commercial services.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732801"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "The proposal’s practical force would depend on scope. If duties fall only on large closed API providers, open-weight alternatives could act as a competitive check and give developers a way to avoid some service terms; if lawmakers extend the same reporting, approval and pricing rules to open-weight distributors, fine-tuners or self-hosters, compliance and liability could become much more burdensome. The article leaves that line unresolved.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-732801",
+        "EV-732800"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "Whether any legislator, regulator or AI company adopts any part of the proposal, how “major AI labs with substantive market share” and “Serious Crimes” would be defined, and whether the duties would reach open-weight models, fine-tunes or local deployments.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Monitor Kalanick’s follow-up posts, any legislative or regulatory text citing the proposal, and AI-company responses; require operative statutory or contractual language before treating any item as binding."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-732800",
+      "title": "Travis Kalanick X post linking to “An AI Bill of Rights”",
+      "kind": "social_media_post",
+      "publisher": "Travis Kalanick / X",
+      "sourceUrl": "https://x.com/travisk/status/2137593864391152126",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "summary": "X post by Travis Kalanick (@travisk) published December 28, 2026 at 16:57 UTC, linking to X Article “An AI Bill of Rights” (article ID 2137297288238407680). The post text is short and the substantive text is in the linked article; the account is verified and described as “Uber founder. Atoms CEO.”",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the public X post data and linked article content on December 30, 2026 through the X-linked post and a public post-data mirror; the post is dated December 28, 2026 and links to the X Article. It documents what was announced, not the truth of its assertions.",
+      "archiveUrl": "https://api.fxtwitter.com/travisk/status/2137593864391152126",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "Ideas to provide rights and protections for users of AI."
+    },
+    {
+      "id": "EV-732801",
+      "title": "An AI Bill of Rights (X Article by Travis Kalanick)",
+      "kind": "primary_document",
+      "publisher": "Travis Kalanick / X",
+      "sourceUrl": "https://x.com/i/article/2137297288238407680",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "summary": "X Article by Travis Kalanick, created December 28, 2026, titled “An AI Bill of Rights.” It argues major AI labs have blurred AI safety with regulatory capture, says protections for AI users are absent, and offers a high-level proposal primarily aimed at major AI labs with substantive market share. It then lists 12 bulleted commitments under six headings: Truth and Transparency (3), Human responsibility (2), Law enforcement triggers (1), Access and Pricing (4), Privacy (1 bullet containing two requirements), and Critic and whistleblower protections (1). The article asks whether a thriving open source/open weights ecosystem would make most protections unnecessary and how to enforce rights without killing the ecosystem of innovation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full linked X Article text and list structure on December 30, 2026 via public post data; Business Insider independently reproduced the complete list on December 28. Treated as the author’s original long-form advocacy text for what it proposes, not as proof of its factual criticisms; the separate announcement post is recorded as a social_media_post. It is not legislation.",
+      "archiveUrl": "https://api.fxtwitter.com/travisk/status/2137593864391152126",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "This holiday season, Anthropic and its peers have been quite busy pushing for AI safety regulations. Unfortunately, the major AI labs have mostly lost their way in this legislative push, blurring the lines between legislating AI Safety and promoting regulatory capture that instills themselves as an AI overlord class."
+    },
+    {
+      "id": "EV-732802",
+      "title": "Travis Kalanick proposes AI Bill of Rights to protect against AI labs",
+      "kind": "news_report",
+      "publisher": "Business Insider",
+      "sourceUrl": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "summary": "Business Insider report dated December 28, 2026 (updated 21:16 UTC) by Kelsey Vlamis. It describes Kalanick’s X post and reproduces his proposed AI Bill of Rights in full, including truth and transparency, human responsibility, law enforcement triggers, access and pricing, privacy, and critic/whistleblower protections. It also reports his criticism of Anthropic and major AI labs’ safety proposals and his hope the AI community will build on the suggestions.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Business Insider article on December 30, 2026; it is a secondary report corroborating the primary X Article and its list, not an official legal text.",
+      "archiveUrl": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "Travis Kalanick says AI labs pushing for AI safety regulations are missing the mark — and laid out his own ideas about how to protect users of AI."
+    }
+  ],
+  "anchorEvidence": "EV-732801",
+  "recordUpdates": [],
+  "relatedStories": [
+    "house-democratic-ai-bill-of-rights",
+    "altman-federal-ai-agency-proposal-2026"
+  ],
+  "knownLimitations": [
+    "The proposal is an individual advocacy article posted on X; it is not legislation, a government consultation or an enforceable code.",
+    "The X Article was read through the public post and linked Article data; Business Insider independently reproduced its full list, but the two texts were not compared character by character.",
+    "Terms such as “Serious Crimes,” “major AI labs,” “substantive market share” and “regulatory notice” are undefined in the proposal.",
+    "We found no implementation plan, enforcement body, penalties, funding or timetable attached to the proposal.",
+    "Open-weight and local-deployment analysis is editorial; the article raises the question of open source/open weights without resolving scope.",
+    "No AI lab named in the post was asked for comment; the criticisms are attributed to Kalanick and are not adopted as findings."
+  ],
+  "unresolvedQuestions": [
+    "Does Kalanick intend the duties to apply to open-weight model providers, fine-tuners, self-hosters or only consumer-facing AI services?",
+    "Which agency would receive “immediate regulatory notice” for serious-crime triggers, and what would trigger liability?",
+    "How would logging, approval and truthfulness duties be audited or enforced, and by whom?",
+    "Would legislation or regulation adopt any of the proposal, and how would it interact with existing privacy and speech law?",
+    "What would prevent the access and pricing rules from conflicting with terms of service or tiered pricing?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Criticisms of AI labs are quoted and attributed to Kalanick, an advocacy statement, not adopted as adverse factual findings. No recipient reply is sought."
+  },
+  "socialCard": {
+    "title": "Kalanick proposes an AI user bill of rights"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Travis Kalanick proposed a 12-point AI Bill of Rights on X: logging, truthfulness, human approval, blocking limits, pricing transparency, privacy and whistleblower protections. It is advocacy, not legislation. https://theopenfrontier.org/ledger/kalanick-ai-bill-of-rights-proposal-2026/?utm_source=x&utm_medium=social&utm_campaign=dec30_editorial"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
