@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-732700",
+      "title": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188175",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "정부 출자(4.645조원) + 민간 출자 통해 프론티어AI 사업 추진 … `27년 7월 민간 주도의 프론티어AI 기업 출범 목표",
+      "summary": "Official MSIT press release dated December 30, 2026 (distributed 09:00, press embargo 16:00, Dec 31 morning edition) announcing the Frontier AI Project Implementation Plan approved at the 17th science and technology ministers’ meeting chaired by Deputy Prime Minister Bae Gyung-hoon. It describes the 2027 public contribution of 4.645 trillion won (4.625 trillion Frontier AI plus 20 billion AGI-related), private matching, public equity below 30%, private equity above 70%, a July 2027 company launch target, Dec 31-Mar 30 competition and Jan 7 briefing.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official MSIT press release page and its attached Korean-language plan on December 30, 2026; English translations are ours. Page lists distribution December 30 and links official PDF/HWP/MD attachments.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188175",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732701",
+      "title": "(1호) 프론티어AI 사업 추진계획(안)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=6",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "프론티어AI 기업의 지분 구조는 민간 중심의 책임·지속 경영을 담보할 수 있도록 공공 30% 미만, 민간 70% 초과(1대 주주는 공공 지분 상회 필요)로 설정한다.",
+      "summary": "Agenda item 1 of the 17th science and technology ministers’ meeting (December 30, 2026), the Korean-language Frontier AI Project Implementation Plan. It specifies public equity under 30% with convertible bonds inside that cap, private matching at least 4.645 trillion won in 2027 for general consortia (6.968 trillion through 2030) and half that for SME/startup-led consortia, in-kind valuation, infrastructure/data/talent requirements including a 2-trillion-parameter model and 10,000 Vera Rubin GPUs, evaluation at 800/1000, public-contribution terms, government consent and overseas-transfer restrictions, closed frontier weights with API access, open lightweight models, and the Dec 31-Mar 30 competition.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official Korean attachment (PDF/MD) from the MSIT press release on December 30, 2026; English translations and summarization are ours.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=6",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732702",
+      "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188174",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "'27년 B200기준총 3.3만장 배분('26년 대비 2.4만장 확대) - 프론티어AI·독자AI모델 1.3만장, 정부AI사업 1만장, 산·학·연 1만장 내외 지원",
+      "summary": "Official MSIT press release dated December 30, 2026 on the 2027 government GPU allocation plan approved at the same ministers’ meeting. It announces 33,000 B200-equivalent GPUs (24,000 more than 2026): 13,000 for Frontier AI and independent AI models, 10,000 for government AI projects and about 10,000 for industry, academia and research. It details a 38% co-payment cut for SMEs and startups, installment payments, mid-sized firm eligibility, regional and youth bonus points, a 20% utilization recovery rule, open-source/revenue recirculation conditions and applications from Dec 31 with February 2027 selection.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official MSIT press release and attachment on December 30, 2026; English translations are ours.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188174",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732703",
+      "title": "(6호) 국가 AI 혁신 가속화를 위한 정부 GPU 배분계획(안)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=26",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "프론티어AI의 GPU 리드타임 대응 → 0.8만장 지원(베라루빈 2천장) … 독파모의 현장 활용성 강화, 경량·특화모델 개발 → 0.5만장 지원",
+      "summary": "Agenda item 6 of the 17th science and technology ministers’ meeting (December 30, 2026), the Korean-language Government GPU Allocation Plan. It breaks down the 13,000 B200-equivalent Frontier/Dokpamo allocation: 8,000 for Frontier AI, including 2,000 Vera Rubin (and 4,000 each from Samsung SDS and Naver Cloud); 5,000 for Dokpamo, made up of Track 1 existing two teams at 2,000 each and Track 2 two SME/startup teams at 500 each. It also gives industry 60% and academia/research 40% targets for the 10,000 industry-academia allocation, the 20% utilization recovery rule and the schedule.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official Korean attachment (PDF/MD) on December 30, 2026; English translations and summarization are ours.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=26",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}

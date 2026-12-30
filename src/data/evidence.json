@@ -4497,6 +4497,414 @@
           "summary": "Retrieved and reviewed the official record."
         }
       ]
+    },
+    {
+      "id": "EV-732500",
+      "title": "Illinois Register Vol. 50 Issue 51: IDHR proposed amendments to 56 Ill. Adm. Code 2520 (50 Ill. Reg. 16982)",
+      "kind": "regulatory_filing",
+      "publisher": "Illinois Department of Human Rights / Illinois Secretary of State",
+      "sourceUrl": "https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+      "publicationDate": "2026-12-18",
+      "retrievalDate": "2026-12-30",
+      "quote": "The amendments would also add new Sections to implement the notice provisions of Public Act 103-804, which requires employers to provide notice when using artificial intelligence for employment decisions.",
+      "summary": "Official Illinois Register issue dated December 18, 2026 (Volume 50, Issue 51). Pages 16982-16997 contain the IDHR Notice of Proposed Amendments to 56 Ill. Adm. Code 2520: amendment to 2520.110 and new Sections 2520.900 and 2520.910, with statutory authority cited to 775 ILCS 5/2-102(L), 7-101(A) and 7-105(A). The notice sets written comment and hearing procedures and appends the proposed redline text, including notice duties, exemptions, required notice content, accessibility and three-year AI record retention.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Reviewed the archived official PDF (108-page register; IDHR notice at pp. 24-39 / register pp. 16982-16997) on December 30, 2026 after the ilsos.gov URL timed out from this environment; also rendered a page image to confirm proposed redline additions versus struck text. Archived URL used for access.",
+      "archiveUrl": "https://web.archive.org/web/20261220221709id_/https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732501",
+      "title": "Public Act 103-0804 (HB 3773), Illinois Human Rights Act AI amendments",
+      "kind": "primary_document",
+      "publisher": "Illinois General Assembly",
+      "sourceUrl": "https://www.ilga.gov/documents/legislation/publicacts/103/PDF/103-0804.pdf",
+      "publicationDate": "2024-08-09",
+      "retrievalDate": "2026-12-30",
+      "quote": "For an employer to fail to provide notice to an employee that the employer is using artificial intelligence for the purposes described in paragraph (1).",
+      "summary": "Enrolled Public Act 103-0804 (HB 3773), effective January 1, 2026. It defines artificial intelligence and generative artificial intelligence in 775 ILCS 5/2-101, makes it a civil rights violation under 5/2-102(L) to use AI with the effect of subjecting employees to discrimination on protected classes or to use ZIP codes as a proxy, and makes failure to provide notice of AI use for covered employment decisions a separate violation. It directs the Department of Human Rights to adopt rules on circumstances, timing and means of notice.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the enrolled public act PDF on December 30, 2026, including the definitions and Section 2-102(L) operative text and rulemaking sentence; PDF header identifies HB3773 Enrolled and Public Act 103-0804. Effective date in Section 99 is January 1, 2026.",
+      "archiveUrl": "https://www.ilga.gov/documents/legislation/publicacts/103/PDF/103-0804.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732600",
+      "title": "MiniCPM-o 5.5 model card and BF16 weights (openbmb/MiniCPM-o-5_5)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB (ModelBest)",
+      "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-30",
+      "quote": "MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use. Combined with on-device memory and quantization optimizations, it reduces memory footprint by 82% (42.4 → 7.58 GiB) and P95 frame-level decision latency from 2.28 s to 0.88 s, enabling real-time local full-duplex interaction on M4 iPad.",
+      "summary": "Official Hugging Face model card and BF16 weight repository for MiniCPM-o 5.5. It describes a 35B-A3B mixture-of-experts architecture, native full-duplex omni-modal tool calling, DuFlex interaction controls, CPM-o Desktop and LES 2.0; reports vendor scores of 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5 and 60.0 on FDB v3; links GGUF, GPTQ, AWQ, INT4 and VL-only DSpark repos; and states weights and code are Apache 2.0. API metadata lists 35,944,829,138 BF16 parameters and 71,890,005,338 bytes of weight files. Repo creation metadata is December 28, 2026; the README/model card and linked release materials are dated December 29.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the Hugging Face model card at the pinned revision and queried Hugging Face model/safetensors API metadata on December 30, 2026; benchmark and deployment figures are the publisher’s claims, not independently reproduced.",
+      "archiveUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5/tree/360ce87c6f5b6d88a0744d1cf1c5e267f2ca91be",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732601",
+      "title": "MiniCPM-o 5.5 GGUF quantized weights (openbmb/MiniCPM-o-5_5-gguf)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB (ModelBest)",
+      "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-30",
+      "quote": "This repository hosts the GGUF (llama.cpp) quantized version of MiniCPM-o 5.5.",
+      "summary": "Official Apache-2.0 GGUF repository for MiniCPM-o 5.5, tagged llama.cpp, gguf, quantized, moe and full-duplex. File listing includes LLM GGUFs MiniCPM-o-5_5-Q4_K_M.gguf (21,166,323,776 bytes), Q8_0 (36,902,474,176 bytes), mix_q3gud_im (15,504,013,792 bytes), a two-part BF16 GGUF (44,666,209,792 and 24,709,178,464 bytes), three LCO streaming variants, plus separate audio, vision, TTS, projector and token2wav-gguf modules. Hugging Face metadata listed more than 32,000 downloads at retrieval.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the repository file tree, file sizes and README at the pinned revision on December 30, 2026; file sizes are repository metadata, not measured runtime memory.",
+      "archiveUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf/tree/002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732602",
+      "title": "Open-source release of MiniCPM-o 5.5 (GitHub PR #1182, merged commit d2fd600)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB / GitHub",
+      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o/pull/1182",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-30",
+      "quote": "Announce the open-source release of MiniCPM-o 5.5 (BF16 & quantized GGUF / AWQ / GPTQ weights on Hugging Face and ModelScope, technical blog, demo video, and deployment guides).",
+      "summary": "GitHub pull request #1182, “Open-source release of MiniCPM-o 5.5,” was created December 29, 2026 at 15:14 UTC and merged at 15:15 UTC (commit d2fd600). The release updates the repository homepage with the open-source announcement, model weights and deployment guides, adds MiniCPM-o 5.5 documentation and evaluation figures, and was followed by README and hardware-list commits on December 29-30. The README entry marks 2026-12-29 as the open-source release date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the public pull request metadata, body and merged commit, plus repository commit history through December 30, 2026; release commit and PR are public GitHub records.",
+      "archiveUrl": "https://github.com/OpenBMB/MiniCPM-o/commit/d2fd600330ccad3a72356a5506fd7ee11b8035d8",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732603",
+      "title": "llama.cpp-omni README and on-device benchmark claims",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "Real-time local full-duplex | MiniCPM-o 5.5 (35B-A3B) | iPad Pro 11-inch M4 | Memory 42.4 → 7.58 GiB (-82%), P95 decision latency 2.28 s → 0.88 s (LES 2.0)",
+      "summary": "MIT-licensed llama.cpp-omni repository README for the omni-modal inference engine. It says it runs the full Omni-Flow pipeline for MiniCPM-o 5.5 (35B-A3B) and MiniCPM-o 4.5, supports full-duplex streaming, native tool calling and on-device MoE inference via LES, and lists native LComni apps for macOS and iOS. The on-device table attributes the iPad Pro 11-inch M4 memory and latency results to MiniCPM-o 5.5 with LES 2.0; the repository also documents a public 32 GB Mac server path and GitHub releases commit de250a9 on December 30.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the repository README and pinned commit de250a94fbeb31711891e702b12963002bf676a7 on December 30, 2026; the performance and device claims are the project’s own measurements, not independently reproduced.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/tree/de250a94fbeb31711891e702b12963002bf676a7",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732604",
+      "title": "LES 2.0 technical report page (coming soon notice)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/les/lookahead-expert-scheduling-2.0.md",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-30",
+      "quote": "Coming soon. The LES 2.0 technical report will be published here once LES 2.0 is open-sourced.",
+      "summary": "Repository documentation page for Lookahead Expert Scheduling 2.0, committed December 29, 2026. The page is a placeholder saying the LES 2.0 technical report will be published there once LES 2.0 is open-sourced; it links the LES 1.0 technical report and the LES GGUF layout documentation. It contains no benchmark methodology or memory/latency tables.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the pinned document and its introducing commit on December 30, 2026; the notice is the project’s own status statement.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/les/lookahead-expert-scheduling-2.0.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732605",
+      "title": "LComni iOS MiniCPM-o 5.5 installation script",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/scripts/install-o5.sh",
+      "publicationDate": "2026-12-25",
+      "retrievalDate": "2026-12-30",
+      "quote": "LLM_SRC=\"${SRC_O5}/MiniCPM-o-5-Q3mix-p192-LES.gguf\"    BANK=192; QUANT=\"Q3_K experts gate/up, Q4_K down, Q6_K embd\"",
+      "summary": "On-device iOS helper script in llama.cpp-omni (initial MiniCPM-o 5.5 support committed December 25, 2026). For model choices s5, p192 and p45 it reads custom LLM files such as MiniCPM-o-5-Q3mix-p192-LES.gguf and MiniCPM-o-5-IQ2S-p192-s5-LES.gguf from $HOME/model/.ms-temp/o5, CoreML vision and audio models from $HOME/code/project/o5 and $HOME/code/project/o5/ane, plus local test fixtures and reference audio from $HOME/code/... paths, then copies them into the app container. Those custom names and paths are not the public Hugging Face GGUF files.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full script at the pinned commit on December 30, 2026; the script paths and model filenames are explicit in the file. Commit history shows MiniCPM-o 5.5 support added December 25.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/scripts/install-o5.sh",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732606",
+      "title": "llama.cpp-omni public deployment guide (SKILL.md)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/SKILL.md",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "Apple Silicon Mac (tested on M5 32GB; the Q4_K_M weights are ~20GB, ≥32GB RAM recommended, one engine instance at a time).",
+      "summary": "Public deployment guide for running the MiniCPM-o 5.5 stack with llama.cpp-omni. It describes an Apple Silicon Mac path tested on an M5 32 GB machine, recommends at least 32 GB RAM, says Q4_K_M weights are about 20 GB and requires at least 35 GB disk and one engine instance at a time. It stages the public GGUF layout and discusses Apple Metal, server health checks and environment variables; it does not describe a public iPad benchmark procedure.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the pinned deployment guide on December 30, 2026; hardware and memory statements are the project’s guidance, not measured by us.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/SKILL.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732607",
+      "title": "LComni iOS app README",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/README.md",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "Current stage: vision and text models run for real. The app downloads GGUFs into its own container, verifies them, loads one at a time and streams answers. Search, reminders, backup and the other system services are still the design's stubs.",
+      "summary": "README for the LComni iOS client at the pinned commit. It says the app is phone layout only, that the current stage is vision and text models running with other services still stubs, and that iPad and macOS layouts come later. Its built-in catalog lists MiniCPM-V 4.7 1B and Qwen3 0.6B rather than MiniCPM-o 5.5; the repository also contains duplex code and the separate install-o5.sh script. No public App Store link or prebuilt iPad benchmark package is listed.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the pinned iOS README on December 30, 2026; this is the project’s own status document and may lag the code.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/README.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732700",
+      "title": "(보도참고) 대한민국 프론티어AI 기술 선도 도전 본격화",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188175",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "정부 출자(4.645조원) + 민간 출자 통해 프론티어AI 사업 추진 … `27년 7월 민간 주도의 프론티어AI 기업 출범 목표",
+      "summary": "Official MSIT press release dated December 30, 2026 (distributed 09:00, press embargo 16:00, Dec 31 morning edition) announcing the Frontier AI Project Implementation Plan approved at the 17th science and technology ministers’ meeting chaired by Deputy Prime Minister Bae Gyung-hoon. It describes the 2027 public contribution of 4.645 trillion won (4.625 trillion Frontier AI plus 20 billion AGI-related), private matching, public equity below 30%, private equity above 70%, a July 2027 company launch target, Dec 31-Mar 30 competition and Jan 7 briefing.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official MSIT press release page and its attached Korean-language plan on December 30, 2026; English translations are ours. Page lists distribution December 30 and links official PDF/HWP/MD attachments.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188175",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732701",
+      "title": "(1호) 프론티어AI 사업 추진계획(안)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=6",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "프론티어AI 기업의 지분 구조는 민간 중심의 책임·지속 경영을 담보할 수 있도록 공공 30% 미만, 민간 70% 초과(1대 주주는 공공 지분 상회 필요)로 설정한다.",
+      "summary": "Agenda item 1 of the 17th science and technology ministers’ meeting (December 30, 2026), the Korean-language Frontier AI Project Implementation Plan. It specifies public equity under 30% with convertible bonds inside that cap, private matching at least 4.645 trillion won in 2027 for general consortia (6.968 trillion through 2030) and half that for SME/startup-led consortia, in-kind valuation, infrastructure/data/talent requirements including a 2-trillion-parameter model and 10,000 Vera Rubin GPUs, evaluation at 800/1000, public-contribution terms, government consent and overseas-transfer restrictions, closed frontier weights with API access, open lightweight models, and the Dec 31-Mar 30 competition.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official Korean attachment (PDF/MD) from the MSIT press release on December 30, 2026; English translations and summarization are ours.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=6",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732702",
+      "title": "(보도참고) 27년 정부가 확보한 GPU 3.3만장, 산학연, 정부AI사업에 지원개시",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188174",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "'27년 B200기준총 3.3만장 배분('26년 대비 2.4만장 확대) - 프론티어AI·독자AI모델 1.3만장, 정부AI사업 1만장, 산·학·연 1만장 내외 지원",
+      "summary": "Official MSIT press release dated December 30, 2026 on the 2027 government GPU allocation plan approved at the same ministers’ meeting. It announces 33,000 B200-equivalent GPUs (24,000 more than 2026): 13,000 for Frontier AI and independent AI models, 10,000 for government AI projects and about 10,000 for industry, academia and research. It details a 38% co-payment cut for SMEs and startups, installment payments, mid-sized firm eligibility, regional and youth bonus points, a 20% utilization recovery rule, open-source/revenue recirculation conditions and applications from Dec 31 with February 2027 selection.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official MSIT press release and attachment on December 30, 2026; English translations are ours.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188174",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732703",
+      "title": "(6호) 국가 AI 혁신 가속화를 위한 정부 GPU 배분계획(안)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (MSIT), Republic of Korea",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=26",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-30",
+      "quote": "프론티어AI의 GPU 리드타임 대응 → 0.8만장 지원(베라루빈 2천장) … 독파모의 현장 활용성 강화, 경량·특화모델 개발 → 0.5만장 지원",
+      "summary": "Agenda item 6 of the 17th science and technology ministers’ meeting (December 30, 2026), the Korean-language Government GPU Allocation Plan. It breaks down the 13,000 B200-equivalent Frontier/Dokpamo allocation: 8,000 for Frontier AI, including 2,000 Vera Rubin (and 4,000 each from Samsung SDS and Naver Cloud); 5,000 for Dokpamo, made up of Track 1 existing two teams at 2,000 each and Track 2 two SME/startup teams at 500 each. It also gives industry 60% and academia/research 40% targets for the 10,000 industry-academia allocation, the 20% utilization recovery rule and the schedule.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official Korean attachment (PDF/MD) on December 30, 2026; English translations and summarization are ours.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56118&fileOrd=26",
+      "language": "ko",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732800",
+      "title": "Travis Kalanick X post linking to “An AI Bill of Rights”",
+      "kind": "social_media_post",
+      "publisher": "Travis Kalanick / X",
+      "sourceUrl": "https://x.com/travisk/status/2137593864391152126",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "quote": "Ideas to provide rights and protections for users of AI.",
+      "summary": "X post by Travis Kalanick (@travisk) published December 28, 2026 at 16:57 UTC, linking to X Article “An AI Bill of Rights” (article ID 2137297288238407680). The post text is short and the substantive text is in the linked article; the account is verified and described as “Uber founder. Atoms CEO.”",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the public X post data and linked article content on December 30, 2026 through the X-linked post and a public post-data mirror; the post is dated December 28, 2026 and links to the X Article. It documents what was announced, not the truth of its assertions.",
+      "archiveUrl": "https://api.fxtwitter.com/travisk/status/2137593864391152126",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732801",
+      "title": "An AI Bill of Rights (X Article by Travis Kalanick)",
+      "kind": "primary_document",
+      "publisher": "Travis Kalanick / X",
+      "sourceUrl": "https://x.com/i/article/2137297288238407680",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "quote": "This holiday season, Anthropic and its peers have been quite busy pushing for AI safety regulations. Unfortunately, the major AI labs have mostly lost their way in this legislative push, blurring the lines between legislating AI Safety and promoting regulatory capture that instills themselves as an AI overlord class.",
+      "summary": "X Article by Travis Kalanick, created December 28, 2026, titled “An AI Bill of Rights.” It argues major AI labs have blurred AI safety with regulatory capture, says protections for AI users are absent, and offers a high-level proposal primarily aimed at major AI labs with substantive market share. It then lists 12 bulleted commitments under six headings: Truth and Transparency (3), Human responsibility (2), Law enforcement triggers (1), Access and Pricing (4), Privacy (1 bullet containing two requirements), and Critic and whistleblower protections (1). The article asks whether a thriving open source/open weights ecosystem would make most protections unnecessary and how to enforce rights without killing the ecosystem of innovation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full linked X Article text and list structure on December 30, 2026 via public post data; Business Insider independently reproduced the complete list on December 28. Treated as the author’s original long-form advocacy text for what it proposes, not as proof of its factual criticisms; the separate announcement post is recorded as a social_media_post. It is not legislation.",
+      "archiveUrl": "https://api.fxtwitter.com/travisk/status/2137593864391152126",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732802",
+      "title": "Travis Kalanick proposes AI Bill of Rights to protect against AI labs",
+      "kind": "news_report",
+      "publisher": "Business Insider",
+      "sourceUrl": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "quote": "Travis Kalanick says AI labs pushing for AI safety regulations are missing the mark — and laid out his own ideas about how to protect users of AI.",
+      "summary": "Business Insider report dated December 28, 2026 (updated 21:16 UTC) by Kelsey Vlamis. It describes Kalanick’s X post and reproduces his proposed AI Bill of Rights in full, including truth and transparency, human responsibility, law enforcement triggers, access and pricing, privacy, and critic/whistleblower protections. It also reports his criticism of Anthropic and major AI labs’ safety proposals and his hope the AI community will build on the suggestions.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Business Insider article on December 30, 2026; it is a secondary report corroborating the primary X Article and its list, not an official legal text.",
+      "archiveUrl": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
     }
   ]
 }
