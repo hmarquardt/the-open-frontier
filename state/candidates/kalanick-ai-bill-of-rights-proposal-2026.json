@@ -4,9 +4,9 @@
   "slug": "kalanick-ai-bill-of-rights-proposal-2026",
   "title": "Travis Kalanick proposes 12-point AI Bill of Rights for users",
   "category": "institutional",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-30T20:18:00Z",
-  "updatedAt": "2026-12-30T20:20:41.758Z",
+  "updatedAt": "2026-12-30T20:28:54.976Z",
   "leadOrigin": "existing-pr-71",
   "fingerprints": {
     "billKeys": [],
@@ -278,10 +278,10 @@
     "prNumber": 71,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/71",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "d6a647b18a8df340fa19ab35b2ed133759c5b807",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52831301645",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nTravis Kalanick proposes 12-point AI Bill of Rights for users\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe X post, linked X Article and a Business Insider reproduction establish the proposal’s text and date. It is an advocacy document from one individual, not legislation or an official rule&#59; &#8220;must&#8221; language describes proposed obligations with no enforcement mechanism. Interpretations about enforcement, open-weight models and effects on smaller developers are ours.\n\n- The proposal is an individual advocacy article posted on X&#59; it is not legislation, a government consultation or an enforceable code.\n- The X Article was read through the public post and linked Article data&#59; Business Insider independently reproduced its full list, but the two texts were not compared character by character.\n- Terms such as &#8220;Serious Crimes,&#8221; &#8220;major AI labs,&#8221; &#8220;substantive market share&#8221; and &#8220;regulatory notice&#8221; are undefined in the proposal.\n- We found no implementation plan, enforcement body, penalties, funding or timetable attached to the proposal.\n- Open-weight and local-deployment analysis is editorial&#59; the article raises the question of open source&#47;open weights without resolving scope.\n- No AI lab named in the post was asked for comment&#59; the criticisms are attributed to Kalanick and are not adopted as findings.\n- Does Kalanick intend the duties to apply to open-weight model providers, fine-tuners, self-hosters or only consumer-facing AI services&#63;\n- Which agency would receive &#8220;immediate regulatory notice&#8221; for serious-crime triggers, and what would trigger liability&#63;\n- How would logging, approval and truthfulness duties be audited or enforced, and by whom&#63;\n- Would legislation or regulation adopt any of the proposal, and how would it interact with existing privacy and speech law&#63;\n- What would prevent the access and pricing rules from conflicting with terms of service or tiered pricing&#63;\n\n## Right of reply\n\nCriticisms of AI labs are quoted and attributed to Kalanick, an advocacy statement, not adopted as adverse factual findings. No recipient reply is sought.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Travis Kalanick proposed a 12-point AI Bill of Rights on X: logging, truthfulness, human approval, blocking limits, pricing transparency, privacy and whistleblower protections. It is advocacy, not legislation. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;kalanick-ai-bill-of-rights-proposal-2026&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;dec30&#95;editorial https://theopenfrontier.org/ledger/kalanick-ai-bill-of-rights-proposal-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,
@@ -299,6 +299,13 @@
       "at": "2026-12-30T20:20:41.758Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #71 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-30T20:28:54.976Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #71 (ready_for_owner_review)"
     }
   ]
 }
