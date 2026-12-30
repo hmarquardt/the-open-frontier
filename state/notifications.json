@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:46:11.462Z",
+  "updatedAt": "2026-12-30T20:46:50.455Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -121,6 +121,26 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Travis Kalanick proposes 12-point AI Bill of Rights for users",
       "summary": "### Editorial Candidate Ready · Travis Kalanick proposes 12-point AI Bill of Rights for users\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/71\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/kalanick-ai-bill-of-rights-proposal-2026/editorial/candidates/kalanick-ai-bill-of-rights-proposal-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52831301645\n- **Factual Summary:** Uber co-founder Travis Kalanick published a 12-point AI Bill of Rights on X, proposing logging, truthfulness, human approval, limits on blocking, pricing transparency, privacy and whistleblower protections. It is an advocacy proposal, not legislation.\n- **Evidence Status:** 3 evidence record(s) (1 `verified_"
+    },
+    {
+      "dedupeKey": "illinois-ai-employment-notice-rules-2026:ready_for_owner_review:1:cd6eadac20981714f2b4745c817d22e2950ce529",
+      "kind": "ready_for_owner_review",
+      "storyId": "illinois-ai-employment-notice-rules-2026",
+      "sentAt": "2026-12-30T20:45:42.938Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Illinois proposes detailed AI employment notice rules",
+      "summary": "### Editorial Candidate Ready · Illinois proposes detailed AI employment notice rules\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/68\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/illinois-ai-employment-notice-rules-2026/editorial/candidates/illinois-ai-employment-notice-rules-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52831286651\n- **Factual Summary:** Illinois IDHR proposed rules implementing Public Act 103-804’s AI notice requirement, specifying when employers must notify workers and applicants, six required notice contents, incidental-use exemptions and three-year AI record retention.\n- **Evidence Status:** 2 evidence record(s) (2 `verified_primary`), anchor `E"
+    },
+    {
+      "dedupeKey": "korea-frontier-ai-investment-2026:ready_for_owner_review:1:22d38ca48f39e46dbcfcfa7821e66088bd8bfc45",
+      "kind": "ready_for_owner_review",
+      "storyId": "korea-frontier-ai-investment-2026",
+      "sentAt": "2026-12-30T20:45:42.938Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Korea approves 4.645tn-won Frontier AI company plan",
+      "summary": "### Editorial Candidate Ready · Korea approves 4.645tn-won Frontier AI company plan\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/70\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/korea-frontier-ai-investment-2026/editorial/candidates/korea-frontier-ai-investment-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52831294393\n- **Factual Summary:** Korea’s science ministry approved a plan for ₩4.645tn public equity investment in a private-led Frontier AI company and the allocation of 33,000 B200-equivalent GPU units in 2027, with a competition from December 31 and a July launch target.\n- **Evidence Status:** 4 evidence record(s) (4 `verified_primary`), anchor `EV-732700`, rev"
     }
   ]
 }
