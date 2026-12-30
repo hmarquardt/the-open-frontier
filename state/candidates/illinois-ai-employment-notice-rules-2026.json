@@ -4,9 +4,9 @@
   "slug": "illinois-ai-employment-notice-rules-2026",
   "title": "Illinois proposes detailed AI employment notice rules",
   "category": "regulation",
-  "state": "ready_for_owner_review",
+  "state": "verified_live",
   "discoveredAt": "2026-12-30T20:10:00Z",
-  "updatedAt": "2026-12-30T20:45:42.938Z",
+  "updatedAt": "2026-12-30T21:31:20.189Z",
   "leadOrigin": "existing-pr-68",
   "fingerprints": {
     "billKeys": [],
@@ -297,6 +297,20 @@
       "at": "2026-12-30T20:45:42.938Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #68 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "released",
+      "at": "2026-12-30T21:31:19.345Z",
+      "actor": "editorial-reconcile",
+      "reason": "Observed published article on main after PR #68 closure"
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-30T21:31:20.189Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52843231962)"
     }
   ]
 }
