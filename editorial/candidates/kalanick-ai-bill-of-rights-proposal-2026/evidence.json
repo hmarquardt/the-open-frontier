@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-732800",
+      "title": "Travis Kalanick X post linking to “An AI Bill of Rights”",
+      "kind": "social_media_post",
+      "publisher": "Travis Kalanick / X",
+      "sourceUrl": "https://x.com/travisk/status/2137593864391152126",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "quote": "Ideas to provide rights and protections for users of AI.",
+      "summary": "X post by Travis Kalanick (@travisk) published December 28, 2026 at 16:57 UTC, linking to X Article “An AI Bill of Rights” (article ID 2137297288238407680). The post text is short and the substantive text is in the linked article; the account is verified and described as “Uber founder. Atoms CEO.”",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the public X post data and linked article content on December 30, 2026 through the X-linked post and a public post-data mirror; the post is dated December 28, 2026 and links to the X Article. It documents what was announced, not the truth of its assertions.",
+      "archiveUrl": "https://api.fxtwitter.com/travisk/status/2137593864391152126",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732801",
+      "title": "An AI Bill of Rights (X Article by Travis Kalanick)",
+      "kind": "primary_document",
+      "publisher": "Travis Kalanick / X",
+      "sourceUrl": "https://x.com/i/article/2137297288238407680",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "quote": "This holiday season, Anthropic and its peers have been quite busy pushing for AI safety regulations. Unfortunately, the major AI labs have mostly lost their way in this legislative push, blurring the lines between legislating AI Safety and promoting regulatory capture that instills themselves as an AI overlord class.",
+      "summary": "X Article by Travis Kalanick, created December 28, 2026, titled “An AI Bill of Rights.” It argues major AI labs have blurred AI safety with regulatory capture, says protections for AI users are absent, and offers a high-level proposal primarily aimed at major AI labs with substantive market share. It then lists 12 bulleted commitments under six headings: Truth and Transparency (3), Human responsibility (2), Law enforcement triggers (1), Access and Pricing (4), Privacy (1 bullet containing two requirements), and Critic and whistleblower protections (1). The article asks whether a thriving open source/open weights ecosystem would make most protections unnecessary and how to enforce rights without killing the ecosystem of innovation.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full linked X Article text and list structure on December 30, 2026 via public post data; Business Insider independently reproduced the complete list on December 28. Treated as the author’s original long-form advocacy text for what it proposes, not as proof of its factual criticisms; the separate announcement post is recorded as a social_media_post. It is not legislation.",
+      "archiveUrl": "https://api.fxtwitter.com/travisk/status/2137593864391152126",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-732802",
+      "title": "Travis Kalanick proposes AI Bill of Rights to protect against AI labs",
+      "kind": "news_report",
+      "publisher": "Business Insider",
+      "sourceUrl": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2026-12-30",
+      "quote": "Travis Kalanick says AI labs pushing for AI safety regulations are missing the mark — and laid out his own ideas about how to protect users of AI.",
+      "summary": "Business Insider report dated December 28, 2026 (updated 21:16 UTC) by Kelsey Vlamis. It describes Kalanick’s X post and reproduces his proposed AI Bill of Rights in full, including truth and transparency, human responsibility, law enforcement triggers, access and pricing, privacy, and critic/whistleblower protections. It also reports his criticism of Anthropic and major AI labs’ safety proposals and his hope the AI community will build on the suggestions.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the Business Insider article on December 30, 2026; it is a secondary report corroborating the primary X Article and its list, not an official legal text.",
+      "archiveUrl": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-30",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
