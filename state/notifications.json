@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:29:27.343Z",
+  "updatedAt": "2026-12-30T20:30:06.858Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -111,6 +111,16 @@
       "channel": "github-pr-comment",
       "title": "Ready for editorial review: OpenBMB releases MiniCPM-o 5.5 open weights and claims M4 iPad run",
       "summary": "### Editorial Candidate Ready · OpenBMB releases MiniCPM-o 5.5 open weights and claims M4 iPad run\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/69\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/openbmb-minicpm-o-5-5-open-weights-2026/editorial/candidates/openbmb-minicpm-o-5-5-open-weights-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52831291588\n- **Factual Summary:** OpenBMB released a 35B-A3B full-duplex omni-modal model under Apache 2.0 with BF16, GGUF and other quantized weights. Official claims of a 7.58 GiB, 0.88 s M4 iPad demo are vendor-run and not yet independently reproduced.\n- **Evidence Status:** 8 evidence record(s) (8 `verified_primary`), anchor `EV-73260"
+    },
+    {
+      "dedupeKey": "kalanick-ai-bill-of-rights-proposal-2026:ready_for_owner_review:1:d6a647b18a8df340fa19ab35b2ed133759c5b807",
+      "kind": "ready_for_owner_review",
+      "storyId": "kalanick-ai-bill-of-rights-proposal-2026",
+      "sentAt": "2026-12-30T20:28:54.976Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Travis Kalanick proposes 12-point AI Bill of Rights for users",
+      "summary": "### Editorial Candidate Ready · Travis Kalanick proposes 12-point AI Bill of Rights for users\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/71\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/kalanick-ai-bill-of-rights-proposal-2026/editorial/candidates/kalanick-ai-bill-of-rights-proposal-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52831301645\n- **Factual Summary:** Uber co-founder Travis Kalanick published a 12-point AI Bill of Rights on X, proposing logging, truthfulness, human approval, limits on blocking, pricing transparency, privacy and whistleblower protections. It is an advocacy proposal, not legislation.\n- **Evidence Status:** 3 evidence record(s) (1 `verified_"
     }
   ]
 }
