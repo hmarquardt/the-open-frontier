@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "storyId": "openbmb-minicpm-o-5-5-open-weights-2026",
+  "slug": "openbmb-minicpm-o-5-5-open-weights-2026",
+  "title": "OpenBMB releases MiniCPM-o 5.5 open weights and claims M4 iPad run",
+  "category": "open-weight-research",
+  "state": "ready_for_owner_review",
+  "discoveredAt": "2026-12-30T20:13:00Z",
+  "updatedAt": "2026-12-30T20:20:41.758Z",
+  "leadOrigin": "existing-pr-69",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://github.com/OpenBMB/MiniCPM-o/pull/1182"
+    ],
+    "normalizedHeadline": "openbmb releases minicpm o 5 5 open weights and claims m4 ipad run"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/OpenBMB/MiniCPM-o/pull/1182",
+      "title": "Open-source release of MiniCPM-o 5.5 (GitHub PR #1182, merged commit d2fd600)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB / GitHub",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "GitHub pull request #1182, “Open-source release of MiniCPM-o 5.5,” was created December 29, 2026 at 15:14 UTC and merged at 15:15 UTC (commit d2fd600). The release updates the repository homepage with the open-source announcement, model weights and deployment guides, adds MiniCPM-o 5.5 documentation and evaluation figures, and was followed by README and hardware-list commits on December 29-30. The README entry marks 2026-12-29 as the open-source release date.",
+      "archiveUrl": "https://github.com/OpenBMB/MiniCPM-o/commit/d2fd600330ccad3a72356a5506fd7ee11b8035d8"
+    },
+    {
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "title": "MiniCPM-o 5.5 model card and BF16 weights (openbmb/MiniCPM-o-5_5)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB (ModelBest)",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Hugging Face model card and BF16 weight repository for MiniCPM-o 5.5. It describes a 35B-A3B mixture-of-experts architecture, native full-duplex omni-modal tool calling, DuFlex interaction controls, CPM-o Desktop and LES 2.0; reports vendor scores of 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5 and 60.0 on FDB v3; links GGUF, GPTQ, AWQ, INT4 and VL-only DSpark repos; and states weights and code are Apache 2.0. API metadata lists 35,944,829,138 BF16 parameters and 71,890,005,338 bytes of weight files. Repo creation metadata is December 28, 2026; the README/model card and linked release materials are dated December 29.",
+      "archiveUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5/tree/360ce87c6f5b6d88a0744d1cf1c5e267f2ca91be"
+    },
+    {
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+      "title": "MiniCPM-o 5.5 GGUF quantized weights (openbmb/MiniCPM-o-5_5-gguf)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB (ModelBest)",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Apache-2.0 GGUF repository for MiniCPM-o 5.5, tagged llama.cpp, gguf, quantized, moe and full-duplex. File listing includes LLM GGUFs MiniCPM-o-5_5-Q4_K_M.gguf (21,166,323,776 bytes), Q8_0 (36,902,474,176 bytes), mix_q3gud_im (15,504,013,792 bytes), a two-part BF16 GGUF (44,666,209,792 and 24,709,178,464 bytes), three LCO streaming variants, plus separate audio, vision, TTS, projector and token2wav-gguf modules. Hugging Face metadata listed more than 32,000 downloads at retrieval.",
+      "archiveUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf/tree/002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b"
+    },
+    {
+      "url": "https://github.com/OpenBMB/llama.cpp-omni",
+      "title": "llama.cpp-omni README and on-device benchmark claims",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "MIT-licensed llama.cpp-omni repository README for the omni-modal inference engine. It says it runs the full Omni-Flow pipeline for MiniCPM-o 5.5 (35B-A3B) and MiniCPM-o 4.5, supports full-duplex streaming, native tool calling and on-device MoE inference via LES, and lists native LComni apps for macOS and iOS. The on-device table attributes the iPad Pro 11-inch M4 memory and latency results to MiniCPM-o 5.5 with LES 2.0; the repository also documents a public 32 GB Mac server path and GitHub releases commit de250a9 on December 30.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/tree/de250a94fbeb31711891e702b12963002bf676a7"
+    },
+    {
+      "url": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/les/lookahead-expert-scheduling-2.0.md",
+      "title": "LES 2.0 technical report page (coming soon notice)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Repository documentation page for Lookahead Expert Scheduling 2.0, committed December 29, 2026. The page is a placeholder saying the LES 2.0 technical report will be published there once LES 2.0 is open-sourced; it links the LES 1.0 technical report and the LES GGUF layout documentation. It contains no benchmark methodology or memory/latency tables.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/les/lookahead-expert-scheduling-2.0.md"
+    },
+    {
+      "url": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/scripts/install-o5.sh",
+      "title": "LComni iOS MiniCPM-o 5.5 installation script",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-25",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "On-device iOS helper script in llama.cpp-omni (initial MiniCPM-o 5.5 support committed December 25, 2026). For model choices s5, p192 and p45 it reads custom LLM files such as MiniCPM-o-5-Q3mix-p192-LES.gguf and MiniCPM-o-5-IQ2S-p192-s5-LES.gguf from $HOME/model/.ms-temp/o5, CoreML vision and audio models from $HOME/code/project/o5 and $HOME/code/project/o5/ane, plus local test fixtures and reference audio from $HOME/code/... paths, then copies them into the app container. Those custom names and paths are not the public Hugging Face GGUF files.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/scripts/install-o5.sh"
+    },
+    {
+      "url": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/SKILL.md",
+      "title": "llama.cpp-omni public deployment guide (SKILL.md)",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Public deployment guide for running the MiniCPM-o 5.5 stack with llama.cpp-omni. It describes an Apple Silicon Mac path tested on an M5 32 GB machine, recommends at least 32 GB RAM, says Q4_K_M weights are about 20 GB and requires at least 35 GB disk and one engine instance at a time. It stages the public GGUF layout and discusses Apple Metal, server health checks and environment variables; it does not describe a public iPad benchmark procedure.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/SKILL.md"
+    },
+    {
+      "url": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/README.md",
+      "title": "LComni iOS app README",
+      "kind": "primary_document",
+      "publisher": "OpenBMB",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "README for the LComni iOS client at the pinned commit. It says the app is phone layout only, that the current stage is vision and text models running with other services still stubs, and that iPad and macOS layouts come later. Its built-in catalog lists MiniCPM-V 4.7 1B and Qwen3 0.6B rather than MiniCPM-o 5.5; the repository also contains duplex code and the separate install-o5.sh script. No public App Store link or prebuilt iPad benchmark package is listed.",
+      "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/README.md"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "openbmb-minicpm-o-5-5-open-weights-2026",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the verified primary record.",
+    "eventAt": "2026-12-29",
+    "discoveredAt": "2026-12-30T20:13:00Z",
+    "category": "open-weight-research",
+    "disposition": "news_dispatch",
+    "headline": "OpenBMB releases MiniCPM-o 5.5 open weights and claims M4 iPad run",
+    "slug": "openbmb-minicpm-o-5-5-open-weights-2026",
+    "summary": "OpenBMB released a 35B-A3B full-duplex omni-modal model under Apache 2.0 with BF16, GGUF and other quantized weights. Official claims of a 7.58 GiB, 0.88 s M4 iPad demo are vendor-run and not yet independently reproduced.",
+    "epistemicNote": "The model card, version-pinned repositories, GitHub release commit and inference code establish availability, license, architecture and file sizes. Benchmark scores, memory and latency figures are OpenBMB’s own claims; we did not download or execute the model. The distinction between the public weights and the iPad demonstration is based on the project’s public scripts and documentation as retrieved.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "OpenBMB opened MiniCPM-o 5.5 on December 29, 2026: the release pull request was merged at 15:15 UTC, the README dated the open-source release December 29, and weights and deployment guides appeared on Hugging Face, ModelScope, GitHub and the project’s December 29 YouTube demo. Some secondary coverage is dated December 30.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732602",
+          "EV-732600",
+          "EV-732601"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The BF16 repository’s safetensors metadata lists 35,944,829,138 parameters (marketed as a 35B-A3B mixture-of-experts model), with 256 routed experts and 8 experts per token in the configuration. The weights and code are licensed under Apache 2.0; the llama.cpp-omni engine is MIT-licensed.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732600",
+          "EV-732603"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Official public repositories provide BF16 weights (about 71.9 GB total) and GGUF, GPTQ, AWQ, INT4 and VL-only DSpark variants. The GGUF repository’s LLM files include Q4_K_M at about 21.2 GB, Q8_0 at about 36.9 GB, mix_q3gud_im at about 15.5 GB and a split BF16 set at about 69.4 GB, plus audio, vision, TTS and token2wav modules; LCO streaming variants are also present.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732601",
+          "EV-732600"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "OpenBMB describes MiniCPM-o 5.5 as a native full-duplex omni-modal agent model with OmniAgent-Flow tool calling, DuFlex interaction controls and parallel foreground/background agent execution through CPM-o Desktop with Codex and Claude Code. The model card reports scores of 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5 and 60.0 on FDB v3, calling it sub-100B state of the art; these are vendor-reported figures.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-732600"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "OpenBMB says Lookahead Expert Scheduling 2.0 reduces memory footprint from 42.4 GiB to 7.58 GiB (82%) and P95 frame-level decision latency from 2.28 seconds to 0.88 seconds, enabling real-time local full-duplex interaction on an M4 iPad. The claim appears in the model card, the llama.cpp-omni README and the release video description; the dedicated LES 2.0 technical report page still says “Coming soon.”",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-732600",
+          "EV-732603",
+          "EV-732604"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "OpenBMB’s public deployment guide for llama.cpp-omni on Apple Silicon Macs says it was tested on an M5 Mac with 32 GB, recommends at least 32 GB RAM, lists Q4_K_M weights at about 20 GB and requires at least 35 GB of disk with one engine instance at a time.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732606"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "The public iPad path is not turnkey. The iOS install-o5.sh script copies custom LES quantized weights, CoreML vision and audio models, fixtures and reference audio from local developer paths, using filenames such as MiniCPM-o-5-Q3mix-p192-LES.gguf not listed among the released Hugging Face GGUF files. The iOS README describes a phone-layout app whose current stage is vision and text models running for real, says other services are stubs and that iPad and macOS layouts come later, while the repository also contains duplex code.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732605",
+          "EV-732607"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "The release is a genuine open-weight release: Apache-2.0 terms and downloadable BF16 and quantized weights make local experimentation and redistribution legally straightforward. But storage and memory remain substantial: even the smallest official LLM GGUF is about 15.5 GB plus separate audio, vision and TTS modules, Q4_K_M is about 21.2 GB, and the public Mac guide recommends 32 GB RAM. The 7.58 GiB M4 iPad result depends on LES 2.0 and custom deployment artifacts, not a generic phone or laptop baseline.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732601",
+          "EV-732603",
+          "EV-732606",
+          "EV-732605"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "The M4 iPad demonstration shows what a controlled vendor setup can achieve, not what independent users should expect from the public download alone. Benchmark and latency claims are self-reported; the LES 2.0 technical report is pending and the exact iPad weights and CoreML artifacts are not the public Hugging Face files. Independent tests on matched hardware, prompts and input streams are needed to establish reproducibility and real-world latency.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732604",
+          "EV-732605",
+          "EV-732600"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "For independent and open-weight developers, the most useful parts are the permissive license, the multiple serving paths and the released inference engine and app code rather than the headline benchmark scores. The 35B-A3B design activates a fraction of experts per token but still needs all experts stored; the Apple on-device path and server GPU path have different hardware requirements. Open weights let developers audit and fine-tune, but the vendor’s benchmark and M4 iPad claims should be treated as starting points for evaluation.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732600",
+          "EV-732601",
+          "EV-732603",
+          "EV-732606"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Whether independent users can reproduce the 7.58 GiB memory footprint and 0.88-second P95 frame-level latency on an M4 iPad from public artifacts, which quantization and CoreML builds the demo used, and when the LES 2.0 technical report and any missing iPad deployment scripts or weights will be published.",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Run the public GGUF and llama.cpp-omni pipeline on an iPad Pro M4 and an Apple Silicon Mac, log memory and frame-decision latency, and compare against the released scripts and LES 2.0 report when published."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-732602",
+        "title": "Open-source release of MiniCPM-o 5.5 (GitHub PR #1182, merged commit d2fd600)",
+        "kind": "primary_document",
+        "publisher": "OpenBMB / GitHub",
+        "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o/pull/1182",
+        "publicationDate": "2026-12-29",
+        "retrievalDate": "2026-12-30",
+        "quote": "Announce the open-source release of MiniCPM-o 5.5 (BF16 & quantized GGUF / AWQ / GPTQ weights on Hugging Face and ModelScope, technical blog, demo video, and deployment guides).",
+        "summary": "GitHub pull request #1182, “Open-source release of MiniCPM-o 5.5,” was created December 29, 2026 at 15:14 UTC and merged at 15:15 UTC (commit d2fd600). The release updates the repository homepage with the open-source announcement, model weights and deployment guides, adds MiniCPM-o 5.5 documentation and evaluation figures, and was followed by README and hardware-list commits on December 29-30. The README entry marks 2026-12-29 as the open-source release date.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the public pull request metadata, body and merged commit, plus repository commit history through December 30, 2026; release commit and PR are public GitHub records.",
+        "archiveUrl": "https://github.com/OpenBMB/MiniCPM-o/commit/d2fd600330ccad3a72356a5506fd7ee11b8035d8",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732600",
+        "title": "MiniCPM-o 5.5 model card and BF16 weights (openbmb/MiniCPM-o-5_5)",
+        "kind": "primary_document",
+        "publisher": "OpenBMB (ModelBest)",
+        "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "publicationDate": "2026-12-29",
+        "retrievalDate": "2026-12-30",
+        "quote": "MiniCPM-o 5.5 is the world's first native full-duplex omni-modal agent model. Built on a 35B-A3B MoE architecture, it extends real-time full-duplex interaction from conversation to autonomous tool use. Combined with on-device memory and quantization optimizations, it reduces memory footprint by 82% (42.4 → 7.58 GiB) and P95 frame-level decision latency from 2.28 s to 0.88 s, enabling real-time local full-duplex interaction on M4 iPad.",
+        "summary": "Official Hugging Face model card and BF16 weight repository for MiniCPM-o 5.5. It describes a 35B-A3B mixture-of-experts architecture, native full-duplex omni-modal tool calling, DuFlex interaction controls, CPM-o Desktop and LES 2.0; reports vendor scores of 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5 and 60.0 on FDB v3; links GGUF, GPTQ, AWQ, INT4 and VL-only DSpark repos; and states weights and code are Apache 2.0. API metadata lists 35,944,829,138 BF16 parameters and 71,890,005,338 bytes of weight files. Repo creation metadata is December 28, 2026; the README/model card and linked release materials are dated December 29.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the Hugging Face model card at the pinned revision and queried Hugging Face model/safetensors API metadata on December 30, 2026; benchmark and deployment figures are the publisher’s claims, not independently reproduced.",
+        "archiveUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5/tree/360ce87c6f5b6d88a0744d1cf1c5e267f2ca91be",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732601",
+        "title": "MiniCPM-o 5.5 GGUF quantized weights (openbmb/MiniCPM-o-5_5-gguf)",
+        "kind": "primary_document",
+        "publisher": "OpenBMB (ModelBest)",
+        "sourceUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+        "publicationDate": "2026-12-29",
+        "retrievalDate": "2026-12-30",
+        "quote": "This repository hosts the GGUF (llama.cpp) quantized version of MiniCPM-o 5.5.",
+        "summary": "Official Apache-2.0 GGUF repository for MiniCPM-o 5.5, tagged llama.cpp, gguf, quantized, moe and full-duplex. File listing includes LLM GGUFs MiniCPM-o-5_5-Q4_K_M.gguf (21,166,323,776 bytes), Q8_0 (36,902,474,176 bytes), mix_q3gud_im (15,504,013,792 bytes), a two-part BF16 GGUF (44,666,209,792 and 24,709,178,464 bytes), three LCO streaming variants, plus separate audio, vision, TTS, projector and token2wav-gguf modules. Hugging Face metadata listed more than 32,000 downloads at retrieval.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the repository file tree, file sizes and README at the pinned revision on December 30, 2026; file sizes are repository metadata, not measured runtime memory.",
+        "archiveUrl": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf/tree/002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732603",
+        "title": "llama.cpp-omni README and on-device benchmark claims",
+        "kind": "primary_document",
+        "publisher": "OpenBMB",
+        "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni",
+        "publicationDate": "2026-12-30",
+        "retrievalDate": "2026-12-30",
+        "quote": "Real-time local full-duplex | MiniCPM-o 5.5 (35B-A3B) | iPad Pro 11-inch M4 | Memory 42.4 → 7.58 GiB (-82%), P95 decision latency 2.28 s → 0.88 s (LES 2.0)",
+        "summary": "MIT-licensed llama.cpp-omni repository README for the omni-modal inference engine. It says it runs the full Omni-Flow pipeline for MiniCPM-o 5.5 (35B-A3B) and MiniCPM-o 4.5, supports full-duplex streaming, native tool calling and on-device MoE inference via LES, and lists native LComni apps for macOS and iOS. The on-device table attributes the iPad Pro 11-inch M4 memory and latency results to MiniCPM-o 5.5 with LES 2.0; the repository also documents a public 32 GB Mac server path and GitHub releases commit de250a9 on December 30.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the repository README and pinned commit de250a94fbeb31711891e702b12963002bf676a7 on December 30, 2026; the performance and device claims are the project’s own measurements, not independently reproduced.",
+        "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/tree/de250a94fbeb31711891e702b12963002bf676a7",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732604",
+        "title": "LES 2.0 technical report page (coming soon notice)",
+        "kind": "primary_document",
+        "publisher": "OpenBMB",
+        "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/les/lookahead-expert-scheduling-2.0.md",
+        "publicationDate": "2026-12-29",
+        "retrievalDate": "2026-12-30",
+        "quote": "Coming soon. The LES 2.0 technical report will be published here once LES 2.0 is open-sourced.",
+        "summary": "Repository documentation page for Lookahead Expert Scheduling 2.0, committed December 29, 2026. The page is a placeholder saying the LES 2.0 technical report will be published there once LES 2.0 is open-sourced; it links the LES 1.0 technical report and the LES GGUF layout documentation. It contains no benchmark methodology or memory/latency tables.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the pinned document and its introducing commit on December 30, 2026; the notice is the project’s own status statement.",
+        "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/les/lookahead-expert-scheduling-2.0.md",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732605",
+        "title": "LComni iOS MiniCPM-o 5.5 installation script",
+        "kind": "primary_document",
+        "publisher": "OpenBMB",
+        "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/scripts/install-o5.sh",
+        "publicationDate": "2026-12-25",
+        "retrievalDate": "2026-12-30",
+        "quote": "LLM_SRC=\"${SRC_O5}/MiniCPM-o-5-Q3mix-p192-LES.gguf\"    BANK=192; QUANT=\"Q3_K experts gate/up, Q4_K down, Q6_K embd\"",
+        "summary": "On-device iOS helper script in llama.cpp-omni (initial MiniCPM-o 5.5 support committed December 25, 2026). For model choices s5, p192 and p45 it reads custom LLM files such as MiniCPM-o-5-Q3mix-p192-LES.gguf and MiniCPM-o-5-IQ2S-p192-s5-LES.gguf from $HOME/model/.ms-temp/o5, CoreML vision and audio models from $HOME/code/project/o5 and $HOME/code/project/o5/ane, plus local test fixtures and reference audio from $HOME/code/... paths, then copies them into the app container. Those custom names and paths are not the public Hugging Face GGUF files.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the full script at the pinned commit on December 30, 2026; the script paths and model filenames are explicit in the file. Commit history shows MiniCPM-o 5.5 support added December 25.",
+        "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/scripts/install-o5.sh",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732606",
+        "title": "llama.cpp-omni public deployment guide (SKILL.md)",
+        "kind": "primary_document",
+        "publisher": "OpenBMB",
+        "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/SKILL.md",
+        "publicationDate": "2026-12-30",
+        "retrievalDate": "2026-12-30",
+        "quote": "Apple Silicon Mac (tested on M5 32GB; the Q4_K_M weights are ~20GB, ≥32GB RAM recommended, one engine instance at a time).",
+        "summary": "Public deployment guide for running the MiniCPM-o 5.5 stack with llama.cpp-omni. It describes an Apple Silicon Mac path tested on an M5 32 GB machine, recommends at least 32 GB RAM, says Q4_K_M weights are about 20 GB and requires at least 35 GB disk and one engine instance at a time. It stages the public GGUF layout and discusses Apple Metal, server health checks and environment variables; it does not describe a public iPad benchmark procedure.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the pinned deployment guide on December 30, 2026; hardware and memory statements are the project’s guidance, not measured by us.",
+        "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/docs/SKILL.md",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732607",
+        "title": "LComni iOS app README",
+        "kind": "primary_document",
+        "publisher": "OpenBMB",
+        "sourceUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/README.md",
+        "publicationDate": "2026-12-30",
+        "retrievalDate": "2026-12-30",
+        "quote": "Current stage: vision and text models run for real. The app downloads GGUFs into its own container, verifies them, loads one at a time and streams answers. Search, reminders, backup and the other system services are still the design's stubs.",
+        "summary": "README for the LComni iOS client at the pinned commit. It says the app is phone layout only, that the current stage is vision and text models running with other services still stubs, and that iPad and macOS layouts come later. Its built-in catalog lists MiniCPM-V 4.7 1B and Qwen3 0.6B rather than MiniCPM-o 5.5; the repository also contains duplex code and the separate install-o5.sh script. No public App Store link or prebuilt iPad benchmark package is listed.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the pinned iOS README on December 30, 2026; this is the project’s own status document and may lag the code.",
+        "archiveUrl": "https://github.com/OpenBMB/llama.cpp-omni/blob/de250a94fbeb31711891e702b12963002bf676a7/app/ios/README.md",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-732602",
+    "recordUpdates": [],
+    "relatedStories": [
+      "perplexity-hydra-open-weight-research-agents",
+      "mistral-5-open-weight-license-conditions"
+    ],
+    "knownLimitations": [
+      "We did not download weights, run inference or reproduce any benchmark; architecture, file sizes and licenses come from the public repositories and metadata.",
+      "Memory and latency figures (42.4 → 7.58 GiB and 2.28 → 0.88 s on M4 iPad) are OpenBMB claims; the dedicated LES 2.0 technical report page says “Coming soon.”",
+      "The public iOS README and install scripts show local developer paths and custom quantized/CoreML artifacts; no independent iPad reproduction was located.",
+      "Official benchmark tables are embedded as images; scores are quoted from the model card text and were not independently audited.",
+      "The model repository metadata shows creation on December 28, 2026, while the public open-source release commit, README and video are dated December 29; secondary coverage dated December 30 is not the release date.",
+      "Download figures and likes change; we did not assess downstream commercial use or training-data provenance."
+    ],
+    "unresolvedQuestions": [
+      "Can independent teams reproduce the 7.58 GiB and 0.88 s M4 iPad results with public weights, CoreML artifacts and scripts?",
+      "Which exact quantization, runtime, context and hardware configuration produced the reported iPad figures?",
+      "When will the LES 2.0 technical report and any missing public deployment artifacts appear, and do they match the demo?",
+      "How do the released benchmarks perform on non-Apple hardware and on long-running tool-calling tasks?",
+      "What data and safety evaluation govern the model card’s capabilities and limitations?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+    },
+    "socialCard": {
+      "title": "MiniCPM-o 5.5 open weights and iPad claims"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "OpenBMB released MiniCPM-o 5.5, a 35B-A3B full-duplex omni model under Apache 2.0, with BF16 and quantized weights. Its M4 iPad memory/latency claims remain vendor-run; the public iPad path uses custom local artifacts. https://theopenfrontier.org/ledger/openbmb-minicpm-o-5-5-open-weights-2026/?utm_source=x&utm_medium=social&utm_campaign=dec30_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/openbmb-minicpm-o-5-5-open-weights-2026",
+    "base": "main",
+    "prNumber": 69,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/69",
+    "submittedInputSha": null,
+    "validatedHeadSha": "dbcc5535dbab5a5076c409ae12aea9e4ca9e666f",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52831291588",
+    "revision": 1,
+    "reviewSummary": "# Owner review\n\nOpenBMB releases MiniCPM-o 5.5 open weights and claims M4 iPad run\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe model card, version-pinned repositories, GitHub release commit and inference code establish availability, license, architecture and file sizes. Benchmark scores, memory and latency figures are OpenBMB’s own claims&#59; we did not download or execute the model. The distinction between the public weights and the iPad demonstration is based on the project’s public scripts and documentation as retrieved.\n\n- We did not download weights, run inference or reproduce any benchmark&#59; architecture, file sizes and licenses come from the public repositories and metadata.\n- Memory and latency figures &#40;42.4 &#8594; 7.58 GiB and 2.28 &#8594; 0.88 s on M4 iPad&#41; are OpenBMB claims&#59; the dedicated LES 2.0 technical report page says &#8220;Coming soon.&#8221;\n- The public iOS README and install scripts show local developer paths and custom quantized&#47;CoreML artifacts&#59; no independent iPad reproduction was located.\n- Official benchmark tables are embedded as images&#59; scores are quoted from the model card text and were not independently audited.\n- The model repository metadata shows creation on December 28, 2026, while the public open-source release commit, README and video are dated December 29&#59; secondary coverage dated December 30 is not the release date.\n- Download figures and likes change&#59; we did not assess downstream commercial use or training-data provenance.\n- Can independent teams reproduce the 7.58 GiB and 0.88 s M4 iPad results with public weights, CoreML artifacts and scripts&#63;\n- Which exact quantization, runtime, context and hardware configuration produced the reported iPad figures&#63;\n- When will the LES 2.0 technical report and any missing public deployment artifacts appear, and do they match the demo&#63;\n- How do the released benchmarks perform on non-Apple hardware and on long-running tool-calling tasks&#63;\n- What data and safety evaluation govern the model card’s capabilities and limitations&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — OpenBMB released MiniCPM-o 5.5, a 35B-A3B full-duplex omni model under Apache 2.0, with BF16 and quantized weights. Its M4 iPad memory&#47;latency claims remain vendor-run&#59; the public iPad path uses custom local artifacts. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;openbmb-minicpm-o-5-5-open-weights-2026&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;dec30&#95;editorial https://theopenfrontier.org/ledger/openbmb-minicpm-o-5-5-open-weights-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "ready_for_owner_review",
+      "at": "2026-12-30T20:20:41.758Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #69 into durable editorial state"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:13:23.889Z",
+  "updatedAt": "2026-12-30T20:21:02.510Z",
   "lastDiscoveryAt": "2026-12-30T16:59:16.959Z",
   "lastBriefingDate": "2026-12-30",
   "discoveryIntervalMinutes": 240,
@@ -236,6 +236,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "illinois-ai-employment-notice-rules-2026": {
+      "storyId": "illinois-ai-employment-notice-rules-2026",
+      "slug": "illinois-ai-employment-notice-rules-2026",
+      "title": "Illinois proposes detailed AI employment notice rules",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-30T20:20:41.758Z",
+      "prNumber": 68,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/68",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "india-meity-ai-framework-consultation-2026": {
       "storyId": "india-meity-ai-framework-consultation-2026",
       "slug": "india-meity-ai-framework-consultation-2026",
@@ -255,6 +266,28 @@
       "updatedAt": "2026-12-27T22:36:05.619Z",
       "prNumber": 51,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/51",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "kalanick-ai-bill-of-rights-proposal-2026": {
+      "storyId": "kalanick-ai-bill-of-rights-proposal-2026",
+      "slug": "kalanick-ai-bill-of-rights-proposal-2026",
+      "title": "Travis Kalanick proposes 12-point AI Bill of Rights for users",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-30T20:20:41.758Z",
+      "prNumber": 71,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/71",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "korea-frontier-ai-investment-2026": {
+      "storyId": "korea-frontier-ai-investment-2026",
+      "slug": "korea-frontier-ai-investment-2026",
+      "title": "Korea approves 4.645tn-won Frontier AI company plan",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-30T20:20:41.758Z",
+      "prNumber": 70,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/70",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -366,6 +399,17 @@
       "prNumber": 15,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/15",
       "revision": 2,
+      "actionableNoteCount": 0
+    },
+    "openbmb-minicpm-o-5-5-open-weights-2026": {
+      "storyId": "openbmb-minicpm-o-5-5-open-weights-2026",
+      "slug": "openbmb-minicpm-o-5-5-open-weights-2026",
+      "title": "OpenBMB releases MiniCPM-o 5.5 open weights and claims M4 iPad run",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-30T20:20:41.758Z",
+      "prNumber": 69,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/69",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "perplexity-hydra-open-weight-research-agents": {

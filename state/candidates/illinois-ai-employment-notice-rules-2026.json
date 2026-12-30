@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "storyId": "illinois-ai-employment-notice-rules-2026",
+  "slug": "illinois-ai-employment-notice-rules-2026",
+  "title": "Illinois proposes detailed AI employment notice rules",
+  "category": "regulation",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-30T20:10:00Z",
+  "updatedAt": "2026-12-30T20:20:41.758Z",
+  "leadOrigin": "existing-pr-68",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf"
+    ],
+    "normalizedHeadline": "illinois proposes detailed ai employment notice rules"
+  },
+  "sources": [
+    {
+      "url": "https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+      "title": "Illinois Register Vol. 50 Issue 51: IDHR proposed amendments to 56 Ill. Adm. Code 2520 (50 Ill. Reg. 16982)",
+      "kind": "regulatory_filing",
+      "publisher": "Illinois Department of Human Rights / Illinois Secretary of State",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-18",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Illinois Register issue dated December 18, 2026 (Volume 50, Issue 51). Pages 16982-16997 contain the IDHR Notice of Proposed Amendments to 56 Ill. Adm. Code 2520: amendment to 2520.110 and new Sections 2520.900 and 2520.910, with statutory authority cited to 775 ILCS 5/2-102(L), 7-101(A) and 7-105(A). The notice sets written comment and hearing procedures and appends the proposed redline text, including notice duties, exemptions, required notice content, accessibility and three-year AI record retention.",
+      "archiveUrl": "https://web.archive.org/web/20261220221709id_/https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf"
+    },
+    {
+      "url": "https://www.ilga.gov/documents/legislation/publicacts/103/PDF/103-0804.pdf",
+      "title": "Public Act 103-0804 (HB 3773), Illinois Human Rights Act AI amendments",
+      "kind": "primary_document",
+      "publisher": "Illinois General Assembly",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2024-08-09",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Enrolled Public Act 103-0804 (HB 3773), effective January 1, 2026. It defines artificial intelligence and generative artificial intelligence in 775 ILCS 5/2-101, makes it a civil rights violation under 5/2-102(L) to use AI with the effect of subjecting employees to discrimination on protected classes or to use ZIP codes as a proxy, and makes failure to provide notice of AI use for covered employment decisions a separate violation. It directs the Department of Human Rights to adopt rules on circumstances, timing and means of notice.",
+      "archiveUrl": "https://www.ilga.gov/documents/legislation/publicacts/103/PDF/103-0804.pdf"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "illinois-ai-employment-notice-rules-2026",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the verified primary record.",
+    "eventAt": "2026-12-18",
+    "discoveredAt": "2026-12-30T20:10:00Z",
+    "category": "regulation",
+    "disposition": "news_dispatch",
+    "headline": "Illinois proposes detailed AI employment notice rules",
+    "slug": "illinois-ai-employment-notice-rules-2026",
+    "summary": "Illinois IDHR proposed rules implementing Public Act 103-804’s AI notice requirement, specifying when employers must notify workers and applicants, six required notice contents, incidental-use exemptions and three-year AI record retention.",
+    "epistemicNote": "The Illinois Register notice, proposed rule text and Public Act 103-804 are official primary records. The rulemaking is a proposal, not final; comment and hearing dates are taken from the notice, with the written-comment deadline calculated from 45 days after the December 18 publication. Interpretations about software vendors and open-weight deployments are editorial.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "The Illinois Department of Human Rights published a Notice of Proposed Amendments in the Illinois Register on December 18, 2026 (50 Ill. Reg. 16982). It proposes amending 56 Ill. Adm. Code 2520.110 and adding new Sections 2520.900 and 2520.910 to implement the notice provisions of Public Act 103-804.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500",
+          "EV-732501"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "Public Act 103-804, effective January 1, 2026, amended the Illinois Human Rights Act to define AI and generative AI, make it a civil rights violation to use AI with the effect of subjecting employees to discrimination on protected classes or to use ZIP codes as a proxy, and make failure to provide employee notice of AI use a separate violation. It directs IDHR to adopt rules on the circumstances, timing and means of notice.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732501"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Proposed Section 2520.900 defines a covered employment decision as recruitment, hiring, promotion, renewal of employment, selection for training or apprenticeship, discharge, discipline, tenure, or terms, privileges or conditions of employment. It defines “use” as any instance in which an AI system’s output influences a covered employment decision, and an AI system as any specific AI tool, product or application.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "Proposed Section 2520.910(a)-(b) bars an employer from using AI in a covered employment decision unless it gives notice to employees and prospective employees. Notice is required regardless of whether the use has the purpose or effect of unlawful discrimination. Examples include computer-based assessments, targeted job advertisements, resume screening, interview video, voice or word-choice analysis, third-party data analysis, productivity monitoring for discipline and task assignment affecting compensation or benefits.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "Section 2520.910(b)(4) says notice is not required when AI is used only for other business operations or merely incidentally to an employment decision, when an automated system does not qualify as AI, or when a system’s AI features are not used to make or influence a covered employment decision.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "The notice’s examples of uses that on their own generally do not require notice include AI budget allocation before postings or applicants exist, automated receipt emails, interview scheduling, a first draft disciplinary document after an independent determination without altering the outcome, document searches after a reported policy violation, and a software system whose developer previously used AI to generate the software code.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "For current employees, notice is required annually and within 30 days after adopting a new or substantially updated AI product, system or process for covered decisions; for prospective employees it must be included in the job notice or posting. Employers must use all applicable means: any handbook, manual or policy document; conspicuous physical posting; conspicuous intranet or external-website posting with a conspicuous homepage link; and the job notice or posting.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "Required notice content includes the developer, product name and vendor if applicable; the covered decision influenced; the purpose and categories of personal or employee data processed, subject to a trade-secret, legal-disclosure and security-risk carve-out; job positions; a contact point; and the right to request a reasonable accommodation with instructions or a contact. Notices must use plain language, be available in languages commonly spoken by the workforce and be reasonably accessible to employees with disabilities.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "The proposed rule says notice compliance does not relieve an employer of any bargaining obligation or any other local, state or federal law, including the Artificial Intelligence Video Interview Act (820 ILCS 42).",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "The proposed amendment to Section 2520.110 would extend existing general retention periods from one year to three years and add a new requirement to keep AI notices, postings, disclosures and records of AI use for three years after the use. Records relating to a pending charge must still be kept until final adjudication. The notice’s small-business analysis says procedures for tracking notice issuance will be required and estimates a neutral economic effect.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Written comments are due no later than 45 days after the December 18, 2026 publication date, which by our calculation is February 1, 2027. IDHR will hold a public hearing on Monday, February 1, 2027 from 1:00 to 3:00 p.m. at 555 West Monroe Street, Chicago and by WebEx; virtual testimony registration closes at 5:00 p.m. on January 29, 2027. Written comments may be sent to Jason Rosensweig at DHR.AI2027.Rules-PublicComment@illinois.gov.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "The proposed notice duty falls on Illinois employers, not directly on AI developers or software vendors, and no vendor registration, certification or model review is proposed. But because notices must name the developer, product and vendor and describe purpose and data categories, vendors will need to supply accurate product documentation to customers; open-weight or heavily customized deployments may leave employers uncertain how to identify a vendor when the employer configures the system.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "The proposal distinguishes regulated AI use in covered employment decisions from AI used to build software: a programme developed with AI code-generation tools is expressly listed as not requiring notice when the tool itself is not used in the employment decision. The operative trigger is whether an AI system’s output influences a covered decision, not whether AI helped write the code. An employer using a vendor product with AI features is covered if those features influence a decision, even if the vendor used AI internally.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732500",
+          "EV-732501"
+        ]
+      },
+      {
+        "id": "C-014",
+        "text": "The rule would impose recurring notice, translation, accessibility and three-year retention work on employers, with the agency estimating a neutral small-business impact. Its exemptions for incidental use and trade-secret or security carve-outs leave fact-specific judgment calls; enforcement will likely turn on whether a tool’s output in fact influenced a decision and whether required content reached applicants and employees in the required channels.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-015",
+        "text": "Whether IDHR will finalize the proposal as drafted, how it will apply “influences” and “merely incidental” to hybrid or local/open-weight deployments, whether employers will name open-weight projects as developers when no vendor supplies the model, and when final rules will take effect after JCAR review.",
+        "claimType": "unknown",
+        "evidence": [],
+        "testNote": "Monitor IDHR final rulemaking, JCAR action, adopted text and any enforcement guidance or complaints."
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-732500",
+        "title": "Illinois Register Vol. 50 Issue 51: IDHR proposed amendments to 56 Ill. Adm. Code 2520 (50 Ill. Reg. 16982)",
+        "kind": "regulatory_filing",
+        "publisher": "Illinois Department of Human Rights / Illinois Secretary of State",
+        "sourceUrl": "https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+        "publicationDate": "2026-12-18",
+        "retrievalDate": "2026-12-30",
+        "quote": "The amendments would also add new Sections to implement the notice provisions of Public Act 103-804, which requires employers to provide notice when using artificial intelligence for employment decisions.",
+        "summary": "Official Illinois Register issue dated December 18, 2026 (Volume 50, Issue 51). Pages 16982-16997 contain the IDHR Notice of Proposed Amendments to 56 Ill. Adm. Code 2520: amendment to 2520.110 and new Sections 2520.900 and 2520.910, with statutory authority cited to 775 ILCS 5/2-102(L), 7-101(A) and 7-105(A). The notice sets written comment and hearing procedures and appends the proposed redline text, including notice duties, exemptions, required notice content, accessibility and three-year AI record retention.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Reviewed the archived official PDF (108-page register; IDHR notice at pp. 24-39 / register pp. 16982-16997) on December 30, 2026 after the ilsos.gov URL timed out from this environment; also rendered a page image to confirm proposed redline additions versus struck text. Archived URL used for access.",
+        "archiveUrl": "https://web.archive.org/web/20261220221709id_/https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-732501",
+        "title": "Public Act 103-0804 (HB 3773), Illinois Human Rights Act AI amendments",
+        "kind": "primary_document",
+        "publisher": "Illinois General Assembly",
+        "sourceUrl": "https://www.ilga.gov/documents/legislation/publicacts/103/PDF/103-0804.pdf",
+        "publicationDate": "2024-08-09",
+        "retrievalDate": "2026-12-30",
+        "quote": "For an employer to fail to provide notice to an employee that the employer is using artificial intelligence for the purposes described in paragraph (1).",
+        "summary": "Enrolled Public Act 103-0804 (HB 3773), effective January 1, 2026. It defines artificial intelligence and generative artificial intelligence in 775 ILCS 5/2-101, makes it a civil rights violation under 5/2-102(L) to use AI with the effect of subjecting employees to discrimination on protected classes or to use ZIP codes as a proxy, and makes failure to provide notice of AI use for covered employment decisions a separate violation. It directs the Department of Human Rights to adopt rules on circumstances, timing and means of notice.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the enrolled public act PDF on December 30, 2026, including the definitions and Section 2-102(L) operative text and rulemaking sentence; PDF header identifies HB3773 Enrolled and Public Act 103-0804. Effective date in Section 99 is January 1, 2026.",
+        "archiveUrl": "https://www.ilga.gov/documents/legislation/publicacts/103/PDF/103-0804.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-732500",
+    "recordUpdates": [],
+    "relatedStories": [],
+    "knownLimitations": [
+      "The rulemaking is a proposal; final rules, JCAR action and effective date are not yet published.",
+      "The written-comment deadline of February 1, 2027 is calculated as 45 days after the December 18, 2026 publication date; the notice states the period rather than an explicit calendar date.",
+      "The official Illinois Register PDF was retrieved through a Wayback Machine capture because the Secretary of State site timed out from this environment; page numbers and redline styling were reviewed in the PDF.",
+      "English paraphrases of statutory terms are ours; the redline was checked to distinguish added “three years” retention from struck “one year” periods.",
+      "No compliance cost estimate beyond IDHR’s qualitative small-business analysis was located; no employer or vendor behaviour was observed.",
+      "The proposal covers Illinois employers subject to the Illinois Human Rights Act; we did not analyze Chicago, Cook County or other local ordinances or federal law beyond the notice’s non-displacement clause."
+    ],
+    "unresolvedQuestions": [
+      "Will IDHR finalize the notice content, timing and record-retention periods as proposed, and when will final rules take effect?",
+      "How will IDHR interpret “merely incidental” and “influences” for workplace tools that combine AI and non-AI functions?",
+      "How will employers name the developer or vendor of open-weight models, fine-tuned systems or internal tools when no external vendor supplies the AI system?",
+      "Will IDHR bring enforcement for failure to provide notice separately from discrimination claims, and what penalties or remedies will follow?",
+      "Will the final rule’s three-year record-retention requirement align with the expanded charge statute of limitations described in the notice?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+    },
+    "socialCard": {
+      "title": "Illinois proposes AI notice rules for employers"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "Illinois proposes detailed AI employment notices: developer/vendor names, decisions affected, data categories, job positions and accommodation rights, with a Feb. 1 hearing and 3-year AI record retention. https://theopenfrontier.org/ledger/illinois-ai-employment-notice-rules-2026/?utm_source=x&utm_medium=social&utm_campaign=dec30_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/illinois-ai-employment-notice-rules-2026",
+    "base": "main",
+    "prNumber": 68,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/68",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2026-12-30T20:20:41.758Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #68 into durable editorial state"
+    }
+  ]
+}
