@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:00:14.993Z",
+  "updatedAt": "2026-12-30T14:06:54.508Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -91,6 +91,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: LTSE proposes voluntary AI listing segment with annual independent exams",
       "summary": "### Editorial Candidate Ready · LTSE proposes voluntary AI listing segment with annual independent exams\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/64\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/ltse-long-tail-ai-listing-segment-2026/editorial/candidates/ltse-long-tail-ai-listing-segment-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52619317810\n- **Factual Summary:** The Long-Term Stock Exchange proposed an elective “Long TAIL” listing segment requiring frontier-AI risk policies, public incident disclosure and annual independent examinations. The SEC published the proposal on December 7; comments closed December 28 and no SEC order was located.\n- **Evidence Status"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-30:india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:0",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-30T14:06:54.491Z",
+      "suppressed": false,
+      "channel": "briefing-file",
+      "title": "Morning Editorial Briefing (2026-12-30)",
+      "summary": "1 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]"
     }
   ]
 }

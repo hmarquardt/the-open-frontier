@@ -1,24 +1,6 @@
-# Open Frontier — Morning Editorial Briefing (2026-12-29, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2026-12-30, America/Chicago)
 
-Generated at 2026-12-29T14:00:26.626Z. Actionable items: 2.
-
-### Editorial Candidate Ready · Altman proposes a federal AI agency with a dual mandate and eventual capability limits
-- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/53
-- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/altman-federal-ai-agency-proposal-2026/editorial/candidates/altman-federal-ai-agency-proposal-2026/REVIEW.md
-- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52147962703
-- **Factual Summary:** OpenAI CEO Sam Altman published a proposal for a federal agency focused on frontier AI companies, saying it should set capability limits and safety-case requirements and eventually limit how smart AI can be relative to people. No bill text was released.
-- **Evidence Status:** 1 evidence record(s) (0 `verified_primary`), anchor `EV-731700`, revision 1.
-- **Right of Reply:** `not_required` (not required).
-- **Unresolved Questions & Limitations:**
-  - Will Congress or the White House introduce legislation implementing a federal AI agency?
-  - What capabilities, thresholds and safety cases would trigger the proposed limits, and how would they be measured?
-  - Would open-weight models, fine-tuners and smaller developers be excluded or covered?
-  - Can OpenAI’s claims about model capability and slowed capability improvement be independently verified?
-  - The primary document is a social-media post; it documents what Altman said, not the truth of his capability and slowdown claims.
-  - No accompanying technical report, legislative text or formal OpenAI policy filing was located.
-  - Altman’s claims about model capability and a capability-improvement slowdown are self-reported and have not been independently tested.
-  - The five principles in the post omit definitions of “most advanced,” catastrophic-harm thresholds, open-weight treatment, agency structure, funding, due process and civil-liberties safeguards.
-- **Exact Decision Required:** Owner per-piece editorial review and separate release authorization (do not merge until authorized).
+Generated at 2026-12-30T14:06:54.491Z. Actionable items: 1.
 
 ### Editorial Candidate Ready · India's CCI examines complaint over WhatsApp restrictions on rival AI agents
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/51
