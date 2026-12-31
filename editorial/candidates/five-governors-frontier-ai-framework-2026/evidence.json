@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-900301",
+      "title": "New Jersey Governor Sherrill: five governors’ joint frontier AI op-ed",
+      "kind": "primary_document",
+      "publisher": "Office of Governor Mikie Sherrill",
+      "sourceUrl": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-31",
+      "quote": "In an op-ed published today in The Washington Post, the five governors lay out a common framework, largely based on the five principles put forth by Governor Sherrill earlier this month, that will serve as a blueprint for policy and coordinated action to set clear, consistent rules of the road for companies building the most powerful AI models.",
+      "summary": "Official December 30, 2026 release from Governor Mikie Sherrill reproducing the full Washington Post op-ed by Governors Sherrill (NJ), Shapiro (PA), Meyer (DE), Spanberger (VA) and Moore (MD). The op-ed proposes five areas: immediate disclosure of imminent safety concerns, whistleblower protections and “kill procedures” for rogue systems; Big Tech liability for harm; human control over recursive self-improvement; company-paid independent testing before and after release; and emergency readiness. It gives no draft legislative text, compute threshold, fine-tuning trigger, open-weight rule or specific enforcement mechanism.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the full official NJ governor page on December 31, 2026; the page reproduces the complete op-ed and identifies the five authors. The Washington Post page was not separately retrieved.",
+      "archiveUrl": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
