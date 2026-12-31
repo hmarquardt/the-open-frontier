@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "storyId": "ai-regulatory-landscape-entering-2027",
-  "revision": 1,
-  "revisionNote": "Initial dispatch on the verified primary record.",
+  "revision": 2,
+  "revisionNote": "Refine social card title for a balanced single-line composition.",
   "eventAt": "2026-12-31",
-  "discoveredAt": "2026-12-31T13:40:00Z",
+  "discoveredAt": "2026-12-31T14:12:00Z",
   "category": "legislation",
   "disposition": "news_dispatch",
   "headline": "The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
@@ -810,7 +810,7 @@
     "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
   },
   "socialCard": {
-    "title": "2027 AI rules: what developers face"
+    "title": "The 2027 state AI rulebook"
   },
   "distributionCopy": [
     {

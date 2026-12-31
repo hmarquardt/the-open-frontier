@@ -2,7 +2,7 @@
 
 The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know
 
-Revision 1 · Initial dispatch on the verified primary record.
+Revision 2 · Refine social card title for a balanced single-line composition.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 
