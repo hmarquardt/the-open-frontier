@@ -2,7 +2,7 @@
 
 Federal court dismisses Poitras challenge to Vermont synthetic-media law
 
-Revision 1 · Initial dispatch on the verified primary record.
+Revision 2 · Correct a missing space in claim C-014.
 
 Disposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.
 

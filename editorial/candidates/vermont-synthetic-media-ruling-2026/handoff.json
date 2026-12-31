@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "storyId": "vermont-synthetic-media-ruling-2026",
-  "revision": 1,
-  "revisionNote": "Initial dispatch on the verified primary record.",
+  "revision": 2,
+  "revisionNote": "Correct a missing space in claim C-014.",
   "eventAt": "2026-12-22",
-  "discoveredAt": "2026-12-31T13:45:00Z",
+  "discoveredAt": "2026-12-31T14:12:00Z",
   "category": "legislation",
   "disposition": "news_dispatch",
   "headline": "Federal court dismisses Poitras challenge to Vermont synthetic-media law",
@@ -92,7 +92,7 @@
     },
     {
       "id": "C-014",
-      "text": "The case is a federal district-court decision, persuasive rather than binding on other courts, and the docket was not reviewed for a notice of appeal. Its First Amendment analysis should not be citedas settled circuit or Supreme Court precedent.",
+      "text": "The case is a federal district-court decision, persuasive rather than binding on other courts, and the docket was not reviewed for a notice of appeal. Its First Amendment analysis should not be cited as settled circuit or Supreme Court precedent.",
       "claimType": "editorial_interpretation",
       "evidence": ["EV-900203"]
     },
