@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "storyId": "vermont-synthetic-media-ruling-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-22",
+  "discoveredAt": "2026-12-31T13:45:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Federal court dismisses Poitras challenge to Vermont synthetic-media law",
+  "slug": "vermont-synthetic-media-ruling-2026",
+  "summary": "The District of Vermont dismissed Henry Poitras’s facial and as-applied challenge to Act 75 on December 22, after a September preliminary injunction had only blocked one civil investigative demand. The court construed the law narrowly, applied exacting scrutiny and severed a criminal-prosecution warning.",
+  "epistemicNote": "The two opinions and Act 75 are primary court and statutory records. The December order grants dismissal; it is a district-court decision, not binding precedent, and our assessment of its limits is editorial. We did not review the full docket or locate any appeal notice.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Vermont enacted Act 75 on March 5, 2026. Within 90 days before a Vermont election it requires a person who knowingly publishes deceptive and fraudulent synthetic media to include a prescribed disclosure, readable for the full duration of a video or spoken at the beginning, end and periodic intervals for audio.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900201"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Act 75 defines deceptive and fraudulent synthetic media as synthetic media that appears to a reasonable person to be a realistic representation of a political candidate that injures reputation, or of an individual attempting to unduly influence an election through materially false information. Synthetic media includes AI-created or intentionally manipulated images, audio and video.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900201"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Act 75 exempts satire and parody, bona fide news and commentary with required acknowledgment or disclaimer, paid broadcasters and candidate-ad broadcasters, periodicals and websites that clearly state the media is inaccurate, and telecommunications and interactive-computer-service providers for third-party content. It sets civil fines up to $1,000, with higher caps for intent to cause violence or repeat violations, and authorizes candidates to seek injunctive relief.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900201"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Henry Poitras posted the video “Mark Helps Vermont Take Out the Trash” on June 7, 2026, depicting Rep. Becca Balint and Mark Coester. On June 12 the Attorney General’s Office served a letter and civil investigative demand asking who posted and created the video and about AI tools and disclosure, warning of possible criminal prosecution.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900202",
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Poitras sued on July 8, 2026. The court stayed the CID deadline on July 9; Poitras filed an amended complaint on August 10 asserting seven claims, including content/viewpoint discrimination, compelled speech, overbreadth, prior restraint, vagueness, association/anonymity and retaliation.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900202",
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "On September 4, 2026, the court granted a narrowed preliminary injunction. It restrained the Attorney General from enforcing or acting on the CID and from further Act 75 enforcement against Poitras based on that video, while expressly declining to consider the broad facial challenge.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900202"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "The September order found the video ridiculous in its entirety and the state’s election-integrity interest weaker as applied to it. It found Poitras likely to succeed on the as-applied claim that the CID failed exacting scrutiny, but did not hold Act 75 unconstitutional or enjoin its general enforcement.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900202"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "On December 22, 2026, the court granted the defendants’ motion to dismiss all claims and denied leave to amend. It held Act 75 regulates deceptive and fraudulent speech—defamation and fraud—rather than true speech, found no viewpoint or speaker discrimination, rejected compelled-speech and overbreadth claims, and rejected the prior-restraint claim.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "On the disclosure requirement, the court applied exacting scrutiny rather than strict scrutiny. It found a substantial relation to the state’s compelling election-integrity interest, a minimal burden, and distinguished California’s Kohls v. Bonta and Hawaii’s Babylon Bee v. Lopez decisions cited by the plaintiff.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "The court rejected vagueness challenges to “synthetic media” and the accessibility clause, but severed the final sentence of 17 V.S.A. § 2042(a)(3), which warned that knowing and intentional violations are subject to criminal prosecution. It read the statutory scheme as civil and treated the criminal warning as surplusage.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "On the CID, the court said its preliminary ruling did not bind the merits and that even a ridiculously satirical video could justify inquiry because viewers may watch only short, more realistic clips. It upheld the CID under exacting scrutiny as substantially related to a sufficiently important election-integrity interest.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "The court dismissed the personal-capacity claims on qualified immunity and retaliation grounds, dismissed the official-capacity claims, and denied leave to amend. It did not address every hypothetical application of Act 75 and did not issue a statewide injunction.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-013",
+      "text": "For publishers and developers, Act 75 remains an enacted Vermont disclosure law. The ruling gives one video a narrow preliminary-injunction history and then dismisses the challenge, while construing the law to require knowing deception and a realistic depiction; it does not create a general safe harbor for AI-generated political satire.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900201",
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-014",
+      "text": "The case is a federal district-court decision, persuasive rather than binding on other courts, and the docket was not reviewed for a notice of appeal. Its First Amendment analysis should not be citedas settled circuit or Supreme Court precedent.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-015",
+      "text": "The court held that the CID was not unconstitutional as applied and dismissed all claims; the prior preliminary injunction did not establish a continuing statewide bar, and the December order ended the district-court case.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900202",
+        "EV-900203"
+      ]
+    },
+    {
+      "id": "C-016",
+      "text": "Whether Poitras appealed or the district court entered a separate final judgment.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Check the District of Vermont docket for Poitras v. Clark, No. 2:26-cv-234, for a notice of appeal, judgment or post-dismissal filings."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-900201",
+      "title": "Vermont Act 75, Use of Synthetic Media in Elections",
+      "kind": "primary_document",
+      "publisher": "Vermont General Assembly",
+      "sourceUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+      "publicationDate": "2026-03-05",
+      "retrievalDate": "2026-12-31",
+      "summary": "Enacted Vermont Act 75 (S.23), signed March 5, 2026, adding 17 V.S.A. chapter 35, subchapters 4 and 5. Requires a disclosure for known deceptive and fraudulent synthetic media within 90 days before an election, with readable text for the full duration of a video and periodic spoken warnings for audio; exempts news, satire/parody, telecom/interactive-computer-service providers and other categories; sets civil fines up to $1,000 (higher for violence or repeat violations) and candidate injunctive relief; authorizes civil investigative demands. Section 2042(a)(3) contains the criminal-prosecution warning later severed by the court.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official enacted Act 75 PDF from legislature.vermont.gov on December 31, 2026.",
+      "archiveUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "A person shall not, within 90 days before an election in Vermont, publish, communicate, or otherwise distribute synthetic media that the person knows is deceptive and fraudulent synthetic media unless the person includes a disclosure in the synthetic media stating: “This media has been manipulated or generated by digital technology and depicts speech or conduct that did not occur.”"
+    },
+    {
+      "id": "EV-900202",
+      "title": "Poitras v. Clark, Opinion and Order on preliminary injunction (Doc. 40)",
+      "kind": "primary_document",
+      "publisher": "U.S. District Court for the District of Vermont (via GovInfo)",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-1.pdf",
+      "publicationDate": "2026-09-04",
+      "retrievalDate": "2026-12-31",
+      "summary": "Opinion and order filed September 4, 2026 in Poitras v. Clark, No. 2:26-cv-234. Grants a narrowed preliminary injunction restraining the Attorney General from enforcing or acting on Civil Investigative Demand AGO Matter No. 26-SM-101 and from further Act 75 enforcement against Henry Poitras based on the June 7, 2026 “Mark Helps Vermont Take Out the Trash” video. Finds the video ridiculous/satirical, the state interest weaker as applied, and exacting scrutiny likely not satisfied for the CID; expressly does not decide the facial challenge to Act 75.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 25-page PDF from GovInfo on December 31, 2026 and read the background, standard, and conclusion.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-1.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "The Court does not consider that broad, facial challenge at this time. The Court instead addresses the narrow question of whether a particular investigative inquiry by the State of Vermont may have violated an individual’s constitutional rights."
+    },
+    {
+      "id": "EV-900203",
+      "title": "Poitras v. Clark, Opinion and Order granting motion to dismiss (Doc. 49)",
+      "kind": "primary_document",
+      "publisher": "U.S. District Court for the District of Vermont (via GovInfo)",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-31",
+      "summary": "Opinion and order filed December 22, 2026 in Poitras v. Clark, No. 2:26-cv-234. Grants defendants’ motion to dismiss all claims and denies leave to amend. Holds Act 75 regulates deceptive and fraudulent speech and does not reach true speech; rejects viewpoint, speaker, compelled-speech, overbreadth and prior-restraint claims; applies exacting scrutiny and finds the disclosure requirement sufficiently related to election integrity; rejects vagueness challenges but severs § 2042(a)(3)’s criminal-prosecution warning; holds the CID was substantially related to a sufficiently important interest; dismisses personal-capacity claims on qualified immunity and retaliation grounds.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 51-page PDF from GovInfo on December 31, 2026 and read the procedural history, First Amendment, vagueness, CID and conclusion sections.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "For the reasons set forth above, Defendants’ motion to dismiss (ECF No. 39) is granted."
+    }
+  ],
+  "anchorEvidence": "EV-900203",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The district court docket was not reviewed for a notice of appeal, separate judgment or post-dismissal filings.",
+    "The First Amendment and statutory analysis is a summary; the court’s full opinions control.",
+    "The court did not resolve every hypothetical application of Act 75 and did not uphold the criminal-prosecution warning; it severed that sentence.",
+    "The September preliminary injunction was limited to the CID and enforcement against Poitras based on one video; it was not a statewide ban on Act 75 enforcement.",
+    "This dispatch does not analyze Vermont’s other election or campaign-finance laws, federal law or platform terms.",
+    "The court described the video as ridiculous and satirical; our summary does not independently assess whether any other synthetic video fits the satire exception."
+  ],
+  "unresolvedQuestions": [
+    "Has either party appealed the December 22 dismissal or sought reconsideration?",
+    "How will Vermont prosecutors apply the severed criminal-prosecution warning and the civil enforcement scheme in future cases?",
+    "How will the satire/parody exception be applied to AI-generated videos that mix realistic clips with obviously comic framing?",
+    "What guidance, if any, will the Vermont Attorney General issue after the dismissal?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "Court dismisses Vermont deepfake challenge"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "A federal court dismissed Poitras’s challenge to Vermont’s synthetic-media law after a narrow preliminary injunction. The ruling applied exacting scrutiny, found knowing deception is required and severed a criminal-prosecution warning. https://theopenfrontier.org/ledger/vermont-synthetic-media-ruling-2026/?utm_source=x&utm_medium=social&utm_campaign=dec31_editorial"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
