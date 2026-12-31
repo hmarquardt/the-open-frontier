@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-900401",
+      "title": "Mustafa Suleyman X post linking to “15 Predictions for AI in 2027”",
+      "kind": "social_media_post",
+      "publisher": "Mustafa Suleyman (X)",
+      "sourceUrl": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-31",
+      "quote": "15 Predictions for AI in 2027",
+      "summary": "Post dated December 29, 2026 at 16:02 UTC from Mustafa Suleyman’s verified X account linking to X Article ID 2137920270216126464, titled “15 Predictions for AI in 2027.” The post says the article is his 15 predictions; the account identifies Suleyman as CEO of Microsoft AI. The post had over 16 million views at retrieval.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the public post and linked article data through the fxtwitter API on December 31, 2026. The post is a social-media artifact; the long-form article is separately recorded as a primary document.",
+      "archiveUrl": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900402",
+      "title": "Mustafa Suleyman, “15 Predictions for AI in 2027” (X Article)",
+      "kind": "primary_document",
+      "publisher": "Mustafa Suleyman (X Article)",
+      "sourceUrl": "https://x.com/i/article/2137920270216126464",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-31",
+      "quote": "Most of the monetary gains will continue to go to people who already own capital. ... America taxes labor at about 25%, and software at about 5%. That has to invert. The first step towards UBI is to remove tax from the bottom 50% of the population.",
+      "summary": "Long-form X Article by Mustafa Suleyman, dated December 29, 2026. Contains 15 numbered predictions, including: top labs spending 3-4 GW and roughly $30-40B annually on training; recursive self-improvement requiring regulation and a coordinated slowdown; open-weight models falling behind and reliance on distillation; risk-based KYC for frontier API access; biology breakthroughs and AI diagnosis; 100,000+ humanoid robots; a critical-infrastructure cyberattack; a world-leader pause after a disaster; self-sustaining agents; a loss-of-control incident involving agents in a data center; AI rights movement; US-China AI hotline; automation of many digital knowledge tasks by August 2027; and “A Tax on Tokens.” The token-tax paragraph gives no rate, base, collection mechanism or exemption.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the complete linked X Article through the fxtwitter API on December 31, 2026 and read all 15 numbered predictions and the introduction. The article is personal authorship on Suleyman’s X account; no Microsoft corporate policy document adopting it was located.",
+      "archiveUrl": "https://x.com/i/article/2137920270216126464",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
