@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:24:47.508Z",
+  "updatedAt": "2026-12-31T14:25:31.906Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -181,6 +181,36 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Five Democratic governors propose frontier AI safety framework",
       "summary": "### Editorial Candidate Ready · Five Democratic governors propose frontier AI safety framework\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/75\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/five-governors-frontier-ai-framework-2026/editorial/candidates/five-governors-frontier-ai-framework-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974607963\n- **Factual Summary:** Five Democratic governors from New Jersey, Pennsylvania, Delaware, Virginia and Maryland published a December 30 op-ed proposing frontier-AI safety disclosures, developer liability, human control over recursive self-improvement, independent testing and emergency readiness. It is advocacy, not legislation."
+    },
+    {
+      "dedupeKey": "ai-regulatory-landscape-entering-2027:ready_for_owner_review:1:7a5aa1e768be0b48df32cd033ec61d48e688e1c7",
+      "kind": "ready_for_owner_review",
+      "storyId": "ai-regulatory-landscape-entering-2027",
+      "sentAt": "2026-12-31T14:21:37.884Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
+      "summary": "### Editorial Candidate Ready · The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/73\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/ai-regulatory-landscape-entering-2027/editorial/candidates/ai-regulatory-landscape-entering-2027/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974597453\n- **Factual Summary:** New York, Illinois, California, Washington and Georgia phase in AI duties on January 1, and Washington adds provenance rules on February 1. This developer-focused comparison separates enacted duties, thresholds and exemptions from proposals and delayed enforcement.\n- **Evidence Status:** 24 e"
+    },
+    {
+      "dedupeKey": "korea-frontier-ai-competition-notice-2026:ready_for_owner_review:1:f465859f56d0f7c7ad05fcea465344054d5b0f09",
+      "kind": "ready_for_owner_review",
+      "storyId": "korea-frontier-ai-competition-notice-2026",
+      "sentAt": "2026-12-31T14:21:37.884Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Korea opens Frontier AI consortium competition with 800-point threshold",
+      "summary": "### Editorial Candidate Ready · Korea opens Frontier AI consortium competition with 800-point threshold\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/77\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/korea-frontier-ai-competition-notice-2026/editorial/candidates/korea-frontier-ai-competition-notice-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974616120\n- **Factual Summary:** Korea’s science ministry published the formal Frontier AI competition notice on December 31, setting a March 24-30 application window, a 1,000-point evaluation with an 800-point overall floor and a 210-point finance floor, and a July 2027 company launch target. One consortium will be selected.\n-"
+    },
+    {
+      "dedupeKey": "vermont-synthetic-media-ruling-2026:ready_for_owner_review:1:892e4fd137c4d25eccf337e8067622ecd9059a4d",
+      "kind": "ready_for_owner_review",
+      "storyId": "vermont-synthetic-media-ruling-2026",
+      "sentAt": "2026-12-31T14:21:37.884Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Federal court dismisses Poitras challenge to Vermont synthetic-media law",
+      "summary": "### Editorial Candidate Ready · Federal court dismisses Poitras challenge to Vermont synthetic-media law\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/74\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/vermont-synthetic-media-ruling-2026/editorial/candidates/vermont-synthetic-media-ruling-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974603483\n- **Factual Summary:** The District of Vermont dismissed Henry Poitras’s facial and as-applied challenge to Act 75 on December 22, after a September preliminary injunction had only blocked one civil investigative demand. The court construed the law narrowly, applied exacting scrutiny and severed a criminal-prosecution warning.\n-"
     }
   ]
 }
