@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:48:24.269Z",
+  "updatedAt": "2026-12-31T13:49:08.747Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -141,6 +141,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Korea approves 4.645tn-won Frontier AI company plan",
       "summary": "### Editorial Candidate Ready · Korea approves 4.645tn-won Frontier AI company plan\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/70\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/korea-frontier-ai-investment-2026/editorial/candidates/korea-frontier-ai-investment-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52831294393\n- **Factual Summary:** Korea’s science ministry approved a plan for ₩4.645tn public equity investment in a private-led Frontier AI company and the allocation of 33,000 B200-equivalent GPU units in 2027, with a competition from December 31 and a July launch target.\n- **Evidence Status:** 4 evidence record(s) (4 `verified_primary`), anchor `EV-732700`, rev"
+    },
+    {
+      "dedupeKey": "vermont-synthetic-media-ruling-2026:ready_for_owner_review:1:b6db233ded8e12afa7739f0049480514062e3624",
+      "kind": "ready_for_owner_review",
+      "storyId": "vermont-synthetic-media-ruling-2026",
+      "sentAt": "2026-12-31T13:47:48.981Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Federal court dismisses Poitras challenge to Vermont synthetic-media law",
+      "summary": "### Editorial Candidate Ready · Federal court dismisses Poitras challenge to Vermont synthetic-media law\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/74\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/vermont-synthetic-media-ruling-2026/editorial/candidates/vermont-synthetic-media-ruling-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974603483\n- **Factual Summary:** The District of Vermont dismissed Henry Poitras’s facial and as-applied challenge to Act 75 on December 22, after a September preliminary injunction had only blocked one civil investigative demand. The court construed the law narrowly, applied exacting scrutiny and severed a criminal-prosecution warning.\n-"
     }
   ]
 }
