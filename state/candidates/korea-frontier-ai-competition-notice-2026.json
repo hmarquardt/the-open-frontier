@@ -4,9 +4,9 @@
   "slug": "korea-frontier-ai-competition-notice-2026",
   "title": "Korea opens Frontier AI consortium competition with 800-point threshold",
   "category": "finance",
-  "state": "owner_approved_pending_release",
+  "state": "verified_live",
   "discoveredAt": "2026-12-31T14:05:00Z",
-  "updatedAt": "2026-12-31T15:27:53.418Z",
+  "updatedAt": "2026-12-31T15:56:24.917Z",
   "leadOrigin": "existing-pr-77",
   "fingerprints": {
     "billKeys": [],
@@ -287,6 +287,20 @@
       "at": "2026-12-31T15:27:53.418Z",
       "actor": "owner-directed-release-coordinator",
       "reason": "Owner explicitly approved PR #77 revision 1 at f465859f56d0f7c7ad05fcea465344054d5b0f09 for editorial release, accepting documented limitations and right-of-reply status; separate release authorization remains pending."
+    },
+    {
+      "from": "owner_approved_pending_release",
+      "to": "released",
+      "at": "2026-12-31T15:56:24.917Z",
+      "actor": "editorial-reconcile",
+      "reason": "Published via owner-authorized release PR #79 (merge 963ac013de94bb104f20ba2c5d9a9e2a8939828b, release commit 4c1e60df89625ce1062c3730bbd76ca49a4622b7); superseded candidate PR #77 closed."
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-31T15:56:24.917Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52994538419) for deployed commit 963ac013de94bb104f20ba2c5d9a9e2a8939828b."
     }
   ]
 }

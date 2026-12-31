@@ -4,9 +4,9 @@
   "slug": "vermont-synthetic-media-ruling-2026",
   "title": "Federal court dismisses Poitras challenge to Vermont synthetic-media law",
   "category": "legislation",
-  "state": "owner_approved_pending_release",
+  "state": "verified_live",
   "discoveredAt": "2026-12-31T13:45:00Z",
-  "updatedAt": "2026-12-31T15:27:53.418Z",
+  "updatedAt": "2026-12-31T15:56:24.917Z",
   "leadOrigin": "existing-pr-74",
   "fingerprints": {
     "billKeys": [],
@@ -342,6 +342,20 @@
       "at": "2026-12-31T15:27:53.418Z",
       "actor": "owner-directed-release-coordinator",
       "reason": "Owner explicitly approved PR #74 revision 2 at 55d156730507620c33e219003149cc832ab85850 for editorial release, accepting documented limitations and right-of-reply status; separate release authorization remains pending."
+    },
+    {
+      "from": "owner_approved_pending_release",
+      "to": "released",
+      "at": "2026-12-31T15:56:24.917Z",
+      "actor": "editorial-reconcile",
+      "reason": "Published via owner-authorized release PR #79 (merge 963ac013de94bb104f20ba2c5d9a9e2a8939828b, release commit 4c1e60df89625ce1062c3730bbd76ca49a4622b7); superseded candidate PR #74 closed."
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2026-12-31T15:56:24.917Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/52994538419) for deployed commit 963ac013de94bb104f20ba2c5d9a9e2a8939828b."
     }
   ]
 }
