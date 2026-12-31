@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T15:14:44.047Z",
+  "updatedAt": "2026-12-31T15:15:27.189Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -221,6 +221,26 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Suleyman’s 2027 predictions float token tax and frontier-access limits",
       "summary": "### Editorial Candidate Ready · Suleyman’s 2027 predictions float token tax and frontier-access limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/76\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/suleyman-2027-ai-predictions-token-tax/editorial/candidates/suleyman-2027-ai-predictions-token-tax/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974613057\n- **Factual Summary:** Mustafa Suleyman’s personal X Article, “15 Predictions for AI in 2027,” foresees a token tax, risk-based KYC for frontier APIs, recursive self-improvement and a loss-of-control incident. It is personal prediction and advocacy, not Microsoft policy or legislation; it sets no rate or mechanism.\n- **Eviden"
+    },
+    {
+      "dedupeKey": "ai-regulatory-landscape-entering-2027:ready_for_owner_review:2:129487cc38daa83f6a8ce8bdad6503a5ab0d0ffe",
+      "kind": "ready_for_owner_review",
+      "storyId": "ai-regulatory-landscape-entering-2027",
+      "sentAt": "2026-12-31T15:14:13.207Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
+      "summary": "### Editorial Candidate Ready · The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/73\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/ai-regulatory-landscape-entering-2027/editorial/candidates/ai-regulatory-landscape-entering-2027/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52987197288\n- **Factual Summary:** New York, Illinois, California, Washington and Georgia phase in AI duties on January 1, and Washington adds provenance rules on February 1. This developer-focused comparison separates enacted duties, thresholds and exemptions from proposals and delayed enforcement.\n- **Evidence Status:** 24 e"
+    },
+    {
+      "dedupeKey": "vermont-synthetic-media-ruling-2026:ready_for_owner_review:2:55d156730507620c33e219003149cc832ab85850",
+      "kind": "ready_for_owner_review",
+      "storyId": "vermont-synthetic-media-ruling-2026",
+      "sentAt": "2026-12-31T15:14:13.207Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Federal court dismisses Poitras challenge to Vermont synthetic-media law",
+      "summary": "### Editorial Candidate Ready · Federal court dismisses Poitras challenge to Vermont synthetic-media law\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/74\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/vermont-synthetic-media-ruling-2026/editorial/candidates/vermont-synthetic-media-ruling-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52987562431\n- **Factual Summary:** The District of Vermont dismissed Henry Poitras’s facial and as-applied challenge to Act 75 on December 22, after a September preliminary injunction had only blocked one civil investigative demand. The court construed the law narrowly, applied exacting scrutiny and severed a criminal-prosecution warning.\n-"
     }
   ]
 }
