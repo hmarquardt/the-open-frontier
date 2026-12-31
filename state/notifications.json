@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:41:42.538Z",
+  "updatedAt": "2026-12-31T14:42:23.435Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -211,6 +211,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Federal court dismisses Poitras challenge to Vermont synthetic-media law",
       "summary": "### Editorial Candidate Ready · Federal court dismisses Poitras challenge to Vermont synthetic-media law\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/74\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/vermont-synthetic-media-ruling-2026/editorial/candidates/vermont-synthetic-media-ruling-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974603483\n- **Factual Summary:** The District of Vermont dismissed Henry Poitras’s facial and as-applied challenge to Act 75 on December 22, after a September preliminary injunction had only blocked one civil investigative demand. The court construed the law narrowly, applied exacting scrutiny and severed a criminal-prosecution warning.\n-"
+    },
+    {
+      "dedupeKey": "suleyman-2027-ai-predictions-token-tax:ready_for_owner_review:1:2dfa79fba939f9fce6132619a681509c50f53d5d",
+      "kind": "ready_for_owner_review",
+      "storyId": "suleyman-2027-ai-predictions-token-tax",
+      "sentAt": "2026-12-31T14:41:08.117Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Suleyman’s 2027 predictions float token tax and frontier-access limits",
+      "summary": "### Editorial Candidate Ready · Suleyman’s 2027 predictions float token tax and frontier-access limits\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/76\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/suleyman-2027-ai-predictions-token-tax/editorial/candidates/suleyman-2027-ai-predictions-token-tax/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974613057\n- **Factual Summary:** Mustafa Suleyman’s personal X Article, “15 Predictions for AI in 2027,” foresees a token tax, risk-based KYC for frontier APIs, recursive self-improvement and a loss-of-control incident. It is personal prediction and advocacy, not Microsoft policy or legislation; it sets no rate or mechanism.\n- **Eviden"
     }
   ]
 }
