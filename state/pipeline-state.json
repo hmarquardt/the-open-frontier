@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:49:08.747Z",
+  "updatedAt": "2026-12-31T14:00:39.047Z",
   "lastDiscoveryAt": "2026-12-31T13:31:09.584Z",
-  "lastBriefingDate": "2026-12-30",
+  "lastBriefingDate": "2026-12-31",
   "discoveryIntervalMinutes": 240,
   "candidates": {
     "ai-not-operating-in-legal-vacuum": {
@@ -20,8 +20,8 @@
       "storyId": "ai-regulatory-landscape-entering-2027",
       "slug": "ai-regulatory-landscape-entering-2027",
       "title": "The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-31T14:00:34.936Z",
       "prNumber": 73,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/73",
       "revision": 1,
@@ -185,8 +185,8 @@
       "storyId": "five-governors-frontier-ai-framework-2026",
       "slug": "five-governors-frontier-ai-framework-2026",
       "title": "Five Democratic governors propose frontier AI safety framework",
-      "state": "awaiting_validation",
-      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-31T14:00:34.936Z",
       "prNumber": 75,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/75",
       "revision": 1,

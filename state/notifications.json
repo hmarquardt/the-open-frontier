@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:49:08.747Z",
+  "updatedAt": "2026-12-31T14:00:39.047Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -151,6 +151,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Federal court dismisses Poitras challenge to Vermont synthetic-media law",
       "summary": "### Editorial Candidate Ready · Federal court dismisses Poitras challenge to Vermont synthetic-media law\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/74\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/vermont-synthetic-media-ruling-2026/editorial/candidates/vermont-synthetic-media-ruling-2026/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/52974603483\n- **Factual Summary:** The District of Vermont dismissed Henry Poitras’s facial and as-applied challenge to Act 75 on December 22, after a September preliminary injunction had only blocked one civil investigative demand. The court construed the law narrowly, applied exacting scrutiny and severed a criminal-prosecution warning.\n-"
+    },
+    {
+      "dedupeKey": "briefing:2026-12-31:ai-regulatory-landscape-entering-2027:ready_for_owner_review:1:0|five-governors-frontier-ai-framework-2026:ready_for_owner_review:1:0|india-",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2026-12-31T14:00:38.805Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2026-12-31)",
+      "summary": "4 actionable item(s): ai-regulatory-landscape-entering-2027 [ready_for_owner_review]; five-governors-frontier-ai-framework-2026 [ready_for_owner_review]; india-whatsapp-ai-agent-complaint [ready_for_owner_review]; vermont-synthetic-media-ruling-2026 [ready_for_owner_review]"
     }
   ]
 }
