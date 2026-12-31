@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "storyId": "korea-frontier-ai-competition-notice-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-31",
+  "discoveredAt": "2026-12-31T14:05:00Z",
+  "category": "finance",
+  "disposition": "news_dispatch",
+  "headline": "Korea opens Frontier AI consortium competition with 800-point threshold",
+  "slug": "korea-frontier-ai-competition-notice-2026",
+  "summary": "Korea’s science ministry published the formal Frontier AI competition notice on December 31, setting a March 24-30 application window, a 1,000-point evaluation with an 800-point overall floor and a 210-point finance floor, and a July 2027 company launch target. One consortium will be selected.",
+  "epistemicNote": "The notice, application guide and prior ministry plan are official Korean-language primary records; translations are ours. The notice sets rules for a competition, not a final investment or company. Projected dates, equity terms and consortium membership may change; developer-impact analysis is editorial.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 31, 2026, Korea’s Ministry of Science and ICT published Public Notice 2026-1199 inviting private consortiums to apply for the Frontier AI public-private investment project. The notice selects one consortium to establish and operate a Frontier AI company, with applications from March 24 to March 30, 2027, closing at 17:00.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900501"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The notice schedules an information session for January 7, 2027 from 14:00 to 16:00 at Centropolis in Seoul. Applications are in person at NIPA’s Pangyo office, with a file copy by USB or email to frontier_ai@nipa.kr; late applications are not accepted.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "The official notice sets public investment at 4.645 trillion won in 2027 and requires private investment of at least 4.645 trillion won in 2027 and 2.3225 trillion won in 2028-2030. For a consortium led by an SME or startup, the private contribution requirement is 2.3225 trillion won in 2027 and 4.645 trillion won over 2027-2030.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The ownership structure requires public equity below 30% and private equity above 70%; the public side may take convertible bonds within the under-30% limit. The lead institution must be the largest shareholder, and its stake must exceed the public stake. Participating institutions invest and become shareholders; cooperating institutions participate without equity.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Applicants must form a consortium of a lead organization and participating and cooperating organizations; a lead may be a single or joint lead, with a representative lead designated in a joint bid. Domestic and foreign companies, universities, research institutes, investors, AI service firms, data firms and compute-infrastructure firms may participate. One institution, with each university laboratory counted as one institution, may join only one consortium.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "The project’s short-term goal is a global top-tier open model in 2027, with medium- and long-term goals of competing at the top tier across open and closed models. The target is to start developing a model with at least 2 trillion parameters in 2027 and to secure 10,000 or more Vera Rubin GPUs or equivalent compute capacity.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "The notice’s selection evaluation has 1,000 points: technology 400, finance 300 and ecosystem 300. An applicant must score at least 800 overall and at least 70% of the finance points (210) to qualify; a preferred negotiator is then selected in descending score order for equity procedures and a target July 2027 company launch.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900501"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The application guide requires a business plan, application and attachments plus a presentation, bound as one original and 29 copies for in-person submission. The guide details required technical plans, financial capacity, governance, ecosystem contributions, data and compute plans, and equity/organization structure; it also describes document review and presentation evaluation and a bid bond due by the application deadline.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "For independent developers, direct participation is a consortium-scale undertaking: the notice and guide demand a lead with frontier-model capability, trillions of won in private matching investment, thousands of high-end GPUs and a plan to start a 2-trillion-parameter model in 2027. A 4.645-trillion-won SME/startup-led track lowers the 2027 private requirement to 2.3225 trillion won but does not make the main competition a small-grant program.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "The main opportunities for smaller developers are likely indirect: participating or cooperating in a winning consortium, supplying data or compute services, or using any lightweight or open models the funded company releases. The notice states a short-term open-model goal but does not itself guarantee open weights, an open license or access terms for the full frontier model.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "The application window is compressed: an information session on January 7, written applications due March 24-30, presentation evaluation in April and a target July 2027 launch. That timetable and the government’s consent rights over major corporate actions could shape consortium negotiations, but the notice is a competition framework, not a signed investment.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900501",
+        "EV-900502"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "Which consortium will be selected, the final private investors and valuation, the equity and convertible-bond terms, whether the July 2027 launch target is met, and whether the Frontier AI company will release open weights.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Monitor MSIT and NIPA selection notices, evaluation results, articles of incorporation, signed investment agreements and model release announcements."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-900501",
+      "title": "MSIT notice 2026-1199: Frontier AI private-participant competition",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (Korea)",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-12-31",
+      "summary": "Official MSIT Public Notice 2026-1199 dated December 31, 2026, inviting private consortium applications for the Frontier AI public-private investment project. The attached notice sets a March 24-30, 2027 application window (17:00 close), an information session on January 7, 2027 at Centropolis 14:00-16:00, a single-consortium selection, total public contribution of 4.645 trillion won in 2027, private contribution at least 4.645 trillion won (2.3225 trillion won for SME/startup-led consortia), public equity below 30% and private above 70%, 1,000-point evaluation (technology 400, finance 300, ecosystem 300), a total score of 800 and finance score of 210 required to qualify, and a July 2027 company launch target.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the official MSIT notice page and Korean-language notice PDF on December 31, 2026. Korean translations are ours; figures follow the official text.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "과학기술정보통신부는 민관 출자 방식의 프론티어AI 기업 설립·운영을 목적으로 「프론티어AI 사업(민관 출자)」의 민간참여자(컨소시엄) 공개모집을 공고하오니 많은 관심과 참여를 바랍니다."
+    },
+    {
+      "id": "EV-900502",
+      "title": "Frontier AI Project application guide (공모안내서)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (Korea)",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56138&fileOrd=7",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-12-31",
+      "summary": "Official 66-page Frontier AI application guide, dated December 2026 and attached to the December 31 notice. Details applicant eligibility (lead, participating and cooperating organizations; one consortium per institution), lead-institution and largest-shareholder requirements, investment structure, 2027 2-trillion-parameter-or-larger model start, 10,000 Vera Rubin GPUs or equivalent compute plan, evaluation criteria and submission mechanics. Applications are in person at NIPA’s Pangyo office, with a file copy by USB or email to frontier_ai@nipa.kr; contact numbers are provided. The guide says selection will proceed through document review and presentation evaluation to a preferred negotiator, then equity procedures and company establishment.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official 66-page Korean-language application guide on December 31, 2026. Korean translations are ours; the official document controls.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56138&fileOrd=7",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "사업계획서 및 관련 서류 일체는 방문접수를 통하여 제출하여야 함. 다만 파일 제출은 온라인, 이메일로도 가능 ... 접수기간 2027. 3. 24.(수) ~ 2027. 3. 30.(화) 17:00"
+    }
+  ],
+  "anchorEvidence": "EV-900501",
+  "recordUpdates": [],
+  "relatedStories": [
+    "korea-frontier-ai-investment-2026"
+  ],
+  "knownLimitations": [
+    "The notice and guide are in Korean; English translations and paraphrase are ours, and the Korean text controls.",
+    "The December 31 notice sets competition rules; no consortium has been selected and no final equity, convertible-bond or investment agreement exists.",
+    "The notice describes a target July 2027 launch and says dates may change with domestic and external conditions.",
+    "The application guide’s 66-page text was reviewed for eligibility, evaluation, submission and requirements; the notice and guide control over this summary.",
+    "The short-term top open model goal does not itself promise open weights, an open license or access for independent developers to the full frontier model.",
+    "Direct participation is limited to one consortium, with one application per institution; no official applicant list or bid results were available at retrieval."
+  ],
+  "unresolvedQuestions": [
+    "Which companies, universities and investors will form the winning consortium, and which SMEs or startups will participate?",
+    "What final private contribution, equity split, convertible-bond terms and government consent rights are agreed in the implementation agreement?",
+    "Will the Frontier AI company meet the 2027 target of starting a 2-trillion-parameter model and the July 2027 launch target?",
+    "Which models will be released as open weights, under what license, and at what price or access terms for independent developers?",
+    "How will the 10,000 Vera Rubin GPU requirement be satisfied or counted under equivalent arrangements?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "Korea opens Frontier AI consortium race"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Korea published the formal Frontier AI competition notice on Dec. 31: applications March 24-30, 2027; one consortium; 1,000-point evaluation with an 800-point overall floor and 210-point finance floor; 2T-parameter model target and July 2027 launch goal. https://theopenfrontier.org/ledger/korea-frontier-ai-competition-notice-2026/?utm_source=x&utm_medium=social&utm_campaign=dec31_editorial"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
