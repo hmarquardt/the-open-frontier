@@ -4,9 +4,9 @@
   "slug": "suleyman-2027-ai-predictions-token-tax",
   "title": "Suleyman’s 2027 predictions float token tax and frontier-access limits",
   "category": "institutional",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-31T13:55:00Z",
-  "updatedAt": "2026-12-31T13:47:48.981Z",
+  "updatedAt": "2026-12-31T14:41:08.117Z",
   "leadOrigin": "existing-pr-76",
   "fingerprints": {
     "billKeys": [],
@@ -265,10 +265,10 @@
     "prNumber": 76,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/76",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "2dfa79fba939f9fce6132619a681509c50f53d5d",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52974613057",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nSuleyman’s 2027 predictions float token tax and frontier-access limits\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe X Article is the primary text, retrieved through the public post and its linked Article data. It is attributed to Suleyman personally&#59; we found no Microsoft corporate statement adopting it as policy and no legislative text. Predictions are not findings&#59; our developer-impact analysis is conditional and identifies what the text leaves unspecified.\n\n- The X Article was retrieved through the fxtwitter API, which returned the post, article metadata and full block text&#59; the X page was not separately rendered in a browser.\n- No Microsoft corporate policy document, filing or legislative text adopting the predictions was located&#59; absence of such a record is not proof that no internal discussion occurred.\n- Predictions and causal claims in the article are attributed to Suleyman&#59; benchmark claims, compute spending figures and incident forecasts were not independently verified.\n- The &#8220;tax on tokens&#8221; section gives no rate, base, collection mechanism or exemption&#59; any quantitative effect analysis would require invented assumptions.\n- Local inference, API pricing and open-weight effects are conditional editorial scenarios, not predictions attributed to Suleyman.\n- The article is dated December 29, 2026 and may be edited or deleted on X&#59; the retrieved text is preserved in the evidence record.\n- What rate, tax base, collection point and exemptions would Suleyman support for a token tax, and who would bear the statutory incidence&#63;\n- Does Microsoft endorse any of the predictions or policy proposals in its AI chief’s personal article&#63;\n- Would risk-based KYC apply to open-weight downloads, fine-tuned models or only hosted frontier APIs&#63;\n- What does &#8220;safe open weight models&#8221; mean operationally, and what technical or licensing conditions would accompany it&#63;\n- What actions would constitute a &#8220;coordinated slowdown&#8221; on recursive self-improvement, and who would enforce it&#63;\n- Are any of his 15 predictions being used in 2027 legislative or regulatory proposals&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Microsoft AI CEO Mustafa Suleyman’s personal 2027 predictions float a token tax, risk-based KYC for frontier APIs, RSI regulation and safe open-weight models. It is not Microsoft policy or legislation&#59; he gives no rate or mechanism. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;suleyman-2027-ai-predictions-token-tax&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;dec31&#95;editorial https://theopenfrontier.org/ledger/suleyman-2027-ai-predictions-token-tax/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,
@@ -286,6 +286,13 @@
       "at": "2026-12-31T13:47:48.981Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #76 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-31T14:41:08.117Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #76 (ready_for_owner_review)"
     }
   ]
 }
