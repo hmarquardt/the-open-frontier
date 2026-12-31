@@ -4,9 +4,9 @@
   "slug": "vermont-synthetic-media-ruling-2026",
   "title": "Federal court dismisses Poitras challenge to Vermont synthetic-media law",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2026-12-31T13:45:00Z",
-  "updatedAt": "2026-12-31T15:11:09.285Z",
+  "updatedAt": "2026-12-31T15:27:53.418Z",
   "leadOrigin": "existing-pr-74",
   "fingerprints": {
     "billKeys": [],
@@ -335,6 +335,13 @@
       "at": "2026-12-31T13:47:48.981Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #74 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2026-12-31T15:27:53.418Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #74 revision 2 at 55d156730507620c33e219003149cc832ab85850 for editorial release, accepting documented limitations and right-of-reply status; separate release authorization remains pending."
     }
   ]
 }

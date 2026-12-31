@@ -4,9 +4,9 @@
   "slug": "korea-frontier-ai-competition-notice-2026",
   "title": "Korea opens Frontier AI consortium competition with 800-point threshold",
   "category": "finance",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2026-12-31T14:05:00Z",
-  "updatedAt": "2026-12-31T15:14:13.207Z",
+  "updatedAt": "2026-12-31T15:27:53.418Z",
   "leadOrigin": "existing-pr-77",
   "fingerprints": {
     "billKeys": [],
@@ -280,6 +280,13 @@
       "at": "2026-12-31T14:21:37.884Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #77 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2026-12-31T15:27:53.418Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #77 revision 1 at f465859f56d0f7c7ad05fcea465344054d5b0f09 for editorial release, accepting documented limitations and right-of-reply status; separate release authorization remains pending."
     }
   ]
 }

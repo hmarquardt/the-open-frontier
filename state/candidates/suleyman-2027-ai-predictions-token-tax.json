@@ -4,9 +4,9 @@
   "slug": "suleyman-2027-ai-predictions-token-tax",
   "title": "Suleyman’s 2027 predictions float token tax and frontier-access limits",
   "category": "institutional",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2026-12-31T13:55:00Z",
-  "updatedAt": "2026-12-31T15:14:13.207Z",
+  "updatedAt": "2026-12-31T15:27:53.418Z",
   "leadOrigin": "existing-pr-76",
   "fingerprints": {
     "billKeys": [],
@@ -293,6 +293,13 @@
       "at": "2026-12-31T14:41:08.117Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #76 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2026-12-31T15:27:53.418Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #76 revision 1 at 2dfa79fba939f9fce6132619a681509c50f53d5d for editorial release, accepting documented limitations and right-of-reply status; separate release authorization remains pending."
     }
   ]
 }
