@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": 1,
+  "storyId": "ai-regulatory-landscape-entering-2027",
+  "slug": "ai-regulatory-landscape-entering-2027",
+  "title": "The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
+  "category": "legislation",
+  "state": "awaiting_validation",
+  "discoveredAt": "2026-12-31T13:40:00Z",
+  "updatedAt": "2026-12-31T13:47:48.981Z",
+  "leadOrigin": "existing-pr-73",
+  "fingerprints": {
+    "billKeys": [
+      "119-s-2"
+    ],
+    "anchorUrls": [
+      "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf"
+    ],
+    "normalizedHeadline": "the ai regulatory landscape entering 2027 what independent developers need to know"
+  },
+  "sources": [
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1420",
+      "title": "New York General Business Law § 1420, RAISE Act definitions",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current consolidated text of GBS § 1420 (most recent revision April 3, 2026; effective January 1, 2027). Defines frontier model as a foundation model trained using more than 10^26 operations, including fine-tuning, reinforcement learning and other material modifications; defines frontier developer, large frontier developer ($500 million prior-year gross revenue with affiliates), catastrophic risk, critical safety incident, deploy and exceptions in § 1426. The page notes “NB Effective January 1, 2027.”",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1420"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1421",
+      "title": "New York General Business Law § 1421, RAISE Act transparency requirements",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current GBS § 1421 (effective January 1, 2027). Requires a large frontier developer to publish a frontier AI framework covering standards, risk thresholds, mitigations, third-party assessment, updates, cybersecurity, incident response and internal governance; update it annually and republish material changes within 30 days; publish transparency reports before or with new or substantially modified models; and prohibits material false or misleading statements, with a good-faith reasonableness exception. Also addresses redactions with justification and five-year retention.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1421"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+      "title": "New York General Business Law § 1422, RAISE Act reporting",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current GBS § 1422 (effective January 1, 2027). Establishes an incident-reporting mechanism for frontier developers and the public; requires large frontier developers to submit quarterly summaries of catastrophic-risk assessments from internal use; requires reports within 72 hours, or 24 hours to an appropriate authority where imminent risk of death or serious physical injury exists; allows amended reports; and sets review, transmission, confidentiality and annual public reporting rules.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1422"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1425",
+      "title": "New York General Business Law § 1425, RAISE Act scope",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current GBS § 1425 (effective January 1, 2027): scope provision limiting article 44-B to frontier models developed, deployed or operating in whole or in part in New York state.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1425"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1426",
+      "title": "New York General Business Law § 1426, RAISE Act exceptions",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current GBS § 1426 (effective January 1, 2027): exemptions for accredited New York colleges and universities engaged in academic AI research and for the Empire AI consortium or institute defined in economic development law.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1426"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1427",
+      "title": "New York General Business Law § 1427, RAISE Act violations",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current GBS § 1427 (effective January 1, 2027). Authorizes Attorney General civil penalties up to $1 million for a first violation and $3 million per subsequent violation for specified failures by a large frontier developer, including noncompliant documents, false statements, incident-reporting failures and failure to follow its framework; preserves allocation of responsibility defenses and excludes a private right of action.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1427"
+    },
+    {
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+      "title": "New York General Business Law § 1428, RAISE Act large-developer disclosure",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-04-03",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Current GBS § 1428 (effective January 1, 2027). Requires large frontier developers to file a disclosure statement, renew every two years or upon ownership transfer or material change, disclose ownership and contacts, pay pro-rata assessments, and face $1,000 per day plus assessments for missing or false filings; the office must publish a list of filers without contact details.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1428"
+    },
+    {
+      "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
+      "title": "New York Governor Hochul announces RAISE Act implementation and DIGIT office",
+      "kind": "primary_document",
+      "publisher": "Office of Governor Kathy Hochul",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-09-21",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official September 21, 2026 release announcing implementation of the RAISE Act. Says large frontier AI developers will be directed to register starting in November, must comply beginning January 2027, report critical safety incidents within 72 hours, file quarterly catastrophic-risk assessments, register and file a disclosure statement at least every other year starting January 1, 2027, pay assessments, and that DIGIT will publish an annual report.",
+      "archiveUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new"
+    },
+    {
+      "url": "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf",
+      "title": "Illinois Public Act 104-0538, Artificial Intelligence Safety Measures Act",
+      "kind": "primary_document",
+      "publisher": "Illinois General Assembly",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-07-06",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Enrolled Public Act 104-0538 (SB 315), Artificial Intelligence Safety Measures Act. Effective January 1, 2027. Defines frontier model as a foundation model trained using more than 10^26 operations, including fine-tuning, reinforcement learning and material modifications; large frontier developer as a frontier developer with affiliates and more than $500 million prior-year gross revenue. Creates disclosure statements and fees, transparency reports, frontier AI framework and independent audit duties (with later January 1, 2028 commencement), 72-hour/24-hour critical-incident reporting, whistleblower protections, federal-compliance designation and civil penalties up to $1 million first/$3 million later; includes home-rule preemption. No express open-weight exemption.",
+      "archiveUrl": "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+      "title": "California AB 1609, Chapter 733, customer service chatbots",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-09-28",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Chaptered text of AB 1609 (Chapter 733, approved and filed September 28, 2026). Applies to a large private business with more than $500 million in gross annual national revenue. Bars representing a chatbot as human; requires clear and conspicuous disclosure when a reasonable person is likely misled; requires a simple feature during regular business hours to request a human agent and a good-faith effort to connect within 15 minutes or schedule an appointment within one business day; limits hold times; authorizes public-prosecutor civil penalties of $5,000 initial/$10,000 later; excludes hospitals and specified services; no private right of action. Takes effect January 1, 2027 under the general California rule.",
+      "archiveUrl": "https://web.archive.org/web/20261223191254id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883",
+      "title": "California AB 1883, Chapter 853, workplace surveillance tools",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-09-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Chaptered text of AB 1883 (Chapter 853, approved and filed September 30, 2026). Adds Labor Code Part 5.8 (§§ 1580-1583): bans AI workplace surveillance tools that recognize or infer employees’ emotional state or collect neural data; allows safety uses; exempts specified federal-contract aircraft and national-security/military/space/defense work; allows $500 penalty per violation recoverable by employee, Labor Commissioner or public prosecutor; preserves more protective local ordinances. Effective January 1, 2027 under the general California rule.",
+      "archiveUrl": "https://web.archive.org/web/20261224124456id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+      "title": "California AB 1979, Chapter 854, health care services AI",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-09-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Chaptered text of AB 1979 (Chapter 854, approved and filed September 30, 2026). Requires health facilities, clinics, physician offices and group practices to ensure licensed professionals retain independent professional judgment when care is informed by clinical decision support; bars AI from independently performing licensed clinical functions; makes physician violations subject to medical board jurisdiction; treats health-care chatbots as providers under the Confidentiality of Medical Information Act; excludes non-judgment documentation and communication. Effective January 1, 2027 under the general California rule.",
+      "archiveUrl": "https://web.archive.org/web/20261005202619id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574",
+      "title": "California SB 574, Chapter 858, attorneys, arbitrators and generative AI",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-09-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Chaptered text of SB 574 (Chapter 858, approved and filed September 30, 2026). Prohibits attorneys from delegating the practice of law to generative AI; requires protection of confidential and personal information, reasonable verification and correction of AI outputs and citations, and disclosure of generative-AI use for court filings; bars arbitrators from delegating decisionmaking to generative AI and requires disclosure of out-of-record AI information; requires personal verification of filed citations and directs the Judicial Council to revisit standards. Effective January 1, 2027 under the general California rule.",
+      "archiveUrl": "https://web.archive.org/web/20261213141157id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=IV&lawCode=CONS",
+      "title": "California Constitution, Article IV, section 8, effective-date rule",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-12-20",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official California Constitution Article IV, section 8(c)(1), showing the general effective-date rule for regular-session statutes, with exceptions for certain second-year bills and urgency/tax/appropriation statutes. The four chaptered California bills cited in this dispatch were approved and filed in September 2026 and do not contain urgency clauses, so this rule fixes their January 1, 2027 effective date.",
+      "archiveUrl": "https://web.archive.org/web/20261220124836id_/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?chapter=&article=IV&lawCode=CONS&division=&title=&part="
+    },
+    {
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+      "title": "Washington Engrossed Substitute House Bill 2225, Chapter 168, AI companion chatbots",
+      "kind": "primary_document",
+      "publisher": "Washington State Legislature / Office of the Secretary of State",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-03-24",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Session law PDF for ESHB 2225, Chapter 168, Laws of 2026, approved March 24, 2026; effective date January 1, 2027. Requires AI companion chatbot operators to disclose artificial status at start and every three hours (every hour when the operator knows the user is a minor or the bot is directed to minors), avoid claiming to be human or contradicting the notice, prevent sexually explicit content and listed manipulative engagement techniques for minors, maintain and publicly describe self-harm/suicidal-ideation protocols and disclose crisis referral counts. Enforceable under the Consumer Protection Act.",
+      "archiveUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf"
+    },
+    {
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf",
+      "title": "Washington Engrossed Second Substitute House Bill 1170, Chapter 167, AI disclosures and provenance",
+      "kind": "primary_document",
+      "publisher": "Washington State Legislature / Office of the Secretary of State",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-03-24",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Session law PDF for E2SHB 1170, Chapter 167, Laws of 2026, approved March 24, 2026; effective February 1, 2027. Requires covered providers with over one million monthly users to include provenance data in created or materially altered images, video and audio where commercially and technically reasonable, and use reasonable methods to make it difficult to remove; excludes B2B and video-game uses; requires government agencies to disclose consumer interactions with AI systems; only the Attorney General may enforce the consumer chapter under the Consumer Protection Act.",
+      "archiveUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf"
+    },
+    {
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+      "title": "Georgia Senate Bill 444, Act 411, private review agents and AI",
+      "kind": "primary_document",
+      "publisher": "Georgia General Assembly",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-05-05",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official signed Georgia Act 411 (SB 444), approved May 5, 2026; effective January 1, 2027. Amends Title 33, Chapter 46 by adding § 33-46-7.1: private review agents and utilization review entities may use AI and other software in utilization review, but AI may not issue an adverse determination until a natural person acting as a private review agent or utilization review entity conducts a review in which a clinical peer participates, and AI may not supersede the clinical peer’s judgment.",
+      "archiveUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/247655"
+    },
+    {
+      "url": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+      "title": "Colorado Attorney General cover letter on ADMT and Chatbot Safety Act rules",
+      "kind": "primary_document",
+      "publisher": "Colorado Department of Law, Office of the Attorney General",
+      "retrievalDate": "2026-12-27",
+      "publicationDate": "2026-12-11",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "December 11, 2026 letter from Attorney General Phil Weiser transmitting final rules adopted November 19 and filed December 9 after more than 300 written comments. It states the rules take effect January 14, 2027; commits not to enforce the ADMT Act for the first three months; says notice and cure under C.R.S. 6-1-1706 will apply afterward except for knowing or repeated violations; and asks the General Assembly to clarify application to government entities and schools and Colorado Privacy Act exceptions.",
+      "archiveUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf"
+    },
+    {
+      "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+      "title": "Colorado Senate Bill 26-189, Chapter 131, Session Laws of Colorado 2026",
+      "kind": "primary_document",
+      "publisher": "Colorado General Assembly",
+      "retrievalDate": "2026-12-27",
+      "publicationDate": "2026-05-14",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Signed Act of SB26-189, the Automated Decision-Making Technology Act, approved May 14, 2026 as Chapter 131. It repeals and reenacts part 17 of article 1 of title 6, C.R.S., effective January 1, 2027 except specified provisions effective upon passage, and covers consequential decisions in education, employment, housing, financial or lending services, insurance, health care and essential government services and public benefits.",
+      "archiveUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download"
+    },
+    {
+      "url": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+      "title": "Colorado House Bill 26-1263, Chapter 208, Session Laws of Colorado 2026",
+      "kind": "primary_document",
+      "publisher": "Colorado General Assembly",
+      "retrievalDate": "2026-12-27",
+      "publicationDate": "2026-05-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Signed Act of HB26-1263, the Conversational AI Service Operator Requirements Act, approved May 29, 2026 as Chapter 208. It defines conversational AI services and exclusions, requires age estimation and minor protections, disclosures, crisis-referral and self-harm protocols, limits on false professional representations, and annual reporting beginning July 1, 2027. Operative duties apply on and after January 1, 2027; the act itself took effect August 12, 2026 subject to referendum.",
+      "archiveUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download"
+    },
+    {
+      "url": "https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+      "title": "Illinois Register Vol. 50 Issue 51: IDHR proposed amendments to 56 Ill. Adm. Code 2520 (50 Ill. Reg. 16982)",
+      "kind": "regulatory_filing",
+      "publisher": "Illinois Department of Human Rights / Illinois Secretary of State",
+      "retrievalDate": "2026-12-30",
+      "publicationDate": "2026-12-18",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Illinois Register issue dated December 18, 2026 (Volume 50, Issue 51). Pages 16982-16997 contain the IDHR Notice of Proposed Amendments to 56 Ill. Adm. Code 2520: amendment to 2520.110 and new Sections 2520.900 and 2520.910, with statutory authority cited to 775 ILCS 5/2-102(L), 7-101(A) and 7-105(A). The notice sets written comment and hearing procedures and appends the proposed redline text, including notice duties, exemptions, required notice content, accessibility and three-year AI record retention.",
+      "archiveUrl": "https://web.archive.org/web/20261220221709id_/https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf"
+    },
+    {
+      "url": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+      "title": "Colorado ADMT and Conversational AI Service Rules, 4 CCR 904-6",
+      "kind": "primary_document",
+      "publisher": "Colorado Department of Law, Office of the Attorney General",
+      "retrievalDate": "2026-12-27",
+      "publicationDate": "2026-12-09",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official 76-page adopted rules implementing SB26-189, the Automated Decision-Making Technology Act, and HB26-1263, the Chatbot Safety Act. The rules address definitions, consumer communications, multiparty arrangements, developer documentation, material influence and de minimis factors, adverse-outcome disclosures, consumer access and correction rights, meaningful human review, chatbot exclusions, age estimation, minor protections, false professional representations and annual reporting.",
+      "archiveUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf"
+    },
+    {
+      "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+      "title": "Vermont Act 75, Use of Synthetic Media in Elections",
+      "kind": "primary_document",
+      "publisher": "Vermont General Assembly",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-03-05",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Enacted Vermont Act 75 (S.23), signed March 5, 2026, adding 17 V.S.A. chapter 35, subchapters 4 and 5. Requires a disclosure for known deceptive and fraudulent synthetic media within 90 days before an election, with readable text for the full duration of a video and periodic spoken warnings for audio; exempts news, satire/parody, telecom/interactive-computer-service providers and other categories; sets civil fines up to $1,000 (higher for violence or repeat violations) and candidate injunctive relief; authorizes civil investigative demands. Section 2042(a)(3) contains the criminal-prosecution warning later severed by the court.",
+      "archiveUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf"
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+      "title": "Poitras v. Clark, Opinion and Order granting motion to dismiss (Doc. 49)",
+      "kind": "primary_document",
+      "publisher": "U.S. District Court for the District of Vermont (via GovInfo)",
+      "retrievalDate": "2026-12-31",
+      "publicationDate": "2026-12-22",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Opinion and order filed December 22, 2026 in Poitras v. Clark, No. 2:26-cv-234. Grants defendants’ motion to dismiss all claims and denies leave to amend. Holds Act 75 regulates deceptive and fraudulent speech and does not reach true speech; rejects viewpoint, speaker, compelled-speech, overbreadth and prior-restraint claims; applies exacting scrutiny and finds the disclosure requirement sufficiently related to election integrity; rejects vagueness challenges but severs § 2042(a)(3)’s criminal-prosecution warning; holds the CID was substantially related to a sufficiently important interest; dismisses personal-capacity claims on qualified immunity and retaliation grounds.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "ai-regulatory-landscape-entering-2027",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the verified primary record.",
+    "eventAt": "2026-12-31",
+    "discoveredAt": "2026-12-31T13:40:00Z",
+    "category": "legislation",
+    "disposition": "news_dispatch",
+    "headline": "The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
+    "slug": "ai-regulatory-landscape-entering-2027",
+    "summary": "New York, Illinois, California, Washington and Georgia phase in AI duties on January 1, and Washington adds provenance rules on February 1. This developer-focused comparison separates enacted duties, thresholds and exemptions from proposals and delayed enforcement.",
+    "epistemicNote": "Statutory and regulatory summaries come from the enacted texts and official state records cited. The January 1 California effective date follows Article IV, section 8 of the state constitution for non-urgency bills. Thresholds and duties are paraphrased; compliance decisions require counsel. Market effects and the developer checklist are our editorial interpretation.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "On January 1, 2027, New York and Illinois begin implementing frontier-model safety regimes, while California, Georgia and Washington start a broader set of AI disclosure, workplace, health-care, legal and chatbot duties. Washington also has a provenance law starting February 1. This roundup compares enacted duties and thresholds; it does not treat bills, proposed rules or enforcement forbearance as enacted law.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900101",
+          "EV-900109",
+          "EV-900110",
+          "EV-900115",
+          "EV-900117"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "New York’s RAISE Act defines a frontier model as a foundation model trained using more than 10^26 operations, counting fine-tuning, reinforcement learning and other material modifications. A “large frontier developer” also must have, with affiliates, more than $500 million in gross revenue in the preceding calendar year.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900101"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "New York applies the article only to frontier models developed, deployed or operating in whole or in part in New York. It exempts accredited New York colleges and universities engaged in academic AI research and the Empire AI consortium or institute; it contains no express open-weight or open-source exemption. “Deploy” includes making a model available for modification or copying but excludes availability primarily for development or evaluation.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900101",
+          "EV-900104",
+          "EV-900105"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "New York’s RAISE Act sections carry a January 1, 2027 effective-date note. Governor Hochul’s office said registration would begin in November 2026 and compliance and regular reporting to the new DIGIT office within the Department of Financial Services would begin in January 2027.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900101",
+          "EV-900108"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "New York distinguishes “frontier developers” from “large frontier developers.” Large developers must publish a frontier AI framework, update it annually and submit quarterly summaries of catastrophic-risk assessments from internal use. The transparency-report and incident-reporting sections refer to “frontier developers” more broadly, while the framework, disclosure and quarterly-summary duties target large developers.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900102",
+          "EV-900103",
+          "EV-900107"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "New York requires a frontier developer to report a critical safety incident to the office within 72 hours of determining one occurred or learning facts creating a reasonable belief, and within 24 hours to an appropriate authority where the incident poses imminent risk of death or serious physical injury.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900103"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "New York’s disclosure section bars a large frontier developer from developing, deploying or operating a frontier model in whole or in part in the state without a current disclosure statement and payment of its required share. Statements renew every two years or upon ownership transfer or material change. Violations can bring Attorney General civil penalties up to $1 million first and $3 million for later violations; missing or false disclosures add $1,000 per day plus unpaid assessments. There is no private right of action.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900106",
+          "EV-900107"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "Illinois Public Act 104-0538, the Artificial Intelligence Safety Measures Act, takes effect January 1, 2027. It uses the same 10^26-operation frontier-model threshold, counting fine-tuning, reinforcement learning and material modifications, and defines a large frontier developer by more than $500 million in prior-year gross revenue together with affiliates.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "Beginning January 1, 2027, Illinois bars a large frontier developer from developing, deploying or operating a frontier model in whole or in part in the state without a current disclosure statement filed with the Illinois Emergency Management Agency and payment of required fees. The statement renews annually, on ownership transfer or on material change; late or false filings carry a $1,000-per-day civil penalty.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "Illinois requires a frontier developer to publish a transparency report before or with a new or substantially modified model, covering contact information, release date, supported languages and output modalities, intended uses and use restrictions. A large frontier developer must add summaries of catastrophic-risk assessments and results in machine-readable form; publication inside a system or model card can satisfy the duty.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Illinois requires a large frontier developer’s frontier AI framework beginning January 1, 2028. The annual independent third-party audit and public summary begin January 1, 2028 or 90 days after first qualifying, whichever is later. It also requires critical safety incident reports within 72 hours, or 24 hours where imminent risk of death or serious injury exists, and civil penalties up to $1 million first and $3 million later.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "Illinois has no express open-weight exemption. Its “deploy” definition covers making a model available for modification or copying but excludes availability primarily for research, development or evaluation. The Act also lets a developer declare reliance on an Agency-designated substantially equivalent federal framework and exempts critical-incident and internal-assessment reports from state FOIA disclosure.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "California’s four AI laws cited here were chaptered in September 2026 without urgency clauses, so Article IV, section 8 of the state constitution makes them effective January 1, 2027. They regulate particular uses and professional roles rather than setting a single frontier-model compute threshold.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900110",
+          "EV-900111",
+          "EV-900112",
+          "EV-900113",
+          "EV-900114"
+        ]
+      },
+      {
+        "id": "C-014",
+        "text": "California AB 1609 applies to large private businesses with more than $500 million in gross annual national revenue. It bars representing a customer-service chatbot as human, requires clear disclosure when a reasonable person is likely misled and requires a feature during regular business hours to request a human agent, with a good-faith effort to connect within 15 minutes or schedule an appointment within one business day.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900110"
+        ]
+      },
+      {
+        "id": "C-015",
+        "text": "California AB 1609 is enforceable by public prosecutors, with civil penalties up to $5,000 for an initial violation and $10,000 for each later violation. It creates no private right of action and excludes hospitals, consumer reporting agencies, exclusive business lines and specified utility and emergency situations.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900110"
+        ]
+      },
+      {
+        "id": "C-016",
+        "text": "California AB 1883 bars employers, including state and local government entities, from using AI workplace surveillance tools to recognize or infer an employee’s emotional state or collect neural data. It preserves safety uses, exempts specified federal-contract aircraft and national-security, military, space and defense work, allows penalties up to $500 per violation and does not preempt more protective local ordinances.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900111"
+        ]
+      },
+      {
+        "id": "C-017",
+        "text": "California AB 1979 requires health facilities, clinics, physician offices and group practices to preserve licensed professionals’ independent judgment when care is informed by clinical decision support, bars AI from independently performing licensed clinical functions, subjects physician violations to medical-board jurisdiction and treats health-care chatbots as providers under the Confidentiality of Medical Information Act.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900112"
+        ]
+      },
+      {
+        "id": "C-018",
+        "text": "California SB 574 bars attorneys from delegating the practice of law to generative AI, requires protection of confidential information, reasonable verification and correction of outputs and citations, and disclosure of generative-AI use in court filings. It also bars arbitrators from delegating decisionmaking to generative-AI tools and requires disclosure of out-of-record AI information.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900113"
+        ]
+      },
+      {
+        "id": "C-019",
+        "text": "Washington’s HB 2225 takes effect January 1, 2027. It requires AI companion chatbot operators to disclose at the start and every three hours that the bot is artificial, prevent claims to be human and maintain public self-harm and suicide-response protocols. If the operator knows the user is a minor or the bot is directed to minors, it must give hourly notice and prevent explicit content and listed manipulative techniques.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900115"
+        ]
+      },
+      {
+        "id": "C-020",
+        "text": "Washington’s HB 1170 takes effect February 1, 2027. It requires covered generative-AI providers with more than one million monthly users to add provenance data to created or materially altered images, video and audio where commercially and technically reasonable, excludes business-to-business and video-game uses, and requires government agencies to disclose consumer AI interactions. Only the Attorney General enforces the consumer-provisions chapter.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900116"
+        ]
+      },
+      {
+        "id": "C-021",
+        "text": "Georgia’s SB 444, Act 411, takes effect January 1, 2027. Private review agents and utilization review entities may use AI and other software in utilization review, but AI may not issue an adverse health-coverage determination until a natural person conducts a utilization review with a clinical peer, and AI may not supersede the clinical peer’s judgment.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-900117"
+        ]
+      },
+      {
+        "id": "C-022",
+        "text": "Colorado’s SB26-189 ADMT Act and HB26-1263 Chatbot Safety Act duties apply from January 1, 2027; the adopted rules take effect January 14, 2027. Attorney General Weiser said his office will not enforce the ADMT Act for the first three months after the effective date, a forbearance letter that does not expressly mention the Chatbot Safety Act.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-731002",
+          "EV-731003",
+          "EV-731004"
+        ]
+      },
+      {
+        "id": "C-023",
+        "text": "Not every recent AI measure is a January 1 duty. Illinois’s AI employment-notice rulemaking remains proposed, with written comments and a hearing set for February 1, 2027. Colorado’s Attorney General said he will not enforce the ADMT Act for the first three months and asked lawmakers to clarify ambiguities. A federal court dismissed a challenge to Vermont’s Act 75 on December 22, covered in our separate dispatch.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-732500",
+          "EV-731002",
+          "EV-900201",
+          "EV-900203"
+        ]
+      },
+      {
+        "id": "C-024",
+        "text": "For independent developers, the first question is not “what does AI law require?” but which role and threshold applies. The Illinois and New York frontier regimes reach models above 10^26 training operations and generally impose the heaviest duties on developers with more than $500 million in revenue; California and Washington add use-specific duties that can reach smaller employers, chatbot operators and health-care providers.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900101",
+          "EV-900109",
+          "EV-900110",
+          "EV-900115"
+        ]
+      },
+      {
+        "id": "C-025",
+        "text": "Open-weight distribution is not uniformly exempt. New York and Illinois contain no express open-weight carve-out, and their deploy definitions can reach making a model available for modification or copying; research and evaluation exclusions are narrower than a general open-source exemption. Washington’s HB 1170 exempts B2B licensing and distribution, while Colorado’s rules exclude several business and gaming chatbots.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900101",
+          "EV-900109",
+          "EV-900116",
+          "EV-731000"
+        ]
+      },
+      {
+        "id": "C-026",
+        "text": "Developer checklist: first, inventory models, fine-tunes and downstream releases against the 10^26-operation and $500 million revenue lines in New York and Illinois, and document whether activity is research or evaluation. Second, map each covered model’s deployment geography and whether an open-weight release makes it available for modification or copying.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900101",
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-027",
+        "text": "Developer checklist: third, for covered frontier developers, assign ownership for published safety frameworks, transparency or system cards, incident detection and 72-hour reporting, and retention of unredacted test and risk records. Fourth, for Illinois, calendar the January 1, 2027 registration and the later January 1, 2028 framework and independent-audit duties.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900102",
+          "EV-900103",
+          "EV-900109"
+        ]
+      },
+      {
+        "id": "C-028",
+        "text": "Developer checklist: fifth, screen consumer-facing bots and human-handoff flows against California AB 1609 and Washington HB 2225, and check Washington HB 1170 provenance obligations if a generative system has more than one million monthly users. Sixth, screen clinical decision support, health-care chatbots, employment surveillance and legal drafting against California AB 1883, AB 1979 and SB 574, and Georgia’s clinical-peer requirement.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900110",
+          "EV-900111",
+          "EV-900112",
+          "EV-900113",
+          "EV-900115",
+          "EV-900116",
+          "EV-900117"
+        ]
+      },
+      {
+        "id": "C-029",
+        "text": "Developer checklist: seventh, do not treat Colorado’s ADMT enforcement deferral as a chatbot deferral; the letter addresses the ADMT Act only. Eighth, record which obligations are statutory, which depend on future rulemaking or guidance, and which remain bills, and re-check agency guidance before relying on a threshold or exemption.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-731002",
+          "EV-731004",
+          "EV-732500"
+        ]
+      },
+      {
+        "id": "C-030",
+        "text": "The practical direction is a compliance patchwork, not one national threshold: New York and Illinois regulate frontier developers, California regulates uses and licensed roles, Washington regulates companion chatbots and provenance, and Georgia regulates coverage denials. Smaller developers may fall outside the frontier revenue thresholds while still facing consumer, employment, health-care or provenance duties if they build or deploy covered products.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-900101",
+          "EV-900109",
+          "EV-900110",
+          "EV-900115",
+          "EV-900117"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-900101",
+        "title": "New York General Business Law § 1420, RAISE Act definitions",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1420",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "Large frontier developer means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year.",
+        "summary": "Current consolidated text of GBS § 1420 (most recent revision April 3, 2026; effective January 1, 2027). Defines frontier model as a foundation model trained using more than 10^26 operations, including fine-tuning, reinforcement learning and other material modifications; defines frontier developer, large frontier developer ($500 million prior-year gross revenue with affiliates), catastrophic risk, critical safety incident, deploy and exceptions in § 1426. The page notes “NB Effective January 1, 2027.”",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; the page displays revision date 2026-04-03 and effective-date note. The law was retrieved directly; no secondary summary was used for threshold text.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1420",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900102",
+        "title": "New York General Business Law § 1421, RAISE Act transparency requirements",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1421",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models.",
+        "summary": "Current GBS § 1421 (effective January 1, 2027). Requires a large frontier developer to publish a frontier AI framework covering standards, risk thresholds, mitigations, third-party assessment, updates, cybersecurity, incident response and internal governance; update it annually and republish material changes within 30 days; publish transparency reports before or with new or substantially modified models; and prohibits material false or misleading statements, with a good-faith reasonableness exception. Also addresses redactions with justification and five-year retention.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03 and effective-date note.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1421",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900103",
+        "title": "New York General Business Law § 1422, RAISE Act reporting",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "A frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the office within seventy-two hours ... or within seventy-two hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+        "summary": "Current GBS § 1422 (effective January 1, 2027). Establishes an incident-reporting mechanism for frontier developers and the public; requires large frontier developers to submit quarterly summaries of catastrophic-risk assessments from internal use; requires reports within 72 hours, or 24 hours to an appropriate authority where imminent risk of death or serious physical injury exists; allows amended reports; and sets review, transmission, confidentiality and annual public reporting rules.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03 and effective-date note.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900104",
+        "title": "New York General Business Law § 1425, RAISE Act scope",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1425",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "This article shall only apply to frontier models that are developed, deployed, or operating in whole or in part in New York state.",
+        "summary": "Current GBS § 1425 (effective January 1, 2027): scope provision limiting article 44-B to frontier models developed, deployed or operating in whole or in part in New York state.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1425",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900105",
+        "title": "New York General Business Law § 1426, RAISE Act exceptions",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1426",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "Nothing in this article shall apply to: 1. accredited colleges and universities in New York state, to the extent such colleges and universities are engaging in academic research regarding artificial intelligence models; or 2. the Empire AI consortium or the institute.",
+        "summary": "Current GBS § 1426 (effective January 1, 2027): exemptions for accredited New York colleges and universities engaged in academic AI research and for the Empire AI consortium or institute defined in economic development law.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1426",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900106",
+        "title": "New York General Business Law § 1427, RAISE Act violations",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1427",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation.",
+        "summary": "Current GBS § 1427 (effective January 1, 2027). Authorizes Attorney General civil penalties up to $1 million for a first violation and $3 million per subsequent violation for specified failures by a large frontier developer, including noncompliant documents, false statements, incident-reporting failures and failure to follow its framework; preserves allocation of responsibility defenses and excludes a private right of action.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1427",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900107",
+        "title": "New York General Business Law § 1428, RAISE Act large-developer disclosure",
+        "kind": "primary_document",
+        "publisher": "New York State Senate",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+        "publicationDate": "2026-04-03",
+        "retrievalDate": "2026-12-31",
+        "quote": "No large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in New York state, without having a current disclosure statement filed with the office and paying the required share.",
+        "summary": "Current GBS § 1428 (effective January 1, 2027). Requires large frontier developers to file a disclosure statement, renew every two years or upon ownership transfer or material change, disclose ownership and contacts, pay pro-rata assessments, and face $1,000 per day plus assessments for missing or false filings; the office must publish a list of filers without contact details.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+        "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900108",
+        "title": "New York Governor Hochul announces RAISE Act implementation and DIGIT office",
+        "kind": "primary_document",
+        "publisher": "Office of Governor Kathy Hochul",
+        "sourceUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
+        "publicationDate": "2026-09-21",
+        "retrievalDate": "2026-12-31",
+        "quote": "Beginning January 2027, AI companies will be required to comply with those strict standards and provide regular reporting to the state’s new Office of Digital Innovation, Governance, Integrity and Trust (DIGIT) established within the New York State Department of Financial Services (DFS).",
+        "summary": "Official September 21, 2026 release announcing implementation of the RAISE Act. Says large frontier AI developers will be directed to register starting in November, must comply beginning January 2027, report critical safety incidents within 72 hours, file quarterly catastrophic-risk assessments, register and file a disclosure statement at least every other year starting January 1, 2027, pay assessments, and that DIGIT will publish an annual report.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved and read the official governor.ny.gov release on December 31, 2026. The release is a governor’s implementation announcement, not the statutory text.",
+        "archiveUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900109",
+        "title": "Illinois Public Act 104-0538, Artificial Intelligence Safety Measures Act",
+        "kind": "primary_document",
+        "publisher": "Illinois General Assembly",
+        "sourceUrl": "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf",
+        "publicationDate": "2026-07-06",
+        "retrievalDate": "2026-12-31",
+        "quote": "Section 99. Effective date. This Act takes effect January 1, 2027.",
+        "summary": "Enrolled Public Act 104-0538 (SB 315), Artificial Intelligence Safety Measures Act. Effective January 1, 2027. Defines frontier model as a foundation model trained using more than 10^26 operations, including fine-tuning, reinforcement learning and material modifications; large frontier developer as a frontier developer with affiliates and more than $500 million prior-year gross revenue. Creates disclosure statements and fees, transparency reports, frontier AI framework and independent audit duties (with later January 1, 2028 commencement), 72-hour/24-hour critical-incident reporting, whistleblower protections, federal-compliance designation and civil penalties up to $1 million first/$3 million later; includes home-rule preemption. No express open-weight exemption.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded and read the official Illinois General Assembly public act PDF on December 31, 2026. Effective date appears in Section 99; definitions and duties in Sections 5, 10, 15, 18, 20 and 25.",
+        "archiveUrl": "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900110",
+        "title": "California AB 1609, Chapter 733, customer service chatbots",
+        "kind": "primary_document",
+        "publisher": "California Legislative Information",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+        "publicationDate": "2026-09-28",
+        "retrievalDate": "2026-12-31",
+        "quote": "A large private business shall not represent that a customer service chatbot is a human.",
+        "summary": "Chaptered text of AB 1609 (Chapter 733, approved and filed September 28, 2026). Applies to a large private business with more than $500 million in gross annual national revenue. Bars representing a chatbot as human; requires clear and conspicuous disclosure when a reasonable person is likely misled; requires a simple feature during regular business hours to request a human agent and a good-faith effort to connect within 15 minutes or schedule an appointment within one business day; limits hold times; authorizes public-prosecutor civil penalties of $5,000 initial/$10,000 later; excludes hospitals and specified services; no private right of action. Takes effect January 1, 2027 under the general California rule.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Chapter 22.6.1 (Business and Professions Code §§ 22625-22629).",
+        "archiveUrl": "https://web.archive.org/web/20261223191254id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900111",
+        "title": "California AB 1883, Chapter 853, workplace surveillance tools",
+        "kind": "primary_document",
+        "publisher": "California Legislative Information",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883",
+        "publicationDate": "2026-09-30",
+        "retrievalDate": "2026-12-31",
+        "quote": "An employer shall not use a workplace surveillance tool that uses artificial intelligence on employees for either of the following: (1) Recognizing, or making inferences or predictions about, an individual’s emotional state. (2) Collecting neural data.",
+        "summary": "Chaptered text of AB 1883 (Chapter 853, approved and filed September 30, 2026). Adds Labor Code Part 5.8 (§§ 1580-1583): bans AI workplace surveillance tools that recognize or infer employees’ emotional state or collect neural data; allows safety uses; exempts specified federal-contract aircraft and national-security/military/space/defense work; allows $500 penalty per violation recoverable by employee, Labor Commissioner or public prosecutor; preserves more protective local ordinances. Effective January 1, 2027 under the general California rule.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Labor Code Part 5.8.",
+        "archiveUrl": "https://web.archive.org/web/20261224124456id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900112",
+        "title": "California AB 1979, Chapter 854, health care services AI",
+        "kind": "primary_document",
+        "publisher": "California Legislative Information",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+        "publicationDate": "2026-09-30",
+        "retrievalDate": "2026-12-31",
+        "quote": "A health facility, clinic, physician’s office, or office of a group practice shall not use or deploy a tool, system, or device that includes artificial intelligence to ... independently perform any clinical function that is required by law to be performed by a person with a professional license.",
+        "summary": "Chaptered text of AB 1979 (Chapter 854, approved and filed September 30, 2026). Requires health facilities, clinics, physician offices and group practices to ensure licensed professionals retain independent professional judgment when care is informed by clinical decision support; bars AI from independently performing licensed clinical functions; makes physician violations subject to medical board jurisdiction; treats health-care chatbots as providers under the Confidentiality of Medical Information Act; excludes non-judgment documentation and communication. Effective January 1, 2027 under the general California rule.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Business and Professions Code § 22758.5 and Civil Code §§ 56.05-56.06.",
+        "archiveUrl": "https://web.archive.org/web/20261005202619id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900113",
+        "title": "California SB 574, Chapter 858, attorneys, arbitrators and generative AI",
+        "kind": "primary_document",
+        "publisher": "California Legislative Information",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574",
+        "publicationDate": "2026-09-30",
+        "retrievalDate": "2026-12-31",
+        "quote": "An attorney shall not delegate the practice of law to generative artificial intelligence.",
+        "summary": "Chaptered text of SB 574 (Chapter 858, approved and filed September 30, 2026). Prohibits attorneys from delegating the practice of law to generative AI; requires protection of confidential and personal information, reasonable verification and correction of AI outputs and citations, and disclosure of generative-AI use for court filings; bars arbitrators from delegating decisionmaking to generative AI and requires disclosure of out-of-record AI information; requires personal verification of filed citations and directs the Judicial Council to revisit standards. Effective January 1, 2027 under the general California rule.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Business and Professions Code § 6068.1 and Code of Civil Procedure §§ 128.7, 180 and 1282.1.",
+        "archiveUrl": "https://web.archive.org/web/20261213141157id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900114",
+        "title": "California Constitution, Article IV, section 8, effective-date rule",
+        "kind": "primary_document",
+        "publisher": "California Legislative Information",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=IV&lawCode=CONS",
+        "publicationDate": "2026-12-20",
+        "retrievalDate": "2026-12-31",
+        "quote": "Except as provided in paragraphs (2) and (3) of this subdivision, a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period from the date of enactment of the statute.",
+        "summary": "Official California Constitution Article IV, section 8(c)(1), showing the general effective-date rule for regular-session statutes, with exceptions for certain second-year bills and urgency/tax/appropriation statutes. The four chaptered California bills cited in this dispatch were approved and filed in September 2026 and do not contain urgency clauses, so this rule fixes their January 1, 2027 effective date.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the official leginfo text through a Wayback Machine capture on December 31, 2026; reviewed section 8(c).",
+        "archiveUrl": "https://web.archive.org/web/20261220124836id_/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?chapter=&article=IV&lawCode=CONS&division=&title=&part=",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900115",
+        "title": "Washington Engrossed Substitute House Bill 2225, Chapter 168, AI companion chatbots",
+        "kind": "primary_document",
+        "publisher": "Washington State Legislature / Office of the Secretary of State",
+        "sourceUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+        "publicationDate": "2026-03-24",
+        "retrievalDate": "2026-12-31",
+        "quote": "An operator must provide a clear and conspicuous disclosure that an AI companion chatbot is artificially generated and not human ... at the beginning of the interaction; and ... at least every three hours during continued interaction.",
+        "summary": "Session law PDF for ESHB 2225, Chapter 168, Laws of 2026, approved March 24, 2026; effective date January 1, 2027. Requires AI companion chatbot operators to disclose artificial status at start and every three hours (every hour when the operator knows the user is a minor or the bot is directed to minors), avoid claiming to be human or contradicting the notice, prevent sexually explicit content and listed manipulative engagement techniques for minors, maintain and publicly describe self-harm/suicidal-ideation protocols and disclose crisis referral counts. Enforceable under the Consumer Protection Act.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded and read the official session-law PDF from lawfilesext.leg.wa.gov on December 31, 2026; reviewed sections 1-9, including effective date and enforcement section.",
+        "archiveUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900116",
+        "title": "Washington Engrossed Second Substitute House Bill 1170, Chapter 167, AI disclosures and provenance",
+        "kind": "primary_document",
+        "publisher": "Washington State Legislature / Office of the Secretary of State",
+        "sourceUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf",
+        "publicationDate": "2026-03-24",
+        "retrievalDate": "2026-12-31",
+        "quote": "Covered provider means a person or entity that creates, codes, or otherwise produces a generative artificial intelligence system that has over 1,000,000 monthly users and is publicly accessible within the geographic boundaries of the state to consumers for personal use.",
+        "summary": "Session law PDF for E2SHB 1170, Chapter 167, Laws of 2026, approved March 24, 2026; effective February 1, 2027. Requires covered providers with over one million monthly users to include provenance data in created or materially altered images, video and audio where commercially and technically reasonable, and use reasonable methods to make it difficult to remove; excludes B2B and video-game uses; requires government agencies to disclose consumer interactions with AI systems; only the Attorney General may enforce the consumer chapter under the Consumer Protection Act.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded and read the official session-law PDF from lawfilesext.leg.wa.gov on December 31, 2026; reviewed sections 1-9, including effective date.",
+        "archiveUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900117",
+        "title": "Georgia Senate Bill 444, Act 411, private review agents and AI",
+        "kind": "primary_document",
+        "publisher": "Georgia General Assembly",
+        "sourceUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+        "publicationDate": "2026-05-05",
+        "retrievalDate": "2026-12-31",
+        "quote": "Such systems shall not issue an adverse determination to a patient until a natural person qualifying as a private review agent or a utilization review entity conducts a utilization review in which a clinical peer participates. In no event shall artificial intelligence systems ... supersede the judgment of such clinical peer.",
+        "summary": "Official signed Georgia Act 411 (SB 444), approved May 5, 2026; effective January 1, 2027. Amends Title 33, Chapter 46 by adding § 33-46-7.1: private review agents and utilization review entities may use AI and other software in utilization review, but AI may not issue an adverse determination until a natural person acting as a private review agent or utilization review entity conducts a review in which a clinical peer participates, and AI may not supersede the clinical peer’s judgment.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official signed act PDF from the Georgia General Assembly API on December 31, 2026; read Sections 1-3. Also checked the official bill status history showing Act 411 signed May 5, 2026 and effective January 1, 2027.",
+        "archiveUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-731002",
+        "title": "Colorado Attorney General cover letter on ADMT and Chatbot Safety Act rules",
+        "kind": "primary_document",
+        "publisher": "Colorado Department of Law, Office of the Attorney General",
+        "sourceUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+        "publicationDate": "2026-12-11",
+        "retrievalDate": "2026-12-27",
+        "quote": "The ADMT Act rules take effect on January 14, 2027. Given the complexity of the Act and the time entities will need to come into compliance now that these rules are final, our office will not take enforcement action under the ADMT Act for the first three months after the effective date.",
+        "summary": "December 11, 2026 letter from Attorney General Phil Weiser transmitting final rules adopted November 19 and filed December 9 after more than 300 written comments. It states the rules take effect January 14, 2027; commits not to enforce the ADMT Act for the first three months; says notice and cure under C.R.S. 6-1-1706 will apply afterward except for knowing or repeated violations; and asks the General Assembly to clarify application to government entities and schools and Colorado Privacy Act exceptions.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official three-page PDF from coag.gov and reviewed the full text.",
+        "archiveUrl": "https://coag.gov/app/uploads/2026/12/2026.12.11-ADMT-Chatbot-Cover-Letter_.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-27",
+            "summary": "Retrieved and reviewed the official record."
+          }
+        ]
+      },
+      {
+        "id": "EV-731003",
+        "title": "Colorado Senate Bill 26-189, Chapter 131, Session Laws of Colorado 2026",
+        "kind": "primary_document",
+        "publisher": "Colorado General Assembly",
+        "sourceUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+        "publicationDate": "2026-05-14",
+        "retrievalDate": "2026-12-27",
+        "quote": "this act takes effect January 1, 2027 ... This act applies to consequential decisions made on or after January 1, 2027.",
+        "summary": "Signed Act of SB26-189, the Automated Decision-Making Technology Act, approved May 14, 2026 as Chapter 131. It repeals and reenacts part 17 of article 1 of title 6, C.R.S., effective January 1, 2027 except specified provisions effective upon passage, and covers consequential decisions in education, employment, housing, financial or lending services, insurance, health care and essential government services and public benefits.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official session-law PDF from leg.colorado.gov and reviewed the definitions, duties and effective-date section.",
+        "archiveUrl": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-27",
+            "summary": "Retrieved and reviewed the official record."
+          }
+        ]
+      },
+      {
+        "id": "EV-731004",
+        "title": "Colorado House Bill 26-1263, Chapter 208, Session Laws of Colorado 2026",
+        "kind": "primary_document",
+        "publisher": "Colorado General Assembly",
+        "sourceUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+        "publicationDate": "2026-05-29",
+        "retrievalDate": "2026-12-27",
+        "quote": "ON AND AFTER JANUARY 1, 2027, AN OPERATOR SHALL CLEARLY AND CONSPICUOUSLY DISCLOSE TO A USER THAT A CONVERSATIONAL ARTIFICIAL INTELLIGENCE SERVICE IS ARTIFICIAL INTELLIGENCE.",
+        "summary": "Signed Act of HB26-1263, the Conversational AI Service Operator Requirements Act, approved May 29, 2026 as Chapter 208. It defines conversational AI services and exclusions, requires age estimation and minor protections, disclosures, crisis-referral and self-harm protocols, limits on false professional representations, and annual reporting beginning July 1, 2027. Operative duties apply on and after January 1, 2027; the act itself took effect August 12, 2026 subject to referendum.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official seven-page session-law PDF from leg.colorado.gov and reviewed the operative sections.",
+        "archiveUrl": "https://leg.colorado.gov/laws/session-laws/HB26-1263/208/download",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-27",
+            "summary": "Retrieved and reviewed the official record."
+          }
+        ]
+      },
+      {
+        "id": "EV-732500",
+        "title": "Illinois Register Vol. 50 Issue 51: IDHR proposed amendments to 56 Ill. Adm. Code 2520 (50 Ill. Reg. 16982)",
+        "kind": "regulatory_filing",
+        "publisher": "Illinois Department of Human Rights / Illinois Secretary of State",
+        "sourceUrl": "https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+        "publicationDate": "2026-12-18",
+        "retrievalDate": "2026-12-30",
+        "quote": "The amendments would also add new Sections to implement the notice provisions of Public Act 103-804, which requires employers to provide notice when using artificial intelligence for employment decisions.",
+        "summary": "Official Illinois Register issue dated December 18, 2026 (Volume 50, Issue 51). Pages 16982-16997 contain the IDHR Notice of Proposed Amendments to 56 Ill. Adm. Code 2520: amendment to 2520.110 and new Sections 2520.900 and 2520.910, with statutory authority cited to 775 ILCS 5/2-102(L), 7-101(A) and 7-105(A). The notice sets written comment and hearing procedures and appends the proposed redline text, including notice duties, exemptions, required notice content, accessibility and three-year AI record retention.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Reviewed the archived official PDF (108-page register; IDHR notice at pp. 24-39 / register pp. 16982-16997) on December 30, 2026 after the ilsos.gov URL timed out from this environment; also rendered a page image to confirm proposed redline additions versus struck text. Archived URL used for access.",
+        "archiveUrl": "https://web.archive.org/web/20261220221709id_/https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-30",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-731000",
+        "title": "Colorado ADMT and Conversational AI Service Rules, 4 CCR 904-6",
+        "kind": "primary_document",
+        "publisher": "Colorado Department of Law, Office of the Attorney General",
+        "sourceUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+        "publicationDate": "2026-12-09",
+        "retrievalDate": "2026-12-27",
+        "quote": "Rule 1 General Applicability ... 1.3 Effective Date These rules shall become effective by the effective date published by the Secretary of State in the Colorado Code of Regulations.",
+        "summary": "Official 76-page adopted rules implementing SB26-189, the Automated Decision-Making Technology Act, and HB26-1263, the Chatbot Safety Act. The rules address definitions, consumer communications, multiparty arrangements, developer documentation, material influence and de minimis factors, adverse-outcome disclosures, consumer access and correction rights, meaningful human review, chatbot exclusions, age estimation, minor protections, false professional representations and annual reporting.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official PDF from coag.gov and reviewed the operative rule text; the PDF was also preserved locally.",
+        "archiveUrl": "https://coag.gov/app/uploads/2026/12/AdoptedRules02026-00360.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-27",
+            "summary": "Retrieved and reviewed the official record."
+          }
+        ]
+      },
+      {
+        "id": "EV-900201",
+        "title": "Vermont Act 75, Use of Synthetic Media in Elections",
+        "kind": "primary_document",
+        "publisher": "Vermont General Assembly",
+        "sourceUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+        "publicationDate": "2026-03-05",
+        "retrievalDate": "2026-12-31",
+        "quote": "A person shall not, within 90 days before an election in Vermont, publish, communicate, or otherwise distribute synthetic media that the person knows is deceptive and fraudulent synthetic media unless the person includes a disclosure in the synthetic media stating: “This media has been manipulated or generated by digital technology and depicts speech or conduct that did not occur.”",
+        "summary": "Enacted Vermont Act 75 (S.23), signed March 5, 2026, adding 17 V.S.A. chapter 35, subchapters 4 and 5. Requires a disclosure for known deceptive and fraudulent synthetic media within 90 days before an election, with readable text for the full duration of a video and periodic spoken warnings for audio; exempts news, satire/parody, telecom/interactive-computer-service providers and other categories; sets civil fines up to $1,000 (higher for violence or repeat violations) and candidate injunctive relief; authorizes civil investigative demands. Section 2042(a)(3) contains the criminal-prosecution warning later severed by the court.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded and read the official enacted Act 75 PDF from legislature.vermont.gov on December 31, 2026.",
+        "archiveUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-900203",
+        "title": "Poitras v. Clark, Opinion and Order granting motion to dismiss (Doc. 49)",
+        "kind": "primary_document",
+        "publisher": "U.S. District Court for the District of Vermont (via GovInfo)",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+        "publicationDate": "2026-12-22",
+        "retrievalDate": "2026-12-31",
+        "quote": "For the reasons set forth above, Defendants’ motion to dismiss (ECF No. 39) is granted.",
+        "summary": "Opinion and order filed December 22, 2026 in Poitras v. Clark, No. 2:26-cv-234. Grants defendants’ motion to dismiss all claims and denies leave to amend. Holds Act 75 regulates deceptive and fraudulent speech and does not reach true speech; rejects viewpoint, speaker, compelled-speech, overbreadth and prior-restraint claims; applies exacting scrutiny and finds the disclosure requirement sufficiently related to election integrity; rejects vagueness challenges but severs § 2042(a)(3)’s criminal-prosecution warning; holds the CID was substantially related to a sufficiently important interest; dismisses personal-capacity claims on qualified immunity and retaliation grounds.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official 51-page PDF from GovInfo on December 31, 2026 and read the procedural history, First Amendment, vagueness, CID and conclusion sections.",
+        "archiveUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-31",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-900109",
+    "recordUpdates": [],
+    "relatedStories": [
+      "colorado-ai-rules-admt-chatbot-2027",
+      "understanding-californias-frontier-ai-bills",
+      "illinois-ai-employment-notice-rules-2026"
+    ],
+    "knownLimitations": [
+      "The Illinois and New York summaries paraphrase long statutes; the cited official pages and PDF control over this roundup. This is not legal advice.",
+      "California chaptered texts were retrieved through Wayback Machine captures of the official leginfo pages because the live site blocked automated requests; the chaptered text and the constitutional effective-date rule were reviewed.",
+      "Washington HB 1170 takes effect February 1, 2027, not January 1; it is included because it falls shortly after the New Year commencement date.",
+      "Colorado’s rules were covered in a separate December 27 dispatch; this roundup cites the existing primary evidence and does not re-analyze every rule.",
+      "The body format is a sequence of plain-text claim paragraphs, so the comparison is expressed state by state rather than as a rendered Markdown table.",
+      "We did not test any product for compliance, review every 2027 state law, or analyze federal law, local ordinances or agency enforcement beyond the cited records.",
+      "Effective dates and duties can change through amendments, rulemaking, litigation or agency guidance; the snapshot is December 31, 2026."
+    ],
+    "unresolvedQuestions": [
+      "How will New York’s DIGIT office and Illinois’s Emergency Management Agency implement registration, fee assessments, confidentiality and federal-compliance designations in practice?",
+      "Will New York or Illinois issue rules or guidance clarifying how open-weight releases, fine-tunes and downstream deployers are treated?",
+      "Will Colorado’s General Assembly clarify the ADMT Act’s coverage of government entities and schools or its privacy-law exceptions?",
+      "How will California courts apply AB 1979 and SB 574 to mixed human-AI workflows, and will Washington’s HB 1170 provenance standard be technically feasible for smaller model providers?",
+      "Will the California AB 1 and SB 27 bills advance in 2027, and will Illinois finalize its proposed AI employment-notice rules?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+    },
+    "socialCard": {
+      "title": "2027 AI rules: what developers face"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "New York and Illinois start frontier-model safety duties Jan. 1; California, Georgia and Washington add use-specific AI rules. Our roundup maps thresholds, duties, open-weight treatment and a developer checklist. https://theopenfrontier.org/ledger/ai-regulatory-landscape-entering-2027/?utm_source=x&utm_medium=social&utm_campaign=dec31_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/ai-regulatory-landscape-entering-2027",
+    "base": "main",
+    "prNumber": 73,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/73",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2026-12-31T13:47:48.981Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #73 into durable editorial state"
+    }
+  ]
+}

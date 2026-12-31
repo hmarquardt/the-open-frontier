@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T13:32:15.472Z",
+  "updatedAt": "2026-12-31T13:48:24.269Z",
   "lastDiscoveryAt": "2026-12-31T13:31:09.584Z",
   "lastBriefingDate": "2026-12-30",
   "discoveryIntervalMinutes": 240,
@@ -13,6 +13,17 @@
       "updatedAt": "2026-12-27T22:43:44.846Z",
       "prNumber": 45,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/45",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "ai-regulatory-landscape-entering-2027": {
+      "storyId": "ai-regulatory-landscape-entering-2027",
+      "slug": "ai-regulatory-landscape-entering-2027",
+      "title": "The AI Regulatory Landscape Entering 2027: What Independent Developers Need to Know",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "prNumber": 73,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/73",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -170,6 +181,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "five-governors-frontier-ai-framework-2026": {
+      "storyId": "five-governors-frontier-ai-framework-2026",
+      "slug": "five-governors-frontier-ai-framework-2026",
+      "title": "Five Democratic governors propose frontier AI safety framework",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "prNumber": 75,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/75",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "four-state-frontier-ai-injunction": {
       "storyId": "four-state-frontier-ai-injunction",
       "slug": "four-state-frontier-ai-injunction",
@@ -277,6 +299,17 @@
       "updatedAt": "2026-12-30T21:31:21.951Z",
       "prNumber": 71,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/71",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "korea-frontier-ai-competition-notice-2026": {
+      "storyId": "korea-frontier-ai-competition-notice-2026",
+      "slug": "korea-frontier-ai-competition-notice-2026",
+      "title": "Korea opens Frontier AI consortium competition with 800-point threshold",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "prNumber": 77,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/77",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -434,6 +467,17 @@
       "revision": 2,
       "actionableNoteCount": 0
     },
+    "suleyman-2027-ai-predictions-token-tax": {
+      "storyId": "suleyman-2027-ai-predictions-token-tax",
+      "slug": "suleyman-2027-ai-predictions-token-tax",
+      "title": "Suleyman’s 2027 predictions float token tax and frontier-access limits",
+      "state": "awaiting_validation",
+      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "prNumber": 76,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/76",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "tax-ai-data-centers-act": {
       "storyId": "tax-ai-data-centers-act",
       "slug": "tax-ai-data-centers-act",
@@ -454,6 +498,17 @@
       "prNumber": 3,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/3",
       "revision": 4,
+      "actionableNoteCount": 0
+    },
+    "vermont-synthetic-media-ruling-2026": {
+      "storyId": "vermont-synthetic-media-ruling-2026",
+      "slug": "vermont-synthetic-media-ruling-2026",
+      "title": "Federal court dismisses Poitras challenge to Vermont synthetic-media law",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2026-12-31T13:47:48.981Z",
+      "prNumber": 74,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/74",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "white-house-accord-fmf-assessors-2026": {
