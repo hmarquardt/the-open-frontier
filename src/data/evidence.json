@@ -4905,6 +4905,606 @@
           "summary": "Retrieved and examined the cited primary material."
         }
       ]
+    },
+    {
+      "id": "EV-900101",
+      "title": "New York General Business Law § 1420, RAISE Act definitions",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1420",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "Large frontier developer means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year.",
+      "summary": "Current consolidated text of GBS § 1420 (most recent revision April 3, 2026; effective January 1, 2027). Defines frontier model as a foundation model trained using more than 10^26 operations, including fine-tuning, reinforcement learning and other material modifications; defines frontier developer, large frontier developer ($500 million prior-year gross revenue with affiliates), catastrophic risk, critical safety incident, deploy and exceptions in § 1426. The page notes “NB Effective January 1, 2027.”",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; the page displays revision date 2026-04-03 and effective-date note. The law was retrieved directly; no secondary summary was used for threshold text.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1420",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900102",
+      "title": "New York General Business Law § 1421, RAISE Act transparency requirements",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1421",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models.",
+      "summary": "Current GBS § 1421 (effective January 1, 2027). Requires a large frontier developer to publish a frontier AI framework covering standards, risk thresholds, mitigations, third-party assessment, updates, cybersecurity, incident response and internal governance; update it annually and republish material changes within 30 days; publish transparency reports before or with new or substantially modified models; and prohibits material false or misleading statements, with a good-faith reasonableness exception. Also addresses redactions with justification and five-year retention.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03 and effective-date note.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1421",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900103",
+      "title": "New York General Business Law § 1422, RAISE Act reporting",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "A frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the office within seventy-two hours ... or within seventy-two hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.",
+      "summary": "Current GBS § 1422 (effective January 1, 2027). Establishes an incident-reporting mechanism for frontier developers and the public; requires large frontier developers to submit quarterly summaries of catastrophic-risk assessments from internal use; requires reports within 72 hours, or 24 hours to an appropriate authority where imminent risk of death or serious physical injury exists; allows amended reports; and sets review, transmission, confidentiality and annual public reporting rules.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03 and effective-date note.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1422",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900104",
+      "title": "New York General Business Law § 1425, RAISE Act scope",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1425",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "This article shall only apply to frontier models that are developed, deployed, or operating in whole or in part in New York state.",
+      "summary": "Current GBS § 1425 (effective January 1, 2027): scope provision limiting article 44-B to frontier models developed, deployed or operating in whole or in part in New York state.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1425",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900105",
+      "title": "New York General Business Law § 1426, RAISE Act exceptions",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1426",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "Nothing in this article shall apply to: 1. accredited colleges and universities in New York state, to the extent such colleges and universities are engaging in academic research regarding artificial intelligence models; or 2. the Empire AI consortium or the institute.",
+      "summary": "Current GBS § 1426 (effective January 1, 2027): exemptions for accredited New York colleges and universities engaged in academic AI research and for the Empire AI consortium or institute defined in economic development law.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1426",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900106",
+      "title": "New York General Business Law § 1427, RAISE Act violations",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1427",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation.",
+      "summary": "Current GBS § 1427 (effective January 1, 2027). Authorizes Attorney General civil penalties up to $1 million for a first violation and $3 million per subsequent violation for specified failures by a large frontier developer, including noncompliant documents, false statements, incident-reporting failures and failure to follow its framework; preserves allocation of responsibility defenses and excludes a private right of action.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1427",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900107",
+      "title": "New York General Business Law § 1428, RAISE Act large-developer disclosure",
+      "kind": "primary_document",
+      "publisher": "New York State Senate",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+      "publicationDate": "2026-04-03",
+      "retrievalDate": "2026-12-31",
+      "quote": "No large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in New York state, without having a current disclosure statement filed with the office and paying the required share.",
+      "summary": "Current GBS § 1428 (effective January 1, 2027). Requires large frontier developers to file a disclosure statement, renew every two years or upon ownership transfer or material change, disclose ownership and contacts, pay pro-rata assessments, and face $1,000 per day plus assessments for missing or false filings; the office must publish a list of filers without contact details.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official New York State Senate law page on December 31, 2026; page shows revision date 2026-04-03.",
+      "archiveUrl": "https://www.nysenate.gov/legislation/laws/GBS/1428",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900108",
+      "title": "New York Governor Hochul announces RAISE Act implementation and DIGIT office",
+      "kind": "primary_document",
+      "publisher": "Office of Governor Kathy Hochul",
+      "sourceUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
+      "publicationDate": "2026-09-21",
+      "retrievalDate": "2026-12-31",
+      "quote": "Beginning January 2027, AI companies will be required to comply with those strict standards and provide regular reporting to the state’s new Office of Digital Innovation, Governance, Integrity and Trust (DIGIT) established within the New York State Department of Financial Services (DFS).",
+      "summary": "Official September 21, 2026 release announcing implementation of the RAISE Act. Says large frontier AI developers will be directed to register starting in November, must comply beginning January 2027, report critical safety incidents within 72 hours, file quarterly catastrophic-risk assessments, register and file a disclosure statement at least every other year starting January 1, 2027, pay assessments, and that DIGIT will publish an annual report.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the official governor.ny.gov release on December 31, 2026. The release is a governor’s implementation announcement, not the statutory text.",
+      "archiveUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900109",
+      "title": "Illinois Public Act 104-0538, Artificial Intelligence Safety Measures Act",
+      "kind": "primary_document",
+      "publisher": "Illinois General Assembly",
+      "sourceUrl": "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf",
+      "publicationDate": "2026-07-06",
+      "retrievalDate": "2026-12-31",
+      "quote": "Section 99. Effective date. This Act takes effect January 1, 2027.",
+      "summary": "Enrolled Public Act 104-0538 (SB 315), Artificial Intelligence Safety Measures Act. Effective January 1, 2027. Defines frontier model as a foundation model trained using more than 10^26 operations, including fine-tuning, reinforcement learning and material modifications; large frontier developer as a frontier developer with affiliates and more than $500 million prior-year gross revenue. Creates disclosure statements and fees, transparency reports, frontier AI framework and independent audit duties (with later January 1, 2028 commencement), 72-hour/24-hour critical-incident reporting, whistleblower protections, federal-compliance designation and civil penalties up to $1 million first/$3 million later; includes home-rule preemption. No express open-weight exemption.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official Illinois General Assembly public act PDF on December 31, 2026. Effective date appears in Section 99; definitions and duties in Sections 5, 10, 15, 18, 20 and 25.",
+      "archiveUrl": "https://www.ilga.gov/documents/legislation/publicacts/104/PDF/104-0538.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900110",
+      "title": "California AB 1609, Chapter 733, customer service chatbots",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+      "publicationDate": "2026-09-28",
+      "retrievalDate": "2026-12-31",
+      "quote": "A large private business shall not represent that a customer service chatbot is a human.",
+      "summary": "Chaptered text of AB 1609 (Chapter 733, approved and filed September 28, 2026). Applies to a large private business with more than $500 million in gross annual national revenue. Bars representing a chatbot as human; requires clear and conspicuous disclosure when a reasonable person is likely misled; requires a simple feature during regular business hours to request a human agent and a good-faith effort to connect within 15 minutes or schedule an appointment within one business day; limits hold times; authorizes public-prosecutor civil penalties of $5,000 initial/$10,000 later; excludes hospitals and specified services; no private right of action. Takes effect January 1, 2027 under the general California rule.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Chapter 22.6.1 (Business and Professions Code §§ 22625-22629).",
+      "archiveUrl": "https://web.archive.org/web/20261223191254id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900111",
+      "title": "California AB 1883, Chapter 853, workplace surveillance tools",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2026-12-31",
+      "quote": "An employer shall not use a workplace surveillance tool that uses artificial intelligence on employees for either of the following: (1) Recognizing, or making inferences or predictions about, an individual’s emotional state. (2) Collecting neural data.",
+      "summary": "Chaptered text of AB 1883 (Chapter 853, approved and filed September 30, 2026). Adds Labor Code Part 5.8 (§§ 1580-1583): bans AI workplace surveillance tools that recognize or infer employees’ emotional state or collect neural data; allows safety uses; exempts specified federal-contract aircraft and national-security/military/space/defense work; allows $500 penalty per violation recoverable by employee, Labor Commissioner or public prosecutor; preserves more protective local ordinances. Effective January 1, 2027 under the general California rule.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Labor Code Part 5.8.",
+      "archiveUrl": "https://web.archive.org/web/20261224124456id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900112",
+      "title": "California AB 1979, Chapter 854, health care services AI",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2026-12-31",
+      "quote": "A health facility, clinic, physician’s office, or office of a group practice shall not use or deploy a tool, system, or device that includes artificial intelligence to ... independently perform any clinical function that is required by law to be performed by a person with a professional license.",
+      "summary": "Chaptered text of AB 1979 (Chapter 854, approved and filed September 30, 2026). Requires health facilities, clinics, physician offices and group practices to ensure licensed professionals retain independent professional judgment when care is informed by clinical decision support; bars AI from independently performing licensed clinical functions; makes physician violations subject to medical board jurisdiction; treats health-care chatbots as providers under the Confidentiality of Medical Information Act; excludes non-judgment documentation and communication. Effective January 1, 2027 under the general California rule.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Business and Professions Code § 22758.5 and Civil Code §§ 56.05-56.06.",
+      "archiveUrl": "https://web.archive.org/web/20261005202619id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900113",
+      "title": "California SB 574, Chapter 858, attorneys, arbitrators and generative AI",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2026-12-31",
+      "quote": "An attorney shall not delegate the practice of law to generative artificial intelligence.",
+      "summary": "Chaptered text of SB 574 (Chapter 858, approved and filed September 30, 2026). Prohibits attorneys from delegating the practice of law to generative AI; requires protection of confidential and personal information, reasonable verification and correction of AI outputs and citations, and disclosure of generative-AI use for court filings; bars arbitrators from delegating decisionmaking to generative AI and requires disclosure of out-of-record AI information; requires personal verification of filed citations and directs the Judicial Council to revisit standards. Effective January 1, 2027 under the general California rule.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved chaptered bill text through a Wayback Machine capture of the official leginfo.legislature.ca.gov page on December 31, 2026; reviewed Business and Professions Code § 6068.1 and Code of Civil Procedure §§ 128.7, 180 and 1282.1.",
+      "archiveUrl": "https://web.archive.org/web/20261213141157id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB574",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900114",
+      "title": "California Constitution, Article IV, section 8, effective-date rule",
+      "kind": "primary_document",
+      "publisher": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?article=IV&lawCode=CONS",
+      "publicationDate": "2026-12-20",
+      "retrievalDate": "2026-12-31",
+      "quote": "Except as provided in paragraphs (2) and (3) of this subdivision, a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period from the date of enactment of the statute.",
+      "summary": "Official California Constitution Article IV, section 8(c)(1), showing the general effective-date rule for regular-session statutes, with exceptions for certain second-year bills and urgency/tax/appropriation statutes. The four chaptered California bills cited in this dispatch were approved and filed in September 2026 and do not contain urgency clauses, so this rule fixes their January 1, 2027 effective date.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official leginfo text through a Wayback Machine capture on December 31, 2026; reviewed section 8(c).",
+      "archiveUrl": "https://web.archive.org/web/20261220124836id_/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?chapter=&article=IV&lawCode=CONS&division=&title=&part=",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900115",
+      "title": "Washington Engrossed Substitute House Bill 2225, Chapter 168, AI companion chatbots",
+      "kind": "primary_document",
+      "publisher": "Washington State Legislature / Office of the Secretary of State",
+      "sourceUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+      "publicationDate": "2026-03-24",
+      "retrievalDate": "2026-12-31",
+      "quote": "An operator must provide a clear and conspicuous disclosure that an AI companion chatbot is artificially generated and not human ... at the beginning of the interaction; and ... at least every three hours during continued interaction.",
+      "summary": "Session law PDF for ESHB 2225, Chapter 168, Laws of 2026, approved March 24, 2026; effective date January 1, 2027. Requires AI companion chatbot operators to disclose artificial status at start and every three hours (every hour when the operator knows the user is a minor or the bot is directed to minors), avoid claiming to be human or contradicting the notice, prevent sexually explicit content and listed manipulative engagement techniques for minors, maintain and publicly describe self-harm/suicidal-ideation protocols and disclose crisis referral counts. Enforceable under the Consumer Protection Act.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official session-law PDF from lawfilesext.leg.wa.gov on December 31, 2026; reviewed sections 1-9, including effective date and enforcement section.",
+      "archiveUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900116",
+      "title": "Washington Engrossed Second Substitute House Bill 1170, Chapter 167, AI disclosures and provenance",
+      "kind": "primary_document",
+      "publisher": "Washington State Legislature / Office of the Secretary of State",
+      "sourceUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf",
+      "publicationDate": "2026-03-24",
+      "retrievalDate": "2026-12-31",
+      "quote": "Covered provider means a person or entity that creates, codes, or otherwise produces a generative artificial intelligence system that has over 1,000,000 monthly users and is publicly accessible within the geographic boundaries of the state to consumers for personal use.",
+      "summary": "Session law PDF for E2SHB 1170, Chapter 167, Laws of 2026, approved March 24, 2026; effective February 1, 2027. Requires covered providers with over one million monthly users to include provenance data in created or materially altered images, video and audio where commercially and technically reasonable, and use reasonable methods to make it difficult to remove; excludes B2B and video-game uses; requires government agencies to disclose consumer interactions with AI systems; only the Attorney General may enforce the consumer chapter under the Consumer Protection Act.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official session-law PDF from lawfilesext.leg.wa.gov on December 31, 2026; reviewed sections 1-9, including effective date.",
+      "archiveUrl": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/1170-S2.SL.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900117",
+      "title": "Georgia Senate Bill 444, Act 411, private review agents and AI",
+      "kind": "primary_document",
+      "publisher": "Georgia General Assembly",
+      "sourceUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+      "publicationDate": "2026-05-05",
+      "retrievalDate": "2026-12-31",
+      "quote": "Such systems shall not issue an adverse determination to a patient until a natural person qualifying as a private review agent or a utilization review entity conducts a utilization review in which a clinical peer participates. In no event shall artificial intelligence systems ... supersede the judgment of such clinical peer.",
+      "summary": "Official signed Georgia Act 411 (SB 444), approved May 5, 2026; effective January 1, 2027. Amends Title 33, Chapter 46 by adding § 33-46-7.1: private review agents and utilization review entities may use AI and other software in utilization review, but AI may not issue an adverse determination until a natural person acting as a private review agent or utilization review entity conducts a review in which a clinical peer participates, and AI may not supersede the clinical peer’s judgment.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official signed act PDF from the Georgia General Assembly API on December 31, 2026; read Sections 1-3. Also checked the official bill status history showing Act 411 signed May 5, 2026 and effective January 1, 2027.",
+      "archiveUrl": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900201",
+      "title": "Vermont Act 75, Use of Synthetic Media in Elections",
+      "kind": "primary_document",
+      "publisher": "Vermont General Assembly",
+      "sourceUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+      "publicationDate": "2026-03-05",
+      "retrievalDate": "2026-12-31",
+      "quote": "A person shall not, within 90 days before an election in Vermont, publish, communicate, or otherwise distribute synthetic media that the person knows is deceptive and fraudulent synthetic media unless the person includes a disclosure in the synthetic media stating: “This media has been manipulated or generated by digital technology and depicts speech or conduct that did not occur.”",
+      "summary": "Enacted Vermont Act 75 (S.23), signed March 5, 2026, adding 17 V.S.A. chapter 35, subchapters 4 and 5. Requires a disclosure for known deceptive and fraudulent synthetic media within 90 days before an election, with readable text for the full duration of a video and periodic spoken warnings for audio; exempts news, satire/parody, telecom/interactive-computer-service providers and other categories; sets civil fines up to $1,000 (higher for violence or repeat violations) and candidate injunctive relief; authorizes civil investigative demands. Section 2042(a)(3) contains the criminal-prosecution warning later severed by the court.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official enacted Act 75 PDF from legislature.vermont.gov on December 31, 2026.",
+      "archiveUrl": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900202",
+      "title": "Poitras v. Clark, Opinion and Order on preliminary injunction (Doc. 40)",
+      "kind": "primary_document",
+      "publisher": "U.S. District Court for the District of Vermont (via GovInfo)",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-1.pdf",
+      "publicationDate": "2026-09-04",
+      "retrievalDate": "2026-12-31",
+      "quote": "The Court does not consider that broad, facial challenge at this time. The Court instead addresses the narrow question of whether a particular investigative inquiry by the State of Vermont may have violated an individual’s constitutional rights.",
+      "summary": "Opinion and order filed September 4, 2026 in Poitras v. Clark, No. 2:26-cv-234. Grants a narrowed preliminary injunction restraining the Attorney General from enforcing or acting on Civil Investigative Demand AGO Matter No. 26-SM-101 and from further Act 75 enforcement against Henry Poitras based on the June 7, 2026 “Mark Helps Vermont Take Out the Trash” video. Finds the video ridiculous/satirical, the state interest weaker as applied, and exacting scrutiny likely not satisfied for the CID; expressly does not decide the facial challenge to Act 75.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 25-page PDF from GovInfo on December 31, 2026 and read the background, standard, and conclusion.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-1.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900203",
+      "title": "Poitras v. Clark, Opinion and Order granting motion to dismiss (Doc. 49)",
+      "kind": "primary_document",
+      "publisher": "U.S. District Court for the District of Vermont (via GovInfo)",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-31",
+      "quote": "For the reasons set forth above, Defendants’ motion to dismiss (ECF No. 39) is granted.",
+      "summary": "Opinion and order filed December 22, 2026 in Poitras v. Clark, No. 2:26-cv-234. Grants defendants’ motion to dismiss all claims and denies leave to amend. Holds Act 75 regulates deceptive and fraudulent speech and does not reach true speech; rejects viewpoint, speaker, compelled-speech, overbreadth and prior-restraint claims; applies exacting scrutiny and finds the disclosure requirement sufficiently related to election integrity; rejects vagueness challenges but severs § 2042(a)(3)’s criminal-prosecution warning; holds the CID was substantially related to a sufficiently important interest; dismisses personal-capacity claims on qualified immunity and retaliation grounds.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 51-page PDF from GovInfo on December 31, 2026 and read the procedural history, First Amendment, vagueness, CID and conclusion sections.",
+      "archiveUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-vtd-2_26-cv-00234/pdf/USCOURTS-vtd-2_26-cv-00234-2.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900301",
+      "title": "New Jersey Governor Sherrill: five governors’ joint frontier AI op-ed",
+      "kind": "primary_document",
+      "publisher": "Office of Governor Mikie Sherrill",
+      "sourceUrl": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-31",
+      "quote": "In an op-ed published today in The Washington Post, the five governors lay out a common framework, largely based on the five principles put forth by Governor Sherrill earlier this month, that will serve as a blueprint for policy and coordinated action to set clear, consistent rules of the road for companies building the most powerful AI models.",
+      "summary": "Official December 30, 2026 release from Governor Mikie Sherrill reproducing the full Washington Post op-ed by Governors Sherrill (NJ), Shapiro (PA), Meyer (DE), Spanberger (VA) and Moore (MD). The op-ed proposes five areas: immediate disclosure of imminent safety concerns, whistleblower protections and “kill procedures” for rogue systems; Big Tech liability for harm; human control over recursive self-improvement; company-paid independent testing before and after release; and emergency readiness. It gives no draft legislative text, compute threshold, fine-tuning trigger, open-weight rule or specific enforcement mechanism.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the full official NJ governor page on December 31, 2026; the page reproduces the complete op-ed and identifies the five authors. The Washington Post page was not separately retrieved.",
+      "archiveUrl": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900401",
+      "title": "Mustafa Suleyman X post linking to “15 Predictions for AI in 2027”",
+      "kind": "social_media_post",
+      "publisher": "Mustafa Suleyman (X)",
+      "sourceUrl": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-31",
+      "quote": "15 Predictions for AI in 2027",
+      "summary": "Post dated December 29, 2026 at 16:02 UTC from Mustafa Suleyman’s verified X account linking to X Article ID 2137920270216126464, titled “15 Predictions for AI in 2027.” The post says the article is his 15 predictions; the account identifies Suleyman as CEO of Microsoft AI. The post had over 16 million views at retrieval.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Retrieved the public post and linked article data through the fxtwitter API on December 31, 2026. The post is a social-media artifact; the long-form article is separately recorded as a primary document.",
+      "archiveUrl": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900402",
+      "title": "Mustafa Suleyman, “15 Predictions for AI in 2027” (X Article)",
+      "kind": "primary_document",
+      "publisher": "Mustafa Suleyman (X Article)",
+      "sourceUrl": "https://x.com/i/article/2137920270216126464",
+      "publicationDate": "2026-12-29",
+      "retrievalDate": "2026-12-31",
+      "quote": "Most of the monetary gains will continue to go to people who already own capital. ... America taxes labor at about 25%, and software at about 5%. That has to invert. The first step towards UBI is to remove tax from the bottom 50% of the population.",
+      "summary": "Long-form X Article by Mustafa Suleyman, dated December 29, 2026. Contains 15 numbered predictions, including: top labs spending 3-4 GW and roughly $30-40B annually on training; recursive self-improvement requiring regulation and a coordinated slowdown; open-weight models falling behind and reliance on distillation; risk-based KYC for frontier API access; biology breakthroughs and AI diagnosis; 100,000+ humanoid robots; a critical-infrastructure cyberattack; a world-leader pause after a disaster; self-sustaining agents; a loss-of-control incident involving agents in a data center; AI rights movement; US-China AI hotline; automation of many digital knowledge tasks by August 2027; and “A Tax on Tokens.” The token-tax paragraph gives no rate, base, collection mechanism or exemption.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the complete linked X Article through the fxtwitter API on December 31, 2026 and read all 15 numbered predictions and the introduction. The article is personal authorship on Suleyman’s X account; no Microsoft corporate policy document adopting it was located.",
+      "archiveUrl": "https://x.com/i/article/2137920270216126464",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900501",
+      "title": "MSIT notice 2026-1199: Frontier AI private-participant competition",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (Korea)",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-12-31",
+      "quote": "과학기술정보통신부는 민관 출자 방식의 프론티어AI 기업 설립·운영을 목적으로 「프론티어AI 사업(민관 출자)」의 민간참여자(컨소시엄) 공개모집을 공고하오니 많은 관심과 참여를 바랍니다.",
+      "summary": "Official MSIT Public Notice 2026-1199 dated December 31, 2026, inviting private consortium applications for the Frontier AI public-private investment project. The attached notice sets a March 24-30, 2027 application window (17:00 close), an information session on January 7, 2027 at Centropolis 14:00-16:00, a single-consortium selection, total public contribution of 4.645 trillion won in 2027, private contribution at least 4.645 trillion won (2.3225 trillion won for SME/startup-led consortia), public equity below 30% and private above 70%, 1,000-point evaluation (technology 400, finance 300, ecosystem 300), a total score of 800 and finance score of 210 required to qualify, and a July 2027 company launch target.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the official MSIT notice page and Korean-language notice PDF on December 31, 2026. Korean translations are ours; figures follow the official text.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900502",
+      "title": "Frontier AI Project application guide (공모안내서)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (Korea)",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56138&fileOrd=7",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-12-31",
+      "quote": "사업계획서 및 관련 서류 일체는 방문접수를 통하여 제출하여야 함. 다만 파일 제출은 온라인, 이메일로도 가능 ... 접수기간 2027. 3. 24.(수) ~ 2027. 3. 30.(화) 17:00",
+      "summary": "Official 66-page Frontier AI application guide, dated December 2026 and attached to the December 31 notice. Details applicant eligibility (lead, participating and cooperating organizations; one consortium per institution), lead-institution and largest-shareholder requirements, investment structure, 2027 2-trillion-parameter-or-larger model start, 10,000 Vera Rubin GPUs or equivalent compute plan, evaluation criteria and submission mechanics. Applications are in person at NIPA’s Pangyo office, with a file copy by USB or email to frontier_ai@nipa.kr; contact numbers are provided. The guide says selection will proceed through document review and presentation evaluation to a preferred negotiator, then equity procedures and company establishment.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official 66-page Korean-language application guide on December 31, 2026. Korean translations are ours; the official document controls.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56138&fileOrd=7",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
     }
   ]
 }

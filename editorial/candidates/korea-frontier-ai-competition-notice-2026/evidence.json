@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-900501",
+      "title": "MSIT notice 2026-1199: Frontier AI private-participant competition",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (Korea)",
+      "sourceUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-12-31",
+      "quote": "과학기술정보통신부는 민관 출자 방식의 프론티어AI 기업 설립·운영을 목적으로 「프론티어AI 사업(민관 출자)」의 민간참여자(컨소시엄) 공개모집을 공고하오니 많은 관심과 참여를 바랍니다.",
+      "summary": "Official MSIT Public Notice 2026-1199 dated December 31, 2026, inviting private consortium applications for the Frontier AI public-private investment project. The attached notice sets a March 24-30, 2027 application window (17:00 close), an information session on January 7, 2027 at Centropolis 14:00-16:00, a single-consortium selection, total public contribution of 4.645 trillion won in 2027, private contribution at least 4.645 trillion won (2.3225 trillion won for SME/startup-led consortia), public equity below 30% and private above 70%, 1,000-point evaluation (technology 400, finance 300, ecosystem 300), a total score of 800 and finance score of 210 required to qualify, and a July 2027 company launch target.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the official MSIT notice page and Korean-language notice PDF on December 31, 2026. Korean translations are ours; figures follow the official text.",
+      "archiveUrl": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186944",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    },
+    {
+      "id": "EV-900502",
+      "title": "Frontier AI Project application guide (공모안내서)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Science and ICT (Korea)",
+      "sourceUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56138&fileOrd=7",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2026-12-31",
+      "quote": "사업계획서 및 관련 서류 일체는 방문접수를 통하여 제출하여야 함. 다만 파일 제출은 온라인, 이메일로도 가능 ... 접수기간 2027. 3. 24.(수) ~ 2027. 3. 30.(화) 17:00",
+      "summary": "Official 66-page Frontier AI application guide, dated December 2026 and attached to the December 31 notice. Details applicant eligibility (lead, participating and cooperating organizations; one consortium per institution), lead-institution and largest-shareholder requirements, investment structure, 2027 2-trillion-parameter-or-larger model start, 10,000 Vera Rubin GPUs or equivalent compute plan, evaluation criteria and submission mechanics. Applications are in person at NIPA’s Pangyo office, with a file copy by USB or email to frontier_ai@nipa.kr; contact numbers are provided. The guide says selection will proceed through document review and presentation evaluation to a preferred negotiator, then equity procedures and company establishment.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official 66-page Korean-language application guide on December 31, 2026. Korean translations are ours; the official document controls.",
+      "archiveUrl": "https://www.msit.go.kr/ssm/file/fileDown.do?atchFileNo=56138&fileOrd=7",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ]
+    }
+  ]
+}
