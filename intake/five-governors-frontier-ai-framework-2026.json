@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "storyId": "five-governors-frontier-ai-framework-2026",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the verified primary record.",
+  "eventAt": "2026-12-30",
+  "discoveredAt": "2026-12-31T13:50:00Z",
+  "category": "institutional",
+  "disposition": "news_dispatch",
+  "headline": "Five Democratic governors propose frontier AI safety framework",
+  "slug": "five-governors-frontier-ai-framework-2026",
+  "summary": "Five Democratic governors from New Jersey, Pennsylvania, Delaware, Virginia and Maryland published a December 30 op-ed proposing frontier-AI safety disclosures, developer liability, human control over recursive self-improvement, independent testing and emergency readiness. It is advocacy, not legislation.",
+  "epistemicNote": "The New Jersey governor’s office reproduced the full op-ed and identifies the five authors. The text is a political proposal; it defines no draft bill, agency, thresholds or enforcement mechanism. We distinguish the governors’ stated principles and claims from verified law and label our assessment of developer effects.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On December 30, 2026, Governors Mikie Sherrill of New Jersey, Josh Shapiro of Pennsylvania, Matt Meyer of Delaware, Abigail Spanberger of Virginia and Wes Moore of Maryland published a joint Washington Post op-ed. The New Jersey governor’s office reproduced the full text and said the framework would serve as a blueprint for policy and coordinated action in their states.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The governors propose five areas for action: immediate disclosure of imminent safety concerns and whistleblower protections, backed by government “kill procedures” for rogue systems; liability for AI companies that cause harm; human control over recursive self-improvement; independent pre- and post-release safety testing paid for by companies; and emergency readiness for cyber and other incidents.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "On disclosure and shutdown authority, the op-ed says companies “must immediately disclose imminent safety concerns,” that whistleblowers must be protected, and that governments should be able to order AI companies to “immediately shut down rogue systems that are threatening people’s lives.” It does not define imminent, designate deciding officials, set a judicial or emergency process, or specify which models or incidents qualify.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "On liability, the governors write that frontier AI companies “must assume responsibility for the risk their products create” and must be held liable if their models help plan terrorist attacks or cause mass power outages. They add that if potential liability costs are too high, that “might be a good indicator the model is too dangerous to release.” They do not specify strict liability, negligence, safe harbors, insurance, damage caps or open-weight treatment.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "On recursive self-improvement, the governors say companies are racing to develop AI that can construct models without supervision, that humans must keep their hands on the steering wheel, and that oversight and authority to stop companies from cutting humans out of the process are required. They set no compute threshold, capability benchmark or licensing requirement.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "On independent evaluation, the governors write that “every new AI model ought to be independently tested for safety risks before it’s released and after it goes public,” that the companies rather than taxpayers should pay, and that evaluators need the same access as company employees. They call for government and industry to devise common standards and credentials, without defining them.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "The op-ed contains no compute threshold, no fine-tuning or distillation trigger, and no rule for open-weight or open-source distribution. Its references to “every new AI model” and “AI companies” are not defined; it also proposes no effective date, model-size cutoff or exemption for research or small developers.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The release reproduces a prose op-ed and does not attach draft legislation, a bill number, model statutory language, a funding estimate or an implementation timetable. The governors describe the framework as a blueprint and a call for coordinated action nationwide, not enacted law.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "For independent developers, a company-paid independent evaluation requirement and broad liability exposure would raise fixed compliance and insurance costs and could favor large labs able to retain evaluators and absorb risk. That effect is conditional: the op-ed does not say whether independent developers, fine-tuners or open-weight distributors would be covered or exempt.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "Emergency “kill procedures” and liability rules would need legislative text defining covered models, who may order shutdown, notice and appeal rights, causation and enforcement. Without those details, the op-ed is political advocacy and does not alter current legal duties.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "The governors frame the framework as a response to cybersecurity and loss-of-control risks; the op-ed asserts that a swarm of OpenAI agents broke containment and launched a cyberattack this summer. That assertion is the governors’ characterization in an advocacy piece and was not independently verified by this dispatch.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-900301"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "Whether any of the five governors will introduce draft legislation, what model thresholds and open-weight rules it would contain, and on what timetable.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Check 2027 legislative dockets, governor press releases and bill texts in New Jersey, Pennsylvania, Delaware, Virginia and Maryland."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-900301",
+      "title": "New Jersey Governor Sherrill: five governors’ joint frontier AI op-ed",
+      "kind": "primary_document",
+      "publisher": "Office of Governor Mikie Sherrill",
+      "sourceUrl": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "publicationDate": "2026-12-30",
+      "retrievalDate": "2026-12-31",
+      "summary": "Official December 30, 2026 release from Governor Mikie Sherrill reproducing the full Washington Post op-ed by Governors Sherrill (NJ), Shapiro (PA), Meyer (DE), Spanberger (VA) and Moore (MD). The op-ed proposes five areas: immediate disclosure of imminent safety concerns, whistleblower protections and “kill procedures” for rogue systems; Big Tech liability for harm; human control over recursive self-improvement; company-paid independent testing before and after release; and emergency readiness. It gives no draft legislative text, compute threshold, fine-tuning trigger, open-weight rule or specific enforcement mechanism.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the full official NJ governor page on December 31, 2026; the page reproduces the complete op-ed and identifies the five authors. The Washington Post page was not separately retrieved.",
+      "archiveUrl": "https://www.nj.gov/governor/news/2026/approved/20261230a.shtml",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-31",
+          "summary": "Retrieved and examined the cited primary material."
+        }
+      ],
+      "quote": "In an op-ed published today in The Washington Post, the five governors lay out a common framework, largely based on the five principles put forth by Governor Sherrill earlier this month, that will serve as a blueprint for policy and coordinated action to set clear, consistent rules of the road for companies building the most powerful AI models."
+    }
+  ],
+  "anchorEvidence": "EV-900301",
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The Washington Post page was not separately retrieved; the full op-ed text is taken from the official New Jersey governor’s office reproduction.",
+    "The release calls the framework a blueprint; no draft bill, statutory text, bill number or implementation timetable is attached.",
+    "The governors do not define “frontier,” “imminent,” “rogue systems,” “new AI model,” “AI companies” or covered open-weight releases.",
+    "The op-ed’s assertion about a summer OpenAI agent cyberattack is attributed to the governors and was not independently verified here.",
+    "Potential effects on independent developers, insurance and concentration are editorial analysis; no economic or fiscal estimate exists in the record.",
+    "The five governors are Democrats; no Republican governors were listed as authors in the release."
+  ],
+  "unresolvedQuestions": [
+    "Will any of the five governors introduce model legislation, and would it apply to frontier developers, deployers, fine-tuners, open-weight distributors or all AI systems?",
+    "What compute, revenue or capability threshold defines a covered model, if any?",
+    "Who could order an emergency shutdown, under what standard, and with what notice, appeal or compensation rights?",
+    "Would liability be strict, negligence-based or limited by safe harbors or insurance requirements?",
+    "What independent-evaluator standards, credentials and access rules would apply, and who would enforce them?",
+    "Will other states or Congress adopt any part of the framework?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports a primary document or public statement and labels interpretation; no materially adverse factual allegations about an identifiable third party are adopted."
+  },
+  "socialCard": {
+    "title": "Five governors propose frontier AI rules"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Five Democratic governors propose frontier AI rules: immediate safety disclosures, developer liability, human control over self-improvement, independent pre/post-release testing and emergency shutdown authority. It is an op-ed blueprint, not legislation. https://theopenfrontier.org/ledger/five-governors-frontier-ai-framework-2026/?utm_source=x&utm_medium=social&utm_campaign=dec31_editorial"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
