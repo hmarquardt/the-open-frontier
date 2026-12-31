@@ -35,19 +35,19 @@ const vacancy = snapshot.vacancies[0];
 const BILL_ID = 'ab-1-assure-act';
 const BILL_PATH = `/civic-response/?bill=${BILL_ID}`;
 
-export async function checkCivicBrowser(browser, origin, shots) {
+export async function checkCivicBrowser(browser, origin, shots, captureDiagnostic) {
   for (const width of [390, 1440]) {
-    await checkReaderJourney(browser, origin, shots, width);
+    await checkReaderJourney(browser, origin, shots, width, captureDiagnostic);
   }
-  await checkArticlePanels(browser, origin, shots);
-  await checkFederalFixture(browser, origin, shots);
+  await checkArticlePanels(browser, origin, shots, captureDiagnostic);
+  await checkFederalFixture(browser, origin, shots, captureDiagnostic);
   await checkAnalyticsIsolation(browser, origin);
-  await checkRollover(browser, origin, shots);
+  await checkRollover(browser, origin, shots, captureDiagnostic);
   await checkStaleRosterAndStorageFailure(browser, origin);
 }
 
 /** Tracker → find your legislators → tracker → prepare a message, at one width. */
-async function checkReaderJourney(browser, origin, shots, width) {
+async function checkReaderJourney(browser, origin, shots, width, captureDiagnostic) {
   const context = await browser.newContext({
     viewport: { width, height: 900 },
     acceptDownloads: true,
@@ -96,13 +96,9 @@ async function checkReaderJourney(browser, origin, shots, width) {
       false,
       'a state bill must not be labelled with a congressional lifecycle',
     );
-    await page.screenshot({
-      path: join(shots, `journey-tracker-${width}.png`),
-      fullPage: true,
-    });
-    // Element-level actionability is unreliable once a full-page screenshot has
-    // resized the viewport, so scroll the row's action block into view explicitly
-    // and capture the viewport.
+    await captureDiagnostic(page, join(shots, `journey-tracker-${width}.png`));
+    // Scroll the row's action block into view explicitly for a deterministic
+    // viewport capture of the action controls.
     const scrolled = await page.evaluate(() => {
       const actions = [...document.querySelectorAll('.records > li')]
         .find((item) => (item.textContent ?? '').includes('AB 1'))
@@ -115,7 +111,7 @@ async function checkReaderJourney(browser, origin, shots, width) {
     });
     assert.ok(scrolled, 'the tracker action block must exist');
     await page.waitForFunction(() => window.scrollY > 0);
-    await page.screenshot({ path: join(shots, `journey-tracker-row-${width}.png`) });
+    await captureDiagnostic(page, join(shots, `journey-tracker-row-${width}.png`));
 
     // 2. "Find your legislators" carries the bill and lands on the lookup, where
     // the state legislature — not Congress — is the recipient path.
@@ -190,9 +186,10 @@ async function checkReaderJourney(browser, origin, shots, width) {
       'federal offices must not be offered as recipients for state legislation',
     );
     assert.match(await page.locator('#civic-results').innerText(), /not its recipient/);
-    await page
-      .locator('#directory')
-      .screenshot({ path: join(shots, `journey-find-${width}.png`) });
+    await captureDiagnostic(
+      page.locator('#directory'),
+      join(shots, `journey-find-${width}.png`),
+    );
 
     // The state CTA reaches the composer without any federal selection.
     await page.locator('#civic-state-compose').click();
@@ -334,12 +331,14 @@ async function checkReaderJourney(browser, origin, shots, width) {
     assert.equal(await page.locator('#civic-message').inputValue(), '');
     assert.equal(await page.locator('[data-civic-question]:checked').count(), 0);
     assert.equal(await page.locator('input[name="civic-stance"]:checked').count(), 0);
-    await page
-      .locator('#civic-bill-context')
-      .screenshot({ path: join(shots, `journey-context-${width}.png`) });
-    await page
-      .locator('#composer')
-      .screenshot({ path: join(shots, `journey-compose-${width}.png`) });
+    await captureDiagnostic(
+      page.locator('#civic-bill-context'),
+      join(shots, `journey-context-${width}.png`),
+    );
+    await captureDiagnostic(
+      page.locator('#composer'),
+      join(shots, `journey-compose-${width}.png`),
+    );
     assert.deepEqual(errors, []);
   } finally {
     await context.close();
@@ -347,7 +346,7 @@ async function checkReaderJourney(browser, origin, shots, width) {
 }
 
 /** The article panel must appear after the introduction, not below the whole piece. */
-async function checkArticlePanels(browser, origin, shots) {
+async function checkArticlePanels(browser, origin, shots, captureDiagnostic) {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   try {
     const page = await context.newPage();
@@ -404,9 +403,10 @@ async function checkArticlePanels(browser, origin, shots) {
       (await page.locator('.civic-article--intro a[href="#civic-EV-10008"]').count()) >= 1,
       'the participation channel cites its evidence in the panel',
     );
-    await page
-      .locator('.civic-article--intro')
-      .screenshot({ path: join(shots, 'journey-article.png') });
+    await captureDiagnostic(
+      page.locator('.civic-article--intro'),
+      join(shots, 'journey-article.png'),
+    );
 
     // Generalized civic-response panels on published non-bill articles (FMVA unnumbered proposal & CA EO N-16-26)
     const generalizedChecks = [
@@ -475,7 +475,7 @@ async function checkArticlePanels(browser, origin, shots) {
  * and nothing here can reach production: the fixture lives in `tests/fixtures/`
  * and is marked as a fixture in its own contents.
  */
-async function checkFederalFixture(browser, origin, shots) {
+async function checkFederalFixture(browser, origin, shots, captureDiagnostic) {
   const { view } = federalFixture();
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   try {
@@ -538,9 +538,10 @@ async function checkFederalFixture(browser, origin, shots) {
     const draft = await page.locator('#civic-message').inputValue();
     assert.match(draft, /I support H\.R\. 11301/);
     assert.deepEqual(errors, []);
-    await page
-      .locator('#civic-bill-context')
-      .screenshot({ path: join(shots, 'journey-federal-context.png') });
+    await captureDiagnostic(
+      page.locator('#civic-bill-context'),
+      join(shots, 'journey-federal-context.png'),
+    );
 
     // After the January rollover the same record must stop reading as live business.
     const after = await context.newPage();
@@ -709,7 +710,7 @@ async function checkShortcutContrast(page) {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
 }
 
-async function checkRollover(browser, origin, shots) {
+async function checkRollover(browser, origin, shots, captureDiagnostic) {
   const page = await browser.newPage();
   const failures = [];
   page.on('pageerror', (error) => failures.push(error.message));
@@ -764,7 +765,7 @@ async function checkRollover(browser, origin, shots) {
           .isVisible(),
       );
     }
-    await page.locator('#directory').screenshot({ path: join(shots, 'civic-rollover.png') });
+    await captureDiagnostic(page.locator('#directory'), join(shots, 'civic-rollover.png'));
     await page.clock.setSystemTime(before);
     await page.goto(`${origin}/ledger/december-2026-ai-governance-timeline/`);
     await page.evaluate(() => {

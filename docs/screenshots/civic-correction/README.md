@@ -20,10 +20,12 @@ Regenerate them with:
 
 ```sh
 npm run build
-npm run check:browser     # writes full-size captures to artifacts/screenshots/
+npm run check:browser     # writes diagnostic viewport captures to artifacts/screenshots/
 ```
 
 `artifacts/` is ignored by Git; the files above are resized copies of
 `artifacts/screenshots/journey-*.png`. Nothing here is a design mock-up: every image is a capture
 of the built site, and the same run asserts the controls are at least 44px tall, focus rings are
-visible, and no civic panel overflows its container.
+visible, and no civic panel overflows its container. Diagnostic captures are bounded and
+viewport-only; if a capture fails, the run prints a warning with the path, URL and error without
+failing otherwise successful functional assertions.
