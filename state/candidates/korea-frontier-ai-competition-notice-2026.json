@@ -4,9 +4,9 @@
   "slug": "korea-frontier-ai-competition-notice-2026",
   "title": "Korea opens Frontier AI consortium competition with 800-point threshold",
   "category": "finance",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2026-12-31T14:05:00Z",
-  "updatedAt": "2026-12-31T13:47:48.981Z",
+  "updatedAt": "2026-12-31T14:21:37.884Z",
   "leadOrigin": "existing-pr-77",
   "fingerprints": {
     "billKeys": [],
@@ -252,10 +252,10 @@
     "prNumber": 77,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/77",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "f465859f56d0f7c7ad05fcea465344054d5b0f09",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/52974616120",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nKorea opens Frontier AI consortium competition with 800-point threshold\n\nRevision 1 · Initial dispatch on the verified primary record.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe notice, application guide and prior ministry plan are official Korean-language primary records&#59; translations are ours. The notice sets rules for a competition, not a final investment or company. Projected dates, equity terms and consortium membership may change&#59; developer-impact analysis is editorial.\n\n- The notice and guide are in Korean&#59; English translations and paraphrase are ours, and the Korean text controls.\n- The December 31 notice sets competition rules&#59; no consortium has been selected and no final equity, convertible-bond or investment agreement exists.\n- The notice describes a target July 2027 launch and says dates may change with domestic and external conditions.\n- The application guide’s 66-page text was reviewed for eligibility, evaluation, submission and requirements&#59; the notice and guide control over this summary.\n- The short-term top open model goal does not itself promise open weights, an open license or access for independent developers to the full frontier model.\n- Direct participation is limited to one consortium, with one application per institution&#59; no official applicant list or bid results were available at retrieval.\n- Which companies, universities and investors will form the winning consortium, and which SMEs or startups will participate&#63;\n- What final private contribution, equity split, convertible-bond terms and government consent rights are agreed in the implementation agreement&#63;\n- Will the Frontier AI company meet the 2027 target of starting a 2-trillion-parameter model and the July 2027 launch target&#63;\n- Which models will be released as open weights, under what license, and at what price or access terms for independent developers&#63;\n- How will the 10,000 Vera Rubin GPU requirement be satisfied or counted under equivalent arrangements&#63;\n\n## Right of reply\n\nReports a primary document or public statement and labels interpretation&#59; no materially adverse factual allegations about an identifiable third party are adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Korea published the formal Frontier AI competition notice on Dec. 31: applications March 24-30, 2027&#59; one consortium&#59; 1,000-point evaluation with an 800-point overall floor and 210-point finance floor&#59; 2T-parameter model target and July 2027 launch goal. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;korea-frontier-ai-competition-notice-2026&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;dec31&#95;editorial https://theopenfrontier.org/ledger/korea-frontier-ai-competition-notice-2026/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
   },
   "retries": {
     "count": 0,
@@ -273,6 +273,13 @@
       "at": "2026-12-31T13:47:48.981Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #77 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2026-12-31T14:21:37.884Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #77 (ready_for_owner_review)"
     }
   ]
 }
