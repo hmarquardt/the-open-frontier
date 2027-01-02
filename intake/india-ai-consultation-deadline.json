@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "recordUpdates": [],
+  "adverseClaims": [],
+  "publicDisclosureConfirmed": true,
+  "storyId": "india-ai-consultation-deadline",
+  "revisionNote": "Deadline follow-up: MyGov page and MyGov-hosted paper list January 31; earlier MeitY copy cited January 15 and now returns 404.",
+  "eventAt": "2027-01-02",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "India's MyGov AI consultation lists January 31 deadline; earlier MeitY copy said January 15",
+  "slug": "india-ai-consultation-deadline",
+  "summary": "India's MyGov AI consultation page and linked paper now state a January 31, 2027 comment deadline, while the earlier MeitY-hosted copy cited in our December 27 dispatch said January 15 and now returns 404. No MeitY notice reconciling the dates was located.",
+  "epistemicNote": "The current MyGov page and MyGov-hosted paper are primary records checked on January 2; the earlier MeitY copy is preserved in our corpus record EV-731100. We report the document conflict without asserting which deadline MeitY will enforce.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "The official MyGov InnovateIndia consultation page for India's AI regulatory framework, checked January 2, 2027, lists the submission period as 24 December 2026 to 31 January 2027 and the end date as 31 January 2027. It links to a MyGov-hosted copy of the 20-page consultation paper.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971002",
+        "EV-971001"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Page 20 of the MyGov-hosted paper states that comments may be submitted by 31.01.2027 through ai.regulation@meity.gov.in and the MyGov portal. The rest of the paper contains the same 26 questions and framework options as the earlier copy.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971001"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Our December 27 dispatch reported comments due January 15, 2027, based on the MeitY-hosted copy cited in that dispatch. That earlier record is preserved as EV-731100 with a January 15 deadline. The MeitY-hosted URL cited in the earlier record returned HTTP 404 when rechecked on January 2, 2027.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731100",
+        "EV-971001",
+        "EV-971002"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The two official documents therefore conflict in the historical record: the earlier MeitY-hosted copy said 15.01.2027, while the MyGov-hosted copy and MyGov page now say 31.01.2027. We located no MeitY notice explaining a change or resolving which copy controls.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-731100",
+        "EV-971001",
+        "EV-971002"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "The consultation remains a draft for stakeholder comment, not a statute. It asks whether India should rely on existing laws, amend them, use sector measures or adopt a comprehensive AI law, and covers developer and deployer duties, high-impact uses, agents, open-weight models, data and copyright, an India AI Safety Institute and implementation. No final obligations have been enacted from the paper.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971001",
+        "EV-731100"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "For participants, the safe course is to use the earlier January 15 date if possible because submitting by then satisfies both official versions, or seek confirmation from MeitY; relying solely on January 31 risks missing a deadline if the earlier copy is treated as authoritative. The current MyGov portal remains open and accepts submissions through the portal or the listed email address.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-971001",
+        "EV-971002",
+        "EV-731100"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "This update corrects the deadline in our earlier dispatch without changing its analysis of the paper's questions or its non-binding status. Developers and researchers who planned around the January 15 date have not lost the opportunity to comment on the portal's later date, but the discrepancy should be resolved with MeitY before relying on the last day.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-971001",
+        "EV-971002",
+        "EV-731100"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-971001",
+      "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India (MyGov-hosted copy)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "sourceUrl": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2027-01-02",
+      "summary": "Twenty-page consultation paper dated December 24, 2026, linked directly from the official MyGov InnovateIndia consultation page. It contains the same 26 questions and framework options as the earlier MeitY-hosted copy, but page 20 says comments may be submitted by 31.01.2027 through ai.regulation@meity.gov.in and the MyGov portal. The paper says it is a consultation draft, not a final government decision.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Comments may identify the relevant question or section of the Consultation Paper and be submitted by 31.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+      "verificationNote": "Downloaded the MyGov-linked 20-page PDF, extracted the text and checked page 20 and the full document against the earlier corpus record."
+    },
+    {
+      "id": "EV-971002",
+      "title": "Consultation Paper on AI - MyGov InnovateIndia consultation page",
+      "kind": "primary_document",
+      "publisher": "MyGov InnovateIndia (Ministry of Electronics and Information Technology, Government of India)",
+      "sourceUrl": "https://innovateindia.mygov.in/ai-consultation",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2027-01-02",
+      "summary": "Official MyGov consultation page for the AI regulatory framework paper. Checked January 2, 2027, it displays 'SUBMISSION OPEN', the period 24/12/2026 - 31/01/2027, and a timeline with start date 24 December 2026 and end date 31 January 2027. It links to the MyGov-hosted consultation paper and invites comments by PDF or JPEG through the portal or by email to ai.regulation@meity.gov.in.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://innovateindia.mygov.in/ai-consultation",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "SUBMISSION OPEN 24/12/2026 - 31/01/2027 ... Timeline 24th December 2026 Start Date 31st January 2027 End Date",
+      "verificationNote": "Retrieved the official MyGov page on January 2, 2027 and checked the displayed submission period and linked paper."
+    },
+    {
+      "id": "EV-731100",
+      "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India",
+      "kind": "primary_document",
+      "publisher": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "sourceUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2026-12-27",
+      "quote": "This document is a consultation draft and does not represent a final decision of the Government of India. ... Comments may identify the relevant question or section of the Consultation Paper and be submitted by 15.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+      "summary": "Twenty-page MeitY consultation paper dated December 24, 2026, seeking views on India’s AI regulatory framework. It reviews existing laws and harms, proposes guiding principles, presents options including existing-law enforcement, targeted amendments, sector measures, framework legislation or a comprehensive AI law, and poses 26 questions on risks, accountability across AI value chains, autonomous and agentic systems, open-weight models, data and copyright, high-impact decisions, an India AI Safety Institute, funding and implementation. Comments are due January 15, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official 20-page PDF from meity.gov.in and reviewed all 26 questions and Part 6 submission instructions.",
+      "archiveUrl": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-27",
+          "summary": "Retrieved and reviewed the official record."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-971001",
+  "relatedStories": [
+    "india-meity-ai-framework-consultation-2026"
+  ],
+  "knownLimitations": [
+    "The MeitY-hosted PDF cited in our December 27 dispatch returned HTTP 404 on January 2; we did not retrieve a fresh live copy of that earlier version.",
+    "MyGov's page and MyGov-hosted PDF both state January 31, 2027, but we found no MeitY clarification or correction notice.",
+    "The two papers otherwise appear to contain the same text; we compared the deadline page and the structure of the MyGov copy against the earlier record.",
+    "We did not submit a test comment or verify the portal's backend deadline behavior.",
+    "This update addresses the deadline discrepancy only; the 26 consultation questions and non-binding status are covered in the earlier dispatch."
+  ],
+  "unresolvedQuestions": [
+    "Will MeitY issue a correction confirming January 31 or reinstate January 15 as the operative deadline?",
+    "Why did the MeitY-hosted URL disappear, and was the MyGov-hosted copy intended to supersede it?",
+    "Will the portal and email inbox continue accepting submissions through January 31, 2027?",
+    "Will MeitY publish a summary of comments or a timetable for any legislative proposal?",
+    "Do other official copies or translations of the paper carry a third date?"
+  ],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports official consultation documents and corrects an earlier deadline record; no materially adverse factual allegation about a third party is adopted."
+  },
+  "socialCard": {
+    "title": "India AI consultation deadline"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "India's MyGov AI consultation page and linked paper now list Jan. 31, 2027 for comments. Our Dec. 27 dispatch cited an earlier MeitY-hosted copy saying Jan. 15; that URL now returns 404. Both dates are in the record. https://theopenfrontier.org/ledger/india-ai-consultation-deadline/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ]
+}
