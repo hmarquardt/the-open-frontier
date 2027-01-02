@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "recordUpdates": [],
+  "adverseClaims": [],
+  "publicDisclosureConfirmed": true,
+  "storyId": "new-york-raise-act-registrations",
+  "revisionNote": "Initial implementation follow-up on the January 1 launch, registered developers and reporting portal.",
+  "eventAt": "2027-01-01",
+  "category": "regulation",
+  "disposition": "news_dispatch",
+  "headline": "New York RAISE Act takes effect with six large frontier developers registered",
+  "slug": "new-york-raise-act-registrations",
+  "summary": "New York's RAISE Act took effect on January 1, 2027, and DIGIT named six large frontier developers that filed disclosure statements: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence. Frontier developers must report critical incidents within 72 hours.",
+  "epistemicNote": "Registration names, portal details and implementation dates come from official DFS and DIGIT pages. We treat the filing list as a public record of disclosure statements, not as evidence that each company's substantive frameworks or reports comply. Practical implications are our interpretation.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "New York's Responsible AI Safety and Education (RAISE) Act took effect on January 1, 2027. The Department of Financial Services and its DIGIT office announced that frontier AI developers operating in New York must now be registered with the state and comply with safety, transparency and incident-reporting requirements.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970701"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Beginning January 1, all covered frontier developers must report critical safety incidents to DIGIT through the RAISE Portal within 72 hours of determining an incident occurred or learning facts sufficient to establish a reasonable belief that one occurred. If an incident poses an imminent risk of death or serious physical injury, the developer must notify an appropriate authority within 24 hours.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970701",
+        "EV-970702"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "All frontier developers must publish a transparency report before or concurrently with deploying a new or substantially modified frontier model, covering contact information, release date, supported languages, output modalities, intended uses and restrictions or conditions on use. Large frontier developers must publish additional summaries of catastrophic-risk assessments and third-party evaluator involvement.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970701",
+        "EV-970702"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "Large frontier developers must also develop, implement and publish a frontier AI safety framework describing how they assess and mitigate catastrophic risks, respond to critical safety incidents, secure unreleased model weights and establish internal governance. The framework must be reviewed and updated at least annually. Large developers must submit quarterly summaries of their catastrophic-risk assessments to DIGIT, which may share them with other government authorities.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970701",
+        "EV-970702"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "For registration, a large frontier developer must maintain a current disclosure statement with DFS, renew it at least every two years or upon ownership transfer or material change, and pay required assessments. The filing is made through the secure RAISE Portal using an NY.gov ID; a large developer must identify primary, secondary and tertiary contacts and provide the information required by the portal.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970702"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "DFS defines a frontier model as a foundation model trained using more than 10 to the 26th power integer or floating-point operations, counting the original training run and any subsequent fine-tuning, reinforcement learning or material modifications to a predecessor model. A frontier developer is a person that trained or initiated training with that compute, and a large frontier developer is a frontier developer that, with affiliates, had annual gross revenues above $500 million in the preceding calendar year.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970702"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "DIGIT's published list of large frontier developers that have filed disclosure statements names Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC and SpaceX Super Intelligence LLC. The list appears both in the January 1 announcement and on the public reporting page.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970701",
+        "EV-970703"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The RAISE Portal is also open for members of the public to report suspected critical safety incidents. DIGIT says information collected through the portal will inform the state's incident response, understanding of emerging AI safety risks, coordination with government partners and future work; starting in 2028 DIGIT will issue annual reports summarizing incident reports, developments in frontier model safety and recommended changes to the Act.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970701",
+        "EV-970703"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "The six-name list records filings of disclosure statements, not a determination that each company's safety framework, transparency report, incident-reporting process or quarterly risk assessment is complete or compliant. DFS does not publish the underlying disclosure statements or incident reports on the cited pages, and the announcement does not include the companies' frameworks, reports or assessment summaries.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970701",
+        "EV-970703",
+        "EV-970704"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "This is the implementation phase of the statute covered in our December 31 roundup. The new facts since that dispatch are that the law is operative, the six large developers have filed their disclosure statements, and the public incident-reporting route is live. The roundup already described the statute's thresholds, duties and penalties; this dispatch does not repeat that framework.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970701",
+        "EV-970703",
+        "EV-970704"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "For independent developers, the immediate line is whether a model exceeds the 10^26-operation threshold; below it, the developer is not a RAISE Act frontier developer on the cited DFS definition. For larger developers, the practical burden is operational: maintain registration and contacts, publish a framework and transparency reports, establish incident-detection and escalation that can meet 72-hour and 24-hour clocks, and prepare quarterly catastrophic-risk summaries. The list of six does not exclude other developers that cross the threshold later.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970701",
+        "EV-970702",
+        "EV-970703"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "The Act's monetary penalties and enforcement provisions are not changed by the January 1 announcement. The implementation record leaves open how DIGIT will assess the adequacy of the frameworks and reports, how it will treat incidents reported during an investigation, and whether any of the six companies will publish frameworks and transparency reports that meet the statutory details.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970701",
+        "EV-970702"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-970701",
+      "title": "Governor Hochul Holds AI Developers Accountable As New York's Nation-Leading Raise Act Now In Effect",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "January 1, 2027 press release announcing that the RAISE Act is in effect. It says frontier developers operating in New York must be registered and comply with safety, transparency and incident-reporting duties, including reporting critical safety incidents to DIGIT within 72 hours and notifying appropriate authorities within 24 hours for imminent risk of death or serious physical injury. Large frontier developers must publish AI safety frameworks and transparency reports, file quarterly catastrophic-risk assessments, register and file disclosure statements at least every other year, and pay assessments. It names six large frontier developers that have registered: Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC and SpaceX Super Intelligence LLC.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Today DIGIT published that the following companies have registered with the State as large frontier developers as defined in the RAISE Act: Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC, SpaceX Super Intelligence LLC",
+      "verificationNote": "Retrieved the official DFS press release from January 1, 2027 and reviewed the requirements and registrant list."
+    },
+    {
+      "id": "EV-970702",
+      "title": "Information for Frontier Developers",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "DFS guidance page describing RAISE Act obligations. It defines frontier model as a foundation model trained using more than 10 to the 26th power operations including fine-tuning, reinforcement learning and material modifications; a frontier developer as a person who trained or initiated training; and a large frontier developer as a frontier developer with affiliates over $500 million in preceding-year gross revenue. It details incident reporting, model transparency reports, registration and biennial disclosure statements, annual framework review, quarterly catastrophic-risk summaries, enhanced transparency reports and the RAISE Portal.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970703",
+      "title": "AI Safety and Public Reporting",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/digit/public-reporting",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "DFS page giving the public a route to report suspected critical AI safety incidents through the RAISE Portal and publishing the list of registered large frontier developers. The list identifies Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC and SpaceX Super Intelligence LLC as having filed disclosure statements. It reminds readers that frontier developers must report critical safety incidents and that DIGIT maintains the list.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/digit/public-reporting",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970704",
+      "title": "Digital Safety and Technological Protections (DIGIT)",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/digit",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "DFS overview page for the Office of Digital Innovation, Governance, Integrity and Trust (DIGIT). It says DIGIT oversees implementation of the RAISE Act, sets the January 1, 2027 registration date for large frontier developers and the launch of incident reporting for frontier developers and the public, and links to the Act, the frontier-developer information page and the public reporting page.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/digit",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-970701",
+  "relatedStories": [
+    "ai-regulatory-landscape-entering-2027"
+  ],
+  "knownLimitations": [
+    "DFS publishes the names of large frontier developers that filed disclosure statements but not the underlying statements or incident reports; we could not independently review the filings.",
+    "The January 1 announcement is an implementation release, not a judicial or independent audit finding of compliance.",
+    "We did not test the RAISE Portal, confirm NY.gov ID access or contact any listed company for the contents of its framework or transparency report.",
+    "The statute's penalty provisions and private-right-of-action limits were covered in our December 31 roundup; this dispatch does not re-analyze every section.",
+    "Other large frontier developers could register later, and the list of six is a snapshot as of January 1-2, 2027."
+  ],
+  "unresolvedQuestions": [
+    "When will each of the six large developers publish a compliant frontier AI framework and model transparency report, and what will those documents contain?",
+    "How will DIGIT assess the adequacy of quarterly catastrophic-risk summaries and what criteria will it use for follow-up?",
+    "Will any listed company challenge the RAISE Act in court, and what happens to registration and reporting duties during litigation?",
+    "What incident reports, if any, have been filed since January 1, and will DIGIT publish aggregate data before its 2028 annual report?",
+    "How will DIGIT treat a frontier developer that crosses the compute threshold after January 1 but is not yet on the published list?"
+  ],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports official government records and the names of filing companies; no adverse factual allegation about the companies is adopted."
+  },
+  "socialCard": {
+    "title": "New York RAISE Act in force"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "New York's RAISE Act is in force. DIGIT named six large frontier developers that filed registration statements, and all frontier developers now face a 72-hour critical-incident reporting clock. We explain what is public—and what is not. https://theopenfrontier.org/ledger/new-york-raise-act-registrations/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ]
+}
