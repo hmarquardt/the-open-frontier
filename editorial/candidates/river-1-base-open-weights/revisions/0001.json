@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "storyId": "river-1-base-open-weights",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on the River-1-Base release, model card and three same-day license versions.",
+  "eventAt": "2026-12-31",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "category": "open-weight-research",
+  "disposition": "news_dispatch",
+  "headline": "River-1-Base releases 2.66T open weights under a custom license revised twice",
+  "slug": "river-1-base-open-weights",
+  "summary": "River AI released River-1-Base, a 2.66T-parameter, 52.8B-active base model with a native 1M-token context, on December 31. Its Hugging Face license changed three times in one day, ending with a custom Apache-style open-model license that adds a River naming condition and acceptable-use rules.",
+  "epistemicNote": "Architecture, hardware and benchmark figures are attributed to River AI's post and model card; we verified repository structure, file counts and license history directly from Hugging Face. We did not run the model or reproduce any benchmark, and license analysis is not legal advice.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "River AI published River-1-Base on Hugging Face on December 31, 2026. The company describes it as a 2.66-trillion-parameter mixture-of-experts base model with 52.8 billion active parameters per token and a native 1,048,576-token context, trained on 15.42 trillion tokens. Those architectural and training figures are company-reported specifications, not independent measurements.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-970301", "EV-970302"]
+    },
+    {
+      "id": "C-002",
+      "text": "The public repository contains 254 safetensors shards totaling about 5.32 TB in BF16, along with tokenizer, configuration and reference code, and is ungated. The model card warns that River-1-Base is a pretrained base checkpoint, not an instruction-tuned or chat model, and tells users to use raw document or code-completion prompts with explicit BOS token ID 128000.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970302", "EV-970306"]
+    },
+    {
+      "id": "C-003",
+      "text": "River's model card says the full checkpoint is stored in BF16 with selected FP32 components and that serving requires distributing the routed experts across GPUs. Its serving notes estimate roughly 1.88 TB of GPU memory when weights are packed in NVFP4/MXFP8 across 16-way expert parallelism, plus about 469 GB of host DRAM for the two Engram tables. It warns that device_map='auto' alone is not sufficient for the full 2.66T model.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970302"]
+    },
+    {
+      "id": "C-004",
+      "text": "River reports that a four-person team trained the model in about 60 days on 2,304 NVIDIA GB300 GPUs for roughly 1.38 million GPU-hours, at an illustrative $5.45-per-hour market rate yielding about $7.5 million, with 57.3% BF16-equivalent model-FLOP utilization and 97.7% median rolling 24-hour goodput. River says the estimate excludes many real costs and is not an audited invoice; no independent reproduction was located.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-970301"]
+    },
+    {
+      "id": "C-005",
+      "text": "River's own benchmark comparisons, including reported SWE-bench Verified Func, MATH, GPQA Diamond, MMLU-Pro, HumanEval+ and long-context results and a private post-cutoff evaluation set, were run by River against selected base models. River also disclosed trade-offs on SimpleQA, TriviaQA and non-English recall and said 25.5% of SwiGLU units in the first 20 layers remained dormant. We did not independently reproduce any result.",
+      "claimType": "attributed_statement",
+      "evidence": ["EV-970301"]
+    },
+    {
+      "id": "C-006",
+      "text": "The license changed three times on release day. The first commit at 12:30 UTC carried the short River-1 Permissive Model License, which allowed commercial use, fine-tuning, distillation and redistribution but required 'River' in the name of any publicly distributed or hosted derivative model.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970304", "EV-970306"]
+    },
+    {
+      "id": "C-007",
+      "text": "At 17:29 UTC River replaced that license with the River-1 Open Model License Agreement, a Llama-style agreement. It required 'River-1' at the beginning of any AI model trained, fine-tuned or otherwise improved using the materials or their outputs, did not limit that naming condition to publicly released models, allowed River to terminate for any breach, and required deletion of materials after termination. That text governed downloads made during that window and was itself replaced about five hours later.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970305", "EV-970306"]
+    },
+    {
+      "id": "C-008",
+      "text": "At 22:41 UTC River published the current River Open Model License Agreement. It uses Apache-style copyright and patent grants, permits reproduction, modification, distribution and sublicensing with notice, attribution and change-marking conditions, and does not impose restrictions on outputs generated by the model alone. Section 10 requires any AI model that is externally released, published or distributed after being created, trained, fine-tuned or otherwise improved using the Work or Derivative Works to include 'River' in its name. Section 11 incorporates an acceptable-use policy.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970303", "EV-970306"]
+    },
+    {
+      "id": "C-009",
+      "text": "The current naming condition is narrower than the second license: it applies to models externally released, published or distributed, not expressly to purely internal models, and it requires 'River' rather than 'River-1' at the start. The current text retains termination language for patent litigation and adds acceptable-use restrictions; it is a custom open-model license, not an OSI-approved open-source license, and commercial users must review those conditions rather than treat 'open weights' as unconditional permission.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970303", "EV-970305"]
+    },
+    {
+      "id": "C-010",
+      "text": "The current license permits commercial use, modification, fine-tuning, distillation and redistribution subject to notice, naming and acceptable-use terms; River's release post describes it as allowing unrestricted commercial use, research, fine-tuning, reinforcement learning and distillation by organizations of any size while requiring distributed derivatives to carry 'River' in the name.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970301", "EV-970303"]
+    },
+    {
+      "id": "C-011",
+      "text": "The text does not explicitly offer patent peace beyond its patent grant, and the acceptable-use policy bars illegal and harmful uses, unauthorized actions, privacy violations, non-consensual likeness or sexual content, and safeguard circumvention.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970301", "EV-970303"]
+    },
+    {
+      "id": "C-012",
+      "text": "The release is significant because the full weights are immediately downloadable and the license changed from a restrictive, terminable form to a broadly permissive Apache-style form with a branding condition and acceptable-use policy in a single day. Developers who downloaded the checkpoint during the 17:29-22:41 UTC window should check which license text accompanied their copy, because the repository history shows materially different terms applying to the same weights.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970303", "EV-970304", "EV-970305", "EV-970306"]
+    },
+    {
+      "id": "C-013",
+      "text": "For independent developers, the model is not a drop-in laptop or small-server deployment: the full BF16 checkpoint is about 5.32 TB and the model card's packed serving estimate is still about 1.88 TB of GPU memory plus host DRAM. The release is better suited to teams with multi-GPU or multi-node capacity that intend to fine-tune or specialize a base model, and those teams should preserve the applicable license file and plan for the naming condition on any distributed derivative.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970302", "EV-970303", "EV-970305"]
+    },
+    {
+      "id": "C-014",
+      "text": "No independent evaluation, reproduction of the training hardware or cost claims, or external legal review of the license was located in the sources reviewed. The benchmark numbers and the four-person, 60-day and $7.5 million figures should be treated as River's stated claims, not as established results.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970301", "EV-970302"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-970301",
+      "title": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "With River-1-Base, we set out to maximize both efficiencies at once: ... 2.66T total parameters at 52.8B active per token (50.4× sparsity) ... 2,304 NVIDIA GB300 GPUs ... 15.42 trillion tokens ... 1.38M GB300 GPU-hours ... ~$7.5M all-in at an example $5.45/hr market rate.",
+      "summary": "River AI's release post describes River-1-Base as a 2.66T-total-parameter, 52.8B-active-per-token model with a native 1M-token context, trained on 15.42T tokens on 2,304 NVIDIA GB300 GPUs. It reports 57.3% MFU, 97.7% rolling 24-hour goodput, roughly 1.38M GPU-hours and a ~$7.5M illustrative cost, says a four-person team built it in about 60 days, and presents vendor-run benchmark comparisons. These are company claims, not independent measurements.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official River AI post and model card; claims in the post are identified as vendor-reported.",
+      "archiveUrl": "https://river.ai/river-1-base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970302",
+      "title": "River-1-Base model card and serving notes",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/README.md",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "Weights on disk: 254 safetensors shards (4,957.64 GiB / 5.32 TB), stored in BF16 ... Engram tables ... designed to reside in host CPU DRAM while GPU HBM holds the remaining weights (~1.71 TiB / ~1.88 TB packed in NVFP4/MXFP8 including block scales ... across EP16).",
+      "summary": "Model card for the released base checkpoint. It documents 2.66T total and 52.8B active non-embedding matmul parameters, 62 layers, 1,536 routed experts with top-16 routing plus two shared experts, 1,048,576-token context, 254 safetensors shards totaling about 5.32 TB in BF16, and a base model that is not instruction-tuned or chat-ready. Serving notes estimate about 1.88 TB of GPU memory when packed in NVFP4/MXFP8 across 16-way expert parallelism plus about 469 GB of host DRAM for the two Engram tables, and say distributed sharding is required rather than relying on device_map='auto' alone.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the model card at the current commit and checked file inventory through the Hugging Face API.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/README.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970303",
+      "title": "River Open Model License Agreement (current River-1-Base LICENSE)",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/LICENSE",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "10. If You used the Work or Derivative Works to create, train, fine tune, or otherwise improve an AI model that you externally release, publish, or distribute, You shall include “River” in the name of any such AI model. 11. River’s Acceptable Use Policy.",
+      "summary": "Current license, effective December 31, 2026. It uses an Apache-style copyright and patent grant for the Work, allows reproduction, modification, distribution and sublicensing subject to notice and change-marking conditions, and does not require the license conditions for outputs. Section 10 requires 'River' in the name of any AI model externally released, published or distributed if the Work or Derivative Works were used to create, train, fine-tune or otherwise improve it. Section 11 incorporates an acceptable-use policy restricting harmful, illegal, privacy-invasive, misleading and safeguard-circumvention uses.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the current license from the pinned repository commit; compared it with earlier commits.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/LICENSE",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970304",
+      "title": "River-1 Permissive Model License (initial River-1-Base LICENSE)",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/5cda25dec1406aad29c73dbe2c087a0ec05225ba/LICENSE",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "1. Downstream Naming Requirement: Any publicly distributed or hosted derivative model, fine-tuned model, quantized model, distilled model, or other adapted model built using or derived from the Materials MUST include the word \"River\" in the model's name.",
+      "summary": "First license uploaded with the initial December 31 commit at 12:30 UTC. It granted broad permission to use, copy, modify, merge, publish, distribute, fine-tune, quantize, distill, sublicense and sell the model materials and derivatives for commercial and non-commercial purposes, subject to a naming condition requiring 'River' in the name of any publicly distributed or hosted derivative model, attribution and a warranty disclaimer.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the license at the initial commit hash from the repository history.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/5cda25dec1406aad29c73dbe2c087a0ec05225ba/LICENSE",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970305",
+      "title": "River-1 Open Model License Agreement (second River-1-Base LICENSE)",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/ddbd2d063c14c2d8f905eba3088f02e3214776cc/LICENSE",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "If You use the River-1 Materials or any outputs or results of the River-1 Materials to create, train, fine tune, or otherwise improve an AI model, You shall include “River-1” at the beginning of any such AI model name.",
+      "summary": "Second license, uploaded at 17:29 UTC on December 31. It replaced the short permissive license with a Llama-style agreement. Section 2.2.1 required 'River-1' at the beginning of any AI model created, trained, fine-tuned or otherwise improved using the materials or their outputs, without limiting the condition to publicly released models. Section 4 allowed River to terminate for any breach and required deletion of materials; Section 3.3 also terminated rights if the user sued River over the materials or outputs.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the license at the second commit hash; verified the commit timestamp from the Hugging Face commits API.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/ddbd2d063c14c2d8f905eba3088f02e3214776cc/LICENSE",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970306",
+      "title": "River-1-Base repository commit history",
+      "kind": "public_record",
+      "publisher": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "summary": "Repository history shows three commits on December 31, 2026: initial release at 12:30:05 UTC, license replacement at 17:29:21 UTC, and replacement with the River Open Model License Agreement at 22:41:14 UTC. The repository is public and ungated, contains 254 safetensors shards plus tokenizer, configuration and reference code, and was last modified at 22:41:14 UTC on release day.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Queried the public Hugging Face commits and model APIs; checked the repository and tree metadata.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-970301",
+  "recordUpdates": [],
+  "relatedStories": [
+    "matilda-quokka-retrofit-open-weights",
+    "mistral-5-open-weight-license-conditions"
+  ],
+  "knownLimitations": [
+    "We did not download or run the weights or reproduce any training, cost or benchmark claim; all performance and training-cost figures are River AI's own.",
+    "River's multi-trillion-parameter model requires substantial multi-GPU memory; the model card gives serving estimates, not a tested minimum hardware specification for every deployment.",
+    "The license changed three times on December 31; copies obtained during the brief second-license window may carry different terms.",
+    "This is a license summary, not legal advice; we did not obtain an outside legal opinion on OSI status or enforceability.",
+    "The model is a base checkpoint, not an instruction-tuned chat model, and no independent post-training or evaluation was reviewed."
+  ],
+  "unresolvedQuestions": [
+    "Will independent evaluators reproduce the reported SWE-bench, MATH, GPQA, long-context and private-set results?",
+    "Which license text governs a copy downloaded during the December 31 17:29-22:41 UTC interval, and how will River treat derivatives made under the earlier text?",
+    "Will River publish the promised downstream post-trained models or additional technical detail on the training run and cost estimate?",
+    "How will the naming and acceptable-use conditions be applied to models trained on River outputs rather than directly on the weights?",
+    "What practical serving throughput and memory use result from running the current model on available GPU clusters?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports River AI's own release post, model card and license history; no adverse factual allegation beyond the documents is adopted."
+  },
+  "socialCard": {
+    "title": "River-1-Base open weights"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "River-1-Base shipped 2.66T open weights and a 1M-token context, but its custom license changed three times on launch day. Our dispatch separates verified artifacts from River's own performance and cost claims. https://theopenfrontier.org/ledger/river-1-base-open-weights/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
