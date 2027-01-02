@@ -187,13 +187,13 @@ describe('reported corpus partition', () => {
       'interview_transcript',
     ]);
     const primary = corpus.evidence.filter((record) => primaryKinds.has(record.kind)).length;
-    assert.equal(primary, 206);
+    assert.equal(primary, 248);
     // Tier is a property of the artefact kind, not a choice: a social post can never
     // be primary-tier evidence, however reliable its author.
     for (const record of corpus.evidence.filter((r) => r.kind === 'social_media_post')) {
       assert.ok(!primaryKinds.has(record.kind));
       assert.notEqual(record.verificationStatus, 'verified_primary', record.id);
     }
-    assert.equal(corpus.evidence.length - primary, 15);
+    assert.equal(corpus.evidence.length - primary, 21);
   });
 });

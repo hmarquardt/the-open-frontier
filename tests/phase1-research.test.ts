@@ -53,12 +53,24 @@ describe('source classification', () => {
     }
   });
 
-  it('marks access-restricted records as unverified and says why', () => {
+  it('explains every access-restricted record and keeps failed retrievals unverified', () => {
     const restricted = corpus.evidence.filter((record) => record.accessRestricted);
     assert.ok(restricted.length > 0, 'expected the recorded legislative access failures');
     for (const record of restricted) {
-      assert.equal(record.verificationStatus, 'unverified', record.id);
-      assert.match(record.summary, /403|refused|could not be retrieved/i, record.id);
+      if (record.verificationStatus === 'unverified') {
+        assert.match(record.summary, /403|refused|could not be retrieved/i, record.id);
+      } else {
+        // The schema defines accessRestricted as paywall or login, not as a failed retrieval.
+        // A paywalled secondary report may stay attributed only when the record explains how
+        // the reported statement was checked through an archive or independent summaries.
+        assert.equal(record.kind, 'news_report', record.id);
+        assert.equal(record.verificationStatus, 'attributed', record.id);
+        assert.match(
+          `${record.summary} ${record.verificationNote ?? ''}`,
+          /paywall|archive|summar(?:y|ies)/i,
+          record.id,
+        );
+      }
     }
   });
 

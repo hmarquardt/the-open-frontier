@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-970101",
+      "title": "Connecticut Public Act 26-15, An Act Concerning Online Safety",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "quote": "Sec. 2. (NEW) (Effective October 1, 2026) ... (8) \"Frontier developer\" means any person doing business in the state who intends to train, initiates the training of or trains a foundation model and, in doing so, uses, or intends to use, a quantity of computing power that is greater than ten to the twenty-sixth power integer or floating-point operations, inclusive of any computing power used for original training and for any fine-tuning, reinforcement learning or other material modifications such person applies to a preceding foundation model.",
+      "summary": "Seventy-four-page enrolled public act, approved May 27, 2026. It sets subscription, frontier-developer whistleblower, AI companion, automated employment decision, provenance, workforce and state-agency provisions with staggered effective dates: generally October 1, 2026, with specified provisions on July 1, 2026, January 1, 2027, July 1, 2027, October 1, 2027, January 1, 2028 and from passage.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and extracted the official 74-page PDF; reviewed the section text and effective-date headings.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970102",
+      "title": "Substitute Senate Bill No. 5, 2026 session bill status and action history",
+      "kind": "public_record",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Official bill status record for Substitute Senate Bill No. 5. It records Senate and House passage as amended, transmittal to the governor on May 14, 2026, approval on May 27, 2026, and links the public-act text, summary, fiscal notes and votes.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970103",
+      "title": "Office of Legislative Research summary of Public Act 26-15",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly Office of Legislative Research",
+      "sourceUrl": "https://www.cga.ct.gov/2026/sum/pdf/2026SUM000015-R02SB-00005-SUM.pdf",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Thirty-four-page nonpartisan summary of Public Act 26-15 describing each section, effective dates, definitions and enforcement. It notes that Public Act 26-100 sections 46 and 47 later narrowed the subscription disclosure and revised the independent-verification pilot.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official OLR summary PDF and checked it against the enrolled act.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/sum/pdf/2026SUM000015-R02SB-00005-SUM.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970104",
+      "title": "Office of Legislative Research bill analysis and fiscal note for Substitute Senate Bill No. 5",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly Office of Legislative Research",
+      "sourceUrl": "https://www.cga.ct.gov/2026/BA/PDF/2026SB-00005-R01-BA.PDF",
+      "publicationDate": "2026-04-22",
+      "retrievalDate": "2027-01-02",
+      "summary": "Forty-eight-page OLR bill analysis of the April 2026 amended bill, including section-by-section analysis of the frontier-developer, AI companion, employment-technology, provenance, workforce and state-agency provisions and the Affordable Care Act/other background. The final act differs where amended later.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official analysis PDF and compared key definitions with the enrolled act.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/BA/PDF/2026SB-00005-R01-BA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970105",
+      "title": "Connecticut Public Act 26-100, An Act Concerning Consumer Protection, Cannabis, Data Privacy, Fire Inspections, Criminal Mischief and Artificial Intelligence",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00100-R00HB-05222-PA.PDF",
+      "publicationDate": "2026-06-02",
+      "retrievalDate": "2027-01-02",
+      "quote": "Sec. 46. (NEW) (Effective October 1, 2026) ... (5) \"Subscription-based provider\" (A) means a person doing business in the state who (i) creates, codes or otherwise produces a generative artificial intelligence system that (I) has more than one million users per month, and (II) is publicly accessible to consumers for personal use, and (ii) provides, or offers to provide, the generative artificial intelligence system to a consumer pursuant to a subscription ... Sec. 67. Sections 1 and 33 of public act 26-15 are repealed. (Effective from passage)",
+      "summary": "154-page public act approved June 2, 2026. Section 67 repeals Public Act 26-15 sections 1 and 33. Section 46 replaces the subscription disclosure rule with a narrower requirement for providers of publicly accessible generative AI systems with more than one million monthly users, effective October 1, 2026. Section 47, effective October 1, 2027, revises the Department of Consumer Protection independent-verification pilot.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and extracted the official 154-page PDF; read sections 46, 47 and 67.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00100-R00HB-05222-PA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
+}

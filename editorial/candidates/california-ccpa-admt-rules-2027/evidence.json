@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-971101",
+      "title": "CCPA Regulations: Automated Decisionmaking Technology, Risk Assessments, Cybersecurity Audits and Insurance (approved text)",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency",
+      "sourceUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+      "publicationDate": "2025-09-22",
+      "retrievalDate": "2027-01-02",
+      "quote": "§ 7200. ... (b) A business that uses ADMT for a significant decision prior to January 1, 2027, must be in compliance with the requirements of this Article no later than January 1, 2027. A business that uses ADMT on or after January 1, 2027, must be in compliance with the requirements of this Article any time it is using ADMT for a significant decision.",
+      "summary": "Approved CCPA regulations text, 127 pages, including Article 11 on Automated Decisionmaking Technology. Section 7200 requires businesses using ADMT for a significant decision to comply with Article 11, with a compliance deadline of January 1, 2027 for uses existing before that date and immediate compliance for new uses on or after that date. Sections 7220-7222 set pre-use notice, opt-out and access rules. The regulations define ADMT around technology that processes personal information and uses computation to replace or substantially replace human decisionmaking.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the 127-page approved regulations PDF, extracted Article 11 and reviewed sections 7200 through 7222.",
+      "archiveUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971102",
+      "title": "What's New in the New Year 2027: Key changes effective January 1, 2027",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency (CalPrivacy)",
+      "sourceUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+      "publicationDate": "2026-12-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "Beginning January 1, 2027, CalPrivacy’s automated decisionmaking technology (ADMT) regulations will provide Californians with additional transparency and control. Consumers must be given notice and an opportunity to opt out before a business uses ADMT to make a significant decision about them, subject to certain exceptions. Consumers can also request information about how the business used ADMT to make a significant decision about them.",
+      "summary": "Agency guidance for businesses dated December 2026. It lists the ADMT requirements among changes effective January 1, 2027: businesses using ADMT to make a significant decision about a consumer must give required notice and the ability to opt out before using ADMT to provide or deny consumer employment, housing, education, financial services or healthcare, subject to limited exceptions, and must respond to access requests about ADMT use.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official December 2026 CalPrivacy business guidance PDF.",
+      "archiveUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971103",
+      "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology (ADMT), and Insurance Regulations",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency",
+      "sourceUrl": "https://cppa.ca.gov/regulations/ccpa_updates",
+      "publicationDate": "2025-09-22",
+      "retrievalDate": "2027-01-02",
+      "quote": "On July 24, 2025, the California Privacy Protection Agency (Agency) Board adopted regulations that ... implemented consumers' rights to access and opt-out of businesses' use of ADMT ... Effective Date: January 1, 2026",
+      "summary": "Official CPPA rulemaking page describing the July 24, 2025 board adoption and September 22, 2025 approval and filing of the CCPA update, cyber, risk assessment, ADMT and insurance regulations. The page states a general effective date of January 1, 2026 and links the approved regulations text and notice of approval. The separate ADMT compliance date in section 7200(b) is January 1, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official CPPA regulation page and its linked documents.",
+      "archiveUrl": "https://cppa.ca.gov/regulations/ccpa_updates",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ]
+}

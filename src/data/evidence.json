@@ -5505,6 +5505,1189 @@
           "summary": "Retrieved and examined the cited primary material."
         }
       ]
+    },
+    {
+      "id": "EV-970101",
+      "title": "Connecticut Public Act 26-15, An Act Concerning Online Safety",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "quote": "Sec. 2. (NEW) (Effective October 1, 2026) ... (8) \"Frontier developer\" means any person doing business in the state who intends to train, initiates the training of or trains a foundation model and, in doing so, uses, or intends to use, a quantity of computing power that is greater than ten to the twenty-sixth power integer or floating-point operations, inclusive of any computing power used for original training and for any fine-tuning, reinforcement learning or other material modifications such person applies to a preceding foundation model.",
+      "summary": "Seventy-four-page enrolled public act, approved May 27, 2026. It sets subscription, frontier-developer whistleblower, AI companion, automated employment decision, provenance, workforce and state-agency provisions with staggered effective dates: generally October 1, 2026, with specified provisions on July 1, 2026, January 1, 2027, July 1, 2027, October 1, 2027, January 1, 2028 and from passage.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and extracted the official 74-page PDF; reviewed the section text and effective-date headings.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970102",
+      "title": "Substitute Senate Bill No. 5, 2026 session bill status and action history",
+      "kind": "public_record",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Official bill status record for Substitute Senate Bill No. 5. It records Senate and House passage as amended, transmittal to the governor on May 14, 2026, approval on May 27, 2026, and links the public-act text, summary, fiscal notes and votes.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970103",
+      "title": "Office of Legislative Research summary of Public Act 26-15",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly Office of Legislative Research",
+      "sourceUrl": "https://www.cga.ct.gov/2026/sum/pdf/2026SUM000015-R02SB-00005-SUM.pdf",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Thirty-four-page nonpartisan summary of Public Act 26-15 describing each section, effective dates, definitions and enforcement. It notes that Public Act 26-100 sections 46 and 47 later narrowed the subscription disclosure and revised the independent-verification pilot.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official OLR summary PDF and checked it against the enrolled act.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/sum/pdf/2026SUM000015-R02SB-00005-SUM.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970104",
+      "title": "Office of Legislative Research bill analysis and fiscal note for Substitute Senate Bill No. 5",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly Office of Legislative Research",
+      "sourceUrl": "https://www.cga.ct.gov/2026/BA/PDF/2026SB-00005-R01-BA.PDF",
+      "publicationDate": "2026-04-22",
+      "retrievalDate": "2027-01-02",
+      "summary": "Forty-eight-page OLR bill analysis of the April 2026 amended bill, including section-by-section analysis of the frontier-developer, AI companion, employment-technology, provenance, workforce and state-agency provisions and the Affordable Care Act/other background. The final act differs where amended later.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official analysis PDF and compared key definitions with the enrolled act.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/BA/PDF/2026SB-00005-R01-BA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970105",
+      "title": "Connecticut Public Act 26-100, An Act Concerning Consumer Protection, Cannabis, Data Privacy, Fire Inspections, Criminal Mischief and Artificial Intelligence",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00100-R00HB-05222-PA.PDF",
+      "publicationDate": "2026-06-02",
+      "retrievalDate": "2027-01-02",
+      "quote": "Sec. 46. (NEW) (Effective October 1, 2026) ... (5) \"Subscription-based provider\" (A) means a person doing business in the state who (i) creates, codes or otherwise produces a generative artificial intelligence system that (I) has more than one million users per month, and (II) is publicly accessible to consumers for personal use, and (ii) provides, or offers to provide, the generative artificial intelligence system to a consumer pursuant to a subscription ... Sec. 67. Sections 1 and 33 of public act 26-15 are repealed. (Effective from passage)",
+      "summary": "154-page public act approved June 2, 2026. Section 67 repeals Public Act 26-15 sections 1 and 33. Section 46 replaces the subscription disclosure rule with a narrower requirement for providers of publicly accessible generative AI systems with more than one million monthly users, effective October 1, 2026. Section 47, effective October 1, 2027, revises the Department of Consumer Protection independent-verification pilot.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and extracted the official 154-page PDF; read sections 46, 47 and 67.",
+      "archiveUrl": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00100-R00HB-05222-PA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970201",
+      "title": "Assembly Bill 853, California AI Transparency Act, chaptered text",
+      "kind": "primary_document",
+      "publisher": "California State Legislature",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+      "publicationDate": "2025-10-13",
+      "retrievalDate": "2027-01-02",
+      "quote": "(g) \"GenAI hosting platform\" means an internet website or application that makes available for download the source code or model weights a generative artificial intelligence system by a resident of the state, regardless of whether the terms of that use include compensation. ... (a) A GenAI system hosting platform shall not knowingly make available a GenAI system that does not place disclosures pursuant to Section 22757.3. (b) This section shall become operative on January 1, 2027.",
+      "summary": "Chaptered text of Assembly Bill 853 (Chapter 674, Statutes of 2025). It amends Business and Professions Code sections 22757.1, 22757.4 and 22757.6 and adds sections 22757.3.1, 22757.3.2 and 22757.3.3. It moves the chapter's operative date to August 2, 2026, makes large-online-platform and GenAI-hosting-platform duties operative January 1, 2027, and makes capture-device duties operative January 1, 2028.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the chaptered bill text through the California Legislative Information bill page and checked a Wayback Machine capture of the same official page.",
+      "archiveUrl": "https://web.archive.org/web/20261005023915/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970202",
+      "title": "Senate Bill 1000, California AI Transparency Act, chaptered text",
+      "kind": "primary_document",
+      "publisher": "California State Legislature",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2027-01-02",
+      "quote": "(e) \"Covered provider\" means a person that creates, codes, or otherwise produces a generative artificial intelligence system that is publicly accessible within the geographic boundaries of the state. ... This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety ... and shall go into immediate effect.",
+      "summary": "Urgency statute signed September 30, 2026 as Chapter 861. It removes the one-million-user threshold from the covered-provider definition, replaces the AI detection tool with a disclosure verification tool, removes the manifest-disclosure option, and requires latent disclosures in image, video and audio content created or altered by a covered provider's GenAI system, with a temporary assistive-technology exemption through January 1, 2029. It leaves the August 2, 2026 chapter operative date and later AB 853 dates in place.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the chaptered SB 1000 text and reviewed its amendments to sections 22757.1 through 22757.5 and 22757.4.1.",
+      "archiveUrl": "https://web.archive.org/web/20261221014422/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970203",
+      "title": "Assembly Bill 2713, California AI Transparency Act: system provenance data, chaptered text",
+      "kind": "primary_document",
+      "publisher": "California State Legislature",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2027-01-02",
+      "quote": "(a) A large online platform shall do all of the following: (1) Detect whether any provenance data is embedded into, attached to, or otherwise associated with content distributed on the large online platform. ... (e) This section shall become operative on January 1, 2027.",
+      "summary": "Chaptered text signed September 30, 2026 as Chapter 856. It amends Business and Professions Code section 22757.3.1, operative January 1, 2027, to revise the large-online-platform provenance duties: detect embedded, attached or associated provenance data; provide a user interface identifying whether content was generated or substantially altered by a GenAI system or capture device and the system/device name; allow inspection or download; prohibit knowing stripping to the extent technically feasible; and limit required action to data compliant or interoperable with widely adopted standards.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official chaptered AB 2713 text and reviewed section 22757.3.1.",
+      "archiveUrl": "https://web.archive.org/web/20261005023915/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970204",
+      "title": "California Business and Professions Code section 22757.1 (AI Transparency Act definitions)",
+      "kind": "public_record",
+      "publisher": "California Legislative Information",
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1",
+      "publicationDate": "2026-09-30",
+      "retrievalDate": "2027-01-02",
+      "summary": "Codified definitions for Chapter 25 of the Business and Professions Code after SB 1000. A covered provider is a person that creates, codes or otherwise produces a generative AI system publicly accessible in California, without a user threshold. A GenAI hosting platform is an internet website or application that makes available for download the source code or model weights of a generative AI system by a resident of the state, with or without compensation. A large online platform is a public-facing social media, file-sharing, mass-messaging or standalone search platform exceeding two million unique monthly users over the preceding 12 months, excluding broadband and telecommunications services.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the codified section through the archived official California Legislative Information page.",
+      "archiveUrl": "https://web.archive.org/web/20261224001810/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970301",
+      "title": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://river.ai/river-1-base",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "With River-1-Base, we set out to maximize both efficiencies at once: ... 2.66T total parameters at 52.8B active per token (50.4× sparsity) ... 2,304 NVIDIA GB300 GPUs ... 15.42 trillion tokens ... 1.38M GB300 GPU-hours ... ~$7.5M all-in at an example $5.45/hr market rate.",
+      "summary": "River AI's release post describes River-1-Base as a 2.66T-total-parameter, 52.8B-active-per-token model with a native 1M-token context, trained on 15.42T tokens on 2,304 NVIDIA GB300 GPUs. It reports 57.3% MFU, 97.7% rolling 24-hour goodput, roughly 1.38M GPU-hours and a ~$7.5M illustrative cost, says a four-person team built it in about 60 days, and presents vendor-run benchmark comparisons. These are company claims, not independent measurements.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official River AI post and model card; claims in the post are identified as vendor-reported.",
+      "archiveUrl": "https://river.ai/river-1-base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970302",
+      "title": "River-1-Base model card and serving notes",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/README.md",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "Weights on disk: 254 safetensors shards (4,957.64 GiB / 5.32 TB), stored in BF16 ... Engram tables ... designed to reside in host CPU DRAM while GPU HBM holds the remaining weights (~1.71 TiB / ~1.88 TB packed in NVFP4/MXFP8 including block scales ... across EP16).",
+      "summary": "Model card for the released base checkpoint. It documents 2.66T total and 52.8B active non-embedding matmul parameters, 62 layers, 1,536 routed experts with top-16 routing plus two shared experts, 1,048,576-token context, 254 safetensors shards totaling about 5.32 TB in BF16, and a base model that is not instruction-tuned or chat-ready. Serving notes estimate about 1.88 TB of GPU memory when packed in NVFP4/MXFP8 across 16-way expert parallelism plus about 469 GB of host DRAM for the two Engram tables, and say distributed sharding is required rather than relying on device_map='auto' alone.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the model card at the current commit and checked file inventory through the Hugging Face API.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/README.md",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970303",
+      "title": "River Open Model License Agreement (current River-1-Base LICENSE)",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/LICENSE",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "10. If You used the Work or Derivative Works to create, train, fine tune, or otherwise improve an AI model that you externally release, publish, or distribute, You shall include “River” in the name of any such AI model. 11. River’s Acceptable Use Policy.",
+      "summary": "Current license, effective December 31, 2026. It uses an Apache-style copyright and patent grant for the Work, allows reproduction, modification, distribution and sublicensing subject to notice and change-marking conditions, and does not require the license conditions for outputs. Section 10 requires 'River' in the name of any AI model externally released, published or distributed if the Work or Derivative Works were used to create, train, fine-tune or otherwise improve it. Section 11 incorporates an acceptable-use policy restricting harmful, illegal, privacy-invasive, misleading and safeguard-circumvention uses.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the current license from the pinned repository commit; compared it with earlier commits.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/89ec1a28776df17cd27a4289a83b4ff00e93e298/LICENSE",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970304",
+      "title": "River-1 Permissive Model License (initial River-1-Base LICENSE)",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/5cda25dec1406aad29c73dbe2c087a0ec05225ba/LICENSE",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "1. Downstream Naming Requirement: Any publicly distributed or hosted derivative model, fine-tuned model, quantized model, distilled model, or other adapted model built using or derived from the Materials MUST include the word \"River\" in the model's name.",
+      "summary": "First license uploaded with the initial December 31 commit at 12:30 UTC. It granted broad permission to use, copy, modify, merge, publish, distribute, fine-tune, quantize, distill, sublicense and sell the model materials and derivatives for commercial and non-commercial purposes, subject to a naming condition requiring 'River' in the name of any publicly distributed or hosted derivative model, attribution and a warranty disclaimer.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the license at the initial commit hash from the repository history.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/5cda25dec1406aad29c73dbe2c087a0ec05225ba/LICENSE",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970305",
+      "title": "River-1 Open Model License Agreement (second River-1-Base LICENSE)",
+      "kind": "primary_document",
+      "publisher": "River AI",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/ddbd2d063c14c2d8f905eba3088f02e3214776cc/LICENSE",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "If You use the River-1 Materials or any outputs or results of the River-1 Materials to create, train, fine tune, or otherwise improve an AI model, You shall include “River-1” at the beginning of any such AI model name.",
+      "summary": "Second license, uploaded at 17:29 UTC on December 31. It replaced the short permissive license with a Llama-style agreement. Section 2.2.1 required 'River-1' at the beginning of any AI model created, trained, fine-tuned or otherwise improved using the materials or their outputs, without limiting the condition to publicly released models. Section 4 allowed River to terminate for any breach and required deletion of materials; Section 3.3 also terminated rights if the user sued River over the materials or outputs.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the license at the second commit hash; verified the commit timestamp from the Hugging Face commits API.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/blob/ddbd2d063c14c2d8f905eba3088f02e3214776cc/LICENSE",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970306",
+      "title": "River-1-Base repository commit history",
+      "kind": "public_record",
+      "publisher": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "summary": "Repository history shows three commits on December 31, 2026: initial release at 12:30:05 UTC, license replacement at 17:29:21 UTC, and replacement with the River Open Model License Agreement at 22:41:14 UTC. The repository is public and ungated, contains 254 safetensors shards plus tokenizer, configuration and reference code, and was last modified at 22:41:14 UTC on release day.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Queried the public Hugging Face commits and model APIs; checked the repository and tree metadata.",
+      "archiveUrl": "https://huggingface.co/riverai-org/River-1-Base/commits/main",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970401",
+      "title": "SpaceXSI statement on clarifying Grok terms",
+      "kind": "social_media_post",
+      "publisher": "SpaceX Super Intelligence (@SpaceXSI)",
+      "sourceUrl": "https://x.com/spacexsi/status/2139165034978718117",
+      "publicationDate": "2027-01-02",
+      "retrievalDate": "2027-01-02",
+      "quote": "You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay: - No distilling or extracting our models. - The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. ... We’ll share when the updated terms are live.",
+      "summary": "Post from the official @SpaceXSI account dated January 2, 2027, stating that Grok 5 is built to help with superintelligence/AI work and that the company is clarifying its terms. It says users will be able to use Grok models in the Grok app, Grok Build and the API to build their own AI models and products; that two limits remain: no distilling or extracting its models, and the competing-products restriction remains for Grok Bot and third-party models in Grok Build because other providers' terms apply; and that it will share when the updated terms are live.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Post text read through the public X status URL and cross-checked against multiple independent reports; X itself requires JavaScript for direct page rendering. It documents what the company said, not that a contract changed.",
+      "archiveUrl": "https://x.com/spacexsi/status/2139165034978718117",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "EV-970402",
+      "title": "SpaceX Super Intelligence Acceptable Use Policy",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/acceptable-use-policy",
+      "publicationDate": "2026-08-14",
+      "retrievalDate": "2027-01-02",
+      "quote": "Using the Service or any Output to develop (or assist anyone in developing) machine learning models or any products or services that compete with SpaceXSI, whether directly or indirectly ... Scraping, harvesting or reselling any Input or Output, or distilling model data or Outputs",
+      "summary": "Current Acceptable Use Policy, effective August 14, 2026 and still published on January 2, 2027. It applies to consumers, developers and businesses. It prohibits using the Service or any Output to develop or assist anyone in developing machine learning models or products or services that compete with SpaceXSI, directly or indirectly; prohibits scraping, harvesting or reselling Input or Output, or distilling model data or Outputs; and separately prohibits modification, copying, reverse engineering and other attempts to obtain source code, models or algorithms except where prohibited by law.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the live policy and checked its effective date; the archive URL is the Wayback Machine capture.",
+      "archiveUrl": "https://web.archive.org/web/20261217181202/https://spacexsi.com/legal/acceptable-use-policy",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970403",
+      "title": "SpaceX Super Intelligence Terms of Service - Enterprise",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/terms-of-service-enterprise",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2027-01-02",
+      "quote": "Customer will not, and will not permit any third party to: (i) use any Output to train any foundation models, large language models, or other artificial intelligence systems except as may be expressly permitted in an Order Form; or (ii) misrepresent that any Output was human-generated.",
+      "summary": "Enterprise terms last updated October 27, 2026. Customer owns Output in perpetuity, but customer may not permit any third party to use any Output to train foundation models, large language models or other artificial intelligence systems except as expressly permitted in an Order Form. The terms incorporate the AUP and require customers to maintain enforceable terms for permitted users and end users; a separate contract clause requires written execution for amendments.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the live enterprise terms page and confirmed the Last Updated date and output-training clause.",
+      "archiveUrl": "https://spacexsi.com/legal/terms-of-service-enterprise",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970404",
+      "title": "SpaceX Super Intelligence Terms of Service - Consumer",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/terms-of-service",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2027-01-02",
+      "quote": "In choosing to submit, create, generate, record, post, or display Inputs on or through the Service, you grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish, upload, download, display in public forums, list information regarding, make derivative works of, and distribute such Content ... for any purpose",
+      "summary": "Consumer terms last updated October 27, 2026. They provide that, as between the user and SpaceXSI, the user retains ownership rights in User Content and owns Output, but the user grants SpaceXSI an irrevocable, perpetual, transferable, sublicensable, royalty-free, worldwide right to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish and make derivative works of Inputs/User Content for any purpose, including improving products and service. The terms also say users are responsible for User Content and link the Acceptable Use Policy.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the live consumer terms page and read the User Content grant and ownership sections.",
+      "archiveUrl": "https://spacexsi.com/legal/terms-of-service",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970405",
+      "title": "SpaceX Super Intelligence X-Subscription Consumer Terms of Service",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/x-subscription-terms-of-service",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2027-01-02",
+      "quote": "You may not ... (v) use the Service or any Output to develop or train a model that is competitive with the Service, or engage in model extraction or theft attacks",
+      "summary": "X-Subscription consumer terms last updated December 21, 2026. They govern Grok and related subscription services and include a prohibition on using the Service or any Output to develop or train a model competitive with the Service, or engaging in model extraction or theft attacks. They also include restrictions on reverse engineering, scraping, benchmark publication without sufficient replication information, and third-party AI model use through Grok Bot and Cursor.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the live X-Subscription terms page and confirmed the last-updated date and the competitive-model clause.",
+      "archiveUrl": "https://spacexsi.com/legal/x-subscription-terms-of-service",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970501",
+      "title": "中华人民共和国人工智能法（草案） (Draft Artificial Intelligence Law of the People's Republic of China), official draft text",
+      "kind": "primary_document",
+      "publisher": "Standing Committee of the National People's Congress (National People's Congress)",
+      "sourceUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "第三条 在中华人民共和国境内开发、提供、使用人工智能，适用本法。中华人民共和国境外的组织、个人向境内提供人工智能，也适用本法。 ... 第八十一条 本法自　　年　月　日起施行。",
+      "summary": "Twenty-one-page PDF of the full 81-article Chinese draft released December 31, 2026, hosted by NPC Observer from the official NPC publication. Six chapters cover general provisions, AI development, AI governance, international cooperation, legal liability and supplementary provisions. Article 81 leaves the effective date blank. Key provisions include Article 3 extraterritorial scope, Article 8 human control, Article 25 training data and copyright, Article 26 output rights, Article 27 agents, Article 28 unfair competition, Article 40 disclosure, Article 41 logs, Article 43 network-service assessment and filing, Article 47 agent duties, Article 48 incident reporting, Article 52 extreme risks, Articles 55-57 critical AI, Article 63 emergency suspension, Articles 70-71 export controls and countermeasures, Article 74 open-source tort exemption and Article 75 penalties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the 21-page Chinese PDF and extracted all 81 articles; cross-checked key articles against the official length and structure and the NPC Observer report. The official npc.gov.cn host did not respond over HTTPS during retrieval, so the mirror is cited and its provenance recorded.",
+      "archiveUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970502",
+      "title": "China Solicits Public Comment on Draft Artificial Intelligence Law",
+      "kind": "news_report",
+      "publisher": "NPC Observer",
+      "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "On December 31, 2026, China’s national legislature, the Standing Committee of the National People’s Congress, released a draft Artificial Intelligence Law [人工智能法] for public comment through January 29, 2027.",
+      "summary": "NPC Observer reports that the NPC Standing Committee released the draft Artificial Intelligence Law for public comment through January 29, 2027, alongside a State Council explanation, and provides links to the draft and an HTML version. It describes the submission routes: online through the NPC website or National Laws and Regulations Database, or by mail to the NPCSC Legislative Affairs Commission in Beijing.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the independent NPC monitoring site's report and checked its direct link to the draft PDF.",
+      "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970503",
+      "title": "人工智能法草案提请全国人大常委会会议初次审议 (Draft AI Law submitted for first review at NPC Standing Committee session)",
+      "kind": "primary_document",
+      "publisher": "Xinhua / National People's Congress",
+      "sourceUrl": "https://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2027-01-02",
+      "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。 ... 共6章81条",
+      "summary": "Official Xinhua report on the December 28 first reading at the 14th NPC Standing Committee 26th session. It says the draft is foundational and comprehensive legislation with six chapters and 81 articles, covering overall requirements, promoting AI development, strengthening AI governance with tiered and classified rules and special provisions for critical AI, international cooperation and legal liability.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the official Chinese report during retrieval; its http URL is preserved, with the NPC Observer page as a working HTTPS archive reference.",
+      "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970601",
+      "title": "Commission Work Programme 2027, Annexes 1 to 4",
+      "kind": "primary_document",
+      "publisher": "European Commission",
+      "sourceUrl": "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf",
+      "publicationDate": "2026-11-04",
+      "retrievalDate": "2027-01-02",
+      "quote": "Digital transformation package, simplification and copyright (legislative, incl. impact assessment, Articles 53, 62, 114, 173 (3) TFEU, Q2 2027)",
+      "summary": "Annex to the Commission's 2027 work programme, COM(2026) 710 final, adopted November 4, 2026. Under Digital, it lists 'Digital transformation package, simplification and copyright (legislative, incl. impact assessment, Articles 53, 62, 114, 173(3) TFEU, Q2 2027).' This is a planned initiative in an indicative work programme, not a published legislative proposal.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the official Commission annex PDF and reviewed the 2027 new-initiative table.",
+      "archiveUrl": "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970602",
+      "title": "Commission seeks feedback on challenges and way forward in the area of effect of technology on copyright",
+      "kind": "primary_document",
+      "publisher": "European Commission",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-challenges-and-way-forward-area-effect-technology-copyright",
+      "publicationDate": "2026-09-29",
+      "retrievalDate": "2027-01-02",
+      "quote": "While the EU already benefits from a robust copyright framework, emerging challenges and market developments raise the question of whether the framework should be reinforced through potential additional measures. ... The consultation remains open until 10 November 2026.",
+      "summary": "Commission press release dated September 29, 2026 opening a targeted consultation on the effect of technology, including AI, on copyright protection. It covers use of copyright-protected content in AI, online piracy of live events and other content, the single equitable remuneration right for music performers and producers, and copyright of scientific research. The consultation closed November 10, 2026; the Commission said it was considering whether the framework should be reinforced through potential additional measures, not announcing a draft law.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the official Commission press release and noted the consultation scope and closing date.",
+      "archiveUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-challenges-and-way-forward-area-effect-technology-copyright",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970603",
+      "title": "Council note 16030/26: Upd(AI)te for EU Copyright Law",
+      "kind": "primary_document",
+      "publisher": "Council of the European Union",
+      "sourceUrl": "https://data.consilium.europa.eu/doc/document/ST-16030-2026-INIT/en/pdf",
+      "publicationDate": "2026-11-30",
+      "retrievalDate": "2027-01-02",
+      "quote": "We advocate for exploring the opportunity of the introduction of a new right for rightholders to be remunerated, applicable to the generation of AI output in the EU that competes with human-created content. ... It should complement, not replace, existing exclusive rights of rightholders.",
+      "summary": "Council note from the General Secretariat dated November 30, 2026 for the Competitiveness Council of December 3, 2026, transmitting an information note from Austria, Bulgaria, Cyprus, Denmark, Finland, Germany, Hungary, Latvia, Slovakia, Slovenia and Spain. It calls for a targeted regulatory approach: strengthen the legal framework and copyright infrastructure, create financial incentives for licensing training data, and explore a new right for rightholders to be remunerated for AI output in the EU that competes with human-created content, to complement rather than replace existing exclusive rights.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the two-page Council PDF and reviewed the note and its signatories.",
+      "archiveUrl": "https://data.consilium.europa.eu/doc/document/ST-16030-2026-INIT/en/pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970604",
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "kind": "news_report",
+      "publisher": "Financial Times",
+      "sourceUrl": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+      "publicationDate": "2027-01-02",
+      "retrievalDate": "2027-01-02",
+      "quote": "Most of the right holders are very willing to share the content, but of course they have to get fair compensation for that",
+      "summary": "Financial Times report published January 2, 2027, reporting that the European Commission is preparing a targeted review of EU copyright law to strengthen the bargaining power of publishers, musicians and other rights holders in licensing negotiations with AI companies. It attributes to Executive Vice-President Henna Virkkunen the position that rights holders are willing to share content but must receive fair compensation. The article is paywalled and no draft text is published.",
+      "verificationStatus": "attributed",
+      "verificationNote": "FT article is behind a paywall; quote and summary were checked against multiple independent summaries of the FT report. We did not read the full interview transcript.",
+      "archiveUrl": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+      "language": "en",
+      "accessRestricted": true,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "EV-970605",
+      "title": "Directive (EU) 2019/790 on copyright and related rights in the digital single market",
+      "kind": "primary_document",
+      "publisher": "European Parliament and Council of the European Union",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+      "publicationDate": "2019-04-17",
+      "retrievalDate": "2027-01-02",
+      "summary": "Directive 2019/790, the Digital Single Market Copyright Directive. Article 3 provides a text-and-data-mining exception for research by research organisations and cultural heritage institutions under specified conditions; Article 4 permits text and data mining of lawfully accessed works for any purpose unless rights holders have reserved those rights in an appropriate machine-readable manner.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Official EUR-Lex consolidated text; reviewed Articles 3 and 4.",
+      "archiveUrl": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970606",
+      "title": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)",
+      "kind": "primary_document",
+      "publisher": "European Parliament and Council of the European Union",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "publicationDate": "2024-06-13",
+      "retrievalDate": "2027-01-02",
+      "summary": "EU AI Act. Article 53 imposes obligations on providers of general-purpose AI models, including maintaining a policy to comply with EU copyright and related-rights law and making publicly available a sufficiently detailed summary of the content used for training, under the Commission's template. It does not create a general licensing right or replace the Copyright Directive.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Official EUR-Lex text; reviewed Article 53.",
+      "archiveUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970701",
+      "title": "Governor Hochul Holds AI Developers Accountable As New York's Nation-Leading Raise Act Now In Effect",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "Today DIGIT published that the following companies have registered with the State as large frontier developers as defined in the RAISE Act: Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC, SpaceX Super Intelligence LLC",
+      "summary": "January 1, 2027 press release announcing that the RAISE Act is in effect. It says frontier developers operating in New York must be registered and comply with safety, transparency and incident-reporting duties, including reporting critical safety incidents to DIGIT within 72 hours and notifying appropriate authorities within 24 hours for imminent risk of death or serious physical injury. Large frontier developers must publish AI safety frameworks and transparency reports, file quarterly catastrophic-risk assessments, register and file disclosure statements at least every other year, and pay assessments. It names six large frontier developers that have registered: Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC and SpaceX Super Intelligence LLC.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official DFS press release from January 1, 2027 and reviewed the requirements and registrant list.",
+      "archiveUrl": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970702",
+      "title": "Information for Frontier Developers",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "DFS guidance page describing RAISE Act obligations. It defines frontier model as a foundation model trained using more than 10 to the 26th power operations including fine-tuning, reinforcement learning and material modifications; a frontier developer as a person who trained or initiated training; and a large frontier developer as a frontier developer with affiliates over $500 million in preceding-year gross revenue. It details incident reporting, model transparency reports, registration and biennial disclosure statements, annual framework review, quarterly catastrophic-risk summaries, enhanced transparency reports and the RAISE Portal.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970703",
+      "title": "AI Safety and Public Reporting",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/digit/public-reporting",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "DFS page giving the public a route to report suspected critical AI safety incidents through the RAISE Portal and publishing the list of registered large frontier developers. The list identifies Anthropic PBC, Google LLC, Meta Platforms, Inc., Microsoft Corporation, OpenAI OpCo, LLC and SpaceX Super Intelligence LLC as having filed disclosure statements. It reminds readers that frontier developers must report critical safety incidents and that DIGIT maintains the list.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/digit/public-reporting",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970704",
+      "title": "Digital Safety and Technological Protections (DIGIT)",
+      "kind": "primary_document",
+      "publisher": "New York State Department of Financial Services",
+      "sourceUrl": "https://www.dfs.ny.gov/digit",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "DFS overview page for the Office of Digital Innovation, Governance, Integrity and Trust (DIGIT). It says DIGIT oversees implementation of the RAISE Act, sets the January 1, 2027 registration date for large frontier developers and the launch of incident reporting for frontier developers and the public, and links to the Act, the frontier-developer information page and the public reporting page.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.dfs.ny.gov/digit",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970801",
+      "title": "Delaware House Bill 380 as amended by House Amendment No. 2, final engrossed text",
+      "kind": "primary_document",
+      "publisher": "Delaware General Assembly",
+      "sourceUrl": "https://legis.delaware.gov/json/BillDetail/GeneratePdfEngrossment?docTypeId=6&engrossmentId=37933",
+      "publicationDate": "2026-09-02",
+      "retrievalDate": "2027-01-02",
+      "quote": "Section 2. This Act is effective January 1, 2027. ... (f) A controller disclosing to any third party a report for use in connection with any decision that produces legal or similarly significant effects concerning a resident must ... enter into a contractual agreement with the third party ...",
+      "summary": "Twelve-page final engrossed text of House Bill 380, signed September 2, 2026 as Chapter 463 of Volume 85 of the Laws of Delaware and effective January 1, 2027. It amends the Delaware Personal Data Privacy Act, Title 6 Chapter 12D, lowering the applicability threshold to 10,000 consumers or 5,000 with over 20% of gross revenue from selling personal data; lowering the data-protection-assessment threshold to 50,000 consumers; narrowing the employment-data exclusion for profiling and reports under section 12D-106(f); adding report, vendor-contract, due-diligence, consumer-access, opt-out and profiling-impact-assessment duties; and defining 'report' to include recommendations, summaries or automated decisions based on personal data or profiling.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official 12-page engrossed PDF and checked the operative text against the bill record.",
+      "archiveUrl": "https://legis.delaware.gov/json/BillDetail/GeneratePdfEngrossment?docTypeId=6&engrossmentId=37933",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970802",
+      "title": "House Bill 380 bill detail, status and synopsis",
+      "kind": "public_record",
+      "publisher": "Delaware General Assembly",
+      "sourceUrl": "https://legis.delaware.gov/BillDetail?legislationId=143105",
+      "publicationDate": "2026-09-02",
+      "retrievalDate": "2027-01-02",
+      "summary": "Official bill page records HB 380 as introduced April 16, 2026, amended by House Amendment No. 2, signed September 2, 2026, effective January 1, 2027, codified at 85 Del. Laws ch. 463. The synopsis describes amendments to the DPDPA aligning thresholds, GLBA exemptions, contracting, due diligence, consumer rights and profiling. The synopsis says 15,000 consumers while the operative engrossed text says 10,000; the operating text and the official detail page's effective date control.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official bill detail page and compared the synopsis with the engrossed statutory text.",
+      "archiveUrl": "https://legis.delaware.gov/BillDetail?legislationId=143105",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970901",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "kind": "news_report",
+      "publisher": "Financial Times",
+      "sourceUrl": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity",
+      "summary": "Financial Times interview article published January 1, 2027. It reports that incoming House Speaker Hakeem Jeffries said: 'We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity.' It also says he is closely following concerns about an 'AI bubble' building in markets and reports on the broader Democratic AI agenda. The report gives no duration, statutory text, definition of advanced models or enforcement mechanism.",
+      "verificationStatus": "attributed",
+      "verificationNote": "FT article is paywalled; the quoted language and surrounding account were read through an archive snapshot and cross-checked against Reuters and other independent reports. We did not obtain a full interview transcript.",
+      "archiveUrl": "https://archive.ph/newest/https:/www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "language": "en",
+      "accessRestricted": true,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "EV-970902",
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "kind": "news_report",
+      "publisher": "Reuters",
+      "sourceUrl": "https://www.reuters.com/world/us/jeffries-calls-pause-advanced-ai-development-2027-01-01/",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity",
+      "summary": "Reuters report dated January 1, 2027 relaying the FT interview. It quotes Jeffries's call to slow down advanced models and pause them until safety is centred, notes his concern about an 'AI bubble', and says that last month he backed mandatory independent safety testing for advanced AI models and a ban on AI-powered surveillance.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Reuters original page required JavaScript; reviewed the syndicated copy and cross-checked the quote with FT and other reports.",
+      "archiveUrl": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971001",
+      "title": "Consultation Paper: Regulatory Framework for Artificial Intelligence in India (MyGov-hosted copy)",
+      "kind": "primary_document",
+      "publisher": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "sourceUrl": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2027-01-02",
+      "quote": "Comments may identify the relevant question or section of the Consultation Paper and be submitted by 31.01.2027, through ai.regulation@meity.gov.in and MyGov Portal.",
+      "summary": "Twenty-page consultation paper dated December 24, 2026, linked directly from the official MyGov InnovateIndia consultation page. It contains the same 26 questions and framework options as the earlier MeitY-hosted copy, but page 20 says comments may be submitted by 31.01.2027 through ai.regulation@meity.gov.in and the MyGov portal. The paper says it is a consultation draft, not a final government decision.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the MyGov-linked 20-page PDF, extracted the text and checked page 20 and the full document against the earlier corpus record.",
+      "archiveUrl": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971002",
+      "title": "Consultation Paper on AI - MyGov InnovateIndia consultation page",
+      "kind": "primary_document",
+      "publisher": "MyGov InnovateIndia (Ministry of Electronics and Information Technology, Government of India)",
+      "sourceUrl": "https://innovateindia.mygov.in/ai-consultation",
+      "publicationDate": "2026-12-24",
+      "retrievalDate": "2027-01-02",
+      "quote": "SUBMISSION OPEN 24/12/2026 - 31/01/2027 ... Timeline 24th December 2026 Start Date 31st January 2027 End Date",
+      "summary": "Official MyGov consultation page for the AI regulatory framework paper. Checked January 2, 2027, it displays 'SUBMISSION OPEN', the period 24/12/2026 - 31/01/2027, and a timeline with start date 24 December 2026 and end date 31 January 2027. It links to the MyGov-hosted consultation paper and invites comments by PDF or JPEG through the portal or by email to ai.regulation@meity.gov.in.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official MyGov page on January 2, 2027 and checked the displayed submission period and linked paper.",
+      "archiveUrl": "https://innovateindia.mygov.in/ai-consultation",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971101",
+      "title": "CCPA Regulations: Automated Decisionmaking Technology, Risk Assessments, Cybersecurity Audits and Insurance (approved text)",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency",
+      "sourceUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+      "publicationDate": "2025-09-22",
+      "retrievalDate": "2027-01-02",
+      "quote": "§ 7200. ... (b) A business that uses ADMT for a significant decision prior to January 1, 2027, must be in compliance with the requirements of this Article no later than January 1, 2027. A business that uses ADMT on or after January 1, 2027, must be in compliance with the requirements of this Article any time it is using ADMT for a significant decision.",
+      "summary": "Approved CCPA regulations text, 127 pages, including Article 11 on Automated Decisionmaking Technology. Section 7200 requires businesses using ADMT for a significant decision to comply with Article 11, with a compliance deadline of January 1, 2027 for uses existing before that date and immediate compliance for new uses on or after that date. Sections 7220-7222 set pre-use notice, opt-out and access rules. The regulations define ADMT around technology that processes personal information and uses computation to replace or substantially replace human decisionmaking.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the 127-page approved regulations PDF, extracted Article 11 and reviewed sections 7200 through 7222.",
+      "archiveUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971102",
+      "title": "What's New in the New Year 2027: Key changes effective January 1, 2027",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency (CalPrivacy)",
+      "sourceUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+      "publicationDate": "2026-12-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "Beginning January 1, 2027, CalPrivacy’s automated decisionmaking technology (ADMT) regulations will provide Californians with additional transparency and control. Consumers must be given notice and an opportunity to opt out before a business uses ADMT to make a significant decision about them, subject to certain exceptions. Consumers can also request information about how the business used ADMT to make a significant decision about them.",
+      "summary": "Agency guidance for businesses dated December 2026. It lists the ADMT requirements among changes effective January 1, 2027: businesses using ADMT to make a significant decision about a consumer must give required notice and the ability to opt out before using ADMT to provide or deny consumer employment, housing, education, financial services or healthcare, subject to limited exceptions, and must respond to access requests about ADMT use.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official December 2026 CalPrivacy business guidance PDF.",
+      "archiveUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971103",
+      "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology (ADMT), and Insurance Regulations",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency",
+      "sourceUrl": "https://cppa.ca.gov/regulations/ccpa_updates",
+      "publicationDate": "2025-09-22",
+      "retrievalDate": "2027-01-02",
+      "quote": "On July 24, 2025, the California Privacy Protection Agency (Agency) Board adopted regulations that ... implemented consumers' rights to access and opt-out of businesses' use of ADMT ... Effective Date: January 1, 2026",
+      "summary": "Official CPPA rulemaking page describing the July 24, 2025 board adoption and September 22, 2025 approval and filing of the CCPA update, cyber, risk assessment, ADMT and insurance regulations. The page states a general effective date of January 1, 2026 and links the approved regulations text and notice of approval. The separate ADMT compliance date in section 7200(b) is January 1, 2027.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official CPPA regulation page and its linked documents.",
+      "archiveUrl": "https://cppa.ca.gov/regulations/ccpa_updates",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971201",
+      "title": "Introducing Neo-Flash-Base & Neo-Lite-Base",
+      "kind": "primary_document",
+      "publisher": "Arcee AI",
+      "sourceUrl": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "Neo-Flash-Base is a looped transformer with 426B total parameters, 7.04B active parameters per single pass, and 13.19B weight activations per token when accounting for layer looping. ... Neo-Lite-Base is a 206B-parameter model with 4.07B active parameters per token trained for 65 trillion tokens.",
+      "summary": "Arcee AI's January 1, 2027 post introducing two base models: Neo-Flash-Base, a 426B-parameter looped sparse mixture-of-experts with 7.04B active parameters per pass and 13.19B weight activations per token when counting three passes through the middle 24 layers, trained on 18T tokens in under 19 days across 2,016 NVIDIA GB300 GPUs; and Neo-Lite-Base, a 206B model with 4.07B active parameters trained on 65T tokens. Both are base models under OpenMDW-1.1; Arcee reports code and long-context results from its own evaluation suite and says a detailed technical report is forthcoming.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official Arcee blog and model cards; training, architecture and benchmark claims are Arcee's own.",
+      "archiveUrl": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971202",
+      "title": "Neo-Flash-Base model card",
+      "kind": "primary_document",
+      "publisher": "Arcee AI",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "Architecture LoopedAfmoe2ForCausalLM ... Effective depth 96 layers ... Context length 524,288 tokens (512K) ... BF16 852 GB ... Prepacked EP4 340 GB ... We tested the BF16 loading configuration on four NVIDIA GB300 GPUs",
+      "summary": "Hugging Face model card for Neo-Flash-Base. It lists 48 layers with the middle 24 repeated three times for effective depth 96; 576 routed experts plus one shared expert per MoE layer and four active routed experts; 512K context; BF16 download about 852 GB; prepacked EP4 download about 340 GB; testing on four NVIDIA GB300 GPUs; and a base model without instruction tuning. It states OpenMDW-1.1 licensing and points to a forthcoming technical report.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the model card, license and repository metadata from Hugging Face.",
+      "archiveUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971203",
+      "title": "Neo-Lite-Base model card",
+      "kind": "primary_document",
+      "publisher": "Arcee AI",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "Neo-Lite-Base is a 206B-parameter sparse Mixture-of-Experts (MoE) model. It activates 4.07B parameters per token and supports a 512K context window. ... We trained Neo-Lite-Base on 65 trillion tokens ... BF16 413 GB ... Prepacked EP4 215 GB",
+      "summary": "Hugging Face model card for Neo-Lite-Base. It lists 40 transformer layers, 512 routed experts plus one shared expert with four active routed experts, 512K context, 65T training tokens, BF16 download about 413 GB, prepacked EP4 download about 215 GB, 4.07B active parameters per token and OpenMDW-1.1 licensing. It is a base model for text completion and fine-tuning, not an instruction-tuned chat model.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the model card, license and repository metadata from Hugging Face.",
+      "archiveUrl": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971204",
+      "title": "OpenMDW License Agreement version 1.1",
+      "kind": "primary_document",
+      "publisher": "OpenMDW",
+      "sourceUrl": "https://openmdw.ai/license/1-1",
+      "retrievalDate": "2027-01-02",
+      "quote": "Subject to your compliance with this agreement, permission is hereby granted, free of charge, to deal in the Model Materials without restriction, including under all copyright, patent, database, and trade secret rights included or embodied therein. ... This agreement does not impose any restrictions or obligations with respect to any use, modification, or sharing of any outputs generated by using the Model Materials.",
+      "summary": "OpenMDW-1.1 license text. It grants permission free of charge to deal in the model materials without restriction under copyright, patent, database and trade-secret rights, subject to retaining the license and copyright/notices on redistribution. If the licensee files or maintains a patent or copyright suit alleging the model materials infringe, all rights terminate unless the suit responds to a corresponding prior suit. It imposes no restrictions or obligations on use, modification or sharing of outputs.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the OpenMDW-1.1 license and the identical LICENSE file in both Hugging Face repositories.",
+      "archiveUrl": "https://openmdw.ai/license/1-1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-971205",
+      "title": "Lucas Atkins, Arcee CTO, statement on withholding and releasing Neo weights",
+      "kind": "social_media_post",
+      "publisher": "Arcee AI (@arcee_ai)",
+      "sourceUrl": "https://x.com/arcee_ai/status/2139048862539010536",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "quote": "I’d like to personally apologize for withholding these weights from you. ... We’ve identified two separate model privacy incidents. In one particularly egregious instance, we trained 206B and 426B parameter base models and didn’t share them publicly. ... Today, we’re releasing Neo-Lite-Base and Neo-Flash-Base under the fully permissive OpenMDW license.",
+      "summary": "Statement posted from the official Arcee AI account by CTO Lucas Atkins. He apologizes for withholding the Neo weights and says the company identified two separate 'model privacy incidents', including that it trained 206B and 426B base models and did not share them publicly. He says the company is releasing both under the fully permissive OpenMDW license, will audit all private Hugging Face repositories and publicly disclose further findings, and is increasing investment in headcount and compute. The post links to the launch blog.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Read the official @arcee_ai post via its public status URL and a public API mirror; it documents the company's statement, not an independent finding about the incidents.",
+      "archiveUrl": "https://x.com/arcee_ai/status/2139048862539010536",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "attributed"
+        }
+      ]
+    },
+    {
+      "id": "EV-971206",
+      "title": "Neo-Flash-Base and Neo-Lite-Base repository file and license listing",
+      "kind": "public_record",
+      "publisher": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base/tree/main",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "Hugging Face repository pages and public API metadata for the two Arcee Neo repositories. Both are public and ungated, created January 1, 2027 and last modified January 1, 2027. Neo-Flash-Base contains 448 files totaling about 1.19 TB including BF16 and prepacked formats; Neo-Lite-Base contains 213 files totaling about 628 GB. Both include a LICENSE file with OpenMDW-1.1.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Queried the Hugging Face model APIs and file trees and checked both repository pages.",
+      "archiveUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base/tree/main",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
     }
   ]
 }
