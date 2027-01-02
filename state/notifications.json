@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:39:58.075Z",
+  "updatedAt": "2027-01-02T12:40:48.967Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -251,6 +251,46 @@
       "channel": "briefing-file,macos-notification",
       "title": "Morning Editorial Briefing (2027-01-01)",
       "summary": "1 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]"
+    },
+    {
+      "dedupeKey": "spacexsi-grok-5-terms:ready_for_owner_review:1:5f399c987ea024edd7662bdc6b3ee4563e7cbd9b",
+      "kind": "ready_for_owner_review",
+      "storyId": "spacexsi-grok-5-terms",
+      "sentAt": "2027-01-02T12:38:12.683Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: SpaceXSI says Grok terms will allow rival model work, but the new terms are not live",
+      "summary": "### Editorial Candidate Ready · SpaceXSI says Grok terms will allow rival model work, but the new terms are not live\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/83\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/spacexsi-grok-5-terms/editorial/candidates/spacexsi-grok-5-terms/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297791737\n- **Factual Summary:** SpaceXSI announced on January 2 that updated Grok terms would let users build their own AI models through the Grok app, Grok Build and the API while retaining distillation and some third-party restrictions. The current AUP, enterprise and consumer terms still contain competing-model and output-training limits.\n- **Evidence"
+    },
+    {
+      "dedupeKey": "river-1-base-open-weights:ready_for_owner_review:1:726dfd3f2d4b4e0a6d54632cd7a116e0a594fef3",
+      "kind": "ready_for_owner_review",
+      "storyId": "river-1-base-open-weights",
+      "sentAt": "2027-01-02T12:38:12.683Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: River-1-Base releases 2.66T open weights under a custom license revised twice",
+      "summary": "### Editorial Candidate Ready · River-1-Base releases 2.66T open weights under a custom license revised twice\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/82\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/river-1-base-open-weights/editorial/candidates/river-1-base-open-weights/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297784238\n- **Factual Summary:** River AI released River-1-Base, a 2.66T-parameter, 52.8B-active base model with a native 1M-token context, on December 31. Its Hugging Face license changed three times in one day, ending with a custom Apache-style open-model license that adds a River naming condition and acceptable-use rules.\n- **Evidence Status:** 6 evid"
+    },
+    {
+      "dedupeKey": "california-ab-853-model-hosting:ready_for_owner_review:1:647eefd3b89e38edc07dd1aa14392467653d9804",
+      "kind": "ready_for_owner_review",
+      "storyId": "california-ab-853-model-hosting",
+      "sentAt": "2027-01-02T12:38:12.683Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: California AB 853 extends provenance duties to AI model-hosting platforms in 2027",
+      "summary": "### Editorial Candidate Ready · California AB 853 extends provenance duties to AI model-hosting platforms in 2027\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/81\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/california-ab-853-model-hosting/editorial/candidates/california-ab-853-model-hosting/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297777968\n- **Factual Summary:** California's AI Transparency Act reaches large online platforms and GenAI system hosting platforms on January 1, 2027. AB 853, later amended by SB 1000 and AB 2713, requires provenance detection and disclosure and bars knowingly hosting systems lacking required disclosures.\n- **Evidence Status:** 4 evidenc"
+    },
+    {
+      "dedupeKey": "connecticut-public-act-26-15-ai:ready_for_owner_review:1:5f0ac2c15722fd98303ddc65d418877c27eae613",
+      "kind": "ready_for_owner_review",
+      "storyId": "connecticut-public-act-26-15-ai",
+      "sentAt": "2027-01-02T12:38:12.683Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules",
+      "summary": "### Editorial Candidate Ready · Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/80\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/connecticut-public-act-26-15-ai/editorial/candidates/connecticut-public-act-26-15-ai/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297770768\n- **Factual Summary:** Connecticut's 2026 online-safety act creates frontier-developer whistleblower and internal-reporting duties, AI-companion safety rules effective January 1, 2027, and separate provenance, subscription and automated-employment provisions. Public Act 26-100 later narrowed the subscription"
     }
   ]
 }
