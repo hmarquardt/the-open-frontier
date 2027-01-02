@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T13:45:37.996Z",
+  "updatedAt": "2027-01-02T14:00:42.965Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -371,6 +371,16 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: New York RAISE Act takes effect with six large frontier developers registered",
       "summary": "### Editorial Candidate Ready · New York RAISE Act takes effect with six large frontier developers registered\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/86\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/new-york-raise-act-registrations/editorial/candidates/new-york-raise-act-registrations/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297812349\n- **Factual Summary:** New York's RAISE Act took effect on January 1, 2027, and DIGIT named six large frontier developers that filed disclosure statements: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence. Frontier developers must report critical incidents within 72 hours.\n- **Evidence Status:** 4 evidence"
+    },
+    {
+      "dedupeKey": "briefing:2027-01-02:india-whatsapp-ai-agent-complaint:ready_for_owner_review:1:0",
+      "kind": "morning_briefing",
+      "storyId": null,
+      "sentAt": "2027-01-02T14:00:42.781Z",
+      "suppressed": false,
+      "channel": "briefing-file,macos-notification",
+      "title": "Morning Editorial Briefing (2027-01-02)",
+      "summary": "1 actionable item(s): india-whatsapp-ai-agent-complaint [ready_for_owner_review]"
     }
   ]
 }

@@ -1,6 +1,6 @@
-# Open Frontier — Morning Editorial Briefing (2027-01-01, America/Chicago)
+# Open Frontier — Morning Editorial Briefing (2027-01-02, America/Chicago)
 
-Generated at 2027-01-01T14:00:33.920Z. Actionable items: 1.
+Generated at 2027-01-02T14:00:42.781Z. Actionable items: 1.
 
 ### Editorial Candidate Ready · India's CCI examines complaint over WhatsApp restrictions on rival AI agents
 - **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/51
