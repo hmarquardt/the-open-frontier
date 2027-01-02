@@ -4,9 +4,9 @@
   "slug": "arcee-neo-open-weights",
   "title": "Arcee releases 426B and 206B Neo base weights under OpenMDW after withholding admission",
   "category": "open-weight-research",
-  "state": "owner_approved_pending_release",
+  "state": "verified_live",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T13:24:26.931Z",
+  "updatedAt": "2027-01-02T14:01:28.324Z",
   "leadOrigin": "existing-pr-91",
   "fingerprints": {
     "billKeys": [],
@@ -436,6 +436,20 @@
       "at": "2027-01-02T13:24:26.931Z",
       "actor": "owner-directed-release-coordinator",
       "reason": "Owner explicitly approved PR #91 revision 1 at 8464e907622589ea1bc4ccde6c00f71cae7c2649 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
+    },
+    {
+      "from": "owner_approved_pending_release",
+      "to": "released",
+      "at": "2027-01-02T14:01:28.324Z",
+      "actor": "editorial-reconcile",
+      "reason": "Published via owner-authorized release PR #92 (merge 8877e63ed38ccf00db866716a16ac23fcc32892e, release commit ac1a870478698d351d8c2bc82f49936c58848afd); deployment run 53306888001 succeeded for main 8877e63; superseded candidate PR #91 closed."
+    },
+    {
+      "from": "released",
+      "to": "verified_live",
+      "at": "2027-01-02T14:01:28.324Z",
+      "actor": "editorial-reconcile",
+      "reason": "Live verification succeeded (https://github.com/hmarquardt/the-open-frontier/actions/runs/53306968622) and independent live audit confirmed deployed commit 8877e63ed38ccf00db866716a16ac23fcc32892e; corpus totals and all 12 public articles verified."
     }
   ]
 }
