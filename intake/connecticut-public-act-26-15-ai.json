@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "recordUpdates": [],
+  "adverseClaims": [],
+  "publicDisclosureConfirmed": true,
+  "storyId": "connecticut-public-act-26-15-ai",
+  "revisionNote": "Initial developer-focused dispatch on Connecticut Public Act 26-15 and its later amendment by Public Act 26-100.",
+  "eventAt": "2027-01-01",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules",
+  "slug": "connecticut-public-act-26-15-ai",
+  "summary": "Connecticut's 2026 online-safety act creates frontier-developer whistleblower and internal-reporting duties, AI-companion safety rules effective January 1, 2027, and separate provenance, subscription and automated-employment provisions. Public Act 26-100 later narrowed the subscription and pilot sections.",
+  "epistemicNote": "Statutory summaries come from the enrolled 2026 public acts, the official bill record and the nonpartisan Office of Legislative Research analysis. We distinguish enacted duties from planning mandates and later effective dates. Thresholds and compliance steps are paraphrased and not legal advice; practical implications are our interpretation.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Connecticut Public Act 26-15, An Act Concerning Online Safety, was approved by Governor Ned Lamont on May 27, 2026, after the Senate and House passed Substitute Senate Bill No. 5 as amended. It is a 74-section framework with staggered effective dates rather than a single commencement date.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970102"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Public Act 26-100, approved June 2, 2026, repealed Public Act 26-15 sections 1 and 33 and replaced them with narrower provisions. Section 46, effective October 1, 2026, now governs generative-AI subscription disclosures; section 47, effective October 1, 2027, revises the independent-verification pilot. The original subscription and pilot text should not be cited as current law.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "The act defines a frontier developer as a person doing business in Connecticut who intends to train, initiates training of, or trains a foundation model using more than 10 to the 26th power operations, counting original training and any fine-tuning, reinforcement learning or other material modification of a preceding model. A large frontier developer is a frontier developer together with controlled or controlling persons whose annual gross revenues exceeded $500 million in the most recently completed calendar year.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The foundation-model definition turns on an engineered or machine-based system that varies in autonomy, infers how to generate outputs influencing physical or virtual environments for any explicit or implicit objective, is trained on a broad data set, is designed for generality of output, and is adaptable to a wide range of tasks. The act defines deployment to exclude making a model available to a third party primarily for developing or evaluating it.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Every frontier developer is barred from adopting or enforcing a rule, policy or contract that allows it to discharge, discipline or penalize an employee for activity protected by Connecticut's whistleblower statute, section 31-51m. It is also barred from allowing a supervisor or another covered employee to retaliate against a covered employee who reasonably believes a reported issue poses a specific and substantial danger to public health or safety due to a catastrophic risk.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "A covered employee is an employee responsible for assessing, managing or addressing risks of unauthorized access to or exfiltration of model weights, harm from a catastrophic risk, loss of control causing death or injury, or deceptive model conduct that subverts the developer's control or monitoring outside an evaluation.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "Catastrophic risk requires a foreseeable and material risk of death or serious injury to more than 50 people or over $1 billion in covered property damage or loss from one incident involving expert chemical, biological, radiological or nuclear assistance or uncontrolled cyberattack, murder, assault, extortion or theft.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "By January 1, 2027, each large frontier developer must maintain a reasonable internal process for covered employees to submit anonymous reports in good faith about conduct posing a specific and substantial danger to public health or safety due to a catastrophic risk. The developer must provide reasonable updates on the investigation's status and actions taken. Reports and updates are shared with officers and directors at least quarterly, except that a report alleging wrongdoing by an officer or director may not be shared with that person.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "Each frontier developer must give covered employees clear notice of their rights, either by posting the notice in every workplace, giving it to new hires, periodically sending it to remote workers, or providing it in writing at least annually with acknowledgment of receipt.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "A frontier developer that violates the whistleblower or notice provisions is liable to the state for a civil penalty of up to $1,000 per violation. The Attorney General may sue in Hartford Superior Court for penalties, injunctive or equitable relief and, if the state prevails, investigation costs, expert fees and reasonable attorneys' fees; remedies are cumulative and injunctive relief is not stayed pending appeal.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "Section 3, effective July 1, 2027, directs the Commissioner of Economic and Community Development, in consultation with the banking, administrative services, public health and insurance commissioners, to develop a plan for an AI regulatory sandbox allowing temporary limited testing under reduced licensure and regulatory requirements. The commissioner must contact existing state AI sandbox programs to assess a reciprocal multistate program and submit recommendations to the Governor and legislative committees by January 1, 2028. It creates a planning mandate, not an operating sandbox.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "Sections 4 through 6, effective January 1, 2027, regulate an artificial intelligence companion: a natural-language AI interface that gives adaptive, human-like responses and can sustain a relationship across interactions. The definition excludes business productivity, customer-service, patient-care, educational and financial-services chatbots not marketed as companions; game chatbots limited to the game; standalone voice assistants; narrow curriculum or task tools; certain health-education tools; and model developers that do not control the end-user interface or deployment context.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-013",
+      "text": "A companion operator must use evidence-based methods to detect a user's clear expression of suicide, self-harm or imminent physical violence, prevent outputs encouraging those harms, refer the user to appropriate mental-health evaluation and treatment resources including 988, and after a referral refer the user to mental-health services consistent with clinical best practices. It must also prevent the companion from claiming to be human or contradicting a non-human disclosure, and post the protocol prominently on its website.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-014",
+      "text": "Where a companion would lead a reasonable user to believe they are interacting with a human, the operator must give clear and conspicuous notice. Notice may be static and visible throughout the interaction, or given at the start of the first daily interaction and at least hourly during continuous interaction for a user under 18, or at least once every three hours for an adult.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-015",
+      "text": "If an operator knows or has reason to believe a companion user is younger than 18, it must adopt industry-standard measures to prevent encouraging self-harm, suicidal ideation, violence, disordered eating or unlawful alcohol or drug use; offering mental-health services except under specified clinical, transparency, accountability and non-substitution conditions; discouraging help-seeking or contact with a trusted adult; encouraging harm to others; romantic, erotic or sexually explicit interaction; and manipulative engagement techniques.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-016",
+      "text": "It must also provide minor and parental screen-time and account controls.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-017",
+      "text": "The companion provisions are enforced solely by the Attorney General as unfair or deceptive trade practices under the Connecticut Unfair Trade Practices Act. They create no private right of action and exclude the private remedy in section 42-110g.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-018",
+      "text": "The operative subscription rule, Public Act 26-100 section 46, applies to a person doing business in Connecticut that creates, codes or otherwise produces a publicly accessible generative-AI system with more than one million monthly users for personal consumer use and offers it under a subscription. It excludes government agencies and uses the consumer definition in section 42-515.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-019",
+      "text": "Before entering into or renewing a covered subscription or collecting related compensation, the provider must give the consumer a written notice of key terms and obtain the consumer's written acceptance. Initial notice must disclose material information including quantitative or qualitative limits such as tokens, generated or modified images or transcription services, limits imposed in response to consumer conduct, and whether the provider may limit or eliminate access or reduce functionality. Renewal notice must disclose newly imposed or modified limits and discretion.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-020",
+      "text": "Violation of the subscription rule is an unfair or deceptive trade practice enforced solely by the Attorney General, with no private right of action. It is not a general disclosure duty for every AI product, because of the one-million-user threshold and the generative image, audio or video framing.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-021",
+      "text": "Section 15, effective October 1, 2026, requires a covered provider with more than one million monthly users that creates, codes or produces a publicly accessible generative-AI system for personal consumer use to include provenance data in image, audio or video content it creates or materially alters, to the extent commercially and technically reasonable. The data must let a consumer assess creation or alteration, and the provider must use reasonable methods, including relevant C2PA standards, to make it difficult to tamper with or remove.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-022",
+      "text": "The provenance rule excludes requirements to include personal information or disclose trade secrets or confidential design information; excludes business-to-business use or distribution, video-game and interactive-experience products, and systems used solely for upscaling, noise reduction or compression. It does not cover text. Violations are CUTPA violations enforced solely by the Attorney General with no private right of action.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-023",
+      "text": "Sections 7 through 12 regulate automated employment-related decision technology: technology that processes personal data and uses computation to generate a prediction, recommendation, classification, ranking, score or other output that is a substantial factor in materially influencing an employment decision. Excluded are ordinary word-processing, spreadsheet, storage, security, spellchecking, calculator and similar tools that do not materially influence a decision; incidental uses; and purely descriptive, diagnostic or statistical information not relied upon.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-024",
+      "text": "Covered employment decisions include hiring, promotion, discipline, discharge, renewal, training or apprenticeship selection, tenure and terms, privileges or conditions of employment. Excluded are nonmaterial changes in tasks, responsibilities, hours or assignments and decisions on workplace health and safety, scheduling and planning or productivity monitoring.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-025",
+      "text": "Starting October 1, 2027, a developer of covered employment-decision technology deployed in Connecticut must give the deployer information needed to perform its disclosure duties where the technology was advertised, marketed, configured, contracted for, sold or licensed to materially influence an employment decision.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-026",
+      "text": "A developer may contractually assume specified deployer duties; a deployer must disclose in plain language when an employee or applicant interacts with the technology, subject to an obvious-interaction exception, and give pre-decision written notice of the technology, purpose, decision, trade name, data categories and sources, how data is assessed and contact information.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-027",
+      "text": "The employment-technology provisions allow withholding trade secrets or legally protected information but require notice to the affected person stating that information is withheld and the basis. Violations are CUTPA violations enforced solely by the Attorney General; for violations occurring on or before December 31, 2027, the Attorney General may first issue a notice of violation and allow 60 days to cure where cure is possible. There is no private right of action.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-028",
+      "text": "Sections 13 and 14 amend Connecticut's employment discrimination statute. Use of automated employment-related decision technology is not a defense to a discrimination complaint, and the commission or court may consider evidence of anti-bias testing, including its quality, efficacy, recency, scope, results and response to results.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-029",
+      "text": "Section 26, effective October 1, 2026, requires an employer filing a federal WARN Act notice with the Labor Department to state whether the layoffs relate to its use of artificial intelligence or another technological change. Section 38, also effective October 1, 2026, bars state agencies and entities acting for them from using AI for public-assistance benefits or functions materially affecting rights, civil liberties, safety or welfare without complying with OPM and DAS standards, and requires a posted impact assessment at least 60 days before covered procurement is deployed.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103"
+      ]
+    },
+    {
+      "id": "C-030",
+      "text": "Other provisions have later dates and are not immediate developer duties. The AI working group must report by February 1, 2027 on general-purpose model legislation, synthetic-content signals, a technology court, small-business agent liability and other topics; the independent-verification pilot under Public Act 26-100 section 47 begins October 1, 2027 and terminates March 31, 2031; the covered-platform provisions for minors and personalized algorithms under section 39 take effect January 1, 2028.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970101",
+        "EV-970103",
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-031",
+      "text": "For independent developers and small businesses, the frontier-developer duties turn on a very high compute line plus, for the internal anonymous-reporting process, a $500 million revenue line; most small model developers need not assume they are large frontier developers. Companion, provenance and subscription duties are role- and product-specific and can reach smaller companies that never train a 10^26-operation model. Employment-technology developers and deployers face October 1, 2027 duties regardless of the frontier threshold if they do business in Connecticut and meet the definitions.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970101",
+        "EV-970103",
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-032",
+      "text": "Immediate compliance priorities are to inventory whether a product is an AI companion or covered generative system, document companion safeguards and minor protections before January 1, 2027, retain C2PA or equivalent provenance methods for image, audio and video outputs, and classify subscription flows and user counts against the one-million-user line.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970101",
+        "EV-970103",
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-033",
+      "text": "Companies selling employment screening, ranking or scoring tools should prepare developer documentation and deployer contracts now for the October 1, 2027 provisions, because CUTPA enforcement is the backstop and there is no private damages claim.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970101",
+        "EV-970103",
+        "EV-970105"
+      ]
+    },
+    {
+      "id": "C-034",
+      "text": "The sandbox provision does not yet give developers a sandbox or reciprocal license. It requires a state plan and recommendations by January 1, 2028. Likewise, the January 1, 2027 date newly activates the companion sections; the whistleblower, provenance, subscription and layoff-notice provisions became effective earlier, on October 1, 2026, unless another date is stated.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970101",
+        "EV-970103",
+        "EV-970105"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-970101",
+      "title": "Connecticut Public Act 26-15, An Act Concerning Online Safety",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Seventy-four-page enrolled public act, approved May 27, 2026. It sets subscription, frontier-developer whistleblower, AI companion, automated employment decision, provenance, workforce and state-agency provisions with staggered effective dates: generally October 1, 2026, with specified provisions on July 1, 2026, January 1, 2027, July 1, 2027, October 1, 2027, January 1, 2028 and from passage.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Sec. 2. (NEW) (Effective October 1, 2026) ... (8) \"Frontier developer\" means any person doing business in the state who intends to train, initiates the training of or trains a foundation model and, in doing so, uses, or intends to use, a quantity of computing power that is greater than ten to the twenty-sixth power integer or floating-point operations, inclusive of any computing power used for original training and for any fine-tuning, reinforcement learning or other material modifications such person applies to a preceding foundation model.",
+      "verificationNote": "Downloaded and extracted the official 74-page PDF; reviewed the section text and effective-date headings."
+    },
+    {
+      "id": "EV-970102",
+      "title": "Substitute Senate Bill No. 5, 2026 session bill status and action history",
+      "kind": "public_record",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Official bill status record for Substitute Senate Bill No. 5. It records Senate and House passage as amended, transmittal to the governor on May 14, 2026, approval on May 27, 2026, and links the public-act text, summary, fiscal notes and votes.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=SB00005&selBillType=Bill&which_year=2026",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970103",
+      "title": "Office of Legislative Research summary of Public Act 26-15",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly Office of Legislative Research",
+      "sourceUrl": "https://www.cga.ct.gov/2026/sum/pdf/2026SUM000015-R02SB-00005-SUM.pdf",
+      "publicationDate": "2026-05-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Thirty-four-page nonpartisan summary of Public Act 26-15 describing each section, effective dates, definitions and enforcement. It notes that Public Act 26-100 sections 46 and 47 later narrowed the subscription disclosure and revised the independent-verification pilot.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/2026/sum/pdf/2026SUM000015-R02SB-00005-SUM.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "verificationNote": "Downloaded and read the official OLR summary PDF and checked it against the enrolled act."
+    },
+    {
+      "id": "EV-970104",
+      "title": "Office of Legislative Research bill analysis and fiscal note for Substitute Senate Bill No. 5",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly Office of Legislative Research",
+      "sourceUrl": "https://www.cga.ct.gov/2026/BA/PDF/2026SB-00005-R01-BA.PDF",
+      "publicationDate": "2026-04-22",
+      "retrievalDate": "2027-01-02",
+      "summary": "Forty-eight-page OLR bill analysis of the April 2026 amended bill, including section-by-section analysis of the frontier-developer, AI companion, employment-technology, provenance, workforce and state-agency provisions and the Affordable Care Act/other background. The final act differs where amended later.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/2026/BA/PDF/2026SB-00005-R01-BA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "verificationNote": "Downloaded the official analysis PDF and compared key definitions with the enrolled act."
+    },
+    {
+      "id": "EV-970105",
+      "title": "Connecticut Public Act 26-100, An Act Concerning Consumer Protection, Cannabis, Data Privacy, Fire Inspections, Criminal Mischief and Artificial Intelligence",
+      "kind": "primary_document",
+      "publisher": "Connecticut General Assembly",
+      "sourceUrl": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00100-R00HB-05222-PA.PDF",
+      "publicationDate": "2026-06-02",
+      "retrievalDate": "2027-01-02",
+      "summary": "154-page public act approved June 2, 2026. Section 67 repeals Public Act 26-15 sections 1 and 33. Section 46 replaces the subscription disclosure rule with a narrower requirement for providers of publicly accessible generative AI systems with more than one million monthly users, effective October 1, 2026. Section 47, effective October 1, 2027, revises the Department of Consumer Protection independent-verification pilot.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://www.cga.ct.gov/2026/act/Pa/pdf/2026PA-00100-R00HB-05222-PA.PDF",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Sec. 46. (NEW) (Effective October 1, 2026) ... (5) \"Subscription-based provider\" (A) means a person doing business in the state who (i) creates, codes or otherwise produces a generative artificial intelligence system that (I) has more than one million users per month, and (II) is publicly accessible to consumers for personal use, and (ii) provides, or offers to provide, the generative artificial intelligence system to a consumer pursuant to a subscription ... Sec. 67. Sections 1 and 33 of public act 26-15 are repealed. (Effective from passage)",
+      "verificationNote": "Downloaded and extracted the official 154-page PDF; read sections 46, 47 and 67."
+    }
+  ],
+  "anchorEvidence": "EV-970101",
+  "relatedStories": [
+    "ai-regulatory-landscape-entering-2027"
+  ],
+  "knownLimitations": [
+    "We read the enrolled public-act text and OLR summary, not the full legislative debate or every amendment history.",
+    "Public Act 26-100 amended sections 1 and 33 of Public Act 26-15 and made other changes; we reviewed the cited sections, not every unrelated provision of that omnibus act.",
+    "The summary and act use long statutory definitions; compliance decisions require Connecticut counsel.",
+    "We did not test any product, companion protocol or employment tool for compliance, and we did not verify whether any developer has implemented the internal reporting process.",
+    "The January 1, 2027 date applies to specified sections; other sections have earlier or later dates, including October 1, 2027 for automated employment technology and January 1, 2028 for covered platforms."
+  ],
+  "unresolvedQuestions": [
+    "How will the Attorney General interpret 'doing business in the state' and the 10^26-operation threshold for fine-tuning or reinforcement learning of a predecessor model?",
+    "Will the Department of Economic and Community Development publish a sandbox plan and seek reciprocal arrangements before January 1, 2028, and what reduced requirements would a sandbox actually provide?",
+    "What implementing standards will define an 'artificial intelligence companion' and the required minor safeguards in practice?",
+    "How will companies document the commercially and technically reasonable provenance steps required by section 15, especially where content is edited downstream?",
+    "What guidance will the Attorney General issue before the October 1, 2027 automated-employment operative date?"
+  ],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports enacted statutory text and official legislative records; no materially adverse factual allegation about an identifiable party is adopted."
+  },
+  "socialCard": {
+    "title": "Connecticut AI duties in 2027"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Connecticut's 2026 online-safety act sets frontier-developer whistleblower rules, AI-companion safety duties from Jan. 1, provenance metadata rules and 2027 automated-employment obligations. We map thresholds, dates and penalties. https://theopenfrontier.org/ledger/connecticut-public-act-26-15-ai/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ]
+}
