@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:38:59.528Z",
+  "updatedAt": "2027-01-02T12:39:58.075Z",
   "lastDiscoveryAt": "2027-01-02T09:57:22.005Z",
   "lastBriefingDate": "2027-01-01",
   "discoveryIntervalMinutes": 240,
@@ -592,8 +592,8 @@
       "storyId": "spacexsi-grok-5-terms",
       "slug": "spacexsi-grok-5-terms",
       "title": "SpaceXSI says Grok terms will allow rival model work, but the new terms are not live",
-      "state": "awaiting_validation",
-      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2027-01-02T12:39:58.072Z",
       "prNumber": 83,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/83",
       "revision": 1,
