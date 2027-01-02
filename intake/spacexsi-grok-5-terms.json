@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "recordUpdates": [],
+  "adverseClaims": [],
+  "publicDisclosureConfirmed": true,
+  "storyId": "spacexsi-grok-5-terms",
+  "revisionNote": "Initial dispatch on the announced Grok terms clarification and the still-operative contractual restrictions.",
+  "eventAt": "2027-01-02T01:01:00Z",
+  "category": "institutional",
+  "disposition": "news_dispatch",
+  "headline": "SpaceXSI says Grok terms will allow rival model work, but the new terms are not live",
+  "slug": "spacexsi-grok-5-terms",
+  "summary": "SpaceXSI announced on January 2 that updated Grok terms would let users build their own AI models through the Grok app, Grok Build and the API while retaining distillation and some third-party restrictions. The current AUP, enterprise and consumer terms still contain competing-model and output-training limits.",
+  "epistemicNote": "The announcement is an attributed social-media statement; the current contractual restrictions are verified from SpaceXSI's published legal pages. We distinguish a stated intention from an effective contract change and do not treat the announcement as permission to train on Grok outputs.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "On January 2, 2027, SpaceX Super Intelligence's official @SpaceXSI account said Grok 5 is built to help with superintelligence and AI work, that its terms should say so clearly, and that it is clarifying them. The post said users will be able to use Grok models in the Grok app, Grok Build and the API to build their own AI models and products.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-970401"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "The same post said two limits will stay: no distilling or extracting SpaceXSI's models, and the restriction on using the service to develop competing products remains for Grok Bot and third-party models in Grok Build because those surfaces can involve other providers' models and terms. The post ended by saying the company will share when the updated terms are live; it gave no effective date, scope definition or draft text.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-970401"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "As of January 2, 2027, the publicly posted Acceptable Use Policy still carries an effective date of August 14, 2026 and still prohibits using the Service or any Output to develop, or assist in developing, machine-learning models or products or services that compete directly or indirectly with SpaceXSI. It separately prohibits scraping, harvesting or reselling Input or Output and distilling model data or Outputs, and prohibits copying, modifying or reverse-engineering the Service, models or algorithms except where prohibited by law.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970402"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "SpaceXSI's Enterprise Terms of Service last updated October 27, 2026 provide that a business customer owns its Output in perpetuity but may not use any Output to train foundation models, large language models or other AI systems except as expressly permitted in an Order Form. They incorporate the Acceptable Use Policy and require the customer to impose enforceable terms on its users and end users.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970403"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "The Consumer Terms of Service last updated October 27, 2026 say the user retains ownership of Input and owns Output, but the user grants SpaceXSI an irrevocable, perpetual, transferable, sublicensable, royalty-free, worldwide right to use, copy, modify, process, adapt, transmit, distribute, publish and make derivative works of User Content for any purpose, including improving products and the Service. The posted notice did not say that this input grant would change.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970404"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "The X-Subscription Consumer Terms of Service last updated December 21, 2026 separately prohibit using the Service or Output to develop or train a model competitive with the Service, or engaging in model extraction or theft attacks, and impose additional restrictions on reverse engineering, scraping and benchmark publication. Those terms govern Grok and related subscription services and remain separate from the enterprise terms.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-970405"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "An announced clarification is not an effective contractual permission. Because the post gives no effective date and the current AUP, enterprise terms, consumer terms and X-Subscription terms remain published, developers using Grok under those contracts still face the existing competing-model and distillation restrictions until the replacement text is published and applicable.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970401",
+        "EV-970402",
+        "EV-970403",
+        "EV-970404",
+        "EV-970405"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "The announcement leaves several implementation questions unresolved: whether the enterprise Order Form exception for training on Output will change; whether a customer may use Grok outputs to train an internal non-competing classifier or a competing model; how 'distilling or extracting' is defined; which provider's terms govern routed calls through Grok Build or Grok Bot; and whether the consumer input license will also be revised. The post does not answer any of them.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970401",
+        "EV-970403",
+        "EV-970404",
+        "EV-970405"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "For independent developers, using Grok as a coding or research assistant and using Grok Output as training data are different legal questions. Under the current enterprise terms, training a model on Output requires express Order Form permission; under the current AUP, using Output to develop a competing model or distilling model data is prohibited; and consumer use is subject to the X-Subscription competitive-model clause and the broad input grant. Teams should not change data pipelines or fine-tuning workflows until the new text is live and reviewed.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970402",
+        "EV-970403",
+        "EV-970404",
+        "EV-970405"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "If the promised terms appear, the key differences to check will be whether the permission covers outputs as well as advice, whether it reaches competing models and internal use, whether the enterprise Order Form condition changes, whether the input license remains perpetual and irrevocable, and whether Grok Bot or third-party routed models remain carved out. The company said it would disclose when the terms go live, but no official revised text was available on January 2.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-970401",
+        "EV-970403",
+        "EV-970405"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-970401",
+      "title": "SpaceXSI statement on clarifying Grok terms",
+      "kind": "social_media_post",
+      "publisher": "SpaceX Super Intelligence (@SpaceXSI)",
+      "sourceUrl": "https://x.com/spacexsi/status/2139165034978718117",
+      "publicationDate": "2027-01-02",
+      "retrievalDate": "2027-01-02",
+      "summary": "Post from the official @SpaceXSI account dated January 2, 2027, stating that Grok 5 is built to help with superintelligence/AI work and that the company is clarifying its terms. It says users will be able to use Grok models in the Grok app, Grok Build and the API to build their own AI models and products; that two limits remain: no distilling or extracting its models, and the competing-products restriction remains for Grok Bot and third-party models in Grok Build because other providers' terms apply; and that it will share when the updated terms are live.",
+      "verificationStatus": "attributed",
+      "archiveUrl": "https://x.com/spacexsi/status/2139165034978718117",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "attributed"
+        }
+      ],
+      "quote": "You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay: - No distilling or extracting our models. - The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. ... We’ll share when the updated terms are live.",
+      "verificationNote": "Post text read through the public X status URL and cross-checked against multiple independent reports; X itself requires JavaScript for direct page rendering. It documents what the company said, not that a contract changed."
+    },
+    {
+      "id": "EV-970402",
+      "title": "SpaceX Super Intelligence Acceptable Use Policy",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/acceptable-use-policy",
+      "publicationDate": "2026-08-14",
+      "retrievalDate": "2027-01-02",
+      "summary": "Current Acceptable Use Policy, effective August 14, 2026 and still published on January 2, 2027. It applies to consumers, developers and businesses. It prohibits using the Service or any Output to develop or assist anyone in developing machine learning models or products or services that compete with SpaceXSI, directly or indirectly; prohibits scraping, harvesting or reselling Input or Output, or distilling model data or Outputs; and separately prohibits modification, copying, reverse engineering and other attempts to obtain source code, models or algorithms except where prohibited by law.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://web.archive.org/web/20261217181202/https://spacexsi.com/legal/acceptable-use-policy",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Using the Service or any Output to develop (or assist anyone in developing) machine learning models or any products or services that compete with SpaceXSI, whether directly or indirectly ... Scraping, harvesting or reselling any Input or Output, or distilling model data or Outputs",
+      "verificationNote": "Retrieved the live policy and checked its effective date; the archive URL is the Wayback Machine capture."
+    },
+    {
+      "id": "EV-970403",
+      "title": "SpaceX Super Intelligence Terms of Service - Enterprise",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/terms-of-service-enterprise",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Enterprise terms last updated October 27, 2026. Customer owns Output in perpetuity, but customer may not permit any third party to use any Output to train foundation models, large language models or other artificial intelligence systems except as expressly permitted in an Order Form. The terms incorporate the AUP and require customers to maintain enforceable terms for permitted users and end users; a separate contract clause requires written execution for amendments.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://spacexsi.com/legal/terms-of-service-enterprise",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Customer will not, and will not permit any third party to: (i) use any Output to train any foundation models, large language models, or other artificial intelligence systems except as may be expressly permitted in an Order Form; or (ii) misrepresent that any Output was human-generated.",
+      "verificationNote": "Retrieved the live enterprise terms page and confirmed the Last Updated date and output-training clause."
+    },
+    {
+      "id": "EV-970404",
+      "title": "SpaceX Super Intelligence Terms of Service - Consumer",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/terms-of-service",
+      "publicationDate": "2026-10-27",
+      "retrievalDate": "2027-01-02",
+      "summary": "Consumer terms last updated October 27, 2026. They provide that, as between the user and SpaceXSI, the user retains ownership rights in User Content and owns Output, but the user grants SpaceXSI an irrevocable, perpetual, transferable, sublicensable, royalty-free, worldwide right to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish and make derivative works of Inputs/User Content for any purpose, including improving products and service. The terms also say users are responsible for User Content and link the Acceptable Use Policy.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://spacexsi.com/legal/terms-of-service",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "In choosing to submit, create, generate, record, post, or display Inputs on or through the Service, you grant an irrevocable, perpetual, transferable, sublicensable, royalty-free, and worldwide right to SpaceXSI to use, copy, store, modify, process, adapt, transmit, distribute, reproduce, publish, upload, download, display in public forums, list information regarding, make derivative works of, and distribute such Content ... for any purpose",
+      "verificationNote": "Retrieved the live consumer terms page and read the User Content grant and ownership sections."
+    },
+    {
+      "id": "EV-970405",
+      "title": "SpaceX Super Intelligence X-Subscription Consumer Terms of Service",
+      "kind": "primary_document",
+      "publisher": "SpaceX Super Intelligence",
+      "sourceUrl": "https://spacexsi.com/legal/x-subscription-terms-of-service",
+      "publicationDate": "2026-12-21",
+      "retrievalDate": "2027-01-02",
+      "summary": "X-Subscription consumer terms last updated December 21, 2026. They govern Grok and related subscription services and include a prohibition on using the Service or any Output to develop or train a model competitive with the Service, or engaging in model extraction or theft attacks. They also include restrictions on reverse engineering, scraping, benchmark publication without sufficient replication information, and third-party AI model use through Grok Bot and Cursor.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://spacexsi.com/legal/x-subscription-terms-of-service",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "You may not ... (v) use the Service or any Output to develop or train a model that is competitive with the Service, or engage in model extraction or theft attacks",
+      "verificationNote": "Retrieved the live X-Subscription terms page and confirmed the last-updated date and the competitive-model clause."
+    }
+  ],
+  "anchorEvidence": "EV-970402",
+  "relatedStories": [],
+  "knownLimitations": [
+    "The updated terms were not published when checked; their eventual text, effective date and scope are unknown.",
+    "The X post was read through the public status URL and independent reports because x.com blocks automated page rendering; it documents the statement, not a signed contract.",
+    "We did not review every SpaceXSI product-specific term or every regional version, and we did not test Grok 5 access or any workflow.",
+    "The consumer input license and the enterprise Order Form training exception are separate from the competitive-use restriction; the announcement did not say whether either will change.",
+    "This is a summary of public terms, not legal advice."
+  ],
+  "unresolvedQuestions": [
+    "When will SpaceXSI publish the revised terms, and what will their effective date be?",
+    "Will the enterprise Order Form requirement for using Output to train models remain, be narrowed or be removed?",
+    "How will 'distilling or extracting' and 'compete directly or indirectly' be defined in the new text?",
+    "Will the consumer input license remain an irrevocable, perpetual grant for any purpose?",
+    "How will SpaceXSI treat models offered only inside a product rather than released as standalone weights?"
+  ],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports SpaceXSI's own public statement and current published terms; no adverse factual allegation beyond the documents is adopted."
+  },
+  "socialCard": {
+    "title": "Grok terms not yet live"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "SpaceXSI says Grok terms will let users build rival models in the app, Grok Build and API, but the updated text is not live. Current AUP, enterprise and consumer terms still bar competing model work and output training. https://theopenfrontier.org/ledger/spacexsi-grok-5-terms/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ]
+}
