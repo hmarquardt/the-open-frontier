@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "EV-970501",
+      "title": "中华人民共和国人工智能法（草案） (Draft Artificial Intelligence Law of the People's Republic of China), official draft text",
+      "kind": "primary_document",
+      "publisher": "Standing Committee of the National People's Congress (National People's Congress)",
+      "sourceUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "第三条 在中华人民共和国境内开发、提供、使用人工智能，适用本法。中华人民共和国境外的组织、个人向境内提供人工智能，也适用本法。 ... 第八十一条 本法自　　年　月　日起施行。",
+      "summary": "Twenty-one-page PDF of the full 81-article Chinese draft released December 31, 2026, hosted by NPC Observer from the official NPC publication. Six chapters cover general provisions, AI development, AI governance, international cooperation, legal liability and supplementary provisions. Article 81 leaves the effective date blank. Key provisions include Article 3 extraterritorial scope, Article 8 human control, Article 25 training data and copyright, Article 26 output rights, Article 27 agents, Article 28 unfair competition, Article 40 disclosure, Article 41 logs, Article 43 network-service assessment and filing, Article 47 agent duties, Article 48 incident reporting, Article 52 extreme risks, Articles 55-57 critical AI, Article 63 emergency suspension, Articles 70-71 export controls and countermeasures, Article 74 open-source tort exemption and Article 75 penalties.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded the 21-page Chinese PDF and extracted all 81 articles; cross-checked key articles against the official length and structure and the NPC Observer report. The official npc.gov.cn host did not respond over HTTPS during retrieval, so the mirror is cited and its provenance recorded.",
+      "archiveUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970502",
+      "title": "China Solicits Public Comment on Draft Artificial Intelligence Law",
+      "kind": "news_report",
+      "publisher": "NPC Observer",
+      "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "publicationDate": "2026-12-31",
+      "retrievalDate": "2027-01-02",
+      "quote": "On December 31, 2026, China’s national legislature, the Standing Committee of the National People’s Congress, released a draft Artificial Intelligence Law [人工智能法] for public comment through January 29, 2027.",
+      "summary": "NPC Observer reports that the NPC Standing Committee released the draft Artificial Intelligence Law for public comment through January 29, 2027, alongside a State Council explanation, and provides links to the draft and an HTML version. It describes the submission routes: online through the NPC website or National Laws and Regulations Database, or by mail to the NPCSC Legislative Affairs Commission in Beijing.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the independent NPC monitoring site's report and checked its direct link to the draft PDF.",
+      "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970503",
+      "title": "人工智能法草案提请全国人大常委会会议初次审议 (Draft AI Law submitted for first review at NPC Standing Committee session)",
+      "kind": "primary_document",
+      "publisher": "Xinhua / National People's Congress",
+      "sourceUrl": "https://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+      "publicationDate": "2026-12-28",
+      "retrievalDate": "2027-01-02",
+      "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。 ... 共6章81条",
+      "summary": "Official Xinhua report on the December 28 first reading at the 14th NPC Standing Committee 26th session. It says the draft is foundational and comprehensive legislation with six chapters and 81 articles, covering overall requirements, promoting AI development, strengthening AI governance with tiered and classified rules and special provisions for critical AI, international cooperation and legal liability.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Read the official Chinese report during retrieval; its http URL is preserved, with the NPC Observer page as a working HTTPS archive reference.",
+      "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_secondary"
+        }
+      ]
+    }
+  ]
+}
