@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:56:46.817Z",
+  "updatedAt": "2027-01-02T13:12:32.955Z",
   "entries": [
     {
       "dedupeKey": "altman-federal-ai-agency-proposal-2026:ready_for_owner_review:1:0e876e13caa817b2cdedf2eecd1d43957bcfb4bd",
@@ -291,6 +291,86 @@
       "channel": "github-pr-comment,macos-notification",
       "title": "Ready for editorial review: Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules",
       "summary": "### Editorial Candidate Ready · Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/80\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/connecticut-public-act-26-15-ai/editorial/candidates/connecticut-public-act-26-15-ai/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297770768\n- **Factual Summary:** Connecticut's 2026 online-safety act creates frontier-developer whistleblower and internal-reporting duties, AI-companion safety rules effective January 1, 2027, and separate provenance, subscription and automated-employment provisions. Public Act 26-100 later narrowed the subscription"
+    },
+    {
+      "dedupeKey": "arcee-neo-open-weights:ready_for_owner_review:1:8464e907622589ea1bc4ccde6c00f71cae7c2649",
+      "kind": "ready_for_owner_review",
+      "storyId": "arcee-neo-open-weights",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Arcee releases 426B and 206B Neo base weights under OpenMDW after withholding admission",
+      "summary": "### Editorial Candidate Ready · Arcee releases 426B and 206B Neo base weights under OpenMDW after withholding admission\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/91\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/arcee-neo-open-weights/editorial/candidates/arcee-neo-open-weights/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297845314\n- **Factual Summary:** Arcee AI released Neo-Flash-Base (426B) and Neo-Lite-Base (206B) as open-weight base models under OpenMDW-1.1 on January 1, 2027. Its CTO apologized for withholding the weights and said Arcee identified two 'model privacy incidents' and will audit private Hugging Face repositories.\n- **Evidence Status:** 6 evidence re"
+    },
+    {
+      "dedupeKey": "california-ccpa-admt-rules-2027:ready_for_owner_review:1:4ca2336d58339c0127388f10c495287381485e21",
+      "kind": "ready_for_owner_review",
+      "storyId": "california-ccpa-admt-rules-2027",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: California CCPA automated-decision rules take effect with notice, opt-out and access rights",
+      "summary": "### Editorial Candidate Ready · California CCPA automated-decision rules take effect with notice, opt-out and access rights\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/90\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/california-ccpa-admt-rules-2027/editorial/candidates/california-ccpa-admt-rules-2027/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297838547\n- **Factual Summary:** California's CCPA Article 11 ADMT compliance deadline is January 1, 2027. Covered businesses must give pre-use notices, offer opt-outs subject to limited exceptions and respond to access requests explaining how automated decision technology made a significant decision.\n- **Evidence Status:** 3 ev"
+    },
+    {
+      "dedupeKey": "china-draft-ai-law-public-comment:ready_for_owner_review:1:520df54b6813b8f9d3831ef69b31f2ced47aaaec",
+      "kind": "ready_for_owner_review",
+      "storyId": "china-draft-ai-law-public-comment",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: China publishes full 81-article draft AI law for comment through January 29",
+      "summary": "### Editorial Candidate Ready · China publishes full 81-article draft AI law for comment through January 29\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/84\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/china-draft-ai-law-public-comment/editorial/candidates/china-draft-ai-law-public-comment/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297798147\n- **Factual Summary:** China's NPC Standing Committee published the full 81-article draft Artificial Intelligence Law on December 31 for comment through January 29. The draft sets broad extreme-risk, critical-AI, agent, incident and penalty duties, with a conditional open-source tort exemption and no compute threshold.\n- **Evidenc"
+    },
+    {
+      "dedupeKey": "delaware-hb-380-ai-profiling:ready_for_owner_review:1:ef804d5a467d15b13455a43af467f590d335c2f4",
+      "kind": "ready_for_owner_review",
+      "storyId": "delaware-hb-380-ai-profiling",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Delaware's expanded privacy law reaches AI profiling reports and employment data",
+      "summary": "### Editorial Candidate Ready · Delaware's expanded privacy law reaches AI profiling reports and employment data\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/87\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/delaware-hb-380-ai-profiling/editorial/candidates/delaware-hb-380-ai-profiling/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297818878\n- **Factual Summary:** Delaware HB 380 takes effect January 1, 2027, lowering DPDPA thresholds and adding contract, notice, access, correction and impact-assessment duties for reports used in consequential decisions. It narrows the employment-data exclusion for profiling and reports.\n- **Evidence Status:** 2 evidence record(s) (2 `veri"
+    },
+    {
+      "dedupeKey": "eu-copyright-review-ai-training:ready_for_owner_review:1:21a6a494d8dc87d1e85d51f17c5123344178ad6c",
+      "kind": "ready_for_owner_review",
+      "storyId": "eu-copyright-review-ai-training",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: EU Commission prepares copyright review for AI training, but no draft is published",
+      "summary": "### Editorial Candidate Ready · EU Commission prepares copyright review for AI training, but no draft is published\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/85\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/eu-copyright-review-ai-training/editorial/candidates/eu-copyright-review-ai-training/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297804135\n- **Factual Summary:** The Financial Times reported that the European Commission is preparing a targeted copyright review to improve creators' bargaining power with AI companies. Official records confirm a Q2 2027 work-programme item and a completed consultation, but no draft text or new obligation exists yet.\n- **Evidence Stat"
+    },
+    {
+      "dedupeKey": "india-ai-consultation-deadline:ready_for_owner_review:1:52a30797d88754f97619574c419aef5d8ad52a57",
+      "kind": "ready_for_owner_review",
+      "storyId": "india-ai-consultation-deadline",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: India's MyGov AI consultation lists January 31 deadline; earlier MeitY copy said January 15",
+      "summary": "### Editorial Candidate Ready · India's MyGov AI consultation lists January 31 deadline; earlier MeitY copy said January 15\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/89\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/india-ai-consultation-deadline/editorial/candidates/india-ai-consultation-deadline/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297833591\n- **Factual Summary:** India's MyGov AI consultation page and linked paper now state a January 31, 2027 comment deadline, while the earlier MeitY-hosted copy cited in our December 27 dispatch said January 15 and now returns 404. No MeitY notice reconciling the dates was located.\n- **Evidence Status:** 3 evidence record(s"
+    },
+    {
+      "dedupeKey": "jeffries-ai-pause-ft-interview:ready_for_owner_review:1:ade5c1bf72654740f1581541917a4bcde9d48d27",
+      "kind": "ready_for_owner_review",
+      "storyId": "jeffries-ai-pause-ft-interview",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: Jeffries calls for pause on advanced AI models, going beyond Democrats' framework",
+      "summary": "### Editorial Candidate Ready · Jeffries calls for pause on advanced AI models, going beyond Democrats' framework\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/88\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/jeffries-ai-pause-ft-interview/editorial/candidates/jeffries-ai-pause-ft-interview/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297826547\n- **Factual Summary:** Incoming House Speaker Hakeem Jeffries told the Financial Times that advanced AI models should be slowed and paused until safety is centred. The remark goes beyond House Democrats' December framework, which proposes pre-deployment review and shutdown ability, but no bill or legal mechanism accompanied the ca"
+    },
+    {
+      "dedupeKey": "new-york-raise-act-registrations:ready_for_owner_review:1:4ddf4b8ce3cad9009a878d2b3921c5f0e70ea8cc",
+      "kind": "ready_for_owner_review",
+      "storyId": "new-york-raise-act-registrations",
+      "sentAt": "2027-01-02T13:11:33.250Z",
+      "suppressed": false,
+      "channel": "github-pr-comment,macos-notification",
+      "title": "Ready for editorial review: New York RAISE Act takes effect with six large frontier developers registered",
+      "summary": "### Editorial Candidate Ready · New York RAISE Act takes effect with six large frontier developers registered\n- **Draft PR:** https://github.com/hmarquardt/the-open-frontier/pull/86\n- **Review Packet:** https://github.com/hmarquardt/the-open-frontier/blob/editorial/new-york-raise-act-registrations/editorial/candidates/new-york-raise-act-registrations/REVIEW.md\n- **Validation Run:** https://github.com/hmarquardt/the-open-frontier/actions/runs/53297812349\n- **Factual Summary:** New York's RAISE Act took effect on January 1, 2027, and DIGIT named six large frontier developers that filed disclosure statements: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence. Frontier developers must report critical incidents within 72 hours.\n- **Evidence Status:** 4 evidence"
     }
   ]
 }
