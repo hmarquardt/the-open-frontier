@@ -4,9 +4,9 @@
   "slug": "jeffries-ai-pause-ft-interview",
   "title": "Jeffries calls for pause on advanced AI models, going beyond Democrats' framework",
   "category": "institutional",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:56:33.755Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-88",
   "fingerprints": {
     "billKeys": [],
@@ -333,6 +333,13 @@
       "at": "2027-01-02T12:56:33.755Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #88 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #88 revision 1 at ade5c1bf72654740f1581541917a4bcde9d48d27 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }

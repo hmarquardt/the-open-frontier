@@ -4,9 +4,9 @@
   "slug": "spacexsi-grok-5-terms",
   "title": "SpaceXSI says Grok terms will allow rival model work, but the new terms are not live",
   "category": "institutional",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:56:33.755Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-83",
   "fingerprints": {
     "billKeys": [],
@@ -380,6 +380,13 @@
       "at": "2027-01-02T12:39:58.072Z",
       "actor": "editorial-reconcile",
       "reason": "Editorial intake validated head 5f399c9"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #83 revision 1 at 5f399c987ea024edd7662bdc6b3ee4563e7cbd9b for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }

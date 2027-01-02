@@ -4,9 +4,9 @@
   "slug": "connecticut-public-act-26-15-ai",
   "title": "Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-80",
   "fingerprints": {
     "billKeys": [],
@@ -584,6 +584,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #80 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #80 revision 1 at 5f0ac2c15722fd98303ddc65d418877c27eae613 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }

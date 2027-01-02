@@ -4,9 +4,9 @@
   "slug": "california-ab-853-model-hosting",
   "title": "California AB 853 extends provenance duties to AI model-hosting platforms in 2027",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:56:33.755Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-81",
   "fingerprints": {
     "billKeys": [],
@@ -417,6 +417,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #81 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #81 revision 1 at 647eefd3b89e38edc07dd1aa14392467653d9804 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }

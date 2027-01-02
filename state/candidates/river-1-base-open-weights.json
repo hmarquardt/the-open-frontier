@@ -4,9 +4,9 @@
   "slug": "river-1-base-open-weights",
   "title": "River-1-Base releases 2.66T open weights under a custom license revised twice",
   "category": "open-weight-research",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:56:33.755Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-82",
   "fingerprints": {
     "billKeys": [],
@@ -446,6 +446,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #82 into durable editorial state"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #82 revision 1 at 726dfd3f2d4b4e0a6d54632cd7a116e0a594fef3 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }

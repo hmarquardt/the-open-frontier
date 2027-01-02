@@ -4,9 +4,9 @@
   "slug": "arcee-neo-open-weights",
   "title": "Arcee releases 426B and 206B Neo base weights under OpenMDW after withholding admission",
   "category": "open-weight-research",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:56:33.755Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-91",
   "fingerprints": {
     "billKeys": [],
@@ -429,6 +429,13 @@
       "at": "2027-01-02T12:56:33.755Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #91 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #91 revision 1 at 8464e907622589ea1bc4ccde6c00f71cae7c2649 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }

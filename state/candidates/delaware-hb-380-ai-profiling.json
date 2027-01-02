@@ -4,9 +4,9 @@
   "slug": "delaware-hb-380-ai-profiling",
   "title": "Delaware's expanded privacy law reaches AI profiling reports and employment data",
   "category": "legislation",
-  "state": "ready_for_owner_review",
+  "state": "owner_approved_pending_release",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:56:33.755Z",
+  "updatedAt": "2027-01-02T13:24:26.931Z",
   "leadOrigin": "existing-pr-87",
   "fingerprints": {
     "billKeys": [],
@@ -307,6 +307,13 @@
       "at": "2027-01-02T12:56:33.755Z",
       "actor": "inventory-reconciler",
       "reason": "Reconciled existing PR #87 (ready_for_owner_review)"
+    },
+    {
+      "from": "ready_for_owner_review",
+      "to": "owner_approved_pending_release",
+      "at": "2027-01-02T13:24:26.931Z",
+      "actor": "owner-directed-release-coordinator",
+      "reason": "Owner explicitly approved PR #87 revision 1 at ef804d5a467d15b13455a43af467f590d335c2f4 for editorial release, accepting documented limitations and right-of-reply status not_required; separate release authorization remains pending."
     }
   ]
 }
