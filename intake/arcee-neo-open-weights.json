@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "recordUpdates": [],
+  "adverseClaims": [],
+  "publicDisclosureConfirmed": true,
+  "storyId": "arcee-neo-open-weights",
+  "revisionNote": "Initial dispatch on Arcee's January 1 Neo base-model releases, OpenMDW license and CTO withholding statement.",
+  "eventAt": "2027-01-01",
+  "category": "open-weight-research",
+  "disposition": "news_dispatch",
+  "headline": "Arcee releases 426B and 206B Neo base weights under OpenMDW after withholding admission",
+  "slug": "arcee-neo-open-weights",
+  "summary": "Arcee AI released Neo-Flash-Base (426B) and Neo-Lite-Base (206B) as open-weight base models under OpenMDW-1.1 on January 1, 2027. Its CTO apologized for withholding the weights and said Arcee identified two 'model privacy incidents' and will audit private Hugging Face repositories.",
+  "epistemicNote": "Architecture, training and benchmark figures are Arcee's own statements and model cards; repository availability and the OpenMDW-1.1 text were checked directly. The CTO statement documents the company's admitted withholding and audit commitment, not an independent verification of the incidents.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Arcee AI released two pretrained base models on January 1, 2027: Neo-Flash-Base, a 426-billion-parameter looped sparse mixture-of-experts model, and Neo-Lite-Base, a 206-billion-parameter sparse mixture-of-experts model. Both are available on Hugging Face with 512K-token context windows under the OpenMDW-1.1 license.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971201",
+        "EV-971202",
+        "EV-971203",
+        "EV-971204"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Arcee's model cards say Neo-Flash-Base has 48 transformer layers, with its middle 24 layers repeated three times to give an effective depth of 96; 576 routed experts and one shared expert per MoE layer; four active routed experts per token; and 7.04B active parameters in a single pass, or 13.19B weight activations per token counting the looping passes. Neo-Lite-Base has 40 layers, 512 routed experts plus one shared expert, four active routed experts and 4.07B active parameters per token.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971202",
+        "EV-971203"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Arcee reports training Neo-Flash-Base on 18 trillion tokens in under 19 days across 2,016 NVIDIA GB300 GPUs and Neo-Lite-Base on 65 trillion tokens, which it calls the largest publicly reported training budget for an open-weight language model. It says Neo-Flash was pretrained at 64K context, followed by 3T tokens of mid-training at 512K, and that code was about 40% of pretraining tokens. These training claims are Arcee's own, and a detailed technical report was not yet published.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-971201",
+        "EV-971202",
+        "EV-971203"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The repositories are public and ungated. Neo-Flash-Base's model card lists an approximately 852 GB BF16 download and 340 GB prepacked EP4 download; Neo-Lite-Base lists about 413 GB BF16 and 215 GB prepacked EP4. Arcee says it tested the loading configurations on four NVIDIA GB300 GPUs and provides vLLM commands with expert parallelism, so neither model is a consumer-GPU or laptop deployment.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971202",
+        "EV-971203",
+        "EV-971206"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "Both model cards describe the releases as base models for text completion and fine-tuning rather than instruction-tuned chat models. Arcee says post-trained Neo models are coming soon. Developers can fine-tune or post-train the base weights now, but a raw checkpoint requires their own training and evaluation work before it behaves as a chat or agent product.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971201",
+        "EV-971202",
+        "EV-971203"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "OpenMDW-1.1 grants permission free of charge to use, reproduce, modify and distribute the model materials under copyright, patent, database and trade-secret rights, subject to retaining the license and notices on redistribution. It does not restrict use, modification or sharing of outputs. If a licensee files or maintains a patent or copyright suit alleging the model materials infringe, its rights terminate unless the suit is a response to a corresponding prior suit.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-971204"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "Arcee's blog reports its own evaluations: Neo-Flash-Base achieved a lower code loss on Uncheatable Eval than earlier Arcee models, a 5.16-point improvement over Trinity Large on Arcee's code benchmark suite using about 24% less estimated training compute, and gains from layer looping across its internal scaling ladder. The comparisons are vendor-run and use Arcee's own test suite; we did not independently reproduce them, and the full technical report is still forthcoming.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-971201",
+        "EV-971202"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "In the same January 1 announcement, Arcee CTO Lucas Atkins apologized for withholding the Neo weights and said the company had identified two separate 'model privacy incidents', including that it trained 206B and 426B parameter base models without sharing them publicly. He said Arcee would audit all of its private Hugging Face repositories and publicly disclose any additional findings, and would increase investment in headcount and compute. The company did not describe the second incident or explain what it meant by 'model privacy incidents' in the cited materials.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-971205"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "The CTO's apology and audit commitment are the company's own statements. We did not independently verify the nature or scope of the two incidents, whether any models remained private, or what the audit will cover; the statement itself is a public acknowledgment by the company, not a regulatory finding.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-971205"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "The license and model cards support calling these 'open-weight' releases under a custom open-model license. OpenMDW-1.1 is broader than a use-restricted companion license and places no restriction on outputs, but it retains notice obligations and a patent/copyright-litigation termination clause; developers should read the actual license file in their downloaded repository rather than relying on the shorthand 'open source'.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-971202",
+        "EV-971203",
+        "EV-971204"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "For independent developers, the release is notable less for local inference than as a pair of large, commercially usable base checkpoints for teams with multi-GPU infrastructure. The 426B Flash model offers a looped architecture with a 512K context, while the 206B Lite model has a larger reported training-token budget; both remain raw text-completion models requiring post-training. The audit promise is a governance item to watch for follow-up disclosures.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-971201",
+        "EV-971202",
+        "EV-971203",
+        "EV-971205"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-971201",
+      "title": "Introducing Neo-Flash-Base & Neo-Lite-Base",
+      "kind": "primary_document",
+      "publisher": "Arcee AI",
+      "sourceUrl": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "Arcee AI's January 1, 2027 post introducing two base models: Neo-Flash-Base, a 426B-parameter looped sparse mixture-of-experts with 7.04B active parameters per pass and 13.19B weight activations per token when counting three passes through the middle 24 layers, trained on 18T tokens in under 19 days across 2,016 NVIDIA GB300 GPUs; and Neo-Lite-Base, a 206B model with 4.07B active parameters trained on 65T tokens. Both are base models under OpenMDW-1.1; Arcee reports code and long-context results from its own evaluation suite and says a detailed technical report is forthcoming.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Neo-Flash-Base is a looped transformer with 426B total parameters, 7.04B active parameters per single pass, and 13.19B weight activations per token when accounting for layer looping. ... Neo-Lite-Base is a 206B-parameter model with 4.07B active parameters per token trained for 65 trillion tokens.",
+      "verificationNote": "Retrieved the official Arcee blog and model cards; training, architecture and benchmark claims are Arcee's own."
+    },
+    {
+      "id": "EV-971202",
+      "title": "Neo-Flash-Base model card",
+      "kind": "primary_document",
+      "publisher": "Arcee AI",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "Hugging Face model card for Neo-Flash-Base. It lists 48 layers with the middle 24 repeated three times for effective depth 96; 576 routed experts plus one shared expert per MoE layer and four active routed experts; 512K context; BF16 download about 852 GB; prepacked EP4 download about 340 GB; testing on four NVIDIA GB300 GPUs; and a base model without instruction tuning. It states OpenMDW-1.1 licensing and points to a forthcoming technical report.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Architecture LoopedAfmoe2ForCausalLM ... Effective depth 96 layers ... Context length 524,288 tokens (512K) ... BF16 852 GB ... Prepacked EP4 340 GB ... We tested the BF16 loading configuration on four NVIDIA GB300 GPUs",
+      "verificationNote": "Retrieved the model card, license and repository metadata from Hugging Face."
+    },
+    {
+      "id": "EV-971203",
+      "title": "Neo-Lite-Base model card",
+      "kind": "primary_document",
+      "publisher": "Arcee AI",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "Hugging Face model card for Neo-Lite-Base. It lists 40 transformer layers, 512 routed experts plus one shared expert with four active routed experts, 512K context, 65T training tokens, BF16 download about 413 GB, prepacked EP4 download about 215 GB, 4.07B active parameters per token and OpenMDW-1.1 licensing. It is a base model for text completion and fine-tuning, not an instruction-tuned chat model.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Neo-Lite-Base is a 206B-parameter sparse Mixture-of-Experts (MoE) model. It activates 4.07B parameters per token and supports a 512K context window. ... We trained Neo-Lite-Base on 65 trillion tokens ... BF16 413 GB ... Prepacked EP4 215 GB",
+      "verificationNote": "Retrieved the model card, license and repository metadata from Hugging Face."
+    },
+    {
+      "id": "EV-971204",
+      "title": "OpenMDW License Agreement version 1.1",
+      "kind": "primary_document",
+      "publisher": "OpenMDW",
+      "sourceUrl": "https://openmdw.ai/license/1-1",
+      "retrievalDate": "2027-01-02",
+      "summary": "OpenMDW-1.1 license text. It grants permission free of charge to deal in the model materials without restriction under copyright, patent, database and trade-secret rights, subject to retaining the license and copyright/notices on redistribution. If the licensee files or maintains a patent or copyright suit alleging the model materials infringe, all rights terminate unless the suit responds to a corresponding prior suit. It imposes no restrictions or obligations on use, modification or sharing of outputs.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://openmdw.ai/license/1-1",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "quote": "Subject to your compliance with this agreement, permission is hereby granted, free of charge, to deal in the Model Materials without restriction, including under all copyright, patent, database, and trade secret rights included or embodied therein. ... This agreement does not impose any restrictions or obligations with respect to any use, modification, or sharing of any outputs generated by using the Model Materials.",
+      "verificationNote": "Read the OpenMDW-1.1 license and the identical LICENSE file in both Hugging Face repositories."
+    },
+    {
+      "id": "EV-971205",
+      "title": "Lucas Atkins, Arcee CTO, statement on withholding and releasing Neo weights",
+      "kind": "social_media_post",
+      "publisher": "Arcee AI (@arcee_ai)",
+      "sourceUrl": "https://x.com/arcee_ai/status/2139048862539010536",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "Statement posted from the official Arcee AI account by CTO Lucas Atkins. He apologizes for withholding the Neo weights and says the company identified two separate 'model privacy incidents', including that it trained 206B and 426B base models and did not share them publicly. He says the company is releasing both under the fully permissive OpenMDW license, will audit all private Hugging Face repositories and publicly disclose further findings, and is increasing investment in headcount and compute. The post links to the launch blog.",
+      "verificationStatus": "attributed",
+      "archiveUrl": "https://x.com/arcee_ai/status/2139048862539010536",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "attributed"
+        }
+      ],
+      "quote": "I’d like to personally apologize for withholding these weights from you. ... We’ve identified two separate model privacy incidents. In one particularly egregious instance, we trained 206B and 426B parameter base models and didn’t share them publicly. ... Today, we’re releasing Neo-Lite-Base and Neo-Flash-Base under the fully permissive OpenMDW license.",
+      "verificationNote": "Read the official @arcee_ai post via its public status URL and a public API mirror; it documents the company's statement, not an independent finding about the incidents."
+    },
+    {
+      "id": "EV-971206",
+      "title": "Neo-Flash-Base and Neo-Lite-Base repository file and license listing",
+      "kind": "public_record",
+      "publisher": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base/tree/main",
+      "publicationDate": "2027-01-01",
+      "retrievalDate": "2027-01-02",
+      "summary": "Hugging Face repository pages and public API metadata for the two Arcee Neo repositories. Both are public and ungated, created January 1, 2027 and last modified January 1, 2027. Neo-Flash-Base contains 448 files totaling about 1.19 TB including BF16 and prepacked formats; Neo-Lite-Base contains 213 files totaling about 628 GB. Both include a LICENSE file with OpenMDW-1.1.",
+      "verificationStatus": "verified_primary",
+      "archiveUrl": "https://huggingface.co/arcee-ai/Neo-Flash-Base/tree/main",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ],
+      "verificationNote": "Queried the Hugging Face model APIs and file trees and checked both repository pages."
+    }
+  ],
+  "anchorEvidence": "EV-971201",
+  "relatedStories": [
+    "matilda-quokka-retrofit-open-weights",
+    "mistral-5-open-weight-license-conditions"
+  ],
+  "knownLimitations": [
+    "We did not download or run the weights or reproduce any Arcee training or benchmark claim; the technical report was still forthcoming.",
+    "The model cards give tested hardware and download sizes, not a minimum deployment specification for every configuration.",
+    "The CTO statement describes two 'model privacy incidents' without detail; we did not independently investigate them or verify the audit results.",
+    "The OpenMDW-1.1 summary is a reading of the license, not legal advice.",
+    "Arcee is the source of the architecture, token-count, hardware and benchmark descriptions; independent evaluations were not located."
+  ],
+  "unresolvedQuestions": [
+    "What exactly were the two 'model privacy incidents' Arcee's CTO referred to, and what did the promised audit of private Hugging Face repositories find?",
+    "Will the upcoming technical report substantiate the training-token, hardware and benchmark claims, and will independent evaluators reproduce them?",
+    "When will Arcee release post-trained Neo models, and will they carry the same license?",
+    "How do Neo-Flash-Base and Neo-Lite-Base perform on third-party benchmarks outside Arcee's internal suite?",
+    "What practical throughput and memory use result from serving the 512K-context models on available multi-GPU configurations?"
+  ],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports Arcee's own release, model cards, license and CTO statement; no adverse factual allegation beyond the company's public acknowledgment is adopted."
+  },
+  "socialCard": {
+    "title": "Arcee Neo open weights"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Arcee released 426B Neo-Flash-Base and 206B Neo-Lite-Base under OpenMDW-1.1 on Jan. 1—and its CTO apologized for withholding them, citing two 'model privacy incidents' and promising an audit. We separate specs, claims and the license. https://theopenfrontier.org/ledger/arcee-neo-open-weights/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ]
+}
