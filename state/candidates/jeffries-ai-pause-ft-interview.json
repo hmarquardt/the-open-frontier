@@ -4,9 +4,9 @@
   "slug": "jeffries-ai-pause-ft-interview",
   "title": "Jeffries calls for pause on advanced AI models, going beyond Democrats' framework",
   "category": "institutional",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "updatedAt": "2027-01-02T12:56:33.755Z",
   "leadOrigin": "existing-pr-88",
   "fingerprints": {
     "billKeys": [],
@@ -305,10 +305,10 @@
     "prNumber": 88,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/88",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "ade5c1bf72654740f1581541917a4bcde9d48d27",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/53297826547",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nJeffries calls for pause on advanced AI models, going beyond Democrats&#39; framework\n\nRevision 1 · Initial dispatch on the January 1 FT interview and its relationship to the December 16 AI Bill of Rights framework.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe pause quote is attributed to the FT interview and relayed by Reuters&#59; the official House Democratic framework and press release are verified primary records. We distinguish political advocacy and interview remarks from enacted policy and do not assert that a legal pause exists.\n\n- The FT interview is paywalled&#59; we read the archived article and independent relays rather than a full transcript, and we did not contact Jeffries&#39;s office for confirmation.\n- No bill text, statutory definition, duration or enforcement mechanism for the pause call was located.\n- The interview report does not say whether the pause should be voluntary or enacted by legislation.\n- The December 16 framework is a principles document&#59; the House resolution vote and any implementing bills had not occurred as of January 2, 2027.\n- This article analyzes public political statements and does not predict whether legislation will pass or survive a presidential veto.\n- Which models would count as &#39;advanced&#39; and who would decide when safety is sufficiently centred to lift a pause&#63;\n- Does Jeffries intend to introduce a bill, rely on voluntary commitments, or use the February 9 hearing to press for legislation&#63;\n- How would a pause treat already trained models, fine-tuning of released models and open-weight distributions&#63;\n- Would a pause require reciprocal commitments from China and other countries, as some lab leaders have said&#63;\n- How does the pause proposal relate to the separate Senate Democratic agenda and the House Energy and Commerce Committee&#39;s planned witness list&#63;\n\n## Right of reply\n\nReports a public official&#39;s attributed interview remarks and an official policy framework&#59; no adverse factual allegation about an identifiable party is adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Incoming House Speaker Hakeem Jeffries told the FT advanced AI models should be slowed and paused until safety is centred. That goes beyond House Democrats&#39; framework of pre-deployment review and shutdown ability. No bill accompanied the call. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;jeffries-ai-pause-ft-interview&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;jan02&#95;editorial https://theopenfrontier.org/ledger/jeffries-ai-pause-ft-interview/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -326,6 +326,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #88 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2027-01-02T12:56:33.755Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #88 (ready_for_owner_review)"
     }
   ]
 }

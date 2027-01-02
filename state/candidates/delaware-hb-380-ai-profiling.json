@@ -4,9 +4,9 @@
   "slug": "delaware-hb-380-ai-profiling",
   "title": "Delaware's expanded privacy law reaches AI profiling reports and employment data",
   "category": "legislation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "updatedAt": "2027-01-02T12:56:33.755Z",
   "leadOrigin": "existing-pr-87",
   "fingerprints": {
     "billKeys": [],
@@ -279,10 +279,10 @@
     "prNumber": 87,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/87",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "ef804d5a467d15b13455a43af467f590d335c2f4",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/53297818878",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nDelaware&#39;s expanded privacy law reaches AI profiling reports and employment data\n\nRevision 1 · Initial dispatch on Delaware HB 380&#39;s January 1 effective date and its profiling&#47;report rules.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe engrossed enrolled text is the primary source&#59; we use the operative 10,000-consumer threshold rather than the synopsis&#39;s 15,000 figure. Statutory paraphrases are not legal advice&#59; practical effects are our interpretation. No Delaware agency guidance interpreting HB 380 was located.\n\n- The official bill synopsis says 15,000 consumers but the operative engrossed text says 10,000&#59; this analysis relies on the enacted text.\n- The Delaware General Assembly&#39;s synopsis and the engrossed bill were reviewed&#59; no separate Attorney General guidance specific to HB 380 was located.\n- We did not analyze every DPDPA exemption or interpret the FCRA carve-out for a particular employment tool.\n- The Act&#39;s enforcement is solely by the Delaware Department of Justice&#59; we did not estimate penalties or litigation risk for any specific business.\n- This is a summary of the enacted text, not legal advice.\n- How will the Delaware Department of Justice interpret &#39;report&#39; and &#39;decisions that produce legal or similarly significant effects&#39; for scoring, ranking and recommendation tools&#63;\n- What will vendors need to show to satisfy the controller&#39;s due-diligence contract and questionnaire obligations in practice&#63;\n- How far does the FCRA safe harbor reach AI scoring tools that are not traditional consumer reports&#63;\n- What assessment detail will the Attorney General demand under the new 50,000-consumer and profiling-impact-assessment triggers&#63;\n- How will the narrowed employment-data provision interact with other state and federal employment laws&#63;\n\n## Right of reply\n\nReports enacted statutory text and official legislative records&#59; no materially adverse factual allegation about an identifiable party is adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — Delaware HB 380 takes effect Jan. 1: lower DPDPA thresholds, narrower employment-data exclusion for profiling and reports, new vendor contract and 24-month recipient-list duties, and profiling impact assessments. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;delaware-hb-380-ai-profiling&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;jan02&#95;editorial https://theopenfrontier.org/ledger/delaware-hb-380-ai-profiling/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -300,6 +300,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #87 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2027-01-02T12:56:33.755Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #87 (ready_for_owner_review)"
     }
   ]
 }

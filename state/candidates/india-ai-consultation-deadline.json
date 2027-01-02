@@ -4,9 +4,9 @@
   "slug": "india-ai-consultation-deadline",
   "title": "India's MyGov AI consultation lists January 31 deadline; earlier MeitY copy said January 15",
   "category": "regulation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "updatedAt": "2027-01-02T12:56:33.755Z",
   "leadOrigin": "existing-pr-89",
   "fingerprints": {
     "billKeys": [],
@@ -253,10 +253,10 @@
     "prNumber": 89,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/89",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "52a30797d88754f97619574c419aef5d8ad52a57",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/53297833591",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nIndia&#39;s MyGov AI consultation lists January 31 deadline&#59; earlier MeitY copy said January 15\n\nRevision 1 · Deadline follow-up: MyGov page and MyGov-hosted paper list January 31&#59; earlier MeitY copy cited January 15 and now returns 404.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe current MyGov page and MyGov-hosted paper are primary records checked on January 2&#59; the earlier MeitY copy is preserved in our corpus record EV-731100. We report the document conflict without asserting which deadline MeitY will enforce.\n\n- The MeitY-hosted PDF cited in our December 27 dispatch returned HTTP 404 on January 2&#59; we did not retrieve a fresh live copy of that earlier version.\n- MyGov&#39;s page and MyGov-hosted PDF both state January 31, 2027, but we found no MeitY clarification or correction notice.\n- The two papers otherwise appear to contain the same text&#59; we compared the deadline page and the structure of the MyGov copy against the earlier record.\n- We did not submit a test comment or verify the portal&#39;s backend deadline behavior.\n- This update addresses the deadline discrepancy only&#59; the 26 consultation questions and non-binding status are covered in the earlier dispatch.\n- Will MeitY issue a correction confirming January 31 or reinstate January 15 as the operative deadline&#63;\n- Why did the MeitY-hosted URL disappear, and was the MyGov-hosted copy intended to supersede it&#63;\n- Will the portal and email inbox continue accepting submissions through January 31, 2027&#63;\n- Will MeitY publish a summary of comments or a timetable for any legislative proposal&#63;\n- Do other official copies or translations of the paper carry a third date&#63;\n\n## Right of reply\n\nReports official consultation documents and corrects an earlier deadline record&#59; no materially adverse factual allegation about a third party is adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — India&#39;s MyGov AI consultation page and linked paper now list Jan. 31, 2027 for comments. Our Dec. 27 dispatch cited an earlier MeitY-hosted copy saying Jan. 15&#59; that URL now returns 404. Both dates are in the record. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;india-ai-consultation-deadline&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;jan02&#95;editorial https://theopenfrontier.org/ledger/india-ai-consultation-deadline/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -274,6 +274,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #89 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2027-01-02T12:56:33.755Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #89 (ready_for_owner_review)"
     }
   ]
 }

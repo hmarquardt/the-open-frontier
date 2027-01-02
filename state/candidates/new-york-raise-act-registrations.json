@@ -4,9 +4,9 @@
   "slug": "new-york-raise-act-registrations",
   "title": "New York RAISE Act takes effect with six large frontier developers registered",
   "category": "regulation",
-  "state": "awaiting_validation",
+  "state": "ready_for_owner_review",
   "discoveredAt": "2027-01-02T12:30:00Z",
-  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "updatedAt": "2027-01-02T12:56:33.755Z",
   "leadOrigin": "existing-pr-86",
   "fingerprints": {
     "billKeys": [],
@@ -327,10 +327,10 @@
     "prNumber": 86,
     "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/86",
     "submittedInputSha": null,
-    "validatedHeadSha": null,
-    "validationRunUrl": null,
+    "validatedHeadSha": "4ddf4b8ce3cad9009a878d2b3921c5f0e70ea8cc",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/53297812349",
     "revision": 1,
-    "reviewSummary": null
+    "reviewSummary": "# Owner review\n\nNew York RAISE Act takes effect with six large frontier developers registered\n\nRevision 1 · Initial implementation follow-up on the January 1 launch, registered developers and reporting portal.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nRegistration names, portal details and implementation dates come from official DFS and DIGIT pages. We treat the filing list as a public record of disclosure statements, not as evidence that each company&#39;s substantive frameworks or reports comply. Practical implications are our interpretation.\n\n- DFS publishes the names of large frontier developers that filed disclosure statements but not the underlying statements or incident reports&#59; we could not independently review the filings.\n- The January 1 announcement is an implementation release, not a judicial or independent audit finding of compliance.\n- We did not test the RAISE Portal, confirm NY.gov ID access or contact any listed company for the contents of its framework or transparency report.\n- The statute&#39;s penalty provisions and private-right-of-action limits were covered in our December 31 roundup&#59; this dispatch does not re-analyze every section.\n- Other large frontier developers could register later, and the list of six is a snapshot as of January 1-2, 2027.\n- When will each of the six large developers publish a compliant frontier AI framework and model transparency report, and what will those documents contain&#63;\n- How will DIGIT assess the adequacy of quarterly catastrophic-risk summaries and what criteria will it use for follow-up&#63;\n- Will any listed company challenge the RAISE Act in court, and what happens to registration and reporting duties during litigation&#63;\n- What incident reports, if any, have been filed since January 1, and will DIGIT publish aggregate data before its 2028 annual report&#63;\n- How will DIGIT treat a frontier developer that crosses the compute threshold after January 1 but is not yet on the published list&#63;\n\n## Right of reply\n\nReports official government records and the names of filing companies&#59; no adverse factual allegation about the companies is adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — New York&#39;s RAISE Act is in force. DIGIT named six large frontier developers that filed registration statements, and all frontier developers now face a 72-hour critical-incident reporting clock. We explain what is public—and what is not. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;new-york-raise-act-registrations&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;jan02&#95;editorial https://theopenfrontier.org/ledger/new-york-raise-act-registrations/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue."
   },
   "retries": {
     "count": 0,
@@ -348,6 +348,13 @@
       "at": "2027-01-02T12:38:12.683Z",
       "actor": "inventory-reconciler",
       "reason": "Imported existing PR #86 into durable editorial state"
+    },
+    {
+      "from": "awaiting_validation",
+      "to": "ready_for_owner_review",
+      "at": "2027-01-02T12:56:33.755Z",
+      "actor": "inventory-reconciler",
+      "reason": "Reconciled existing PR #86 (ready_for_owner_review)"
     }
   ]
 }
