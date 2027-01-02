@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "storyId": "delaware-hb-380-ai-profiling",
+  "revision": 1,
+  "revisionNote": "Initial dispatch on Delaware HB 380's January 1 effective date and its profiling/report rules.",
+  "eventAt": "2027-01-01",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "category": "legislation",
+  "disposition": "news_dispatch",
+  "headline": "Delaware's expanded privacy law reaches AI profiling reports and employment data",
+  "slug": "delaware-hb-380-ai-profiling",
+  "summary": "Delaware HB 380 takes effect January 1, 2027, lowering DPDPA thresholds and adding contract, notice, access, correction and impact-assessment duties for reports used in consequential decisions. It narrows the employment-data exclusion for profiling and reports.",
+  "epistemicNote": "The engrossed enrolled text is the primary source; we use the operative 10,000-consumer threshold rather than the synopsis's 15,000 figure. Statutory paraphrases are not legal advice; practical effects are our interpretation. No Delaware agency guidance interpreting HB 380 was located.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Delaware House Bill 380, as amended by House Amendment No. 2, was signed by Governor Matt Meyer on September 2, 2026 and takes effect January 1, 2027. It amends the Delaware Personal Data Privacy Act, Title 6, Chapter 12D, and was codified as 85 Delaware Laws chapter 463.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801", "EV-970802"]
+    },
+    {
+      "id": "C-002",
+      "text": "The amendment lowers the general applicability threshold from 35,000 to 10,000 Delaware consumers whose personal data a controller or processor controlled or processed in the preceding calendar year, excluding data processed solely to complete a payment transaction. The alternative threshold becomes 5,000 consumers if the person derived more than 20% of gross revenue from selling personal data, down from 10,000. Third parties that acquire personal data from a controller are also covered.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-003",
+      "text": "Section 12D-103(c)(14)'s employment-data exclusion no longer covers personal data processed in connection with profiling and reports under section 12D-106(f). The Act defines a 'report' broadly as any written, oral or other communication of personal data by a controller or processor, including recommendations, summaries or automated decisions based on personal data or profiling. That wording reaches vendor analyses, scores, rankings and automated decision outputs, not merely traditional background-check reports.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-004",
+      "text": "New section 12D-106(f) requires a controller that discloses a report to a third party for use in connection with a decision producing legal or similarly significant effects concerning a Delaware resident to contractually require the third party to give notice of adverse action based in whole or part on report information, describe the personal data relied upon, tell the resident that the resident may obtain information from the controller, and tell the resident of a right to request human review where technically feasible unless review would not be in the resident's best interest.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-005",
+      "text": "Upon a resident's request, the controller must provide within 30 days the personal data it maintains about the resident, the source of personal data used in profiling, and identification of all third parties that obtained a report concerning the resident during the previous 24 months. The controller must also give the resident an opportunity to correct inaccurate personal data.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-006",
+      "text": "The section 12D-106(f) report duties do not apply when the report or personal data consists of a score, model, algorithm or similar output that is a consumer report, or would be a consumer report if furnished to a third party, and is furnished or disclosed in compliance with the federal Fair Credit Reporting Act. That is a FCRA-based carve-out, not a general exemption for employment screening or HR analytics.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-007",
+      "text": "The consumer right to opt out of profiling is broadened from profiling in furtherance of 'solely automated' decisions producing legal or similarly significant effects to profiling in furtherance of 'automated' decisions. The access right also expressly covers inferences derived from personal data and whether a controller or processor is processing personal data for profiling to make a decision with a legal or similarly significant effect.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-008",
+      "text": "Controllers must enter binding contracts with third parties to whom personal data is disclosed, specifying limited and specified purposes and whether the purpose includes decisions with legal or similarly significant effects; obligating the third party to comply with the chapter and provide the same level of privacy protection; granting audit and remediation rights; and requiring notice if the third party can no longer meet its obligations. Controllers must conduct reasonable due diligence, at minimum through questionnaires and review of relevant documents, proportionate to data sensitivity.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-009",
+      "text": "A controller may not sell sensitive data unless the disclosure is strictly necessary to provide or maintain a product or service affirmatively requested by the consumer, the controller gives clear and conspicuous pre-sale notice identifying categories, purpose and third parties, obtains consent and retains the consent record for five years. The definition of sensitive data now includes inferences based on personal data, and processing sensitive data requires consent plus reasonable necessity and proportionality.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-010",
+      "text": "Section 12D-107A imposes direct duties on third parties: a third party that receives personal data without the required contract may not further process it; a third party must comply with the contract, provide information for assessments and due diligence, and if it is subject to the chapter under the applicability thresholds must comply with all provisions.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-011",
+      "text": "The data-protection-assessment threshold drops from 100,000 to 50,000 consumers. The Act also requires a separate impact assessment when a controller engages in profiling in furtherance of automated decisions producing legal or similarly significant effects. The assessment must cover the purpose, use cases and benefits; foreseeable heightened risks and mitigations; main categories of input data and outputs; data used to customize profiling; performance metrics and limitations; transparency measures; and post-deployment monitoring and user safeguards.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-012",
+      "text": "The Attorney General may require a controller to disclose a data-protection assessment and may evaluate it for compliance. Assessments are confidential and not public records, but may be used in an enforcement action; disclosure does not waive attorney-client privilege or work-product protection where stated. Violations are unlawful practices enforced solely by the Delaware Department of Justice; the statute has no private right of action and the cure opportunity is discretionary.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-013",
+      "text": "The amendment leaves some financial, health and other exemptions in place while narrowing the entity-level GLBA and related exemptions and adding data-level exclusions. It also adds a bias-testing provision making evidence of proactive anti-bias testing relevant to defenses and claims concerning profiling and unlawful discrimination.",
+      "claimType": "verified_fact",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-014",
+      "text": "For independent developers building HR technology, background screening, workforce analytics, lending, housing, insurance or other decision tools, HB 380 matters because the broad 'report' definition can capture automated recommendations and scores, and the employment-data carve-back can bring employee and applicant data into the DPDPA when used for section 12D-106(f) reports. Even a developer that is not itself a controller may be a third party bound by contract, due-diligence and no-further-processing duties.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-015",
+      "text": "Controllers should inventory report-like outputs now, map which decisions produce legal or similarly significant effects, update vendor contracts to require adverse-action notices, data descriptions, human-review information and 30-day response support, and document a 24-month recipient trail. They should also prepare for the 50,000-consumer assessment threshold and profiling impact assessment, and check whether any score or model is a FCRA consumer report before relying on the carve-out.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970801"]
+    },
+    {
+      "id": "C-016",
+      "text": "Delaware's HB 380 is best treated as a standalone employment-and-profiling privacy implementation story rather than folded into a general state-law roundup. It combines a lower coverage threshold, narrowed employment exclusion, vendor responsibilities and expanded consumer rights in a single January 1 effective date; the practical effect differs from Colorado's ADMT Act or California's CCPA ADMT regulations.",
+      "claimType": "editorial_interpretation",
+      "evidence": ["EV-970801"]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-970801",
+      "title": "Delaware House Bill 380 as amended by House Amendment No. 2, final engrossed text",
+      "kind": "primary_document",
+      "publisher": "Delaware General Assembly",
+      "sourceUrl": "https://legis.delaware.gov/json/BillDetail/GeneratePdfEngrossment?docTypeId=6&engrossmentId=37933",
+      "publicationDate": "2026-09-02",
+      "retrievalDate": "2027-01-02",
+      "quote": "Section 2. This Act is effective January 1, 2027. ... (f) A controller disclosing to any third party a report for use in connection with any decision that produces legal or similarly significant effects concerning a resident must ... enter into a contractual agreement with the third party ...",
+      "summary": "Twelve-page final engrossed text of House Bill 380, signed September 2, 2026 as Chapter 463 of Volume 85 of the Laws of Delaware and effective January 1, 2027. It amends the Delaware Personal Data Privacy Act, Title 6 Chapter 12D, lowering the applicability threshold to 10,000 consumers or 5,000 with over 20% of gross revenue from selling personal data; lowering the data-protection-assessment threshold to 50,000 consumers; narrowing the employment-data exclusion for profiling and reports under section 12D-106(f); adding report, vendor-contract, due-diligence, consumer-access, opt-out and profiling-impact-assessment duties; and defining 'report' to include recommendations, summaries or automated decisions based on personal data or profiling.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Downloaded and read the official 12-page engrossed PDF and checked the operative text against the bill record.",
+      "archiveUrl": "https://legis.delaware.gov/json/BillDetail/GeneratePdfEngrossment?docTypeId=6&engrossmentId=37933",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    },
+    {
+      "id": "EV-970802",
+      "title": "House Bill 380 bill detail, status and synopsis",
+      "kind": "public_record",
+      "publisher": "Delaware General Assembly",
+      "sourceUrl": "https://legis.delaware.gov/BillDetail?legislationId=143105",
+      "publicationDate": "2026-09-02",
+      "retrievalDate": "2027-01-02",
+      "summary": "Official bill page records HB 380 as introduced April 16, 2026, amended by House Amendment No. 2, signed September 2, 2026, effective January 1, 2027, codified at 85 Del. Laws ch. 463. The synopsis describes amendments to the DPDPA aligning thresholds, GLBA exemptions, contracting, due diligence, consumer rights and profiling. The synopsis says 15,000 consumers while the operative engrossed text says 10,000; the operating text and the official detail page's effective date control.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved the official bill detail page and compared the synopsis with the engrossed statutory text.",
+      "archiveUrl": "https://legis.delaware.gov/BillDetail?legislationId=143105",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2027-01-02",
+          "summary": "Retrieved and reviewed the primary record.",
+          "verificationStatus": "verified_primary"
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": "EV-970801",
+  "recordUpdates": [],
+  "relatedStories": ["ai-regulatory-landscape-entering-2027"],
+  "knownLimitations": [
+    "The official bill synopsis says 15,000 consumers but the operative engrossed text says 10,000; this analysis relies on the enacted text.",
+    "The Delaware General Assembly's synopsis and the engrossed bill were reviewed; no separate Attorney General guidance specific to HB 380 was located.",
+    "We did not analyze every DPDPA exemption or interpret the FCRA carve-out for a particular employment tool.",
+    "The Act's enforcement is solely by the Delaware Department of Justice; we did not estimate penalties or litigation risk for any specific business.",
+    "This is a summary of the enacted text, not legal advice."
+  ],
+  "unresolvedQuestions": [
+    "How will the Delaware Department of Justice interpret 'report' and 'decisions that produce legal or similarly significant effects' for scoring, ranking and recommendation tools?",
+    "What will vendors need to show to satisfy the controller's due-diligence contract and questionnaire obligations in practice?",
+    "How far does the FCRA safe harbor reach AI scoring tools that are not traditional consumer reports?",
+    "What assessment detail will the Attorney General demand under the new 50,000-consumer and profiling-impact-assessment triggers?",
+    "How will the narrowed employment-data provision interact with other state and federal employment laws?"
+  ],
+  "adverseClaims": [],
+  "rightOfReply": {
+    "required": false,
+    "recipients": [],
+    "status": "not_required",
+    "note": "Reports enacted statutory text and official legislative records; no materially adverse factual allegation about an identifiable party is adopted."
+  },
+  "socialCard": {
+    "title": "Delaware HB 380 takes effect"
+  },
+  "distributionCopy": [
+    {
+      "channel": "x",
+      "text": "Delaware HB 380 takes effect Jan. 1: lower DPDPA thresholds, narrower employment-data exclusion for profiling and reports, new vendor contract and 24-month recipient-list duties, and profiling impact assessments. https://theopenfrontier.org/ledger/delaware-hb-380-ai-profiling/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
