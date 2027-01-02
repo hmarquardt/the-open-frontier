@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "storyId": "california-ab-853-model-hosting",
+  "slug": "california-ab-853-model-hosting",
+  "title": "California AB 853 extends provenance duties to AI model-hosting platforms in 2027",
+  "category": "legislation",
+  "state": "ready_for_owner_review",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "leadOrigin": "existing-pr-81",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853"
+    ],
+    "normalizedHeadline": "california ab 853 extends provenance duties to ai model hosting platforms in 2027"
+  },
+  "sources": [
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+      "title": "Assembly Bill 853, California AI Transparency Act, chaptered text",
+      "kind": "primary_document",
+      "publisher": "California State Legislature",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2025-10-13",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Chaptered text of Assembly Bill 853 (Chapter 674, Statutes of 2025). It amends Business and Professions Code sections 22757.1, 22757.4 and 22757.6 and adds sections 22757.3.1, 22757.3.2 and 22757.3.3. It moves the chapter's operative date to August 2, 2026, makes large-online-platform and GenAI-hosting-platform duties operative January 1, 2027, and makes capture-device duties operative January 1, 2028.",
+      "archiveUrl": "https://web.archive.org/web/20261005023915/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+      "title": "Senate Bill 1000, California AI Transparency Act, chaptered text",
+      "kind": "primary_document",
+      "publisher": "California State Legislature",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-09-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Urgency statute signed September 30, 2026 as Chapter 861. It removes the one-million-user threshold from the covered-provider definition, replaces the AI detection tool with a disclosure verification tool, removes the manifest-disclosure option, and requires latent disclosures in image, video and audio content created or altered by a covered provider's GenAI system, with a temporary assistive-technology exemption through January 1, 2029. It leaves the August 2, 2026 chapter operative date and later AB 853 dates in place.",
+      "archiveUrl": "https://web.archive.org/web/20261221014422/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713",
+      "title": "Assembly Bill 2713, California AI Transparency Act: system provenance data, chaptered text",
+      "kind": "primary_document",
+      "publisher": "California State Legislature",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-09-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Chaptered text signed September 30, 2026 as Chapter 856. It amends Business and Professions Code section 22757.3.1, operative January 1, 2027, to revise the large-online-platform provenance duties: detect embedded, attached or associated provenance data; provide a user interface identifying whether content was generated or substantially altered by a GenAI system or capture device and the system/device name; allow inspection or download; prohibit knowing stripping to the extent technically feasible; and limit required action to data compliant or interoperable with widely adopted standards.",
+      "archiveUrl": "https://web.archive.org/web/20261005023915/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713"
+    },
+    {
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1",
+      "title": "California Business and Professions Code section 22757.1 (AI Transparency Act definitions)",
+      "kind": "public_record",
+      "publisher": "California Legislative Information",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-09-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Codified definitions for Chapter 25 of the Business and Professions Code after SB 1000. A covered provider is a person that creates, codes or otherwise produces a generative AI system publicly accessible in California, without a user threshold. A GenAI hosting platform is an internet website or application that makes available for download the source code or model weights of a generative AI system by a resident of the state, with or without compensation. A large online platform is a public-facing social media, file-sharing, mass-messaging or standalone search platform exceeding two million unique monthly users over the preceding 12 months, excluding broadband and telecommunications services.",
+      "archiveUrl": "https://web.archive.org/web/20261224001810/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "california-ab-853-model-hosting",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the January 2027 AB 853 platform and model-hosting duties after SB 1000 and AB 2713.",
+    "eventAt": "2027-01-01",
+    "discoveredAt": "2027-01-02T12:30:00Z",
+    "category": "legislation",
+    "disposition": "news_dispatch",
+    "headline": "California AB 853 extends provenance duties to AI model-hosting platforms in 2027",
+    "slug": "california-ab-853-model-hosting",
+    "summary": "California's AI Transparency Act reaches large online platforms and GenAI system hosting platforms on January 1, 2027. AB 853, later amended by SB 1000 and AB 2713, requires provenance detection and disclosure and bars knowingly hosting systems lacking required disclosures.",
+    "epistemicNote": "The statutory text and chaptered amendments are the primary record; we distinguish the text from unresolved questions about the scope of 'GenAI hosting platform,' text-only models and downstream users. The compliance analysis is our interpretation, not legal advice.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "California's AI Transparency Act, originally enacted as SB 942, was amended by Assembly Bill 853 in 2025 and by SB 1000 and AB 2713 in September 2026. AB 853 delayed the chapter's general operative date to August 2, 2026, added duties for large online platforms and GenAI system hosting platforms operative January 1, 2027, and added capture-device duties for January 1, 2028.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201",
+          "EV-970202",
+          "EV-970203"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "As amended by SB 1000, a covered provider is any person that creates, codes or otherwise produces a generative AI system publicly accessible within California; the former one-million-monthly-user threshold was removed. A generative AI system can generate derived synthetic content including text, images, video and audio.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970202",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "A GenAI hosting platform is defined as an internet website or application that makes available for download the source code or model weights of a generative AI system by a California resident, regardless of whether the download terms include compensation. The statutory phrase leaves open whether 'by a resident' modifies the downloader, the developer or the source-code/model-weight provider; the text also lacks a user or revenue threshold for hosting platforms.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "Section 22757.3.2, added by AB 853 and operative January 1, 2027, provides in full that a GenAI system hosting platform shall not knowingly make available a GenAI system that does not place disclosures pursuant to section 22757.3. The duty is framed around knowledge and making available, with no notice, cure period or deletion deadline in the section itself.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "Section 22757.3, as amended by SB 1000, requires a covered provider, to the extent technically feasible, to include a latent disclosure in image, video or audio content created or altered except by minor modification. It must convey provider name, system name and version, creation or alteration time, unique identifier and whether the system created or altered the content; from January 1, 2029 it must also state whether the system is designed primarily as assistive technology.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970202"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "It must be permanent or extraordinarily difficult to tamper with, compatible with the provider's verification tool and interoperable with widely recognized industry standards. The mandate does not expressly mention text.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970202"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "SB 1000 also requires a covered provider to make a free disclosure verification tool available or direct users to a compliant third-party tool. The tool must let a user assess whether image, video or audio content was created or altered by the provider's system, output detected system provenance data, avoid outputting personal information absent consent, work through an API, and accept uploaded content or a URL. Providers may impose reasonable security limitations but may not collect or use personal information beyond what is strictly necessary.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970202"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "SB 1000 preserves the August 2, 2026 chapter operative date and does not change the January 1, 2027 operative dates AB 853 set for large online platforms and GenAI hosting platforms. A covered provider must still place section 22757.3 disclosures for covered image, video or audio content; the assistive-technology exemption runs only until January 1, 2029, and false claims of assistive-technology status carry a separate civil penalty.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201",
+          "EV-970202"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "A large online platform is a public-facing social-media, file-sharing, mass-messaging or stand-alone search platform that distributes content to users who did not create or collaborate in creating it and exceeded two million unique monthly users during the preceding 12 months. Broadband internet access and telecommunications services are excluded, and a mass-messaging platform is one allowing a user to distribute content to more than 100 users simultaneously.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "For large online platforms, AB 2713's section 22757.3.1, operative January 1, 2027, requires detection of embedded, attached or associated provenance data; a user interface indicating whether system provenance data or a digital signature identifies content as generated or substantially altered by a GenAI system or captured by a capture device; disclosure of whether provenance exists, the system or device name and whether digital signatures exist; and a way to inspect provenance data, including display, a link or a download option.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970203"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Platforms need not display personal information, may not knowingly strip provenance data or signatures to the extent technically feasible, and need not act on noncompliant or non-interoperable data.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970203"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "For a hosting platform, the practical question is whether it knowingly makes available a system that fails to place the section 22757.3 disclosures. A text-only open-weight model may be a generative AI system under section 22757.1, yet section 22757.3's latent-disclosure mandate addresses image, video and audio content rather than text. The statute does not resolve how the hosting duty applies to text-only models, source-code repositories, model-weight mirrors, fine-tuned derivatives or model cards.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970201",
+          "EV-970202",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "Section 22757.4 makes a violator liable for a civil penalty of $5,000 per violation, recoverable by the Attorney General, a city attorney or county counsel, with each day a covered provider, large online platform or capture-device manufacturer is in violation treated as a discrete violation. A prevailing plaintiff may recover reasonable attorney's costs and fees; SB 1000's separate $50,000 penalty applies to false assistive-technology representations.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201",
+          "EV-970202"
+        ]
+      },
+      {
+        "id": "C-014",
+        "text": "AB 853's capture-device provisions, operative January 1, 2028, require manufacturers selling new capture devices in California to provide an option to embed latent disclosures identifying manufacturer, device name and version, and creation or alteration time, and to embed them by default to the extent technically feasible and standards-compliant. They do not take effect in January 2027.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970201"
+        ]
+      },
+      {
+        "id": "C-015",
+        "text": "This differs from California's frontier-model and use-specific laws covered in our December 31 roundup. The Transparency Act regulates provenance and disclosure for generative content, platform detection and model-hosting distribution; it is not the frontier-developer framework in SB 53, the customer-service chatbot duties in AB 1609, the employment-surveillance limits in AB 1883, the clinical duties in AB 1979 or the legal-practice limits in SB 574.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970201",
+          "EV-970202"
+        ]
+      },
+      {
+        "id": "C-016",
+        "text": "For independent developers distributing open weights or source code, the hosting rule means checking whether downloads are offered to California residents and whether the system's image, video or audio generation places compliant latent disclosures. That can affect model repositories, mirrors, hosted downloads and packaged source distributions even where the developer does not operate a consumer app or social platform.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970201",
+          "EV-970202",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-017",
+        "text": "The statute does not exempt open-weight releases, so repository operators should document their knowledge, removal process and provider representations rather than assume the label 'open source' controls.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970201",
+          "EV-970202",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-018",
+        "text": "For downstream users, downloading or hosting a model does not by itself make a person a developer of the model. A downstream user that creates, codes or produces a publicly accessible generative AI system, or that makes source code or weights available for download by a California resident, can fall within a covered-provider or hosting-platform role. The text does not provide a general downstream-user exemption, and the host duty is limited by the word 'knowingly'.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970201",
+          "EV-970202",
+          "EV-970204"
+        ]
+      },
+      {
+        "id": "C-019",
+        "text": "Practical steps include preserving C2PA or comparable standards-compliant provenance metadata, implementing a disclosure verification tool or qualifying third-party tool, documenting system and version identifiers, avoiding knowing stripping of system provenance data, and obtaining and recording representations from model or source-code suppliers about section 22757.3 compliance. For a model repository, a takedown or remediation workflow may be prudent even though section 22757.3.2 states no express deadline.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970201",
+          "EV-970202",
+          "EV-970203"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-970201",
+        "title": "Assembly Bill 853, California AI Transparency Act, chaptered text",
+        "kind": "primary_document",
+        "publisher": "California State Legislature",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+        "publicationDate": "2025-10-13",
+        "retrievalDate": "2027-01-02",
+        "quote": "(g) \"GenAI hosting platform\" means an internet website or application that makes available for download the source code or model weights a generative artificial intelligence system by a resident of the state, regardless of whether the terms of that use include compensation. ... (a) A GenAI system hosting platform shall not knowingly make available a GenAI system that does not place disclosures pursuant to Section 22757.3. (b) This section shall become operative on January 1, 2027.",
+        "summary": "Chaptered text of Assembly Bill 853 (Chapter 674, Statutes of 2025). It amends Business and Professions Code sections 22757.1, 22757.4 and 22757.6 and adds sections 22757.3.1, 22757.3.2 and 22757.3.3. It moves the chapter's operative date to August 2, 2026, makes large-online-platform and GenAI-hosting-platform duties operative January 1, 2027, and makes capture-device duties operative January 1, 2028.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the chaptered bill text through the California Legislative Information bill page and checked a Wayback Machine capture of the same official page.",
+        "archiveUrl": "https://web.archive.org/web/20261005023915/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970202",
+        "title": "Senate Bill 1000, California AI Transparency Act, chaptered text",
+        "kind": "primary_document",
+        "publisher": "California State Legislature",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+        "publicationDate": "2026-09-30",
+        "retrievalDate": "2027-01-02",
+        "quote": "(e) \"Covered provider\" means a person that creates, codes, or otherwise produces a generative artificial intelligence system that is publicly accessible within the geographic boundaries of the state. ... This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety ... and shall go into immediate effect.",
+        "summary": "Urgency statute signed September 30, 2026 as Chapter 861. It removes the one-million-user threshold from the covered-provider definition, replaces the AI detection tool with a disclosure verification tool, removes the manifest-disclosure option, and requires latent disclosures in image, video and audio content created or altered by a covered provider's GenAI system, with a temporary assistive-technology exemption through January 1, 2029. It leaves the August 2, 2026 chapter operative date and later AB 853 dates in place.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the chaptered SB 1000 text and reviewed its amendments to sections 22757.1 through 22757.5 and 22757.4.1.",
+        "archiveUrl": "https://web.archive.org/web/20261221014422/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970203",
+        "title": "Assembly Bill 2713, California AI Transparency Act: system provenance data, chaptered text",
+        "kind": "primary_document",
+        "publisher": "California State Legislature",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713",
+        "publicationDate": "2026-09-30",
+        "retrievalDate": "2027-01-02",
+        "quote": "(a) A large online platform shall do all of the following: (1) Detect whether any provenance data is embedded into, attached to, or otherwise associated with content distributed on the large online platform. ... (e) This section shall become operative on January 1, 2027.",
+        "summary": "Chaptered text signed September 30, 2026 as Chapter 856. It amends Business and Professions Code section 22757.3.1, operative January 1, 2027, to revise the large-online-platform provenance duties: detect embedded, attached or associated provenance data; provide a user interface identifying whether content was generated or substantially altered by a GenAI system or capture device and the system/device name; allow inspection or download; prohibit knowing stripping to the extent technically feasible; and limit required action to data compliant or interoperable with widely adopted standards.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the official chaptered AB 2713 text and reviewed section 22757.3.1.",
+        "archiveUrl": "https://web.archive.org/web/20261005023915/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970204",
+        "title": "California Business and Professions Code section 22757.1 (AI Transparency Act definitions)",
+        "kind": "public_record",
+        "publisher": "California Legislative Information",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1",
+        "publicationDate": "2026-09-30",
+        "retrievalDate": "2027-01-02",
+        "summary": "Codified definitions for Chapter 25 of the Business and Professions Code after SB 1000. A covered provider is a person that creates, codes or otherwise produces a generative AI system publicly accessible in California, without a user threshold. A GenAI hosting platform is an internet website or application that makes available for download the source code or model weights of a generative AI system by a resident of the state, with or without compensation. A large online platform is a public-facing social media, file-sharing, mass-messaging or standalone search platform exceeding two million unique monthly users over the preceding 12 months, excluding broadband and telecommunications services.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the codified section through the archived official California Legislative Information page.",
+        "archiveUrl": "https://web.archive.org/web/20261224001810/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.1",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-970201",
+    "recordUpdates": [],
+    "relatedStories": [
+      "understanding-californias-frontier-ai-bills",
+      "ai-regulatory-landscape-entering-2027"
+    ],
+    "knownLimitations": [
+      "California Legislative Information blocked direct automated retrieval; we reviewed Wayback Machine captures of the official chaptered and code pages.",
+      "SB 1000 and AB 2713 amended the Act in September 2026, so the current operative text differs from the 2025 AB 853 bill as enacted.",
+      "The phrase 'by a resident of the state' in the hosting-platform definition is grammatically ambiguous; no California agency guidance resolving it was located.",
+      "The statute does not expressly address whether a text-only open-weight model triggers the section 22757.3 latent-disclosure duty, which is framed around image, video and audio content.",
+      "We did not test any platform, provenance format or repository compliance and did not review the full legislative history of every amendment.",
+      "This is a statutory summary, not legal advice; downstream users and repository operators should obtain counsel."
+    ],
+    "unresolvedQuestions": [
+      "Does 'makes available for download ... by a resident of the state' require the downloader, the developer or the source-code/weights provider to be a California resident?",
+      "How will enforcers apply the 'knowingly' standard to repositories that host third-party uploads or mirrored weights?",
+      "Will a text-only open-weight model with no image, video or audio outputs be treated as a system that can comply with section 22757.3?",
+      "What counts as technically feasible compliance and what documentation will prosecutors expect for disclosure verification tools?",
+      "How will SB 1000's removed user threshold interact with the hosting platform's duty for systems released by small developers?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports enacted statutory text and official legislative records; no materially adverse factual allegation about an identifiable party is adopted."
+    },
+    "socialCard": {
+      "title": "California AB 853 model hosting"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "California's AB 853 duties start Jan. 1: large platforms must surface provenance, and sites offering AI source code or model weights for download to state residents may not knowingly host systems lacking required disclosures. https://theopenfrontier.org/ledger/california-ab-853-model-hosting/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/california-ab-853-model-hosting",
+    "base": "main",
+    "prNumber": 81,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/81",
+    "submittedInputSha": null,
+    "validatedHeadSha": "647eefd3b89e38edc07dd1aa14392467653d9804",
+    "validationRunUrl": "https://github.com/hmarquardt/the-open-frontier/actions/runs/53297777968",
+    "revision": 1,
+    "reviewSummary": "# Owner review\n\nCalifornia AB 853 extends provenance duties to AI model-hosting platforms in 2027\n\nRevision 1 · Initial dispatch on the January 2027 AB 853 platform and model-hosting duties after SB 1000 and AB 2713.\n\nDisposition: news_dispatch. Editorial status: ready_for_owner_review. Release authorization: pending.\n\n[Draft article](article.md) · [Evidence records](evidence.json) · [Social preview](card.png) · [Complete submission and draft distribution copy](handoff.json)\n\n## Evidence and open questions\n\nThe statutory text and chaptered amendments are the primary record&#59; we distinguish the text from unresolved questions about the scope of &#39;GenAI hosting platform,&#39; text-only models and downstream users. The compliance analysis is our interpretation, not legal advice.\n\n- California Legislative Information blocked direct automated retrieval&#59; we reviewed Wayback Machine captures of the official chaptered and code pages.\n- SB 1000 and AB 2713 amended the Act in September 2026, so the current operative text differs from the 2025 AB 853 bill as enacted.\n- The phrase &#39;by a resident of the state&#39; in the hosting-platform definition is grammatically ambiguous&#59; no California agency guidance resolving it was located.\n- The statute does not expressly address whether a text-only open-weight model triggers the section 22757.3 latent-disclosure duty, which is framed around image, video and audio content.\n- We did not test any platform, provenance format or repository compliance and did not review the full legislative history of every amendment.\n- This is a statutory summary, not legal advice&#59; downstream users and repository operators should obtain counsel.\n- Does &#39;makes available for download ... by a resident of the state&#39; require the downloader, the developer or the source-code&#47;weights provider to be a California resident&#63;\n- How will enforcers apply the &#39;knowingly&#39; standard to repositories that host third-party uploads or mirrored weights&#63;\n- Will a text-only open-weight model with no image, video or audio outputs be treated as a system that can comply with section 22757.3&#63;\n- What counts as technically feasible compliance and what documentation will prosecutors expect for disclosure verification tools&#63;\n- How will SB 1000&#39;s removed user threshold interact with the hosting platform&#39;s duty for systems released by small developers&#63;\n\n## Right of reply\n\nReports enacted statutory text and official legislative records&#59; no materially adverse factual allegation about an identifiable party is adopted.\n\nStatus: not_required. Recipients: none.\n\n## Proposed record changes\n\nNo record changes proposed.\n\n## Draft distribution copy\n\nx — California&#39;s AB 853 duties start Jan. 1: large platforms must surface provenance, and sites offering AI source code or model weights for download to state residents may not knowingly host systems lacking required disclosures. https:&#47;&#47;theopenfrontier.org&#47;ledger&#47;california-ab-853-model-hosting&#47;&#63;utm&#95;source&#61;x&#38;utm&#95;medium&#61;social&#38;utm&#95;campaign&#61;jan02&#95;editorial https://theopenfrontier.org/ledger/california-ab-853-model-hosting/\n\n## Decision\n\nReview the cited primary material, declared limitations, conflicts and reply obligations. Record the owner’s decision on this exact revision. A separate owner-authorized release change promotes eligible material and its card into the publication. Investigations and verification leads stay in the queue.\n"
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "ready_for_owner_review",
+      "at": "2027-01-02T12:38:12.683Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #81 into durable editorial state"
+    }
+  ]
+}

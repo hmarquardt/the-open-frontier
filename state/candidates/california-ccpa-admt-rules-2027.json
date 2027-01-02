@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "storyId": "california-ccpa-admt-rules-2027",
+  "slug": "california-ccpa-admt-rules-2027",
+  "title": "California CCPA automated-decision rules take effect with notice, opt-out and access rights",
+  "category": "regulation",
+  "state": "awaiting_validation",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "leadOrigin": "existing-pr-90",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+    ],
+    "normalizedHeadline": "california ccpa automated decision rules take effect with notice opt out and access rights"
+  },
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+      "title": "CCPA Regulations: Automated Decisionmaking Technology, Risk Assessments, Cybersecurity Audits and Insurance (approved text)",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2025-09-22",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Approved CCPA regulations text, 127 pages, including Article 11 on Automated Decisionmaking Technology. Section 7200 requires businesses using ADMT for a significant decision to comply with Article 11, with a compliance deadline of January 1, 2027 for uses existing before that date and immediate compliance for new uses on or after that date. Sections 7220-7222 set pre-use notice, opt-out and access rules. The regulations define ADMT around technology that processes personal information and uses computation to replace or substantially replace human decisionmaking.",
+      "archiveUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+    },
+    {
+      "url": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+      "title": "What's New in the New Year 2027: Key changes effective January 1, 2027",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency (CalPrivacy)",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-12-01",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Agency guidance for businesses dated December 2026. It lists the ADMT requirements among changes effective January 1, 2027: businesses using ADMT to make a significant decision about a consumer must give required notice and the ability to opt out before using ADMT to provide or deny consumer employment, housing, education, financial services or healthcare, subject to limited exceptions, and must respond to access requests about ADMT use.",
+      "archiveUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf"
+    },
+    {
+      "url": "https://cppa.ca.gov/regulations/ccpa_updates",
+      "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology (ADMT), and Insurance Regulations",
+      "kind": "primary_document",
+      "publisher": "California Privacy Protection Agency",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2025-09-22",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official CPPA rulemaking page describing the July 24, 2025 board adoption and September 22, 2025 approval and filing of the CCPA update, cyber, risk assessment, ADMT and insurance regulations. The page states a general effective date of January 1, 2026 and links the approved regulations text and notice of approval. The separate ADMT compliance date in section 7200(b) is January 1, 2027.",
+      "archiveUrl": "https://cppa.ca.gov/regulations/ccpa_updates"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "california-ccpa-admt-rules-2027",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the January 1 CCPA automated decisionmaking technology compliance deadline and Article 11 duties.",
+    "eventAt": "2027-01-01",
+    "discoveredAt": "2027-01-02T12:30:00Z",
+    "category": "regulation",
+    "disposition": "news_dispatch",
+    "headline": "California CCPA automated-decision rules take effect with notice, opt-out and access rights",
+    "slug": "california-ccpa-admt-rules-2027",
+    "summary": "California's CCPA Article 11 ADMT compliance deadline is January 1, 2027. Covered businesses must give pre-use notices, offer opt-outs subject to limited exceptions and respond to access requests explaining how automated decision technology made a significant decision.",
+    "epistemicNote": "The CPPA approved regulations and December 2026 business guidance are primary records; the compliance analysis is our interpretation. We distinguish the ADMT rules from California's separate frontier-model and use-specific AI statutes and note that this is not legal advice.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "The California Privacy Protection Agency's approved CCPA regulations include Article 11 on Automated Decisionmaking Technology (ADMT). Section 7200(b) requires a business that used ADMT for a significant decision before January 1, 2027 to be in compliance no later than January 1, 2027; a business that uses ADMT for a significant decision on or after January 1, 2027 must comply whenever it uses ADMT.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101",
+          "EV-971102"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The regulations define ADMT as technology that processes personal information and uses computation to replace or substantially replace human decisionmaking, including profiling that replaces or substantially replaces human decisionmaking. Human involvement requires the reviewer to know how to interpret and use the output, review and analyze the output and other relevant information, and have authority to make or change the decision. A list of ordinary software and infrastructure tools that do not replace decisionmaking is excluded.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Article 11 applies when a business uses ADMT to make a significant decision concerning a consumer, including decisions in employment, housing, education, financial or lending services, healthcare and other consequential areas. It does not apply to every automated tool or internal model; the use must amount to a significant decision about a consumer under the CCPA regulations and the business must be a covered CCPA business.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101",
+          "EV-971102"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "Before collecting or using personal information for covered ADMT, the business must present a Pre-use Notice prominently and conspicuously at or before collection, in the manner in which it primarily interacts with the consumer. If it already collected the data for another purpose and later plans to use ADMT, it must give the notice before processing for that purpose. A consolidated notice may cover multiple ADMTs or uses if it contains the required information for each.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The Pre-use Notice must include a plain-language explanation of the specific purpose, not generic language such as 'to make a significant decision'; a description of the right to opt out and how to submit a request, or if an exception applies, the applicable exception or human-appeal route; a description of the right to access ADMT information and how to request it; a statement that retaliation is prohibited; and additional explanation of how the ADMT processes personal information, the data categories affecting output, the type of output and use, the human role,",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "and the alternative process for consumers who opt out.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "The business must provide consumers the ability to opt out of covered ADMT except in specified circumstances: when it provides a human reviewer who has authority to overturn the decision and the consumer can appeal, with the reviewer considering the consumer's information; for certain admission, acceptance or hiring-stage decisions where the ADMT is used solely to assess ability to perform at work or in an education program and works for that purpose without unlawful discrimination; and for certain allocation or assignment of work or compensation decisions under similar conditions.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "Opt-out requests must be easy to submit through at least two designated methods, including an interactive online form through a clearly labeled opt-out link for online businesses; cookie banners alone do not satisfy the requirement. A business may not require account creation or a verifiable consumer request for an opt-out, must confirm processing, must stop using the ADMT as soon as feasible and within 15 business days after a post-notice opt-out, and must direct service providers and contractors to comply within the same period.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "It generally may not ask the consumer to consent again for 12 months.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "For access requests, the business must explain the specific purpose, the logic of the ADMT sufficient to understand how personal information produced the output, including parameters and the specific output for the consumer, and the outcome of the decision process. It must explain factors other than the output, the human role if any, future uses of the output if planned, and the consumer's other CCPA rights. Trade secrets and security-sensitive information may be withheld, and a verified request may receive an aggregate response if ADMT was used more than four times in 12 months.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "The Article 11 duties supplement, rather than replace, the CCPA's general notice-at-collection, privacy-policy, service-provider contract, risk-assessment, cybersecurity-audit and consumer-rights rules. The CPPA's separate risk-assessment article covers using ADMT for a significant decision and applies to businesses meeting its thresholds, so an ADMT deployment can trigger both the Article 11 consumer-facing duties and the risk-assessment documentation requirements.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971101",
+          "EV-971103"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "CPPA's December 2026 business guidance summarizes the January 1, 2027 change as requiring notice and an opportunity to opt out before a covered business uses ADMT to provide or deny consumer employment, housing, education, financial services or healthcare, subject to limited exceptions, plus responses to access requests. It does not create a standalone ban on automated decisionmaking or require that every decision be made by a human.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-971102"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "For developers building ADMT or selling it to covered businesses, the practical work is to support customers in giving specific notices, operating easy opt-out and access channels, documenting model logic and output, and preserving the alternative decision process. The 15-business-day post-notice stop requirement means customers may need a fast way to disable or reroute a model, and service-provider or contractor contracts should require assistance with access requests and opt-out propagation.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-014",
+        "text": "The opt-out exceptions are narrow and conditional. A business relying on the human-appeal exception must actually designate a reviewer who can change the decision and follow the specified appeal process. A business relying on the employment or work-allocation exception must satisfy the 'solely' and no-unlawful-discrimination conditions. The exceptions do not eliminate the Pre-use Notice or access duties, and a business relying on an exception must disclose which one it uses.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-971101"
+        ]
+      },
+      {
+        "id": "C-015",
+        "text": "Smaller developers and startups may not themselves meet the CCPA's business thresholds, but their business customers often do; those customers will need vendor documentation, configuration support and contract terms. Because the rules require plain-language explanations of logic and the role of human reviewers, an opaque model with no way to explain inputs, outputs or alternative processes is a practical compliance risk even where trade-secret protections allow withholding some detail.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-971101",
+          "EV-971102"
+        ]
+      },
+      {
+        "id": "C-016",
+        "text": "The January 1, 2027 date is a compliance deadline for existing uses, not the date the rule was adopted. The CPPA board adopted the regulations in July 2025 and they took effect in 2026 for other provisions; the ADMT-specific duties begin now. Businesses that only now inventory covered decision systems should document their applicability analysis and remediation plan promptly.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-971101",
+          "EV-971103"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-971101",
+        "title": "CCPA Regulations: Automated Decisionmaking Technology, Risk Assessments, Cybersecurity Audits and Insurance (approved text)",
+        "kind": "primary_document",
+        "publisher": "California Privacy Protection Agency",
+        "sourceUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+        "publicationDate": "2025-09-22",
+        "retrievalDate": "2027-01-02",
+        "quote": "§ 7200. ... (b) A business that uses ADMT for a significant decision prior to January 1, 2027, must be in compliance with the requirements of this Article no later than January 1, 2027. A business that uses ADMT on or after January 1, 2027, must be in compliance with the requirements of this Article any time it is using ADMT for a significant decision.",
+        "summary": "Approved CCPA regulations text, 127 pages, including Article 11 on Automated Decisionmaking Technology. Section 7200 requires businesses using ADMT for a significant decision to comply with Article 11, with a compliance deadline of January 1, 2027 for uses existing before that date and immediate compliance for new uses on or after that date. Sections 7220-7222 set pre-use notice, opt-out and access rules. The regulations define ADMT around technology that processes personal information and uses computation to replace or substantially replace human decisionmaking.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the 127-page approved regulations PDF, extracted Article 11 and reviewed sections 7200 through 7222.",
+        "archiveUrl": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-971102",
+        "title": "What's New in the New Year 2027: Key changes effective January 1, 2027",
+        "kind": "primary_document",
+        "publisher": "California Privacy Protection Agency (CalPrivacy)",
+        "sourceUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+        "publicationDate": "2026-12-01",
+        "retrievalDate": "2027-01-02",
+        "quote": "Beginning January 1, 2027, CalPrivacy’s automated decisionmaking technology (ADMT) regulations will provide Californians with additional transparency and control. Consumers must be given notice and an opportunity to opt out before a business uses ADMT to make a significant decision about them, subject to certain exceptions. Consumers can also request information about how the business used ADMT to make a significant decision about them.",
+        "summary": "Agency guidance for businesses dated December 2026. It lists the ADMT requirements among changes effective January 1, 2027: businesses using ADMT to make a significant decision about a consumer must give required notice and the ability to opt out before using ADMT to provide or deny consumer employment, housing, education, financial services or healthcare, subject to limited exceptions, and must respond to access requests about ADMT use.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded and read the official December 2026 CalPrivacy business guidance PDF.",
+        "archiveUrl": "https://privacy.ca.gov/wp-content/uploads/sites/357/2026/12/Whats-new-in-the-new-year_2027.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-971103",
+        "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology (ADMT), and Insurance Regulations",
+        "kind": "primary_document",
+        "publisher": "California Privacy Protection Agency",
+        "sourceUrl": "https://cppa.ca.gov/regulations/ccpa_updates",
+        "publicationDate": "2025-09-22",
+        "retrievalDate": "2027-01-02",
+        "quote": "On July 24, 2025, the California Privacy Protection Agency (Agency) Board adopted regulations that ... implemented consumers' rights to access and opt-out of businesses' use of ADMT ... Effective Date: January 1, 2026",
+        "summary": "Official CPPA rulemaking page describing the July 24, 2025 board adoption and September 22, 2025 approval and filing of the CCPA update, cyber, risk assessment, ADMT and insurance regulations. The page states a general effective date of January 1, 2026 and links the approved regulations text and notice of approval. The separate ADMT compliance date in section 7200(b) is January 1, 2027.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Retrieved the official CPPA regulation page and its linked documents.",
+        "archiveUrl": "https://cppa.ca.gov/regulations/ccpa_updates",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-971101",
+    "recordUpdates": [],
+    "relatedStories": [
+      "ai-regulatory-landscape-entering-2027",
+      "understanding-californias-frontier-ai-bills"
+    ],
+    "knownLimitations": [
+      "We reviewed Article 11 and the agency's January 2027 business guidance, not every CCPA regulation or every definition in section 7001.",
+      "The phrase 'significant decision' and the scope of 'human involvement' depend on the full CCPA regulations and are not reproduced in full here.",
+      "We did not test any business's opt-out flow, access response or service-provider contract and did not estimate penalties.",
+      "The CPPA may issue further guidance or enforcement priorities; no such post-January 1 guidance was located.",
+      "This is a regulatory summary and not legal advice."
+    ],
+    "unresolvedQuestions": [
+      "How will CPPA and the Attorney General interpret 'significant decision' for employment, housing, education, financial services and healthcare use cases?",
+      "What level of detail will satisfy the access right's explanation of logic and parameters without disclosing trade secrets?",
+      "How will businesses operationalize the 15-business-day stop requirement when an ADMT is embedded in a vendor platform?",
+      "Will the human-appeal and employment exceptions be interpreted narrowly, and what evidence must a business retain?",
+      "Will the agency bring early enforcement actions to clarify the boundary between ordinary business software and covered ADMT?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports official regulations and agency guidance; no materially adverse factual allegation about an identifiable party is adopted."
+    },
+    "socialCard": {
+      "title": "California CCPA ADMT rules"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "California's CCPA automated-decision rules take effect Jan. 1: pre-use notice, opt-out subject to narrow exceptions, and access explanations for significant decisions. Our dispatch maps Article 11 and what developers must support. https://theopenfrontier.org/ledger/california-ccpa-admt-rules-2027/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/california-ccpa-admt-rules-2027",
+    "base": "main",
+    "prNumber": 90,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/90",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2027-01-02T12:38:12.683Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #90 into durable editorial state"
+    }
+  ]
+}

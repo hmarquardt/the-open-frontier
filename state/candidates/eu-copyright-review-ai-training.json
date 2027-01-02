@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "storyId": "eu-copyright-review-ai-training",
+  "slug": "eu-copyright-review-ai-training",
+  "title": "EU Commission prepares copyright review for AI training, but no draft is published",
+  "category": "regulation",
+  "state": "awaiting_validation",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "leadOrigin": "existing-pr-85",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf"
+    ],
+    "normalizedHeadline": "eu commission prepares copyright review for ai training but no draft is published"
+  },
+  "sources": [
+    {
+      "url": "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf",
+      "title": "Commission Work Programme 2027, Annexes 1 to 4",
+      "kind": "primary_document",
+      "publisher": "European Commission",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-11-04",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Annex to the Commission's 2027 work programme, COM(2026) 710 final, adopted November 4, 2026. Under Digital, it lists 'Digital transformation package, simplification and copyright (legislative, incl. impact assessment, Articles 53, 62, 114, 173(3) TFEU, Q2 2027).' This is a planned initiative in an indicative work programme, not a published legislative proposal.",
+      "archiveUrl": "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf"
+    },
+    {
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-challenges-and-way-forward-area-effect-technology-copyright",
+      "title": "Commission seeks feedback on challenges and way forward in the area of effect of technology on copyright",
+      "kind": "primary_document",
+      "publisher": "European Commission",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-09-29",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Commission press release dated September 29, 2026 opening a targeted consultation on the effect of technology, including AI, on copyright protection. It covers use of copyright-protected content in AI, online piracy of live events and other content, the single equitable remuneration right for music performers and producers, and copyright of scientific research. The consultation closed November 10, 2026; the Commission said it was considering whether the framework should be reinforced through potential additional measures, not announcing a draft law.",
+      "archiveUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-challenges-and-way-forward-area-effect-technology-copyright"
+    },
+    {
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16030-2026-INIT/en/pdf",
+      "title": "Council note 16030/26: Upd(AI)te for EU Copyright Law",
+      "kind": "primary_document",
+      "publisher": "Council of the European Union",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-11-30",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Council note from the General Secretariat dated November 30, 2026 for the Competitiveness Council of December 3, 2026, transmitting an information note from Austria, Bulgaria, Cyprus, Denmark, Finland, Germany, Hungary, Latvia, Slovakia, Slovenia and Spain. It calls for a targeted regulatory approach: strengthen the legal framework and copyright infrastructure, create financial incentives for licensing training data, and explore a new right for rightholders to be remunerated for AI output in the EU that competes with human-created content, to complement rather than replace existing exclusive rights.",
+      "archiveUrl": "https://data.consilium.europa.eu/doc/document/ST-16030-2026-INIT/en/pdf"
+    },
+    {
+      "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+      "title": "Brussels set to shake up EU copyright laws for the age of AI",
+      "kind": "news_report",
+      "publisher": "Financial Times",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2027-01-02",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Financial Times report published January 2, 2027, reporting that the European Commission is preparing a targeted review of EU copyright law to strengthen the bargaining power of publishers, musicians and other rights holders in licensing negotiations with AI companies. It attributes to Executive Vice-President Henna Virkkunen the position that rights holders are willing to share content but must receive fair compensation. The article is paywalled and no draft text is published.",
+      "archiveUrl": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+      "title": "Directive (EU) 2019/790 on copyright and related rights in the digital single market",
+      "kind": "primary_document",
+      "publisher": "European Parliament and Council of the European Union",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2019-04-17",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Directive 2019/790, the Digital Single Market Copyright Directive. Article 3 provides a text-and-data-mining exception for research by research organisations and cultural heritage institutions under specified conditions; Article 4 permits text and data mining of lawfully accessed works for any purpose unless rights holders have reserved those rights in an appropriate machine-readable manner.",
+      "archiveUrl": "https://eur-lex.europa.eu/eli/dir/2019/790/oj"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "title": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)",
+      "kind": "primary_document",
+      "publisher": "European Parliament and Council of the European Union",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2024-06-13",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "EU AI Act. Article 53 imposes obligations on providers of general-purpose AI models, including maintaining a policy to comply with EU copyright and related-rights law and making publicly available a sufficiently detailed summary of the content used for training, under the Commission's template. It does not create a general licensing right or replace the Copyright Directive.",
+      "archiveUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "eu-copyright-review-ai-training",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the January 2 FT report, official Commission work programme and consultation record.",
+    "eventAt": "2027-01-02",
+    "discoveredAt": "2027-01-02T12:30:00Z",
+    "category": "regulation",
+    "disposition": "news_dispatch",
+    "headline": "EU Commission prepares copyright review for AI training, but no draft is published",
+    "slug": "eu-copyright-review-ai-training",
+    "summary": "The Financial Times reported that the European Commission is preparing a targeted copyright review to improve creators' bargaining power with AI companies. Official records confirm a Q2 2027 work-programme item and a completed consultation, but no draft text or new obligation exists yet.",
+    "epistemicNote": "The FT report is an attributed news report; the Commission work programme, consultation notice, Council note, Copyright Directive and AI Act are official primary documents. We distinguish the reported intention from existing law and do not treat the Q2 2027 work-programme entry as an adopted proposal.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "The Financial Times reported on January 2, 2027 that the European Commission is preparing a review of EU copyright rules to strengthen the bargaining power of publishers, musicians and other rights holders when their work is used to train AI models. The report attributes to Commission Executive Vice-President Henna Virkkunen the statement that most rights holders are willing to share content but must receive fair compensation.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-970604"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "No formal legislative proposal or draft text was published by the Commission as of January 2. The report and official documents describe a planned review and targeted consultation, not new binding obligations. Existing copyright and AI Act duties remain in force.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970601",
+          "EV-970602",
+          "EV-970604"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "The Commission's 2027 work programme, COM(2026) 710 final, lists a 'Digital transformation package, simplification and copyright' as a legislative initiative including an impact assessment under Articles 53, 62, 114 and 173(3) TFEU with an indicative date in the second quarter of 2027. The table is an indicative work programme; the timing and contents are not adopted law.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970601"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "The Commission opened a targeted consultation on September 29, 2026 on the effect of technology on copyright. Its stated topics included use of copyright-protected content in AI, piracy of live events and other content, the single equitable remuneration right for music performers and producers, and copyright of scientific research. The consultation closed November 10, 2026 and asked whether the framework should be reinforced through potential additional measures.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970602"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "A Council note dated November 30, 2026 from Austria, Bulgaria, Cyprus, Denmark, Finland, Germany, Hungary, Latvia, Slovakia, Slovenia and Spain called on the Commission to bring forward a targeted regulatory approach.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970603"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "It urged stronger rules and infrastructure for machine-readable opt-outs, licensing and transparency, clarification of EU copyright's territorial application to AI training, financial incentives for licensing training data, and exploration of a remuneration right for AI output in the EU that competes with human-created content, complementing rather than replacing existing exclusive rights.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970603"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "Under Directive (EU) 2019/790, Article 4 allows text and data mining of works that are lawfully accessible unless the rights holder has reserved the rights in an appropriate machine-readable manner. Article 3 provides a narrower research exception for research organisations and cultural heritage institutions. These rules predate generative AI and are the existing framework the reported review would examine.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970605"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "The EU AI Act already requires providers of general-purpose AI models to maintain a copyright-compliance policy and publish a sufficiently detailed summary of training content under Article 53. Those obligations are separate from the reported copyright review and do not themselves grant a licence to use protected works or set royalty rates.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970606"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "The reported review is not a change in the legal baseline. Until a proposal is adopted and takes effect, AI developers relying on Article 4 must continue to respect lawful access and machine-readable opt-outs, and general-purpose model providers must maintain their Article 53 policy and training-content summary. A Commission review or strategy document would not by itself amend the Copyright Directive or create a licensing right.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970601",
+          "EV-970602",
+          "EV-970605",
+          "EV-970606"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "For independent developers, the main compliance-cost risk is that a revised framework could make training-data licensing more explicit, impose collective or remuneration mechanisms, or require new record-keeping and opt-out compliance. Bigger labs can absorb negotiated licences and legal teams more easily than small teams, so a reform that only creates voluntary negotiations could entrench incumbents; a statutory exception or simplified licensing route could lower costs for small developers and researchers.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970601",
+          "EV-970602",
+          "EV-970603"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Research access depends on whether any reform preserves or narrows the Article 3 research exception and whether it expands the text-and-data-mining rules for commercial training. The official consultation covered scientific research separately, and the Council note focuses on licensing and remuneration, not on a new research exception. No proposal text yet defines those trade-offs.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970602",
+          "EV-970603",
+          "EV-970605"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "The competitive-concentration concern cuts both ways: right holders say the current opt-out model leaves them unable to enforce or negotiate effectively against large AI companies, while technology groups warn that reopening the text-and-data-mining framework could increase legal uncertainty and costs. The Commission has not published a mechanism, rate, collective-management design or timetable beyond the indicative Q2 2027 work-programme entry.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970601",
+          "EV-970603",
+          "EV-970604"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "Developers should treat the January 2 report as a signal to review training-data provenance and machine-readable opt-outs now, and to track the Commission's 2027 work programme and any published proposal. It does not change current obligations, create a new licensing right, or authorize training on works whose rights holders have validly opted out.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970601",
+          "EV-970602",
+          "EV-970605",
+          "EV-970606"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-970601",
+        "title": "Commission Work Programme 2027, Annexes 1 to 4",
+        "kind": "primary_document",
+        "publisher": "European Commission",
+        "sourceUrl": "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf",
+        "publicationDate": "2026-11-04",
+        "retrievalDate": "2027-01-02",
+        "quote": "Digital transformation package, simplification and copyright (legislative, incl. impact assessment, Articles 53, 62, 114, 173 (3) TFEU, Q2 2027)",
+        "summary": "Annex to the Commission's 2027 work programme, COM(2026) 710 final, adopted November 4, 2026. Under Digital, it lists 'Digital transformation package, simplification and copyright (legislative, incl. impact assessment, Articles 53, 62, 114, 173(3) TFEU, Q2 2027).' This is a planned initiative in an indicative work programme, not a published legislative proposal.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the official Commission annex PDF and reviewed the 2027 new-initiative table.",
+        "archiveUrl": "https://commission.europa.eu/document/download/9ad0afe2-f9a8-46e9-bd3b-74c2de496c48_en?filename=COM_2026_710_1_annexe_EN.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970602",
+        "title": "Commission seeks feedback on challenges and way forward in the area of effect of technology on copyright",
+        "kind": "primary_document",
+        "publisher": "European Commission",
+        "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-challenges-and-way-forward-area-effect-technology-copyright",
+        "publicationDate": "2026-09-29",
+        "retrievalDate": "2027-01-02",
+        "quote": "While the EU already benefits from a robust copyright framework, emerging challenges and market developments raise the question of whether the framework should be reinforced through potential additional measures. ... The consultation remains open until 10 November 2026.",
+        "summary": "Commission press release dated September 29, 2026 opening a targeted consultation on the effect of technology, including AI, on copyright protection. It covers use of copyright-protected content in AI, online piracy of live events and other content, the single equitable remuneration right for music performers and producers, and copyright of scientific research. The consultation closed November 10, 2026; the Commission said it was considering whether the framework should be reinforced through potential additional measures, not announcing a draft law.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the official Commission press release and noted the consultation scope and closing date.",
+        "archiveUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-challenges-and-way-forward-area-effect-technology-copyright",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970603",
+        "title": "Council note 16030/26: Upd(AI)te for EU Copyright Law",
+        "kind": "primary_document",
+        "publisher": "Council of the European Union",
+        "sourceUrl": "https://data.consilium.europa.eu/doc/document/ST-16030-2026-INIT/en/pdf",
+        "publicationDate": "2026-11-30",
+        "retrievalDate": "2027-01-02",
+        "quote": "We advocate for exploring the opportunity of the introduction of a new right for rightholders to be remunerated, applicable to the generation of AI output in the EU that competes with human-created content. ... It should complement, not replace, existing exclusive rights of rightholders.",
+        "summary": "Council note from the General Secretariat dated November 30, 2026 for the Competitiveness Council of December 3, 2026, transmitting an information note from Austria, Bulgaria, Cyprus, Denmark, Finland, Germany, Hungary, Latvia, Slovakia, Slovenia and Spain. It calls for a targeted regulatory approach: strengthen the legal framework and copyright infrastructure, create financial incentives for licensing training data, and explore a new right for rightholders to be remunerated for AI output in the EU that competes with human-created content, to complement rather than replace existing exclusive rights.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the two-page Council PDF and reviewed the note and its signatories.",
+        "archiveUrl": "https://data.consilium.europa.eu/doc/document/ST-16030-2026-INIT/en/pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970604",
+        "title": "Brussels set to shake up EU copyright laws for the age of AI",
+        "kind": "news_report",
+        "publisher": "Financial Times",
+        "sourceUrl": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+        "publicationDate": "2027-01-02",
+        "retrievalDate": "2027-01-02",
+        "quote": "Most of the right holders are very willing to share the content, but of course they have to get fair compensation for that",
+        "summary": "Financial Times report published January 2, 2027, reporting that the European Commission is preparing a targeted review of EU copyright law to strengthen the bargaining power of publishers, musicians and other rights holders in licensing negotiations with AI companies. It attributes to Executive Vice-President Henna Virkkunen the position that rights holders are willing to share content but must receive fair compensation. The article is paywalled and no draft text is published.",
+        "verificationStatus": "attributed",
+        "verificationNote": "FT article is behind a paywall; quote and summary were checked against multiple independent summaries of the FT report. We did not read the full interview transcript.",
+        "archiveUrl": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+        "language": "en",
+        "accessRestricted": true,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "attributed"
+          }
+        ]
+      },
+      {
+        "id": "EV-970605",
+        "title": "Directive (EU) 2019/790 on copyright and related rights in the digital single market",
+        "kind": "primary_document",
+        "publisher": "European Parliament and Council of the European Union",
+        "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+        "publicationDate": "2019-04-17",
+        "retrievalDate": "2027-01-02",
+        "summary": "Directive 2019/790, the Digital Single Market Copyright Directive. Article 3 provides a text-and-data-mining exception for research by research organisations and cultural heritage institutions under specified conditions; Article 4 permits text and data mining of lawfully accessed works for any purpose unless rights holders have reserved those rights in an appropriate machine-readable manner.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Official EUR-Lex consolidated text; reviewed Articles 3 and 4.",
+        "archiveUrl": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970606",
+        "title": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (AI Act)",
+        "kind": "primary_document",
+        "publisher": "European Parliament and Council of the European Union",
+        "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+        "publicationDate": "2024-06-13",
+        "retrievalDate": "2027-01-02",
+        "summary": "EU AI Act. Article 53 imposes obligations on providers of general-purpose AI models, including maintaining a policy to comply with EU copyright and related-rights law and making publicly available a sufficiently detailed summary of the content used for training, under the Commission's template. It does not create a general licensing right or replace the Copyright Directive.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Official EUR-Lex text; reviewed Article 53.",
+        "archiveUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-970601",
+    "recordUpdates": [],
+    "relatedStories": [],
+    "knownLimitations": [
+      "The FT interview is paywalled; we reviewed the public excerpt and independent summaries rather than the full transcript, and no official Commission transcript was located.",
+      "No draft legislative text, impact assessment or formal Commission proposal had been published as of January 2, 2027.",
+      "The Q2 2027 date comes from an indicative Commission work programme and may change; the work programme is not legislation.",
+      "We summarized the existing Copyright Directive and AI Act provisions relevant to AI training, not every exception or national implementation rule.",
+      "We did not assess the positions of every member state or industry group beyond the official Council note and the cited FT report.",
+      "This is not legal advice; the legal effect of future EU legislation would depend on its final text."
+    ],
+    "unresolvedQuestions": [
+      "What exact legal mechanism, if any, will the Commission propose: clarification of Article 4, collective licensing, a remuneration right, transparency duties or a narrower opt-out?",
+      "Will any proposal preserve or narrow the Article 3 research exception and the Article 4 commercial text-and-data-mining exception?",
+      "How would a new remuneration right for competing AI output be calculated, collected and distributed, and who would pay?",
+      "What will the Commission's separate AI strategy for the cultural and creative sectors propose, and how will it relate to copyright reform?",
+      "Will the Commission publish a formal impact assessment and proposal in the second quarter of 2027 as indicated, or will the timetable slip?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports an attributed news report and official EU documents; no materially adverse factual allegation about an identifiable party is adopted."
+    },
+    "socialCard": {
+      "title": "EU copyright review and AI"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "The FT reports Brussels is preparing an EU copyright review to strengthen creators' bargaining power over AI training. Official records show a Q2 2027 work-programme item and a completed consultation—but no draft text or new obligation yet. https://theopenfrontier.org/ledger/eu-copyright-review-ai-training/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/eu-copyright-review-ai-training",
+    "base": "main",
+    "prNumber": 85,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/85",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2027-01-02T12:38:12.683Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #85 into durable editorial state"
+    }
+  ]
+}

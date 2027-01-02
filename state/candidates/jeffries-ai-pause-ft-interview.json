@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "storyId": "jeffries-ai-pause-ft-interview",
+  "slug": "jeffries-ai-pause-ft-interview",
+  "title": "Jeffries calls for pause on advanced AI models, going beyond Democrats' framework",
+  "category": "institutional",
+  "state": "awaiting_validation",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "leadOrigin": "existing-pr-88",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+    ],
+    "normalizedHeadline": "jeffries calls for pause on advanced ai models going beyond democrats framework"
+  },
+  "sources": [
+    {
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "kind": "news_report",
+      "publisher": "Financial Times",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2027-01-01",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Financial Times interview article published January 1, 2027. It reports that incoming House Speaker Hakeem Jeffries said: 'We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity.' It also says he is closely following concerns about an 'AI bubble' building in markets and reports on the broader Democratic AI agenda. The report gives no duration, statutory text, definition of advanced models or enforcement mechanism.",
+      "archiveUrl": "https://archive.ph/newest/https:/www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+    },
+    {
+      "url": "https://www.reuters.com/world/us/jeffries-calls-pause-advanced-ai-development-2027-01-01/",
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "kind": "news_report",
+      "publisher": "Reuters",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2027-01-01",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Reuters report dated January 1, 2027 relaying the FT interview. It quotes Jeffries's call to slow down advanced models and pause them until safety is centred, notes his concern about an 'AI bubble', and says that last month he backed mandatory independent safety testing for advanced AI models and a ban on AI-powered surveillance.",
+      "archiveUrl": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html"
+    },
+    {
+      "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+      "title": "AI Bill of Rights: A Framework for the Future",
+      "kind": "primary_document",
+      "publisher": "House Democratic Commission on AI and the Innovation Economy",
+      "retrievalDate": "2026-12-18",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "The five-page policy framework sets out proposed protections for safety, human agency, data-center impacts, labor, children, privacy, education and shared economic benefits. Sections 1, 7 and 8 specifically address frontier oversight and financing compute and benefits through token fees.",
+      "archiveUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf"
+    },
+    {
+      "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+      "title": "Jeffries announces commission’s AI Bill of Rights release",
+      "kind": "public_record",
+      "publisher": "Office of Congressman Hakeem Jeffries",
+      "retrievalDate": "2026-12-18",
+      "publicationDate": "2026-12-16",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "The speaker-designate announces a policy agenda for the 120th Congress and says a House vote on a resolution will occur early in that Congress.",
+      "archiveUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "jeffries-ai-pause-ft-interview",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the January 1 FT interview and its relationship to the December 16 AI Bill of Rights framework.",
+    "eventAt": "2027-01-01",
+    "discoveredAt": "2027-01-02T12:30:00Z",
+    "category": "institutional",
+    "disposition": "news_dispatch",
+    "headline": "Jeffries calls for pause on advanced AI models, going beyond Democrats' framework",
+    "slug": "jeffries-ai-pause-ft-interview",
+    "summary": "Incoming House Speaker Hakeem Jeffries told the Financial Times that advanced AI models should be slowed and paused until safety is centred. The remark goes beyond House Democrats' December framework, which proposes pre-deployment review and shutdown ability, but no bill or legal mechanism accompanied the call.",
+    "epistemicNote": "The pause quote is attributed to the FT interview and relayed by Reuters; the official House Democratic framework and press release are verified primary records. We distinguish political advocacy and interview remarks from enacted policy and do not assert that a legal pause exists.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "In a Financial Times interview published January 1, 2027, incoming House Speaker Hakeem Jeffries said: 'We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity.' Reuters and other outlets relayed the statement.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-970901",
+          "EV-970902"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "The same interview reports that Jeffries is closely following concerns about an 'AI bubble' building in markets. Reuters says he backed mandatory independent safety testing for advanced AI models and a ban on AI-powered surveillance last month.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-970901",
+          "EV-970902"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "The interview report gives no definition of 'advanced models', no duration for a pause, no date for lifting one, no agency to administer it, no statutory mechanism and no bill text. It does not say whether Jeffries is calling for legislation, voluntary company action or both.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-970901",
+          "EV-970902"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "On December 16, 2026, Jeffries announced the House Democratic Commission on AI and the Innovation Economy's AI Bill of Rights, a 10-point policy framework. His office said the House would vote on a resolution on the framework early in the 120th Congress and that it would help drive the legislative agenda from January 3.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261804",
+          "EV-261803"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The AI Bill of Rights framework calls for a mandatory, time-bound pre-deployment review of frontier models, regulation of dangerous recursive self-improvement capabilities, reviews by qualified government officials on key risks, developer accountability for public safety harms, whistleblower protection and transparency. It says developers should maintain the ability to safely control, slow down, pause or shut down models and agents, but it does not call for an industry-wide pause or prohibit training generally.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261803"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "The Dec. 16 framework was a set of principles and a proposed resolution, not enacted law. The official release did not include bill text, and the January 1 interview did not announce a new bill. As of January 2, no legislation implementing the pause call was located.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-261804",
+          "EV-261803",
+          "EV-970901"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "The pause call goes further in rhetoric than the party's written framework. The framework focuses on government review before deployment and the ability to stop a dangerous model or agent; the interview calls for slowing development and pausing advanced models until safety is centred. Both are political advocacy unless enacted through legislation, and a House speaker cannot independently order companies to stop training models.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970901",
+          "EV-970902",
+          "EV-261803"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "For independent developers, the practical near-term picture is unchanged: no statute, executive order or agency rule implementing a pause was identified, and existing federal and state duties discussed elsewhere remain the operative constraints. The significance is political and agenda-setting: a highest-ranking incoming congressional leader has adopted pause language ahead of the February 9 House Energy and Commerce hearing with major AI CEOs and the new Congress's AI legislation.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970901",
+          "EV-970902",
+          "EV-261803"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "The open questions are what counts as an advanced model, whether any future pause would be statutory or voluntary, how it would treat open-weight releases already distributed, whether it would require reciprocal action by China and other countries, and what safety threshold would lift it. The interview does not resolve any of them.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970901",
+          "EV-970902"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-970901",
+        "title": "Hakeem Jeffries calls for pause of advanced AI models",
+        "kind": "news_report",
+        "publisher": "Financial Times",
+        "sourceUrl": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+        "publicationDate": "2027-01-01",
+        "retrievalDate": "2027-01-02",
+        "quote": "We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity",
+        "summary": "Financial Times interview article published January 1, 2027. It reports that incoming House Speaker Hakeem Jeffries said: 'We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity.' It also says he is closely following concerns about an 'AI bubble' building in markets and reports on the broader Democratic AI agenda. The report gives no duration, statutory text, definition of advanced models or enforcement mechanism.",
+        "verificationStatus": "attributed",
+        "verificationNote": "FT article is paywalled; the quoted language and surrounding account were read through an archive snapshot and cross-checked against Reuters and other independent reports. We did not obtain a full interview transcript.",
+        "archiveUrl": "https://archive.ph/newest/https:/www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+        "language": "en",
+        "accessRestricted": true,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "attributed"
+          }
+        ]
+      },
+      {
+        "id": "EV-970902",
+        "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+        "kind": "news_report",
+        "publisher": "Reuters",
+        "sourceUrl": "https://www.reuters.com/world/us/jeffries-calls-pause-advanced-ai-development-2027-01-01/",
+        "publicationDate": "2027-01-01",
+        "retrievalDate": "2027-01-02",
+        "quote": "We need to slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity",
+        "summary": "Reuters report dated January 1, 2027 relaying the FT interview. It quotes Jeffries's call to slow down advanced models and pause them until safety is centred, notes his concern about an 'AI bubble', and says that last month he backed mandatory independent safety testing for advanced AI models and a ban on AI-powered surveillance.",
+        "verificationStatus": "verified_secondary",
+        "verificationNote": "Reuters original page required JavaScript; reviewed the syndicated copy and cross-checked the quote with FT and other reports.",
+        "archiveUrl": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_secondary"
+          }
+        ]
+      },
+      {
+        "id": "EV-261803",
+        "title": "AI Bill of Rights: A Framework for the Future",
+        "kind": "primary_document",
+        "publisher": "House Democratic Commission on AI and the Innovation Economy",
+        "sourceUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+        "publicationDate": "2026-12-16",
+        "retrievalDate": "2026-12-18",
+        "summary": "The five-page policy framework sets out proposed protections for safety, human agency, data-center impacts, labor, children, privacy, education and shared economic benefits. Sections 1, 7 and 8 specifically address frontier oversight and financing compute and benefits through token fees.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Examined the framework’s introductory purpose and pages 2–4, including sections 1, 3, 7 and 8. The official final-framework PDF is its document permalink.",
+        "archiveUrl": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-18",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      },
+      {
+        "id": "EV-261804",
+        "title": "Jeffries announces commission’s AI Bill of Rights release",
+        "kind": "public_record",
+        "publisher": "Office of Congressman Hakeem Jeffries",
+        "sourceUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+        "publicationDate": "2026-12-16",
+        "retrievalDate": "2026-12-18",
+        "summary": "The speaker-designate announces a policy agenda for the 120th Congress and says a House vote on a resolution will occur early in that Congress.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Read the release at the dated congressional office permalink; no separate archival capture was located.",
+        "archiveUrl": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2026-12-18",
+            "summary": "Retrieved and examined the cited primary material."
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-261804",
+    "recordUpdates": [],
+    "relatedStories": [
+      "house-democratic-ai-bill-of-rights",
+      "house-energy-commerce-ai-ceos-hearing-2027"
+    ],
+    "knownLimitations": [
+      "The FT interview is paywalled; we read the archived article and independent relays rather than a full transcript, and we did not contact Jeffries's office for confirmation.",
+      "No bill text, statutory definition, duration or enforcement mechanism for the pause call was located.",
+      "The interview report does not say whether the pause should be voluntary or enacted by legislation.",
+      "The December 16 framework is a principles document; the House resolution vote and any implementing bills had not occurred as of January 2, 2027.",
+      "This article analyzes public political statements and does not predict whether legislation will pass or survive a presidential veto."
+    ],
+    "unresolvedQuestions": [
+      "Which models would count as 'advanced' and who would decide when safety is sufficiently centred to lift a pause?",
+      "Does Jeffries intend to introduce a bill, rely on voluntary commitments, or use the February 9 hearing to press for legislation?",
+      "How would a pause treat already trained models, fine-tuning of released models and open-weight distributions?",
+      "Would a pause require reciprocal commitments from China and other countries, as some lab leaders have said?",
+      "How does the pause proposal relate to the separate Senate Democratic agenda and the House Energy and Commerce Committee's planned witness list?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports a public official's attributed interview remarks and an official policy framework; no adverse factual allegation about an identifiable party is adopted."
+    },
+    "socialCard": {
+      "title": "Jeffries calls for AI pause"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "Incoming House Speaker Hakeem Jeffries told the FT advanced AI models should be slowed and paused until safety is centred. That goes beyond House Democrats' framework of pre-deployment review and shutdown ability. No bill accompanied the call. https://theopenfrontier.org/ledger/jeffries-ai-pause-ft-interview/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/jeffries-ai-pause-ft-interview",
+    "base": "main",
+    "prNumber": 88,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/88",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2027-01-02T12:38:12.683Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #88 into durable editorial state"
+    }
+  ]
+}

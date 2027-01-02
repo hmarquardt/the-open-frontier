@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T12:23:11.941Z",
+  "updatedAt": "2027-01-02T12:38:59.528Z",
   "lastDiscoveryAt": "2027-01-02T09:57:22.005Z",
   "lastBriefingDate": "2027-01-01",
   "discoveryIntervalMinutes": 240,
@@ -49,6 +49,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "arcee-neo-open-weights": {
+      "storyId": "arcee-neo-open-weights",
+      "slug": "arcee-neo-open-weights",
+      "title": "Arcee releases 426B and 206B Neo base weights under OpenMDW after withholding admission",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 91,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/91",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "black-forest-labs-house-ai-policy-testimony": {
       "storyId": "black-forest-labs-house-ai-policy-testimony",
       "slug": "black-forest-labs-house-ai-policy-testimony",
@@ -58,6 +69,28 @@
       "prNumber": 4,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/4",
       "revision": 2,
+      "actionableNoteCount": 0
+    },
+    "california-ab-853-model-hosting": {
+      "storyId": "california-ab-853-model-hosting",
+      "slug": "california-ab-853-model-hosting",
+      "title": "California AB 853 extends provenance duties to AI model-hosting platforms in 2027",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 81,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/81",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "california-ccpa-admt-rules-2027": {
+      "storyId": "california-ccpa-admt-rules-2027",
+      "slug": "california-ccpa-admt-rules-2027",
+      "title": "California CCPA automated-decision rules take effect with notice, opt-out and access rights",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 90,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/90",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "california-executive-order-n-16-26-ai-readiness": {
@@ -90,6 +123,17 @@
       "updatedAt": "2026-12-27T22:41:27.749Z",
       "prNumber": 55,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/55",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "china-draft-ai-law-public-comment": {
+      "storyId": "china-draft-ai-law-public-comment",
+      "slug": "china-draft-ai-law-public-comment",
+      "title": "China publishes full 81-article draft AI law for comment through January 29",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 84,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/84",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -126,6 +170,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "connecticut-public-act-26-15-ai": {
+      "storyId": "connecticut-public-act-26-15-ai",
+      "slug": "connecticut-public-act-26-15-ai",
+      "title": "Connecticut Public Act 26-15: frontier AI whistleblowers, companions, provenance and employment rules",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 80,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/80",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "create-ai-act-nairr": {
       "storyId": "create-ai-act-nairr",
       "slug": "create-ai-act-nairr",
@@ -134,6 +189,17 @@
       "updatedAt": "2026-12-27T22:48:10.775Z",
       "prNumber": 34,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/34",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "delaware-hb-380-ai-profiling": {
+      "storyId": "delaware-hb-380-ai-profiling",
+      "slug": "delaware-hb-380-ai-profiling",
+      "title": "Delaware's expanded privacy law reaches AI profiling reports and employment data",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 87,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/87",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -167,6 +233,17 @@
       "updatedAt": "2026-12-27T22:38:24.897Z",
       "prNumber": 59,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/59",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "eu-copyright-review-ai-training": {
+      "storyId": "eu-copyright-review-ai-training",
+      "slug": "eu-copyright-review-ai-training",
+      "title": "EU Commission prepares copyright review for AI training, but no draft is published",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 85,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/85",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -269,6 +346,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "india-ai-consultation-deadline": {
+      "storyId": "india-ai-consultation-deadline",
+      "slug": "india-ai-consultation-deadline",
+      "title": "India's MyGov AI consultation lists January 31 deadline; earlier MeitY copy said January 15",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 89,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/89",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "india-meity-ai-framework-consultation-2026": {
       "storyId": "india-meity-ai-framework-consultation-2026",
       "slug": "india-meity-ai-framework-consultation-2026",
@@ -288,6 +376,17 @@
       "updatedAt": "2026-12-27T22:36:05.619Z",
       "prNumber": 51,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/51",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
+    "jeffries-ai-pause-ft-interview": {
+      "storyId": "jeffries-ai-pause-ft-interview",
+      "slug": "jeffries-ai-pause-ft-interview",
+      "title": "Jeffries calls for pause on advanced AI models, going beyond Democrats' framework",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 88,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/88",
       "revision": 1,
       "actionableNoteCount": 0
     },
@@ -423,6 +522,17 @@
       "revision": 2,
       "actionableNoteCount": 0
     },
+    "new-york-raise-act-registrations": {
+      "storyId": "new-york-raise-act-registrations",
+      "slug": "new-york-raise-act-registrations",
+      "title": "New York RAISE Act takes effect with six large frontier developers registered",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 86,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/86",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "open-source-ai-leadership-act-senate-companion": {
       "storyId": "open-source-ai-leadership-act-senate-companion",
       "slug": "open-source-ai-leadership-act-senate-companion",
@@ -456,6 +566,17 @@
       "revision": 1,
       "actionableNoteCount": 0
     },
+    "river-1-base-open-weights": {
+      "storyId": "river-1-base-open-weights",
+      "slug": "river-1-base-open-weights",
+      "title": "River-1-Base releases 2.66T open weights under a custom license revised twice",
+      "state": "ready_for_owner_review",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 82,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/82",
+      "revision": 1,
+      "actionableNoteCount": 0
+    },
     "shanghai-opc-token-subsidies": {
       "storyId": "shanghai-opc-token-subsidies",
       "slug": "shanghai-opc-token-subsidies",
@@ -465,6 +586,17 @@
       "prNumber": 50,
       "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/50",
       "revision": 2,
+      "actionableNoteCount": 0
+    },
+    "spacexsi-grok-5-terms": {
+      "storyId": "spacexsi-grok-5-terms",
+      "slug": "spacexsi-grok-5-terms",
+      "title": "SpaceXSI says Grok terms will allow rival model work, but the new terms are not live",
+      "state": "awaiting_validation",
+      "updatedAt": "2027-01-02T12:38:12.683Z",
+      "prNumber": 83,
+      "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/83",
+      "revision": 1,
       "actionableNoteCount": 0
     },
     "suleyman-2027-ai-predictions-token-tax": {

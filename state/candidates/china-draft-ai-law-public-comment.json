@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "storyId": "china-draft-ai-law-public-comment",
+  "slug": "china-draft-ai-law-public-comment",
+  "title": "China publishes full 81-article draft AI law for comment through January 29",
+  "category": "legislation",
+  "state": "awaiting_validation",
+  "discoveredAt": "2027-01-02T12:30:00Z",
+  "updatedAt": "2027-01-02T12:38:12.683Z",
+  "leadOrigin": "existing-pr-84",
+  "fingerprints": {
+    "billKeys": [],
+    "anchorUrls": [
+      "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf"
+    ],
+    "normalizedHeadline": "china publishes full 81 article draft ai law for comment through january 29"
+  },
+  "sources": [
+    {
+      "url": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+      "title": "中华人民共和国人工智能法（草案） (Draft Artificial Intelligence Law of the People's Republic of China), official draft text",
+      "kind": "primary_document",
+      "publisher": "Standing Committee of the National People's Congress (National People's Congress)",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-12-31",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Twenty-one-page PDF of the full 81-article Chinese draft released December 31, 2026, hosted by NPC Observer from the official NPC publication. Six chapters cover general provisions, AI development, AI governance, international cooperation, legal liability and supplementary provisions. Article 81 leaves the effective date blank. Key provisions include Article 3 extraterritorial scope, Article 8 human control, Article 25 training data and copyright, Article 26 output rights, Article 27 agents, Article 28 unfair competition, Article 40 disclosure, Article 41 logs, Article 43 network-service assessment and filing, Article 47 agent duties, Article 48 incident reporting, Article 52 extreme risks, Articles 55-57 critical AI, Article 63 emergency suspension, Articles 70-71 export controls and countermeasures, Article 74 open-source tort exemption and Article 75 penalties.",
+      "archiveUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf"
+    },
+    {
+      "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+      "title": "China Solicits Public Comment on Draft Artificial Intelligence Law",
+      "kind": "news_report",
+      "publisher": "NPC Observer",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-12-31",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "NPC Observer reports that the NPC Standing Committee released the draft Artificial Intelligence Law for public comment through January 29, 2027, alongside a State Council explanation, and provides links to the draft and an HTML version. It describes the submission routes: online through the NPC website or National Laws and Regulations Database, or by mail to the NPCSC Legislative Affairs Commission in Beijing.",
+      "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+    },
+    {
+      "url": "https://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+      "title": "人工智能法草案提请全国人大常委会会议初次审议 (Draft AI Law submitted for first review at NPC Standing Committee session)",
+      "kind": "primary_document",
+      "publisher": "Xinhua / National People's Congress",
+      "retrievalDate": "2027-01-02",
+      "publicationDate": "2026-12-28",
+      "httpStatus": 200,
+      "accessStatus": "ok",
+      "summary": "Official Xinhua report on the December 28 first reading at the 14th NPC Standing Committee 26th session. It says the draft is foundational and comprehensive legislation with six chapters and 81 articles, covering overall requirements, promoting AI development, strengthening AI governance with tiered and classified rules and special provisions for critical AI, international cooperation and legal liability.",
+      "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+    }
+  ],
+  "handoff": {
+    "schemaVersion": 1,
+    "storyId": "china-draft-ai-law-public-comment",
+    "revision": 1,
+    "revisionNote": "Initial dispatch on the full 81-article draft published for public comment after the December 28 first reading.",
+    "eventAt": "2026-12-31",
+    "discoveredAt": "2027-01-02T12:30:00Z",
+    "category": "legislation",
+    "disposition": "news_dispatch",
+    "headline": "China publishes full 81-article draft AI law for comment through January 29",
+    "slug": "china-draft-ai-law-public-comment",
+    "summary": "China's NPC Standing Committee published the full 81-article draft Artificial Intelligence Law on December 31 for comment through January 29. The draft sets broad extreme-risk, critical-AI, agent, incident and penalty duties, with a conditional open-source tort exemption and no compute threshold.",
+    "epistemicNote": "The analysis is based on the full Chinese text of the official draft PDF and NPC Observer's record of the release and consultation. Article paraphrases are our translations; the draft is not enacted law and implementing rules, thresholds and further readings remain open.",
+    "body": [
+      {
+        "id": "C-001",
+        "text": "China's National People's Congress Standing Committee began the first reading of a draft Artificial Intelligence Law on December 28, 2026, and published the full text for public comment on December 31. The draft has six chapters and 81 articles, and Article 81 leaves the effective date blank. It is a draft, not enacted law.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501",
+          "EV-970502",
+          "EV-970503"
+        ]
+      },
+      {
+        "id": "C-002",
+        "text": "NPC Observer reports that public comments are open through January 29, 2027 and may be submitted online through the NPC website or National Laws and Regulations Database, or mailed to the NPCSC Legislative Affairs Commission in Beijing. The accompanying State Council explanation was delivered by Justice Minister He Rong during the first reading.",
+        "claimType": "attributed_statement",
+        "evidence": [
+          "EV-970502"
+        ]
+      },
+      {
+        "id": "C-003",
+        "text": "Article 3 applies the draft to AI development, provision and use within China; to organizations and individuals outside China that provide AI into China; and to AI activity outside China that endangers national security or the public interest or harms the lawful rights and interests of domestic organizations or individuals. Article 4 defines AI broadly around data, algorithms, computing power and models that can perform prediction, generation, recommendation, decision-making or execution with some autonomy.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-004",
+        "text": "Article 8 requires AI activities to comply with ethical principles and to ensure AI always remains under human control. Article 5 establishes a national AI coordination mechanism, and Articles 6 and 7 direct the state to build an innovation ecosystem and a full-lifecycle safety-risk prevention system.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-005",
+        "text": "The development chapter promotes compute infrastructure, data property and circulation rules, high-quality datasets, open and closed source coordination, foundation and sector models, agents and token markets, professional testing and certification services, and platform rules. Article 18 expressly promotes coordination between open and closed source models.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-006",
+        "text": "Article 25 allows AI developers and providers to use lawfully obtained data for training, testing and other legitimate needs, but says copyright law applies where the data constitutes a work. It does not create a general text-and-data-mining exception or a clear answer to when training on copyrighted works requires authorization. Article 26 assigns rights in AI-generated data and outputs according to law or contract and, where neither determines them, to the AI user.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-007",
+        "text": "Article 27 makes a person's use of an AI agent to make a declaration of intent in civil activity generally attributable to that person unless contrary evidence is sufficient to rebut it, and the state is to explore agent identity and interoperability systems. Article 28 prohibits inducing poaching of core technical personnel to misappropriate trade secrets and disrupt competition, malicious false or misleading information to interfere with AI outputs, malicious incompatibility with other AI products or services, and other unlawful market harms.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-008",
+        "text": "Chapter 3 imposes general duties on developers and providers: security safeguards, monitoring and remediation, anti-discrimination and bias controls, plain-language disclosure of basic information, purpose, authorization, limits and risks, no false or misleading performance claims, logging for traceability and accountability, personal-information protection, incident response and reporting, protection of state secrets and model parameters/logs, and allocation of duties among joint developers.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-009",
+        "text": "Article 43 requires network services using AI to conduct strict security assessments of public-opinion attributes and social-mobilization capacity and complete filing formalities.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-010",
+        "text": "Article 45 prohibits generating or disseminating specified unlawful or harmful content and requires developers and providers to prevent such content and label AI-generated or synthesized content under national rules. Article 47 requires agent providers to clearly disclose authorization scope and risks; providers of agents with higher autonomy in physical environments must meet additional operation, safety and traceability duties. Article 48 requires timely remediation of vulnerabilities and attacks and reporting of AI safety incidents to competent authorities.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-011",
+        "text": "Article 52 requires all AI developers and providers to take strict measures against four categories of extreme risk: loss of control such as autonomous escape or manipulation of humans; proliferation of controlled biological, chemical, radiological or nuclear items; carrying out or assisting highly autonomous cyberattacks; and other extreme risks that seriously harm national security, public interests or human welfare. The provision contains no compute or size threshold.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-012",
+        "text": "Article 53 requires AI providers, before making AI available for external provision, operating it or making a major update, to self-assess whether safeguards are effective under the governance chapter and to address material risks found. The provision calls for provider self-assessment; it does not expressly require independent external pre-deployment testing.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-013",
+        "text": "Articles 55 to 58 create a tier called critical AI. The national AI coordination mechanism is to adopt rules for designation, adjustment, supervision and support based on economic and social importance, decision-making autonomy and potential harm. Critical AI is divided into general-purpose critical AI, supervised by the national cyberspace department, and sector-specific critical AI, supervised by relevant industry departments. The draft names no models, thresholds or initial list.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-014",
+        "text": "Critical AI providers must establish a safety protection system, proportionate safeguards, an emergency plan and a designated safety management body and responsible person; establish human oversight and intervention mechanisms and monitor risks; before launch or a major capability-changing upgrade, conduct safety testing and an impact assessment and report to the national cyberspace department and other competent departments; provide user guidance, training and assessments; and give 30 days' public notice before ceasing service while supporting affected users.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-015",
+        "text": "The impact assessment must cover system safety and robustness, cyber capability, data and personal-information protection, supply-chain security, economic and social effects, failure or misuse harms, and the effectiveness of human oversight and emergency shutdown.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-016",
+        "text": "Article 63 provides that, to respond to major sudden AI-related safety incidents, authorities may under a State Council-approved emergency plan interrupt a specific AI system's operation, suspend some functions or restrict user access. Article 64 requires national-security review where AI activity affects or may affect national security. Article 61 allows authorities to interview responsible persons and require rectification; Article 62 authorizes inquiries, document review, on-site inspection, technical testing and ordered reports.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-017",
+        "text": "Article 70 requires export controls and import/export management for AI technologies, products and services related to national security and international obligations. Article 71 allows Chinese authorities to take blocking, countermeasure or restriction measures against countries, regions or organizations that adopt discriminatory prohibitions or restrictions against China in AI in violation of international law and basic norms of international relations, and to take corresponding measures against foreign organizations or individuals providing noncompliant AI into China.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-018",
+        "text": "Chapter 5 provides civil liability for harm to civil rights, a notice-and-takedown mechanism for infringing AI-generated content, and a conditional tort provision in Article 74. An AI developer that provides a model or component as open source, free of charge to unspecified persons under a license, and publicly explains its functions and safety risks may avoid tort liability for harm caused to others by use, unless the developer was intentional or grossly negligent. Article 74 is a tort provision, not a blanket exemption from safety duties or administrative penalties.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-019",
+        "text": "Article 75 sets a penalty ladder for violations of specified safety obligations, including Article 52 and Article 57: rectification and warning; fines up to 500,000 yuan for refusal to rectify or serious circumstances; 500,000 to 2 million yuan for serious consequences; and 2 million to 10 million yuan for especially serious circumstances, plus fines for directly responsible managers. In especially serious cases authorities may order deletion of data, suspension of business, closure of a website or app, shutdown or destruction of the AI, or revocation of a business license.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-020",
+        "text": "Article 76 addresses failure to handle risks or report incidents, with penalties up to 10 million yuan where consequences are especially serious.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-021",
+        "text": "Article 77 covers unlawful intrusion, interference, control or destruction of AI and unauthorized acquisition, alteration or disclosure of system data, model parameters, logs or safeguards; it provides for fines, confiscation and detention, with heavier penalties for serious or especially serious cases. Article 79 preserves other administrative, public-security and criminal liability where applicable.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-022",
+        "text": "The draft mixes industrial policy with regulation: it promotes compute, data, open-source coordination, application scenarios, talent, finance, standards and international cooperation while imposing safety, transparency, agent, critical-AI and incident duties. For developers, the most consequential provisions are the broad scope of the extreme-risk duty, the self-assessment obligation, the undeveloped critical-AI designation, the broad agent attribution and disclosure rules, the conditional open-source tort shield, and the penalty and shutdown powers.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-023",
+        "text": "For independent developers and researchers, the draft does not set a small-developer exemption or a compute threshold for Article 52. Article 53 self-assessment applies to providers of AI offered externally or operated, and Article 57 duties attach only to systems later designated critical AI. The open-source provision may reduce tort exposure for qualifying free releases but does not answer copyright, content-moderation, data-protection, export-control or administrative-obligation questions.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970501"
+        ]
+      },
+      {
+        "id": "C-024",
+        "text": "The public consultation is the near-term opportunity to shape the definitions. The draft leaves the critical-AI criteria, thresholds, regulator boundaries, licensing and filing details and many implementing rules to later measures; no final compliance checklist can be derived from the first-reading draft. The text is also not self-executing: it still requires further readings, possible revision and an effective date.",
+        "claimType": "editorial_interpretation",
+        "evidence": [
+          "EV-970501",
+          "EV-970502"
+        ]
+      },
+      {
+        "id": "C-025",
+        "text": "The draft's treatment of copyright is a deferral rather than a new exception. Article 25 says training on lawfully obtained data is permitted for legitimate needs but preserves copyright law where works are used; it does not resolve the scope of permissible training, and the draft leaves questions about ownership, licensing and infringement to existing law, regulations and courts.",
+        "claimType": "verified_fact",
+        "evidence": [
+          "EV-970501"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "id": "EV-970501",
+        "title": "中华人民共和国人工智能法（草案） (Draft Artificial Intelligence Law of the People's Republic of China), official draft text",
+        "kind": "primary_document",
+        "publisher": "Standing Committee of the National People's Congress (National People's Congress)",
+        "sourceUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+        "publicationDate": "2026-12-31",
+        "retrievalDate": "2027-01-02",
+        "quote": "第三条 在中华人民共和国境内开发、提供、使用人工智能，适用本法。中华人民共和国境外的组织、个人向境内提供人工智能，也适用本法。 ... 第八十一条 本法自　　年　月　日起施行。",
+        "summary": "Twenty-one-page PDF of the full 81-article Chinese draft released December 31, 2026, hosted by NPC Observer from the official NPC publication. Six chapters cover general provisions, AI development, AI governance, international cooperation, legal liability and supplementary provisions. Article 81 leaves the effective date blank. Key provisions include Article 3 extraterritorial scope, Article 8 human control, Article 25 training data and copyright, Article 26 output rights, Article 27 agents, Article 28 unfair competition, Article 40 disclosure, Article 41 logs, Article 43 network-service assessment and filing, Article 47 agent duties, Article 48 incident reporting, Article 52 extreme risks, Articles 55-57 critical AI, Article 63 emergency suspension, Articles 70-71 export controls and countermeasures, Article 74 open-source tort exemption and Article 75 penalties.",
+        "verificationStatus": "verified_primary",
+        "verificationNote": "Downloaded the 21-page Chinese PDF and extracted all 81 articles; cross-checked key articles against the official length and structure and the NPC Observer report. The official npc.gov.cn host did not respond over HTTPS during retrieval, so the mirror is cited and its provenance recorded.",
+        "archiveUrl": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_primary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970502",
+        "title": "China Solicits Public Comment on Draft Artificial Intelligence Law",
+        "kind": "news_report",
+        "publisher": "NPC Observer",
+        "sourceUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+        "publicationDate": "2026-12-31",
+        "retrievalDate": "2027-01-02",
+        "quote": "On December 31, 2026, China’s national legislature, the Standing Committee of the National People’s Congress, released a draft Artificial Intelligence Law [人工智能法] for public comment through January 29, 2027.",
+        "summary": "NPC Observer reports that the NPC Standing Committee released the draft Artificial Intelligence Law for public comment through January 29, 2027, alongside a State Council explanation, and provides links to the draft and an HTML version. It describes the submission routes: online through the NPC website or National Laws and Regulations Database, or by mail to the NPCSC Legislative Affairs Commission in Beijing.",
+        "verificationStatus": "verified_secondary",
+        "verificationNote": "Read the independent NPC monitoring site's report and checked its direct link to the draft PDF.",
+        "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_secondary"
+          }
+        ]
+      },
+      {
+        "id": "EV-970503",
+        "title": "人工智能法草案提请全国人大常委会会议初次审议 (Draft AI Law submitted for first review at NPC Standing Committee session)",
+        "kind": "primary_document",
+        "publisher": "Xinhua / National People's Congress",
+        "sourceUrl": "https://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html",
+        "publicationDate": "2026-12-28",
+        "retrievalDate": "2027-01-02",
+        "quote": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。 ... 共6章81条",
+        "summary": "Official Xinhua report on the December 28 first reading at the 14th NPC Standing Committee 26th session. It says the draft is foundational and comprehensive legislation with six chapters and 81 articles, covering overall requirements, promoting AI development, strengthening AI governance with tiered and classified rules and special provisions for critical AI, international cooperation and legal liability.",
+        "verificationStatus": "verified_secondary",
+        "verificationNote": "Read the official Chinese report during retrieval; its http URL is preserved, with the NPC Observer page as a working HTTPS archive reference.",
+        "archiveUrl": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+        "language": "en",
+        "accessRestricted": false,
+        "relatedRecords": [],
+        "revisions": [
+          {
+            "revision": 1,
+            "date": "2027-01-02",
+            "summary": "Retrieved and reviewed the primary record.",
+            "verificationStatus": "verified_secondary"
+          }
+        ]
+      }
+    ],
+    "anchorEvidence": "EV-970501",
+    "recordUpdates": [],
+    "relatedStories": [
+      "china-npc-draft-ai-law-first-reading-2026",
+      "china-npc-draft-ai-law-agenda-2026",
+      "china-ai-data-rules-consultation-2026"
+    ],
+    "knownLimitations": [
+      "The official npc.gov.cn pages did not respond over HTTPS during retrieval; the full draft is the NPC Observer-hosted copy of the official Chinese PDF, and NPC Observer supplies the consultation details.",
+      "Translations of statutory text are our paraphrases from Chinese; no official English translation was available. The Chinese text controls.",
+      "This is a first-reading draft with a blank effective date. Further readings, revision, implementing rules and a final vote may change the text or dates.",
+      "The draft defines critical AI in general terms without naming models, compute thresholds or initial designations; those choices are left to future rules.",
+      "We did not review the State Council explanation in full or every one of the 81 articles line by line; we focused on the provisions with developer and governance significance.",
+      "This is not legal advice for any China-related activity."
+    ],
+    "unresolvedQuestions": [
+      "What thresholds, scope and procedures will the national coordination mechanism use to designate general-purpose and sector-specific critical AI?",
+      "How will Article 52's extreme-risk duty apply to small developers and open-weight releases in practice, and what implementing standards will define 'strict measures'?",
+      "Will the final law create a copyright or text-and-data-mining exception, or leave training-data licensing entirely to existing copyright law and courts?",
+      "How will Article 74's open-source tort exemption interact with administrative duties, content rules and product-liability claims by foreign or domestic claimants?",
+      "What will the final rules say about agent identity, authorization, filings under Article 43 and incident-reporting timelines?",
+      "Will Article 63's emergency suspension and Article 75's shutdown powers face substantive or procedural limits in later drafts?"
+    ],
+    "adverseClaims": [],
+    "rightOfReply": {
+      "required": false,
+      "recipients": [],
+      "status": "not_required",
+      "note": "Reports an official draft and public consultation; no materially adverse factual allegation about an identifiable party is adopted."
+    },
+    "socialCard": {
+      "title": "China's 81-article draft AI law"
+    },
+    "distributionCopy": [
+      {
+        "channel": "x",
+        "text": "China published the full 81-article draft AI law for comment through Jan. 29. It sets broad extreme-risk and critical-AI duties, agent rules, conditional open-source tort relief and fines up to 10M yuan—but it is not law yet. https://theopenfrontier.org/ledger/china-draft-ai-law-public-comment/?utm_source=x&utm_medium=social&utm_campaign=jan02_editorial"
+      }
+    ],
+    "publicDisclosureConfirmed": true
+  },
+  "submission": {
+    "branch": "editorial/china-draft-ai-law-public-comment",
+    "base": "main",
+    "prNumber": 84,
+    "prUrl": "https://github.com/hmarquardt/the-open-frontier/pull/84",
+    "submittedInputSha": null,
+    "validatedHeadSha": null,
+    "validationRunUrl": null,
+    "revision": 1,
+    "reviewSummary": null
+  },
+  "retries": {
+    "count": 0,
+    "maxAttempts": 3,
+    "lastError": null,
+    "lastFailureKind": null,
+    "lastFailedStage": null,
+    "nextRetryAfter": null
+  },
+  "actionableNotes": [],
+  "history": [
+    {
+      "from": null,
+      "to": "awaiting_validation",
+      "at": "2027-01-02T12:38:12.683Z",
+      "actor": "inventory-reconciler",
+      "reason": "Imported existing PR #84 into durable editorial state"
+    }
+  ]
+}
