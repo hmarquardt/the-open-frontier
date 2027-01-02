@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "storyId": "india-whatsapp-ai-agent-complaint",
+  "revision": 1,
+  "revisionNote": "Initial verification-queue draft on the reported CCI complaint and WhatsApp AI Provider terms.",
+  "eventAt": "2026-12-22",
+  "discoveredAt": "2026-12-23T15:40:00Z",
+  "category": "regulation",
+  "disposition": "verification_queue",
+  "headline": "India's CCI examines complaint over WhatsApp restrictions on rival AI agents",
+  "slug": "india-whatsapp-ai-agent-complaint",
+  "summary": "India's competition watchdog is reportedly examining a complaint that WhatsApp's policy on general-purpose AI assistants excludes rival agents while Meta promotes its Muse agent. The complaint itself is not public, and no CCI finding has been issued.",
+  "epistemicNote": "Meta's WhatsApp Business Platform terms, AI Provider documentation and Muse India launch page are official primary records. The complaint's filing, relief and quotations are attributed to TechCrunch, MediaNama and Times of India reporting; the 505-page filing was not publicly available. No CCI finding or ruling on abuse of dominance is established.",
+  "body": [
+    {
+      "id": "C-001",
+      "text": "Meta's Terms for the WhatsApp Business Platform, last modified September 23, 2026, define 'AI Providers' to include large language model, generative AI and general-purpose AI assistant providers and prohibit them from accessing or using the platform directly or indirectly when such AI is the primary rather than incidental functionality, as determined by Meta in its sole discretion. The clause permits availability in certain listed countries.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-723100"
+      ]
+    },
+    {
+      "id": "C-002",
+      "text": "Meta's developer documentation updated December 15, 2026 states that under WhatsApp's January 15, 2026 terms update, AI Providers may offer general-purpose AI assistants on WhatsApp Business Platform only where Meta is legally required to permit the use case, and from February 16, 2026 charges them for service messages in listed markets. The page lists the UK, Türkiye, Brazil and several EU markets; India is not listed.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-723101"
+      ]
+    },
+    {
+      "id": "C-003",
+      "text": "Meta's official newsroom says its personal AI agent Muse is available in India to anyone aged 18 on iOS and WhatsApp. It says users can sign up for and chat with Muse inside WhatsApp without downloading another app and that the service is free for most uses with subscription plans for heavier use.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-723102"
+      ]
+    },
+    {
+      "id": "C-004",
+      "text": "The UK Competition and Markets Authority imposed interim measures on December 14, 2026 requiring Meta to let third-party AI agents operate on WhatsApp on the same terms as before the CMA opened its investigation. The CMA said the measures protect competition pending its inquiry and do not prejudge whether competition law was broken.",
+      "claimType": "verified_fact",
+      "evidence": [
+        "EV-723107"
+      ]
+    },
+    {
+      "id": "C-005",
+      "text": "TechCrunch, which reviewed a 505-page complaint, reported that the nonprofit Together We Fight Society filed it with the CCI; MediaNama identifies the group as Jaipur-based and dates the confidential filing December 19, 2026. TechCrunch says the filing asks the regulator to restrain Meta from offering or promoting Muse on WhatsApp in India while rival AI assistants and agents are excluded, and invokes Section 48 of India's Competition Act.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-723103",
+        "EV-723104"
+      ]
+    },
+    {
+      "id": "C-006",
+      "text": "TechCrunch reported that the CCI acknowledged receipt of the complaint but had not yet sought further information from the nonprofit. MediaNama and Times of India, citing Reuters, reported that the CCI is examining the allegations; no public CCI order or finding establishing a contravention has been located.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-723103",
+        "EV-723104",
+        "EV-723105"
+      ]
+    },
+    {
+      "id": "C-007",
+      "text": "MediaNama quoted the complaint as alleging that WhatsApp's policy 'confers on Meta an unreviewable discretion over which of its competitors’ products are permitted (on WhatsApp)' and that 'by reserving that position to Muse, Meta converts a network built by its users for messaging into an advantage in a different market'. Those are the complainant's allegations, not an adjudicated finding.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-723104"
+      ]
+    },
+    {
+      "id": "C-008",
+      "text": "TechCrunch reported that Meta and the CCI did not respond to requests for comment, and Times of India reported that Meta did not respond to Reuters' questions. In an earlier statement to TechCrunch on UK interim measures, a Meta spokesperson argued there was no reason for the CMA to intervene, cited app stores, operating systems, devices, websites and partnerships as other access routes, and said Muse does not use the WhatsApp Business API to serve customers.",
+      "claimType": "attributed_statement",
+      "evidence": [
+        "EV-723106",
+        "EV-723103",
+        "EV-723105"
+      ]
+    },
+    {
+      "id": "C-009",
+      "text": "For independent AI developers, the dispute turns on distribution control: if a dominant messaging app can decide through its own terms which general-purpose assistants reach its users while its own agent is available inside the app, new entrants lose a low-cost route to customers. The complaint is an allegation; no CCI finding establishes abuse of dominance or a foreclosure effect.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-723100",
+        "EV-723103",
+        "EV-723104"
+      ]
+    },
+    {
+      "id": "C-010",
+      "text": "For open-weight and smaller model providers, scope matters: WhatsApp's clause targets AI Providers offering general-purpose assistants as the primary functionality, not all business use of AI for customer service. A narrow line could preserve support automation while excluding consumer-facing assistants; how that line applies to open-weight apps or agentic tooling has not been tested in India.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-723100",
+        "EV-723101"
+      ]
+    },
+    {
+      "id": "C-011",
+      "text": "Actions elsewhere do not establish the Indian outcome. The UK CMA's interim order preserves rival access pending investigation, while the CCI complaint reportedly seeks similar interim relief and a block on Muse while exclusions persist. Any CCI decision would require its own market definition, dominance and effects analysis, and Meta's public position stresses alternative distribution channels.",
+      "claimType": "editorial_interpretation",
+      "evidence": [
+        "EV-723107",
+        "EV-723103",
+        "EV-723105",
+        "EV-723106"
+      ]
+    },
+    {
+      "id": "C-012",
+      "text": "The full text of Together We Fight Society's 505-page complaint, whether the CCI has registered a case number or issued a prima facie order under Section 26(1), and whether the CCI has called for a response from Meta.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Obtain the complaint and any CCI order, notice or cause-list entry from the CCI case file or complainant; monitor CCI orders and confirm procedural stage."
+    },
+    {
+      "id": "C-013",
+      "text": "Whether Meta will restore third-party AI assistants on WhatsApp in India, and the exact technical path by which Muse is available on WhatsApp without using the WhatsApp Business API.",
+      "claimType": "unknown",
+      "evidence": [],
+      "testNote": "Review current Meta terms and technical documentation, request clarification from Meta, and verify access to rival assistants in India through permitted channels."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-723100",
+      "title": "Meta Terms for WhatsApp Business Platform, section 4.7 AI Providers",
+      "kind": "primary_document",
+      "publisher": "Meta Platforms, Inc.",
+      "sourceUrl": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+      "publicationDate": "2026-09-23",
+      "retrievalDate": "2026-12-23",
+      "quote": "are strictly prohibited from accessing or using the WhatsApp Business Platform, whether directly or indirectly, for the purposes of providing, delivering, offering, selling, or otherwise making available such technologies when such technologies are the primary (rather than incidental or ancillary) functionality being made available for use, as determined by Meta in its sole discretion",
+      "summary": "Section 4.7, last modified September 23, 2026, defines AI Providers to include developers of large language models, generative AI platforms and general-purpose AI assistants and prohibits them from accessing or using the WhatsApp Business Platform directly or indirectly to make such technology available when it is the primary rather than incidental functionality, as determined by Meta in its sole discretion. The clause permits exceptions in certain countries and allows retaining an AI Provider as a Solution Provider subject to data-use limits.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read section 4.7 and surrounding terms on 2026-12-23 at Meta's official legal page (redirected from WhatsApp's business-solution-terms link).",
+      "archiveUrl": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read the official WhatsApp Business Platform terms."
+        }
+      ]
+    },
+    {
+      "id": "EV-723101",
+      "title": "WhatsApp Business Platform AI Providers policy and market list (updated December 15, 2026)",
+      "kind": "primary_document",
+      "publisher": "Meta Platforms, Inc. (WhatsApp Business Platform developer documentation)",
+      "sourceUrl": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-23",
+      "summary": "Official developer documentation updated December 15, 2026 states that under WhatsApp's January 15, 2026 terms update, AI Providers may offer general-purpose AI assistants on the WhatsApp Business Platform only where Meta is legally required to permit the use case; from February 16, 2026 Meta charges such providers for service messages in markets where the use must be permitted. The page lists the UK, Türkiye, Brazil and several EU markets with effective dates; India is not listed.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Retrieved and read the full page on 2026-12-23. The market list is the document's published exception schedule; absence of India is recorded from that page, not as a legal conclusion.",
+      "archiveUrl": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read Meta's official AI Providers policy documentation."
+        }
+      ]
+    },
+    {
+      "id": "EV-723102",
+      "title": "Muse Is Now Available in India: The World's First Personal AI Agent Built for Everyone",
+      "kind": "corporate_statement",
+      "publisher": "Meta Platforms, Inc.",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-23",
+      "quote": "Muse is available to anyone aged 18 in India on iOS and WhatsApp, with Android coming soon.",
+      "summary": "Meta's official newsroom announcement, dated December 15 and updated December 16, 2026, says its personal AI agent Muse is available in India to anyone aged 18 on iOS and WhatsApp, with Android coming soon. It says users can sign up for and chat with Muse inside WhatsApp without downloading another app, that the service is free for most uses with subscription plans for more, and lists nearly 20 Indian brand connectors.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full official Meta newsroom announcement and its partner page on 2026-12-23. The announcement does not state which technical API or commercial terms carry the WhatsApp availability.",
+      "archiveUrl": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read Meta's official Muse India launch announcement."
+        }
+      ]
+    },
+    {
+      "id": "EV-723103",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "kind": "news_report",
+      "publisher": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "publicationDate": "2026-12-22",
+      "retrievalDate": "2026-12-23",
+      "quote": "An Indian nonprofit has urged the country’s antitrust watchdog to block Meta’s AI assistant Muse on WhatsApp in India unless the company restores access to rival AI bots on the messaging platform, TechCrunch has learned.",
+      "summary": "TechCrunch reports it reviewed a 505-page complaint filed with the Competition Commission of India by nonprofit Together We Fight Society seeking interim relief: an order restraining Meta from offering or promoting Muse in India while third-party AI assistants and agents are excluded, or directing Meta to restore access, and orders under Section 48 of the Competition Act. It says the CCI acknowledged receipt but had not yet sought further information from the nonprofit, and that Meta and the CCI did not respond to requests for comment.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Secondary report; read full article on 2026-12-23. Complaint contents rest on TechCrunch's review of a 505-page filing that was not publicly available; filing and relief descriptions are corroborated by MediaNama, Times of India and Reuters-derived reports. No CCI order located.",
+      "archiveUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read TechCrunch's report on the CCI complaint."
+        }
+      ]
+    },
+    {
+      "id": "EV-723104",
+      "title": "Meta faces antitrust scrutiny in India over WhatsApp's ban on rival AI agents",
+      "kind": "news_report",
+      "publisher": "MediaNama",
+      "sourceUrl": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/",
+      "publicationDate": "2026-12-23",
+      "retrievalDate": "2026-12-23",
+      "summary": "MediaNama reports, citing Reuters, that the CCI will examine allegations that Meta abused its dominant position by blocking rival AI agents on WhatsApp; nonprofit Together We Fight Society filed a confidential complaint on December 19, 2026 seeking an interim order lifting the ban. It quotes the complaint as saying the policy confers on Meta 'unreviewable discretion' over competitors' products and converts a user-built messaging network into an advantage in another market. It says WhatsApp's Business API policy update took effect January 15, 2026 and that Meta launched Muse in India on December 16, two days after rival agents including Instinct lost access.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Secondary report; read full article on 2026-12-23. Quotations are MediaNama's rendering of the complaint, which was not publicly available; CCI has published no order located at retrieval.",
+      "archiveUrl": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read MediaNama's report on the complaint and policy."
+        }
+      ]
+    },
+    {
+      "id": "EV-723105",
+      "title": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian startups",
+      "kind": "news_report",
+      "publisher": "The Times of India",
+      "sourceUrl": "https://timesofindia.indiatimes.com/technology/aiq/whatsapp-faces-cci-scrutiny-over-rival-ai-agent-ban-as-indian-startups-flag-market-access-concerns/articleshow/136967590.cms",
+      "publicationDate": "2026-12-23",
+      "retrievalDate": "2026-12-23",
+      "quote": "Meta did not respond to Reuters' queries. In similar antitrust challenges in other markets, the company has argued that users have several ways to access AI services, including through operating systems, devices, websites and industry partnerships.",
+      "summary": "Times of India reports that the CCI is examining allegations that Meta abused its dominant position by blocking rival AI agents on WhatsApp, following the confidential December 19 filing by Together We Fight Society. It says Meta did not respond to Reuters' queries and in similar challenges has argued users can access AI services through operating systems, devices, websites and industry partnerships. It also says Instinct apologised for disruptions and directed users to Telegram, Signal and its own apps.",
+      "verificationStatus": "verified_secondary",
+      "verificationNote": "Secondary report; read full article on 2026-12-23. It relays Reuters reporting and Meta non-response; CMA action and complaint existence corroborated by primary CMA release and other outlets.",
+      "archiveUrl": "https://timesofindia.indiatimes.com/technology/aiq/whatsapp-faces-cci-scrutiny-over-rival-ai-agent-ban-as-indian-startups-flag-market-access-concerns/articleshow/136967590.cms",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read Times of India's report on the CCI examination."
+        }
+      ]
+    },
+    {
+      "id": "EV-723106",
+      "title": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "kind": "news_report",
+      "publisher": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "publicationDate": "2026-12-15",
+      "retrievalDate": "2026-12-23",
+      "quote": "There is no reason for the CMA to intervene in the WhatsApp Business API. There are many AI options and people can use them from app stores, operating systems, devices, websites, and industry partnerships. This logic incorrectly assumes the WhatsApp Business API is a key distribution channel for these chatbots.",
+      "summary": "TechCrunch reports the CMA ordered Meta to allow third-party AI agents on WhatsApp while its investigation continues, after Instinct said its agent had to stop serving users on WhatsApp after December 14, 2026. It quotes a Meta spokesperson criticizing the CMA action, saying users can access AI options through app stores, operating systems, devices, websites and industry partnerships, that the API is not a key distribution channel for such chatbots, and that Meta's policy applies to all AI assistants while Muse does not use the WhatsApp Business API to serve customers.",
+      "verificationStatus": "attributed",
+      "verificationNote": "Secondary report; read full article on 2026-12-23. Records Meta's quoted public position from another jurisdiction; CMA action is corroborated by the CMA release EV-723107. India-specific Meta comment was not located.",
+      "archiveUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read TechCrunch's report quoting Meta's position."
+        }
+      ]
+    },
+    {
+      "id": "EV-723107",
+      "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+      "kind": "primary_document",
+      "publisher": "Competition and Markets Authority (United Kingdom)",
+      "sourceUrl": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "publicationDate": "2026-12-14",
+      "retrievalDate": "2026-12-23",
+      "quote": "The interim measures require Meta to let other AI agents operate on WhatsApp on the same terms as immediately before the CMA opened its investigation.",
+      "summary": "UK Competition and Markets Authority press release dated December 14, 2026 announces interim measures requiring Meta to let other AI agents operate on WhatsApp on the same terms as immediately before the CMA opened its investigation on December 9, 2026. The CMA says it is investigating whether Meta may be abusing a dominant position by preventing third-party AI agents from engaging with users through WhatsApp while making its own Muse agent accessible; the interim measures protect competition pending the investigation and do not prejudge its outcome.",
+      "verificationStatus": "verified_primary",
+      "verificationNote": "Read the full CMA press release on gov.uk on 2026-12-23. Interim measures are regulatory action, not a final finding that competition law was breached.",
+      "archiveUrl": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "language": "en",
+      "accessRestricted": false,
+      "relatedRecords": [],
+      "revisions": [
+        {
+          "revision": 1,
+          "date": "2026-12-23",
+          "summary": "Retrieved and read the CMA press release on interim measures."
+        }
+      ]
+    }
+  ],
+  "anchorEvidence": null,
+  "recordUpdates": [],
+  "relatedStories": [],
+  "knownLimitations": [
+    "The 505-page CCI complaint was not publicly released or located; details rest on TechCrunch's review and MediaNama/Times of India reporting rather than our own reading of the filing.",
+    "No CCI order, notice or case number was located on the CCI public website as of December 23, 2026; the regulator's examination is reported by media, not established by a published order.",
+    "India-specific comment from Meta was not located; TechCrunch reported Meta and CCI did not respond to requests, and the Meta statements recorded here concern the same policy in another jurisdiction.",
+    "Meta's published AI Providers exception list does not name India; that records the document's content, not a legal conclusion about WhatsApp's obligations under Indian law.",
+    "We did not test technical access to WhatsApp or Muse in India and have no independent data on effects on Indian AI developers or consumers."
+  ],
+  "unresolvedQuestions": [
+    "Will the CCI register a case, issue a prima facie order under Section 26(1), or grant interim relief?",
+    "What exact conduct and market does the complaint challenge, and what evidence supports its claims about Meta's discretion and Muse's distribution?",
+    "Does the AI Provider policy apply to the technical path by which Muse is available on WhatsApp in India, given Meta's statement that Muse does not use the WhatsApp Business API?",
+    "How will the CCI assess the alternative distribution channels Meta cites, and will regulators' actions in the UK, EU and Brazil influence its review?"
+  ],
+  "adverseClaims": [
+    "Together We Fight Society's complaint, as reported by TechCrunch and MediaNama, alleges that Meta abuses WhatsApp's dominant position by excluding rival AI assistants while promoting its own Muse agent in India."
+  ],
+  "rightOfReply": {
+    "required": true,
+    "recipients": [
+      "Meta Platforms, Inc"
+    ],
+    "status": "draft_prepared",
+    "note": "Required because the dispatch reports a complaint alleging Meta abused WhatsApp's dominance and favored its own Muse agent. Draft response request prepared for owner review; not sent. Owner approval required before any correspondence."
+  },
+  "socialCard": {
+    "title": "India reviews WhatsApp AI-agent complaint"
+  },
+  "distributionCopy": [
+    {
+      "channel": "manual",
+      "text": "India's competition watchdog is examining a complaint that WhatsApp's AI Provider terms exclude rival general-purpose assistants while Meta's Muse is available on the app. Meta's official terms show the restriction; no CCI finding has been issued and the complaint itself is not public."
+    }
+  ],
+  "publicDisclosureConfirmed": true
+}
